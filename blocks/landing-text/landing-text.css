@@ -1,0 +1,268 @@
+/* landing-text — live title / text / cta-standard runs on landing pages, mobile first */
+.landing-text .landing-text-inner {
+  box-sizing: border-box;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+  color: var(--c-black);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.landing-text :is(h1, h2, h3, h4, h5, h6) {
+  color: inherit;
+  font: inherit;
+}
+
+.landing-text .landing-text-body > p,
+.landing-text .landing-text-body > ul,
+.landing-text .landing-text-body > blockquote {
+  margin: 0 0 16px;
+}
+
+.landing-text .landing-text-body > :last-child {
+  margin-bottom: 0;
+}
+
+.landing-text .landing-text-body ul {
+  padding-left: 52px;
+  list-style: disc;
+}
+
+.landing-text .landing-text-body li {
+  margin-bottom: 16px;
+}
+
+.landing-text .landing-text-body li:last-child {
+  margin-bottom: 0;
+}
+
+.landing-text .landing-text-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 32px;
+}
+
+.landing-text .landing-text-actions p {
+  margin: 0;
+}
+
+.landing-text .landing-text-actions a.button:any-link {
+  padding: 8px 40px;
+}
+
+.landing-text .landing-text-link a:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--c-link);
+  font-weight: 600;
+}
+
+.landing-text .landing-text-link a:any-link::after {
+  content: '\e899';
+  font-family: var(--font-icon);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.landing-text .landing-text-body :is(p, li) a:any-link:not(.button) {
+  color: var(--c-link);
+}
+
+/* split: heading left (6/12), text right (6/12) */
+.landing-text.split .landing-text-inner {
+  padding-top: 0;
+  padding-bottom: 40px;
+}
+
+.landing-text.split .landing-text-head {
+  margin-bottom: 24px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.landing-text.split .landing-text-body {
+  line-height: 28px;
+}
+
+/* cta: heading, text, CTA row */
+.landing-text.cta .landing-text-inner {
+  padding: 80px calc(var(--gutter) + 14px) 86px;
+}
+
+.landing-text.cta :is(.landing-text-h2, .landing-text-h3, .landing-text-h4) {
+  margin-bottom: 16px;
+  font-size: 34px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.landing-text.cta .landing-text-body > p {
+  margin-bottom: 32px;
+}
+
+/* center: centred column */
+.landing-text.center .landing-text-body {
+  max-width: 664px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.landing-text.center .landing-text-media {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.landing-text.center .landing-text-media img {
+  width: 100%;
+  max-width: 415px;
+  height: auto;
+}
+
+.landing-text.center :is(.landing-text-h1, .landing-text-h2, .landing-text-h3) {
+  margin-bottom: 24px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.landing-text.center .landing-text-actions {
+  justify-content: center;
+}
+
+/* quote: small print with a bold lead */
+.landing-text.quote .landing-text-inner {
+  padding: 0 40px;
+}
+
+.landing-text.quote .landing-text-body {
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.landing-text.quote blockquote {
+  margin: 0;
+}
+
+/* after: a lone CTA row right under the previous block (alliances client stories) */
+.landing-text.after .landing-text-inner {
+  padding: 0 calc(var(--gutter) + 14px) 16px;
+}
+
+.landing-text.after .landing-text-actions,
+.landing-text.after .landing-text-actions p,
+.landing-text.after a.button:any-link {
+  display: block;
+}
+
+.landing-text.after a.button:any-link {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+@media (width >= 768px) {
+  .landing-text.after a.button:any-link {
+    display: inline-block;
+    width: auto;
+  }
+
+  .landing-text.split .landing-text-inner {
+    display: flex;
+    gap: 0 3.5%;
+    padding-top: 100px;
+    padding-bottom: 80px;
+  }
+
+  .landing-text.split .landing-text-head {
+    flex: 0 0 40%;
+    font-size: 40px;
+  }
+
+  .landing-text.split .landing-text-body {
+    flex: 0 0 50%;
+    margin-left: auto;
+  }
+
+  .landing-text.cta .landing-text-inner {
+    padding: 32px calc(var(--gutter) + 14px) 64px;
+  }
+
+  .landing-text.cta :is(.landing-text-h2, .landing-text-h3, .landing-text-h4),
+  .landing-text.center :is(.landing-text-h1, .landing-text-h2, .landing-text-h3) {
+    font-size: 40px;
+  }
+}
+
+/* intro (with center): about page head — picture, gradient title, 24/36 light lede */
+.landing-text.intro .landing-text-inner {
+  padding-top: 32px;
+}
+
+.landing-text.intro .landing-text-body {
+  max-width: 857px;
+}
+
+.landing-text.intro .landing-text-body > p,
+.landing-text.intro .landing-text-body > div:not(.landing-text-media) {
+  padding: 0 18px;
+}
+
+.landing-text.intro :is(.landing-text-h1, .landing-text-h2) {
+  max-width: 636px;
+  margin: 0 auto 40px;
+}
+
+.landing-text.intro :is(.landing-text-h1, .landing-text-h2) :is(h1, h2) {
+  background: linear-gradient(rgb(38 137 20), rgb(19 69 10));
+  background-clip: text;
+  color: transparent;
+}
+
+.landing-text.intro .landing-text-body > p {
+  margin-bottom: 24px;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 30px;
+}
+
+.landing-text.intro .landing-text-media {
+  margin-bottom: 56px;
+}
+
+@media (width >= 768px) {
+  .landing-text.intro .landing-text-inner {
+    padding: 56px var(--gutter);
+  }
+
+  .landing-text.intro .landing-text-body > p,
+  .landing-text.intro .landing-text-body > div:not(.landing-text-media) {
+    padding: 0;
+  }
+
+  .landing-text.intro .landing-text-body > p {
+    font-size: 24px;
+    line-height: 36px;
+  }
+
+  .landing-text.quote .landing-text-inner {
+    padding: 0 40px;
+  }
+
+  .landing-text.quote .landing-text-body {
+    font-size: 20px;
+    line-height: normal;
+  }
+
+  .landing-text.quote .landing-text-body > p {
+    margin-bottom: 20px;
+  }
+
+  .landing-text.center:not(.intro) .landing-text-inner {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+}

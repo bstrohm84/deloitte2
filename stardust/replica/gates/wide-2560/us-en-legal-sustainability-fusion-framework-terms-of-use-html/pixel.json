@@ -1,0 +1,186 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-legal-sustainability-fusion-framework-terms-of-use-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-legal-sustainability-fusion-framework-terms-of-use-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3707,
+    "mode": "overlap"
+  },
+  "heightDelta": -33,
+  "differingPixels": 26295,
+  "pct": 0.28,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/us-en-legal-sustainability-fusion-framework-terms-of-use-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0.6
+    },
+    {
+      "y0": 3500,
+      "y1": 3707,
+      "pct": 3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.28,
+    "differingPixels": 26295,
+    "compared": {
+      "width": 2560,
+      "height": 3707,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 3500,
+        "y1": 3707,
+        "pct": 3,
+        "unaligned": 3
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 1.16,
+      "steps": 1,
+      "totalShift": 33
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/sustainability-fusion-framework-terms-of-use",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/sustainability-fusion-framework-terms-of-use",
+      "source": "https://www.deloitte.com/us/en/legal/sustainability-fusion-framework-terms-of-use.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "1f497d2a8ef16252",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9bc3df359273ff79",
+      "instruments": "5014c7b0f991df80",
+      "page content": "b50b77d1548aa082",
+      "shared code": "75d6b134435910fb",
+      "block static-text": "e9cbbdd2a9223fc2",
+      "block static-title": "cee08417aee04e1a"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 53,
+          "controls": 39,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T19:19:50.665Z"
+  }
+}

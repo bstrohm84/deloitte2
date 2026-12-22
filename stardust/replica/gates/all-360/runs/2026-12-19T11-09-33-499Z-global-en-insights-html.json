@@ -1,0 +1,198 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-19T11:09:33.499Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.deloitte.com",
+    "eds": "https://main--9ca42fe4--aemcoder.aem.page",
+    "edsHostOverride": "https://main--9ca42fe4--aemcoder.aem.page",
+    "only": [
+      "global-en-insights-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "global-en-insights-html",
+      "path": "/global/en/insights",
+      "template": "insights",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 16.29,
+      "textPct": 17.88,
+      "heightDelta": -182,
+      "originH": 7416,
+      "edsH": 7598,
+      "alignedPct": 11.13,
+      "alignedUsed": true,
+      "totalShift": 278,
+      "steps": [
+        {
+          "y": 1505,
+          "shift": 2,
+          "cumulative": 2
+        },
+        {
+          "y": 2047,
+          "shift": -21,
+          "cumulative": -19
+        },
+        {
+          "y": 2640,
+          "shift": -3,
+          "cumulative": -22
+        },
+        {
+          "y": 2679,
+          "shift": -4,
+          "cumulative": -26
+        },
+        {
+          "y": 2804,
+          "shift": -4,
+          "cumulative": -30
+        },
+        {
+          "y": 2969,
+          "shift": -5,
+          "cumulative": -35
+        },
+        {
+          "y": 3751,
+          "shift": -10,
+          "cumulative": -45
+        },
+        {
+          "y": 4007,
+          "shift": -1,
+          "cumulative": -46
+        },
+        {
+          "y": 4265,
+          "shift": 1,
+          "cumulative": -45
+        },
+        {
+          "y": 5068,
+          "shift": 1,
+          "cumulative": -44
+        },
+        {
+          "y": 5826,
+          "shift": 9,
+          "cumulative": -35
+        },
+        {
+          "y": 5958,
+          "shift": 25,
+          "cumulative": -10
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 370,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 11.13% (unaligned 16.29%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/global-en-insights-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:32.8%",
+        "500-1000:33.7%",
+        "2000-2500:17.9%",
+        "3000-3500:17.3%",
+        "4500-5000:40.3%",
+        "5500-6000:15.7%"
+      ],
+      "error": null
+    }
+  ]
+}

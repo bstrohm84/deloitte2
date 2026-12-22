@@ -1,0 +1,239 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-products-mobility-advantage-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-products-mobility-advantage-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5436,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 1613800,
+  "pct": 11.6,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-products-mobility-advantage-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 13.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 21.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 12.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 25.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 11.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5436,
+      "pct": 14.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 8.02,
+    "differingPixels": 1134639,
+    "compared": {
+      "width": 2560,
+      "height": 5526,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 915,
+        "shift": -30,
+        "cumulative": -30
+      },
+      {
+        "y": 2239,
+        "shift": -60,
+        "cumulative": -90
+      },
+      {
+        "y": 4582,
+        "shift": 35,
+        "cumulative": -55
+      },
+      {
+        "y": 5385,
+        "shift": 55,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 90,
+    "totalShift": 180,
+    "insertedRows": 90,
+    "deletedRows": 90,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 13.7,
+        "unaligned": 13.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7.6,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2,
+        "unaligned": 21.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.5,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 14.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 9.1,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.4,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.8,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 11.4,
+        "unaligned": 25.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 6.6,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5436,
+        "pct": 12.7,
+        "unaligned": 14.1
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-products-mobility-advantage-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 54,
+    "totalShift": 180,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 180px total — −30px at y=915, −60px at y=2239, +35px at y=4582, +55px at y=5385 (bound 54px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage",
+      "source": "https://www.deloitte.com/us/en/products/mobility-advantage.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "105d5ebf21795aa3",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0e4efc3dd0980170",
+      "instruments": "5014c7b0f991df80",
+      "page content": "7214ce6a0f115a81",
+      "shared code": "75d6b134435910fb",
+      "block program-accordion": "32eb6a5945a14c16",
+      "block program-cards": "a87da387c5237737",
+      "block program-columns": "21e7b72bea4ec9d1",
+      "block program-feedback": "cda6c938b15c36a6",
+      "block program-hero": "557d2f3aeff1e9c2",
+      "block program-text": "9ba71ff2a2ce57e1"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 92,
+          "controls": 67,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T19:28:25.816Z"
+  }
+}

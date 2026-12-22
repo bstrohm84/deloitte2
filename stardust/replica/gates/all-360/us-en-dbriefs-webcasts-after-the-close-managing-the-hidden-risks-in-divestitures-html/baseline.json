@@ -1,0 +1,75 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-19T14:37:34.820Z",
+  "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html",
+  "width": 360,
+  "vh": 900,
+  "height": 5198,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 8,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 23,
+    "intervals": 11,
+    "chains": 12,
+    "delays": [
+      2000,
+      3000,
+      4000,
+      5000,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5198,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5198,
+    5198
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-19T14:38:09.049Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-19T14:36:57.402Z",
+    "contentHash": "sha256:361d52ac54638b5f99e568742fedadba40a158e87bb86f66f0d4ab526fe3cca2"
+  }
+}

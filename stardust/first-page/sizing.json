@@ -1,0 +1,81 @@
+{
+  "containerMaxWidth": "1512px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1512,
+      "via": "max-width",
+      "selector": "div.aem-Grid.aem-Grid--12 > div.container.responsivegrid > div.no-padding.aem-GridColumn > div.cmp-sticky-bar__inner",
+      "pages": [
+        "https://www.deloitte.com/us/en.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1400,
+      "via": "max-width",
+      "selector": "#call-to-action-v4-cta-global-content > div.cmp-cta__bg-img.no-padding > div.cmp-content-width.cmp-cta__container-content",
+      "pages": [
+        "https://www.deloitte.com/us/en.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 644,
+      "via": "fixed",
+      "selector": "#call-to-action-v4-cta-global-content > div.cmp-cta__bg-img.no-padding > div.cmp-content-width.cmp-cta__container-content > div.aem-GridColumn.aem-GridColumn--default--6",
+      "pages": [
+        "https://www.deloitte.com/us/en.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 422,
+      "via": "fixed",
+      "selector": "#title-v2-fe4aee34 > h3.cmp-title__text > span",
+      "pages": [
+        "https://www.deloitte.com/us/en.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 248,
+      "via": "fixed",
+      "selector": "#header-default > a.cmp-skip-navigation-link",
+      "pages": [
+        "https://www.deloitte.com/us/en.html"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.deloitte.com/us/en.html",
+      "section": 0,
+      "selector": "div.cloudservice.generictracker > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn",
+      "px": 248
+    },
+    {
+      "url": "https://www.deloitte.com/us/en.html",
+      "section": 1,
+      "selector": "div.cloudservice.generictracker > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer",
+      "px": 1512
+    },
+    {
+      "url": "https://www.deloitte.com/us/en.html",
+      "section": 2,
+      "selector": "div.cloudservice.generictracker > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn",
+      "px": null
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-18T20:43:03.876Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.deloitte.com/us/en.html"
+    ]
+  }
+}

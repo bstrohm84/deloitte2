@@ -1,0 +1,74 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-19T18:18:32.028Z",
+  "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 3688,
+  "settle": true,
+  "chunks": 5,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 23,
+    "intervals": 11,
+    "chains": 12,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 3688,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    3688,
+    3688
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-19T18:19:11.704Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-19T18:17:49.227Z",
+    "contentHash": "sha256:12cf8e4cd752f4680d791c2687006584b0d6e819c825269c08796d9f28c21fa0"
+  }
+}

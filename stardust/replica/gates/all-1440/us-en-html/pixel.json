@@ -1,0 +1,272 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5241,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 27222,
+  "pct": 0.44,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/us-en-html/diff.png",
+  "masks": [
+    {
+      "yA": 948,
+      "h": 900,
+      "yB": 948
+    },
+    {
+      "yA": 1792,
+      "h": 76,
+      "yB": 1792
+    }
+  ],
+  "maskedRows": 920,
+  "textPct": 2.32,
+  "textBoxes": 107,
+  "textPixels": 541945,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5241,
+      "pct": 2.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.28,
+    "differingPixels": 17687,
+    "compared": {
+      "width": 1440,
+      "height": 4322,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4924,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.7,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5242,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 52,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "captureState: hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop) — the same --mask 948:900 the archetype gate rounds used; self-varying rows of the frozen reference (noise floor 0.08%)",
+  "capturesDropped": {
+    "masks": [
+      "948:900"
+    ],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en",
+      "source": "https://www.deloitte.com/us/en.html",
+      "masks": "31770066a246ef05",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "19acbe9435ba7c0b",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "20ce5cef69b4acef",
+      "instruments": "5014c7b0f991df80",
+      "page content": "d75fb1dc2b952e73",
+      "shared code": "75d6b134435910fb",
+      "block feature-split": "f56f80f6789e20fe",
+      "block hero-fixed": "d2efa1b9056d5da9",
+      "block promo-cards": "e8bdb95a07282edc",
+      "block story-slider": "3960e9865abefa9b",
+      "block video-hero": "2b1f9eb9f7920501"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 75,
+          "controls": 53,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 1,
+          "textNodes": 76,
+          "controls": 52,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T16:54:21.235Z"
+  }
+}

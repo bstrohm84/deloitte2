@@ -1,0 +1,226 @@
+/* perspective page head (live page-info + title + share bar) in the 7/12 content column
+   (content-width-1400--with-padding > content-width-700--with-padding) */
+.static-title {
+  display: flow-root;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.static-title .static-title-tag {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 48px 0 16px;
+  color: var(--c-black);
+  font-weight: 600;
+}
+
+.static-title .static-title-tag p {
+  font-size: 14px;
+}
+
+.static-title .static-title-heading h1 {
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+/* title mb 16 + the (empty) intro / authors slots mb 56 */
+.static-title .static-title-heading {
+  margin-bottom: 16px;
+}
+
+.static-title .static-title-intro {
+  display: flow-root;
+  margin-bottom: 56px;
+}
+
+.static-title .static-title-share {
+  margin-bottom: 24px;
+}
+
+/* share bar (print + five round social links) */
+.static-title .share-bar {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  position: relative;
+}
+
+.static-title .share-bar-print {
+  min-height: 32px;
+  margin-right: 16px;
+  padding-right: 16px;
+  border-right: 1px solid var(--c-black);
+}
+
+.static-title .share-bar-print-link {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  color: var(--c-black);
+}
+
+.static-title .share-bar-print-link i {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  font-size: 16px;
+}
+
+.static-title .share-bar-print-link .share-bar-print-text {
+  padding-left: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 19px;
+  display: none;
+}
+
+.static-title .share-bar-list {
+  display: flex;
+}
+
+.static-title .share-bar-list li {
+  margin-right: 8px;
+  padding: 3px 0;
+  line-height: 24px;
+}
+
+.static-title .share-bar-list li:last-child {
+  margin-right: 0;
+}
+
+.static-title .share-bar-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  color: var(--c-white);
+  font-size: 18px;
+  transition: all 0.3s linear;
+}
+
+.static-title .share-bar-link:hover {
+  opacity: 0.7;
+}
+
+.static-title .share-bar-link-linkedin { background: #007bb6; }
+.static-title .share-bar-link-twitter { background: #000; }
+.static-title .share-bar-link-facebook { background: #3b5998; }
+.static-title .share-bar-link-pinterest { background: #cc2127; }
+.static-title .share-bar-link-email { background: #00a3e0; }
+.static-title .icon-print-o::before { content: '\e909'; }
+.static-title .icon-facebook::before { content: '\f09a'; }
+.static-title .icon-pinterest::before { content: '\e832'; }
+.static-title .icon-email::before { content: '\f003'; }
+
+@media (width >= 768px) {
+  .static-title {
+    width: min(812px, calc((min(100%, 1512px) - 112px) * 7 / 12));
+    padding: 0 56px;
+  }
+
+  .static-title .static-title-tag {
+    margin: 64px 0 32px;
+  }
+
+  .static-title .static-title-heading h1 {
+    font-size: 40px;
+  }
+
+  .static-title .static-title-share {
+    margin-bottom: 32px;
+  }
+
+  .static-title .share-bar-print-link .share-bar-print-text {
+    display: inline;
+  }
+}
+
+/* intro subtitle (live cmp-subtitle h2 under the title: 24/300, 18 on mobile) */
+.static-title .static-title-intro h2 {
+  margin-bottom: 24px;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+@media (width >= 768px) {
+  .static-title .static-title-intro h2 {
+    font-size: 24px;
+  }
+}
+
+/* legal variant: grey band (layout--rtl) — title column left, outlined pill right (5/2/5 of 900) */
+.static-title.legal {
+  width: 100%;
+  margin: 0 0 40px;
+  padding: 48px 24px 16px;
+  background: rgb(83 86 90);
+  color: var(--c-white);
+}
+
+.static-title.legal .static-title-heading {
+  margin-bottom: 8px;
+}
+
+.static-title.legal .static-title-heading h1 {
+  color: var(--c-white);
+}
+
+.static-title.legal .static-title-updated p {
+  margin-bottom: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.static-title.legal .static-title-pill {
+  display: flex;
+  justify-content: center;
+  border: 1px solid var(--c-blue);
+  border-radius: 100px;
+  background: var(--c-white);
+  color: var(--c-blue);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.static-title.legal .static-title-pill a {
+  display: block;
+  padding: 8px 24px;
+  color: var(--c-blue);
+  line-height: 24px;
+  text-align: center;
+}
+
+@media (width >= 768px) {
+  .static-title.legal {
+    width: 100%;
+    padding: 72px max(56px, calc((100% - 900px) / 2)) 64px;
+  }
+
+  .static-title.legal .static-title-band {
+    display: grid;
+    grid-template-columns: 5fr 2fr 5fr;
+    align-items: start;
+  }
+
+  .static-title.legal .static-title-cta {
+    grid-column: 3;
+    padding-top: 32px;
+  }
+
+  .static-title.legal .static-title-pill a {
+    padding: 8px 40px;
+  }
+}
+
+/* legal pages end at the footer like the perspective pages (no trailing line box) */
+body:has(.static-title.legal)::after {
+  content: none;
+}

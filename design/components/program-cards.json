@@ -1,0 +1,34 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-cards",
+  "title": "Program cards",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "boxed",
+      "class": "boxed"
+    },
+    {
+      "name": "landing",
+      "class": "landing"
+    },
+    {
+      "name": "people",
+      "class": "people"
+    },
+    {
+      "name": "related",
+      "class": "related"
+    },
+    {
+      "name": "stack",
+      "class": "stack"
+    },
+    {
+      "name": "two",
+      "class": "two"
+    }
+  ]
+}

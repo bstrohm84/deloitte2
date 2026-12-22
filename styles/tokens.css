@@ -1,0 +1,64 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --font-body: "Open Sans", open-sans-fallback, aptos, helvetica, "Liberation Sans", arimo, sans-serif;
+  --font-icon: dcom-ede;
+  --c-black: #000000;
+  --c-white: #ffffff;
+  --c-grey-1: #d0d0ce;
+  --c-grey-2: #53565a;
+  --c-grey-3: #75787b;
+  --c-grey-bg: #f5f6f6;
+  --c-line: #ededed;
+  --c-blue: #1076a8;
+  --c-blue-hover: #0d5e86;
+  --c-link: #007cb0;
+  --c-green: #26890d;
+  --c-teal: #0d8390;
+  --c-green-bright: #009a44;
+  --c-accent: #86bc25;
+  --c-mega-bg: #121212;
+  --c-mega-tabs: #292b2c;
+  --gutter: 24px;
+  --content-max: 1512px;
+  --header-h: 48px;
+  --nav-height: 48px;
+  --bar-h: 50px;
+  --bar-gap: 40px;
+  --color-text: var(--c-black);
+  --color-background: var(--c-white);
+  --color-primary: #e7e9e8;
+  --color-on-primary: var(--c-black);
+  --color-link: #0076a8;
+  --radius-xs: 100%;
+  --radius-s: 8px;
+  --radius-m: 10px;
+  --radius-l: 16px;
+  --radius-xl: 100px;
+  --radius-full: 50%;
+  --radius-primary: var(--radius-xs);
+  --spacing-2xs: 8px;
+  --spacing-xs: 14px;
+  --spacing-s: 16px;
+  --spacing-m: 32px;
+  --spacing-l: 40px;
+  --spacing-xl: 48px;
+  --spacing-2xl: 50.4px;
+  --spacing-3xl: 56px;
+  --shadow-s: 0px 3px 6px rgb(0 0 0 / 0.16);
+  --shadow-m: 0px 4px 12px rgb(0 0 0 / 0.12);
+  --shadow-l: 0px 3px 16px rgb(0 0 0 / 0.25);
+  --shadow-xl: 0px 3px 35px #00000033;
+  --components-button-primary-backgroundColor: var(--color-primary);
+  --components-button-primary-textColor: var(--color-on-primary);
+  --components-button-primary-rounded: var(--radius-l);
+  --components-button-primary-padding: 24px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --gutter: 56px;
+    --bar-h: 48px;
+    --bar-gap: 80px;
+  }
+}

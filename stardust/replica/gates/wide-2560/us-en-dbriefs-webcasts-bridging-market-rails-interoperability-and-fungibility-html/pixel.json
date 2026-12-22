@@ -1,0 +1,208 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3613,
+    "mode": "overlap"
+  },
+  "heightDelta": 75,
+  "differingPixels": 975595,
+  "pct": 10.55,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 24.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 21.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 21.8
+    },
+    {
+      "y0": 3500,
+      "y1": 3613,
+      "pct": 3.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.2,
+    "differingPixels": 399999,
+    "compared": {
+      "width": 2560,
+      "height": 3721,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 48,
+        "shift": -42,
+        "cumulative": -42
+      },
+      {
+        "y": 466,
+        "shift": -42,
+        "cumulative": -84
+      },
+      {
+        "y": 1752,
+        "shift": -24,
+        "cumulative": -108
+      },
+      {
+        "y": 3688,
+        "shift": 33,
+        "cumulative": -75
+      }
+    ],
+    "maxOffset": 108,
+    "totalShift": 141,
+    "insertedRows": 33,
+    "deletedRows": 108,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.8,
+        "unaligned": 24.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.8,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 21.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 21.8
+      },
+      {
+        "y0": 3500,
+        "y1": 3688,
+        "pct": 17.8,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 37,
+    "totalShift": 141,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 141px total — −42px at y=48, −42px at y=466, −24px at y=1752, +33px at y=3688 (bound 37px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "60fb71aa2d35c51b",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "85d70053b7303471",
+      "instruments": "5014c7b0f991df80",
+      "page content": "f8f7e2165b39b0d2",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 77,
+          "controls": 62,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T18:19:14.764Z"
+  }
+}

@@ -1,0 +1,4 @@
+clip-probe http://localhost:8791/us-en-proposed.html @ 360px — docH 7531, 66 text nodes, 46 controls (HTTP 200, chrome)
+  🔴 CONTROL HIDDEN         ×1     in section.video-hero  div.video-hero__text > div.video-hero__cta > div.btn.btn--md > a  "careers"  cut 46px
+Clipped: 1 (text clipped 0, text hidden 0, controls hidden 1, controls clipped 0; advisory: clamped 1, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/us-en-360/clip-iter1.json

@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-3:checked ~ table .bp-page-3 { display: table-row-group; }
+  #bp-3:checked ~ .pager .bp-range-3 { display: inline; }
+  #bp-3:checked ~ .pager label[for="bp-3"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-4:checked ~ table .bp-page-4 { display: table-row-group; }
+  #bp-4:checked ~ .pager .bp-range-4 { display: inline; }
+  #bp-4:checked ~ .pager label[for="bp-4"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-5:checked ~ table .bp-page-5 { display: table-row-group; }
+  #bp-5:checked ~ .pager .bp-range-5 { display: inline; }
+  #bp-5:checked ~ .pager label[for="bp-5"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-6:checked ~ table .bp-page-6 { display: table-row-group; }
+  #bp-6:checked ~ .pager .bp-range-6 { display: inline; }
+  #bp-6:checked ~ .pager label[for="bp-6"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-7:checked ~ table .bp-page-7 { display: table-row-group; }
+  #bp-7:checked ~ .pager .bp-range-7 { display: inline; }
+  #bp-7:checked ~ .pager label[for="bp-7"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-8:checked ~ table .bp-page-8 { display: table-row-group; }
+  #bp-8:checked ~ .pager .bp-range-8 { display: inline; }
+  #bp-8:checked ~ .pager label[for="bp-8"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-9:checked ~ table .bp-page-9 { display: table-row-group; }
+  #bp-9:checked ~ .pager .bp-range-9 { display: inline; }
+  #bp-9:checked ~ .pager label[for="bp-9"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-10:checked ~ table .bp-page-10 { display: table-row-group; }
+  #bp-10:checked ~ .pager .bp-range-10 { display: inline; }
+  #bp-10:checked ~ .pager label[for="bp-10"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-11:checked ~ table .bp-page-11 { display: table-row-group; }
+  #bp-11:checked ~ .pager .bp-range-11 { display: inline; }
+  #bp-11:checked ~ .pager label[for="bp-11"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-12:checked ~ table .bp-page-12 { display: table-row-group; }
+  #bp-12:checked ~ .pager .bp-range-12 { display: inline; }
+  #bp-12:checked ~ .pager label[for="bp-12"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://www.deloitte.com/" target="_blank" rel="noopener">https://www.deloitte.com/</a><br>Preview site: <a href="https://main--9ca42fe4--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--9ca42fe4--aemcoder.aem.page/</a><br>Finished: 2026-12-19 20:28 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>The migration is complete: all 65 pages are live on the new platform, match the current site&#39;s design and content, and have passed every final check. Old page addresses forward to the new ones, and analytics and consent are carried over switched off, ready for your team.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>Your team can review the short list of decisions in the delivery report, such as switching on analytics and consent and confirming font licences, before go-live.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--9ca42fe4--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+        <li><strong>Switch on analytics and tags</strong> when you are ready: see <em>Before you switch them on</em> under Analytics and tags.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 70 pages. 65 of 70 are published on the preview site; 65 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>70 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://www.deloitte.com/us/en.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en" target="_blank" rel="noopener">Deloitte US | Together Makes Progress</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/industries.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/industries.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/industries" target="_blank" rel="noopener">Industries | Deloitte</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/services.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/services.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/services" target="_blank" rel="noopener">Our services | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/events.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/events.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events" target="_blank" rel="noopener">Connect with our events</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/alliances.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/alliances.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/about.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/about.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/our-thinking.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/our-thinking.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking" target="_blank" rel="noopener">Business insights, analyses, and perspectives | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/offices.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/offices.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information" target="_blank" rel="noopener">HRCI Certification Credit Information | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/webcast-help.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/webcast-help.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/insights/multimedia.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/insights/multimedia.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/multimedia" target="_blank" rel="noopener">Multimedia</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/events/legals-role-in-the-race-to-embrace-genai.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/events/legals-role-in-the-race-to-embrace-genai.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai" target="_blank" rel="noopener">From vision to value: Legal’s role in the race to embrace GenAI</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/careers/experienced-hires.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/careers/experienced-hires.html</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/careers/join-deloitte-stride-cpa-licensure-program.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/careers/join-deloitte-stride-cpa-licensure-program.html</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/careers/join-deloitte-talent-networks.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/careers/join-deloitte-talent-networks.html</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/legal/deloitte-ethics-contacts.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/legal/deloitte-ethics-contacts.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/deloitte-ethics-contacts" target="_blank" rel="noopener">Report an ethics concern | Deloitte | Ethics contacts</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/legal/accessibility-statement.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/legal/accessibility-statement.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/accessibility-statement" target="_blank" rel="noopener">Accessibility statement</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/legal/global-report-legal.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/legal/global-report-legal.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/global-report-legal" target="_blank" rel="noopener">Legal terms | Deloitte | Global report</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/what-we-do/case-studies-collection.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/what-we-do/case-studies-collection.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection" target="_blank" rel="noopener">Stories of Impact | Deloitte</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/insights/industry.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/insights/industry.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/industry" target="_blank" rel="noopener">Industry | Deloitte Insights</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/careers/executive-jobs.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/careers/executive-jobs.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/legal/predictrisk-privacy-notice.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/legal/predictrisk-privacy-notice.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/predictrisk-privacy-notice" target="_blank" rel="noopener">Data Analytics Privacy Notice | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/about/sponsorships.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/about/sponsorships.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about/sponsorships" target="_blank" rel="noopener">Our Sponsorships | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/issues/generative-ai.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/issues/generative-ai.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/careers/career-pathways.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/careers/career-pathways.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/products/converge.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/products/converge.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge" target="_blank" rel="noopener">Converge: Solutions for Industry Convergence | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/insights/research-centers.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/insights/research-centers.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/research-centers" target="_blank" rel="noopener">Deloitte Research Centers</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/insights/topics.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/insights/topics.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/topics" target="_blank" rel="noopener">Topics</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/products/mobility-advantage.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/products/mobility-advantage.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/careers/internships.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/careers/internships.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-depot-maintenance-reducing-operational-friction.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-depot-maintenance-reducing-operational-friction.html</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/us/en/legal/sustainability-fusion-framework-terms-of-use.html" target="_blank" rel="noopener">https://www.deloitte.com/us/en/legal/sustainability-fusion-framework-terms-of-use.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/sustainability-fusion-framework-terms-of-use" target="_blank" rel="noopener">Sustainability Fusion Framework Terms of Use | Deloitte US</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/au/en.html" target="_blank" rel="noopener">https://www.deloitte.com/au/en.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/au/en" target="_blank" rel="noopener">Deloitte Australia | Audit, Economics, Strategy and Operations, Financial, Risk Management, Tax Services</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.deloitte.com/global/en/insights.html" target="_blank" rel="noopener">https://www.deloitte.com/global/en/insights.html</a></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Dbriefs webcasts and event details</td><td>33</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Deloitte Insights pages</td><td>5</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Home and corporate landing pages</td><td>5</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Hub and index pages</td><td>5</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Careers, product and issue pages</td><td>7</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Legal and webcast information pages</td><td>9</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Office locator</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>59 blocks in 139 variants across 65 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-3" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-4" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-5" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-6" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-7" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-8" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-9" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-10" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-11" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-12" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block" rowspan="2">ev-banner<span class="block-pages">33 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-0-0">View 32 pages</button></td></tr>
+          <tr><td><span class="variant">teal</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai" target="_blank" rel="noopener">From vision to value: Legal’s role in the race to embrace GenAI</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">ev-body<span class="block-pages">33 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-1-0">View 32 pages</button></td></tr>
+          <tr><td><span class="variant">aside</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai" target="_blank" rel="noopener">From vision to value: Legal’s role in the race to embrace GenAI</a></td></tr>
+          <tr class="group"><td class="block">ev-hero<span class="block-pages">33 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 33 pages</button></td></tr>
+          <tr class="group"><td class="block">ev-inpage<span class="block-pages">33 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-3-0">View 33 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">ev-related<span class="block-pages">33 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-4-0">View 31 pages</button></td></tr>
+          <tr><td><span class="variant">no-card</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block" rowspan="4">ev-resources<span class="block-pages">33 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-5-0">View 5 pages</button></td></tr>
+          <tr><td><span class="variant">banded</span></td><td><button class="more" popovertarget="blocks-pages-5-1">View 14 pages</button></td></tr>
+          <tr><td><span class="variant">flush</span></td><td><button class="more" popovertarget="blocks-pages-5-2">View 13 pages</button></td></tr>
+          <tr><td><span class="variant">flush</span><span class="variant">three-up</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">ev-sticky<span class="block-pages">33 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-6-0">View 33 pages</button></td></tr>
+          <tr class="group"><td class="block">ev-learn<span class="block-pages">32 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-7-0">View 32 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="4">static-text<span class="block-pages">9 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a> <span class="blocks-count">×3</span>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a> <span class="blocks-count">×3</span>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a> <span class="blocks-count">×3</span></td></tr>
+          <tr><td><span class="variant">legal</span></td><td><button class="more" popovertarget="blocks-pages-8-1">View 5 pages</button></td></tr>
+          <tr><td><span class="variant">legal</span><span class="variant">subtitle</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/deloitte-ethics-contacts" target="_blank" rel="noopener">Report an ethics concern | Deloitte | Ethics contacts</a> <span class="blocks-count">×5</span>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/accessibility-statement" target="_blank" rel="noopener">Accessibility statement</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/sustainability-fusion-framework-terms-of-use" target="_blank" rel="noopener">Sustainability Fusion Framework Terms of Use | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">spaced</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information" target="_blank" rel="noopener">HRCI Certification Credit Information | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">static-title<span class="block-pages">9 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-9-0">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">legal</span></td><td><button class="more" popovertarget="blocks-pages-9-1">View 5 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-3">
+          <tr class="group"><td class="block">program-feedback<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-10-0">View 7 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="5">program-hero<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">overlay</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge" target="_blank" rel="noopener">Converge: Solutions for Industry Convergence | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">overlay</span><span class="variant">dark</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></td></tr>
+          <tr><td><span class="variant">overlay</span><span class="variant">dark</span><span class="variant">side</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">poster</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block" rowspan="14">program-text<span class="block-pages">6 pages</span></td><td><span class="variant">intro</span><span class="variant">bare</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">commit</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">commit</span><span class="variant">faq</span><span class="variant">end</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">commit</span><span class="variant">faq</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a> <span class="blocks-count">×3</span></td></tr>
+          <tr><td><span class="variant">figure</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">wide</span><span class="variant">figure</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">fine</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">full</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge" target="_blank" rel="noopener">Converge: Solutions for Industry Convergence | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">full</span><span class="variant">spaced</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge" target="_blank" rel="noopener">Converge: Solutions for Industry Convergence | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">intro</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">note</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">quicklinks</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></td></tr>
+          <tr><td><span class="variant">why</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">wide</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">ins-intro<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-13-0">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">global</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr class="group"><td class="block" rowspan="9">program-columns<span class="block-pages">5 pages</span></td><td><span class="variant">labelled</span><span class="variant">icons</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">image-left</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge" target="_blank" rel="noopener">Converge: Solutions for Industry Convergence | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">image-left</span><span class="variant">locations</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">labelled</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a> <span class="blocks-count">×2</span></td></tr>
+          <tr><td><span class="variant">labelled</span><span class="variant">people</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">media-right</span><span class="variant">loose</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></td></tr>
+          <tr><td><span class="variant">media-right</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">panel</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">poster</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-4">
+          <tr class="group"><td class="block" rowspan="2">static-band<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-15-0">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">promos</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information" target="_blank" rel="noopener">HRCI Certification Credit Information | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">static-fab<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-16-0">View 5 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">svc-hero<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-17-0">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">padded</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events" target="_blank" rel="noopener">Connect with our events</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">feature-split<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en" target="_blank" rel="noopener">Deloitte US | Together Makes Progress</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/au/en" target="_blank" rel="noopener">Deloitte Australia | Audit, Economics, Strategy and Operations, Financial, Risk Management, Tax Services</a></td></tr>
+          <tr><td><span class="variant">news</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr><td><span class="variant">panel</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">structure</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr class="group"><td class="block" rowspan="4">ins-centers<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/research-centers" target="_blank" rel="noopener">Deloitte Research Centers</a></td></tr>
+          <tr><td><span class="variant">plain</span><span class="variant">two-up</span><span class="variant">bands-below</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/multimedia" target="_blank" rel="noopener">Multimedia</a></td></tr>
+          <tr><td><span class="variant">plain</span><span class="variant">listing</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/industry" target="_blank" rel="noopener">Industry | Deloitte Insights</a></td></tr>
+          <tr><td><span class="variant">plain</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/topics" target="_blank" rel="noopener">Topics</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-5">
+          <tr class="group"><td class="block" rowspan="6">program-cards<span class="block-pages">4 pages</span></td><td><span class="variant">people</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge" target="_blank" rel="noopener">Converge: Solutions for Industry Convergence | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">boxed</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge" target="_blank" rel="noopener">Converge: Solutions for Industry Convergence | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">boxed</span><span class="variant">two</span><span class="variant">link</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></td></tr>
+          <tr><td><span class="variant">landing</span><span class="variant">link</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">related</span><span class="variant">link</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">stack</span><span class="variant">link</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></td></tr>
+          <tr class="group"><td class="block">program-in-page-nav<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-21-0">View 4 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">promo-cards<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-22-0">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">spaced</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about/sponsorships" target="_blank" rel="noopener">Our Sponsorships | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">static-feedback<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-23-0">View 4 pages</button></td></tr>
+          <tr class="group"><td class="block">static-hero<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-24-0">View 4 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-6">
+          <tr class="group"><td class="block">static-sticky<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-25-0">View 4 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="3">story-slider<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en" target="_blank" rel="noopener">Deloitte US | Together Makes Progress</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></td></tr>
+          <tr><td><span class="variant">dual</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/au/en" target="_blank" rel="noopener">Deloitte Australia | Audit, Economics, Strategy and Operations, Financial, Risk Management, Tax Services</a></td></tr>
+          <tr><td><span class="variant">dual</span><span class="variant">flush</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">program-breadcrumb<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">light</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">static-links<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">svc-breadcrumb<span class="block-pages">3 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/services" target="_blank" rel="noopener">Our services | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection" target="_blank" rel="noopener">Stories of Impact | Deloitte</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-7">
+          <tr class="group"><td class="block">hero-fixed<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en" target="_blank" rel="noopener">Deloitte US | Together Makes Progress</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/au/en" target="_blank" rel="noopener">Deloitte Australia | Audit, Economics, Strategy and Operations, Financial, Risk Management, Tax Services</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">landing-hero<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about/sponsorships" target="_blank" rel="noopener">Our Sponsorships | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">gradient</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">landing-people<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">centered</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr class="group"><td class="block" rowspan="6">landing-text<span class="block-pages">2 pages</span></td><td><span class="variant">after</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">center</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr><td><span class="variant">center</span><span class="variant">intro</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr><td><span class="variant">cta</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">quote</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr><td><span class="variant">split</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">program-accordion<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">numbered</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-8">
+          <tr class="group"><td class="block" rowspan="2">program-cta<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">banner</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a> <span class="blocks-count">×2</span></td></tr>
+          <tr class="group"><td class="block" rowspan="3">program-embed<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">beside</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">chart</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">program-share<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">svc-feed<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events" target="_blank" rel="noopener">Connect with our events</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection" target="_blank" rel="noopener">Stories of Impact | Deloitte</a></td></tr>
+          <tr class="group"><td class="block">svc-help<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/industries" target="_blank" rel="noopener">Industries | Deloitte</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/services" target="_blank" rel="noopener">Our services | Deloitte US</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-9">
+          <tr class="group"><td class="block" rowspan="2">svc-list<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/services" target="_blank" rel="noopener">Our services | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">banded</span><span class="variant">three-up</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/industries" target="_blank" rel="noopener">Industries | Deloitte</a></td></tr>
+          <tr class="group"><td class="block">video-hero<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en" target="_blank" rel="noopener">Deloitte US | Together Makes Progress</a>, <a href="https://main--9ca42fe4--aemcoder.aem.page/au/en" target="_blank" rel="noopener">Deloitte Australia | Audit, Economics, Strategy and Operations, Financial, Risk Management, Tax Services</a></td></tr>
+          <tr class="group"><td class="block" rowspan="6">ins-columns<span class="block-pages">1 page</span></td><td><span class="variant">collections</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr><td><span class="variant">promos</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr><td><span class="variant">rail</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr><td><span class="variant">spotlight</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr><td><span class="variant">top10</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr><td><span class="variant">videos</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr class="group"><td class="block" rowspan="3">ins-stories<span class="block-pages">1 page</span></td><td><span class="variant">feature</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr><td><span class="variant">pair</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr><td><span class="variant">strip</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/global/en/insights" target="_blank" rel="noopener">Deloitte Insights</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">landing-cards<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">wide</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances" target="_blank" rel="noopener">Ecosystems &amp; Alliances Overview | Deloitte US</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-10">
+          <tr class="group"><td class="block">landing-collage<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr class="group"><td class="block">landing-mosaic<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about/sponsorships" target="_blank" rel="noopener">Our Sponsorships | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">landing-reveal<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr class="group"><td class="block">landing-stats<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about" target="_blank" rel="noopener">Who We Are | Deloitte</a></td></tr>
+          <tr class="group"><td class="block" rowspan="7">off-country<span class="block-pages">1 page</span></td><td><span class="variant">africa</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a> <span class="blocks-count">×24</span></td></tr>
+          <tr><td><span class="variant">asia</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a> <span class="blocks-count">×36</span></td></tr>
+          <tr><td><span class="variant">australia</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a></td></tr>
+          <tr><td><span class="variant">europe</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a> <span class="blocks-count">×40</span></td></tr>
+          <tr><td><span class="variant">northamerica</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a> <span class="blocks-count">×14</span></td></tr>
+          <tr><td><span class="variant">oceania</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a> <span class="blocks-count">×3</span></td></tr>
+          <tr><td><span class="variant">southamerica</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a> <span class="blocks-count">×12</span></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-11">
+          <tr class="group"><td class="block">off-filter<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a></td></tr>
+          <tr class="group"><td class="block">off-hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/offices" target="_blank" rel="noopener">Global office locations</a></td></tr>
+          <tr class="group"><td class="block">program-mosaic<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">program-stats<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a> <span class="blocks-count">×2</span></td></tr>
+          <tr class="group"><td class="block">static-accordion<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/deloitte-ethics-contacts" target="_blank" rel="noopener">Report an ethics concern | Deloitte | Ethics contacts</a> <span class="blocks-count">×4</span></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-12">
+          <tr class="group"><td class="block">static-table<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">svc-carousel<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection" target="_blank" rel="noopener">Stories of Impact | Deloitte</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">svc-media<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking" target="_blank" rel="noopener">Business insights, analyses, and perspectives | Deloitte US</a></td></tr>
+          <tr><td><span class="variant">panel</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking" target="_blank" rel="noopener">Business insights, analyses, and perspectives | Deloitte US</a></td></tr>
+          <tr class="group"><td class="block">svc-split<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection" target="_blank" rel="noopener">Stories of Impact | Deloitte</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 59</span><span class="bp-range bp-range-2">Blocks 6–10 of 59</span><span class="bp-range bp-range-3">Blocks 11–15 of 59</span><span class="bp-range bp-range-4">Blocks 16–20 of 59</span><span class="bp-range bp-range-5">Blocks 21–25 of 59</span><span class="bp-range bp-range-6">Blocks 26–30 of 59</span><span class="bp-range bp-range-7">Blocks 31–35 of 59</span><span class="bp-range bp-range-8">Blocks 36–40 of 59</span><span class="bp-range bp-range-9">Blocks 41–45 of 59</span><span class="bp-range bp-range-10">Blocks 46–50 of 59</span><span class="bp-range bp-range-11">Blocks 51–55 of 59</span><span class="bp-range bp-range-12">Blocks 56–59 of 59</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label><label for="bp-3" class="spectrum-button spectrum-button--quiet">3</label><label for="bp-4" class="spectrum-button spectrum-button--quiet">4</label><label for="bp-5" class="spectrum-button spectrum-button--quiet">5</label><label for="bp-6" class="spectrum-button spectrum-button--quiet">6</label><label for="bp-7" class="spectrum-button spectrum-button--quiet">7</label><label for="bp-8" class="spectrum-button spectrum-button--quiet">8</label><label for="bp-9" class="spectrum-button spectrum-button--quiet">9</label><label for="bp-10" class="spectrum-button spectrum-button--quiet">10</label><label for="bp-11" class="spectrum-button spectrum-button--quiet">11</label><label for="bp-12" class="spectrum-button spectrum-button--quiet">12</label></div></nav>
+      <div popover id="blocks-pages-0-0" class="blocks-popover" aria-labelledby="blocks-pages-0-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-0-title">ev-banner <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 32 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-0" class="blocks-popover" aria-labelledby="blocks-pages-1-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-0-title">ev-body <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 32 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">ev-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 33 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai" target="_blank" rel="noopener">From vision to value: Legal’s role in the race to embrace GenAI</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-3-0" class="blocks-popover" aria-labelledby="blocks-pages-3-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-3-0-title">ev-inpage <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 33 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-3-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai" target="_blank" rel="noopener">From vision to value: Legal’s role in the race to embrace GenAI</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-4-0" class="blocks-popover" aria-labelledby="blocks-pages-4-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-4-0-title">ev-related <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 31 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-4-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai" target="_blank" rel="noopener">From vision to value: Legal’s role in the race to embrace GenAI</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-0" class="blocks-popover" aria-labelledby="blocks-pages-5-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-0-title">ev-resources <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai" target="_blank" rel="noopener">From vision to value: Legal’s role in the race to embrace GenAI</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-1" class="blocks-popover" aria-labelledby="blocks-pages-5-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-1-title">ev-resources <span class="variant-inline">banded</span></h3>
+            <p class="blocks-count">Used on 14 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-2" class="blocks-popover" aria-labelledby="blocks-pages-5-2-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-2-title">ev-resources <span class="variant-inline">flush</span></h3>
+            <p class="blocks-count">Used on 13 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-2" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-6-0" class="blocks-popover" aria-labelledby="blocks-pages-6-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-6-0-title">ev-sticky <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 33 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-6-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai" target="_blank" rel="noopener">From vision to value: Legal’s role in the race to embrace GenAI</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-7-0" class="blocks-popover" aria-labelledby="blocks-pages-7-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-7-0-title">ev-learn <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 32 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-7-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model" target="_blank" rel="noopener">Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era" target="_blank" rel="noopener">The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live" target="_blank" rel="noopener">Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management" target="_blank" rel="noopener">Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right" target="_blank" rel="noopener">Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures" target="_blank" rel="noopener">After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets" target="_blank" rel="noopener">Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations" target="_blank" rel="noopener">Navigating private credit structures: Federal &amp; state tax considerations: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics" target="_blank" rel="noopener">AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance" target="_blank" rel="noopener">Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness" target="_blank" rel="noopener">Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai" target="_blank" rel="noopener">Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance" target="_blank" rel="noopener">Beyond the numbers: How an AI-enabled FP&amp;A is transforming finance: Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements" target="_blank" rel="noopener">Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era" target="_blank" rel="noopener">Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance" target="_blank" rel="noopener">Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights" target="_blank" rel="noopener">Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies" target="_blank" rel="noopener">Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization" target="_blank" rel="noopener">The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems" target="_blank" rel="noopener">Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado" target="_blank" rel="noopener">Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce" target="_blank" rel="noopener">Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments" target="_blank" rel="noopener">Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value" target="_blank" rel="noopener">The 14% club: Turning cost transformation potential into value : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility" target="_blank" rel="noopener">Bridging market rails: Interoperability and fungibility : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention" target="_blank" rel="noopener">Frontline workforce in the AI era: Hiring, scheduling &amp; retention: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study" target="_blank" rel="noopener">2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution" target="_blank" rel="noopener">Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026" target="_blank" rel="noopener">Private companies tax update: Pillar Two, GI3/R&amp;D, and M&amp;A : Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services" target="_blank" rel="noopener">What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know" target="_blank" rel="noopener">Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy" target="_blank" rel="noopener">Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-8-1" class="blocks-popover" aria-labelledby="blocks-pages-8-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-8-1-title">static-text <span class="variant-inline">legal</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-8-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/deloitte-ethics-contacts" target="_blank" rel="noopener">Report an ethics concern | Deloitte | Ethics contacts</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/accessibility-statement" target="_blank" rel="noopener">Accessibility statement</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/global-report-legal" target="_blank" rel="noopener">Legal terms | Deloitte | Global report</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/predictrisk-privacy-notice" target="_blank" rel="noopener">Data Analytics Privacy Notice | Deloitte US</a> <span class="blocks-count">×17</span></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/sustainability-fusion-framework-terms-of-use" target="_blank" rel="noopener">Sustainability Fusion Framework Terms of Use | Deloitte US</a> <span class="blocks-count">×2</span></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-9-0" class="blocks-popover" aria-labelledby="blocks-pages-9-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-9-0-title">static-title <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-9-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information" target="_blank" rel="noopener">HRCI Certification Credit Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-9-1" class="blocks-popover" aria-labelledby="blocks-pages-9-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-9-1-title">static-title <span class="variant-inline">legal</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-9-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/deloitte-ethics-contacts" target="_blank" rel="noopener">Report an ethics concern | Deloitte | Ethics contacts</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/accessibility-statement" target="_blank" rel="noopener">Accessibility statement</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/global-report-legal" target="_blank" rel="noopener">Legal terms | Deloitte | Global report</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/predictrisk-privacy-notice" target="_blank" rel="noopener">Data Analytics Privacy Notice | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/sustainability-fusion-framework-terms-of-use" target="_blank" rel="noopener">Sustainability Fusion Framework Terms of Use | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-10-0" class="blocks-popover" aria-labelledby="blocks-pages-10-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-10-0-title">program-feedback <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-10-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai" target="_blank" rel="noopener">Generative AI | Deloitte Global</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge" target="_blank" rel="noopener">Converge: Solutions for Industry Convergence | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage" target="_blank" rel="noopener">MobilityAdvantage | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-13-0" class="blocks-popover" aria-labelledby="blocks-pages-13-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-13-0-title">ins-intro <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-13-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/multimedia" target="_blank" rel="noopener">Multimedia</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/industry" target="_blank" rel="noopener">Industry | Deloitte Insights</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/research-centers" target="_blank" rel="noopener">Deloitte Research Centers</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/topics" target="_blank" rel="noopener">Topics</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-15-0" class="blocks-popover" aria-labelledby="blocks-pages-15-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-15-0-title">static-band <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-15-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/events" target="_blank" rel="noopener">Connect with our events</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-16-0" class="blocks-popover" aria-labelledby="blocks-pages-16-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-16-0-title">static-fab <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-16-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information" target="_blank" rel="noopener">HRCI Certification Credit Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-17-0" class="blocks-popover" aria-labelledby="blocks-pages-17-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-17-0-title">svc-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-17-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/industries" target="_blank" rel="noopener">Industries | Deloitte</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/services" target="_blank" rel="noopener">Our services | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking" target="_blank" rel="noopener">Business insights, analyses, and perspectives | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection" target="_blank" rel="noopener">Stories of Impact | Deloitte</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-21-0" class="blocks-popover" aria-labelledby="blocks-pages-21-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-21-0-title">program-in-page-nav <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-21-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs" target="_blank" rel="noopener">Executive Careers | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways" target="_blank" rel="noopener">Career Pathways | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs" target="_blank" rel="noopener">Contractor Jobs - Frequently Asked Questions | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships" target="_blank" rel="noopener">Internships | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-22-0" class="blocks-popover" aria-labelledby="blocks-pages-22-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-22-0-title">promo-cards <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-22-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en" target="_blank" rel="noopener">Deloitte US | Together Makes Progress</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking" target="_blank" rel="noopener">Business insights, analyses, and perspectives | Deloitte US</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/about/sponsorships" target="_blank" rel="noopener">Our Sponsorships | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/au/en" target="_blank" rel="noopener">Deloitte Australia | Audit, Economics, Strategy and Operations, Financial, Risk Management, Tax Services</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-23-0" class="blocks-popover" aria-labelledby="blocks-pages-23-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-23-0-title">static-feedback <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-23-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information" target="_blank" rel="noopener">HRCI Certification Credit Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-24-0" class="blocks-popover" aria-labelledby="blocks-pages-24-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-24-0-title">static-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-24-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information" target="_blank" rel="noopener">HRCI Certification Credit Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-25-0" class="blocks-popover" aria-labelledby="blocks-pages-25-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-25-0-title">static-sticky <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-25-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information" target="_blank" rel="noopener">HRCI Certification Credit Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help" target="_blank" rel="noopener">Dbriefs | Webcast Help | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information" target="_blank" rel="noopener">Dbriefs – CPE Information | Deloitte US</a></li>
+          <li><a href="https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast" target="_blank" rel="noopener">Dbriefs | Download CPE Certificate | Deloitte US</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Analytics and tags</h2><span class="spectrum-badge">Switched off</span></summary>
+    <div class="panel-body">
+      <p>We carried over 2 tags and OneTrust, <strong>switched off</strong>: nothing loads on the new site until you turn it on.</p>
+      <table>
+        <thead><tr><th>Found on www.deloitte.com</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Adobe Launch</td><td><code>launch-670b0f7c7fb6.min.js</code></td></tr>
+          <tr><td>Google Tag Manager</td><td><code>GTM-M3GCS24P</code></td></tr>
+          <tr><td>Consent manager</td><td>OneTrust, 6 cookie categories</td></tr>
+          <tr><td>Data layers</td><td><code>adobeDataLayer</code>, <code>dataLayer</code>, <code>psDelDataLayer</code></td></tr>
+          <tr><td>Adobe Web SDK</td><td>Version 2.38.0</td></tr>
+          <tr><td>Adobe Target</td><td>Personalization through the Web SDK</td></tr>
+          <tr><td>Loaded by your tags</td><td>Google Analytics / Ads, session replay, Akamai mPulse, survey / VoC badge, ad / retargeting pixel</td></tr>
+        </tbody>
+      </table>
+      <p>We read the Adobe Launch library (0 data-layer fields used) and GTM M3GCS24P container (5 rules, 0 data elements) and GTM 5KS878 container (1 rule, 0 data elements).</p>
+      <h3>Before you switch them on</h3>
+      <ol class="todo">
+        <li><strong>Check 36 rules that target the old page structure</strong> (CSS selectors or URLs), for example <code>ACDL search page, search results click, no search results</code>, <code>ACDL - mydeloitte unsubFeedback</code>, <code>SDK -promo animation slider - button click</code> and 33 more.
+          <details><summary>Show all 36</summary><ul class="all"><li><code>ACDL search page, search results click, no search results</code></li><li><code>ACDL - mydeloitte unsubFeedback</code></li><li><code>SDK -promo animation slider - button click</code></li><li><code>ACDL - mydeloitte ProgressiveProfileSaveClick</code></li><li><code>SDK - Hamburger Navigation - L1, L2, L3, L4  Clicks Tracking - DI</code></li><li><code>ACDL - Accordion, Tab, Slider, Dual-slider, Mosaic, filter load more ,show more</code></li><li><code>ACDL -MyDEmailSubscriptionsonSubPage</code></li><li><code>ACDL - mydDbrief Retry click</code></li><li><code>ACDL - profile modal DI</code></li><li><code>ACDL - MyDAcctDeactivate &amp;deactivate survey</code></li><li><code>ACDL - disable motion</code></li><li><code>SDK Mosaic</code></li><li><code>ACDL multimedia promo video end</code></li><li><code>ACDL Multi-step Form |  Complete</code></li><li><code>ACDL - Nudge Impression</code></li><li><code>SDK local and footer nav</code></li><li><code>ACDL filter apply button</code></li><li><code>SDK|Multistep form Start</code></li><li><code>ACDL - mydeloitte standardRecommendation&amp;targetedPromoClick</code></li><li><code>ACDL - Search Pagination</code></li><li><code>ACDL - myD Bookmark click</code></li><li><code>ACDL - mydeloitte progressiveProfileSubSave</code></li><li><code>ACDL - Search Facet</code></li><li><code>SDK - Nudge CTA Click</code></li><li><code>ContactUs submit - emailHash</code></li><li><code>ACDL Multi Use Filter Facet</code></li><li><code>SDK CTA &amp; promo</code></li><li><code>SDK - Primary Navigation - L1, L2, L3, L4  Clicks Tracking</code></li><li><code>ACDL Custom Form | Start</code></li><li><code>ACDL Clear Filter</code></li><li><code>SDK - Primary Navigation - L1, L2, L3, L4  Clicks Tracking - DI</code></li><li><code>ACDL - MyDEmailUnsubscriptiononSubPage</code></li><li><code>MyDsub/unsub direct call</code></li><li><code>Session storage event registration start</code></li><li><code>ACDL inpage nav, breadcrumbs,linklist</code></li><li><code>session storage link list</code></li></ul></details></li>
+        <li><strong>Send 84 data-layer events from the new pages</strong> so the tags fire, for example <code>nudge view</code>, <code>nudge close</code>, <code>contact us completes</code> and 81 more.
+          <details><summary>Show all 84</summary><ul class="all"><li><code>nudge view</code></li><li><code>nudge close</code></li><li><code>contact us completes</code></li><li><code>custom form completes</code></li><li><code>rfp completes</code></li><li><code>phone number clicks</code></li><li><code>email link click</code></li><li><code>social interactions</code></li><li><code>get in touch starts</code></li><li><code>get in touch completes</code></li><li><code>contact us starts</code></li><li><code>rfp starts</code></li><li><code>event registration completes</code></li><li><code>event registration starts</code></li><li><code>forms|form error</code></li><li><code>custom form starts</code></li><li><code>event registration external</code></li><li><code>profile modal open</code></li><li><code>office location phone click</code></li><li><code>view webinar</code></li><li><code>multi step form complete</code></li><li><code>multi step form start</code></li><li><code>subscribe starts</code></li><li><code>subscribe complete</code></li><li><code>podcast starts</code></li><li><code>podcast completes</code></li><li><code>video complete</code></li><li><code>file downloads</code></li><li><code>video starts</code></li><li><code>infographic interactions</code></li><li><code>print</code></li><li><code>video transcript downloads</code></li><li><code>50% video view</code></li><li><code>unsubscriptions</code></li><li><code>social share</code></li><li><code>tab click</code></li><li><code>accordion click</code></li><li><code>slider click</code></li><li><code>dual animation slider click</code></li><li><code>mosaic click</code></li><li><code>filter show more click</code></li><li><code>breadcrumbs click</code></li><li><code>apply filter click</code></li><li><code>internal search result clicks</code></li><li><code>in-page navigation click</code></li><li><code>show more click</code></li><li><code>link list click</code></li><li><code>play motion button</code></li><li><code>pause motion button</code></li><li><code>enable motion</code></li><li><code>disable motion</code></li><li><code>useful poll-yes</code></li><li><code>useful poll-no</code></li><li><code>internal search pagination click</code></li><li><code>internal search facet click</code></li><li><code>filter facet click</code></li><li><code>Account Login Start</code></li><li><code>Account Registration Start</code></li><li><code>Dbrief Signin</code></li><li><code>mydeloitte login</code></li><li><code>mydeloitte registration success</code></li><li><code>bookmark</code></li><li><code>unbookmark</code></li><li><code>dbriefs retry click</code></li><li><code>dbriefs registration success</code></li><li><code>dbriefs login success</code></li><li><code>profile additional details submit</code></li><li><code>profile error</code></li><li><code>profile save</code></li><li><code>myd thank you form load</code></li><li><code>mydeloitte promo click</code></li><li><code>subscription error</code></li><li><code>unsubscribe survey</code></li><li><code>myDeloitte Account Deactivation survey</code></li><li><code>myDeloitte Account Deactivation</code></li><li><code>Dashboard</code></li><li><code>subscribe start</code></li><li><code>subscriptions</code></li><li><code>scroll 25%</code></li><li><code>scroll 50%</code></li><li><code>scroll 75%</code></li><li><code>internal searches</code></li><li><code>no search results</code></li><li><code>pageload</code></li></ul></details></li>
+        <li><strong>Switch on OneTrust together with the tags.</strong></li>
+        <li><strong>Decide whether to keep personalization (Adobe Target).</strong> It holds the page back until its decisions arrive, so check page speed.</li>
+        <li><strong>Share the setup of Google Tag Manager.</strong> We could not read its rules.</li>
+      </ol>
+      <p class="meta">Full details for your developers: <code>stardust/martech-handoff.md</code> in the repository.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

@@ -1,0 +1,3612 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:32:38.460Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-1440/us-en-insights-topics-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T10:27:06.477Z",
+   "contentHash": "sha256:24a52051786b1934e2071f2cec0d94ff28d01a50eb0698bcb22a47c68fdfd8c3"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/insights/topics.html",
+  "at": "2026-12-19T10:27:06.477Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 2636,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__hamburger > button.cmp-di-header__nav-icon",
+    "x": 130,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "n": 35,
+    "text": "open main menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__hamburger > button.cmp-di-header__nav-icon",
+    "x": 130,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "n": 35,
+    "label": "open main menu",
+    "value": "open main menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__insights-title > a",
+    "x": 190,
+    "y": 31,
+    "w": 68,
+    "h": 21,
+    "n": 515,
+    "text": "deloitte insights logo",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__insights-title > a > img",
+    "x": 190,
+    "y": 16,
+    "w": 68,
+    "h": 32,
+    "n": 516,
+    "text": "deloitte insights logo",
+    "file": "del-insights-logowhitergb"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__primary-nav.cmp-di-header__primary-nav--desktop > li.cmp-di-header__primary-nav-item > a.cmp-di-header__primary-nav-link",
+    "x": 533,
+    "y": 14,
+    "w": 125,
+    "h": 32,
+    "n": 522,
+    "text": "spotlight",
+    "href": "/us/en/insights/topics.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__primary-nav.cmp-di-header__primary-nav--desktop > li.cmp-di-header__primary-nav-item > a.cmp-di-header__primary-nav-link",
+    "x": 668,
+    "y": 14,
+    "w": 98,
+    "h": 32,
+    "n": 540,
+    "text": "topics",
+    "href": "/us/en/insights/topics.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__primary-nav.cmp-di-header__primary-nav--desktop > li.cmp-di-header__primary-nav-item > a.cmp-di-header__primary-nav-link",
+    "x": 776,
+    "y": 14,
+    "w": 89,
+    "h": 32,
+    "n": 560,
+    "text": "more",
+    "href": "/us/en/insights/topics.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-is-search-bar > div#cmp-advanced-search > button",
+    "x": 1140,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "n": 581,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__actions-list > li.cmp-di-header__action-item.cmp-di-header__for-you-dropdown > button",
+    "x": 1233,
+    "y": 22,
+    "w": 77,
+    "h": 16,
+    "n": 592,
+    "text": "for you"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__actions-list > li.cmp-di-header__action-item.cmp-di-header__for-you-dropdown > button",
+    "x": 1233,
+    "y": 22,
+    "w": 77,
+    "h": 16,
+    "n": 592,
+    "label": "for you",
+    "value": "for you",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.cmp-text > p",
+    "x": 146,
+    "y": 108,
+    "w": 755,
+    "h": 20,
+    "n": 834,
+    "text": "Deloitte Insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title.di-title > div#title--0a2fc96a > h1.cmp-title__text",
+    "x": 146,
+    "y": 136,
+    "w": 755,
+    "h": 44,
+    "n": 839,
+    "level": 1,
+    "text": "all topics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title--0a2fc96a > h1.cmp-title__text > span",
+    "x": 146,
+    "y": 130,
+    "w": 171,
+    "h": 55,
+    "n": 840,
+    "text": "All topics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.subtitle.title > div#subtitle--d95f6914 > h2.cmp-subtitle__text",
+    "x": 146,
+    "y": 188,
+    "w": 755,
+    "h": 26,
+    "n": 845,
+    "level": 2,
+    "text": "explore content by topic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#subtitle--d95f6914 > h2.cmp-subtitle__text > span",
+    "x": 146,
+    "y": 186,
+    "w": 201,
+    "h": 29,
+    "n": 846,
+    "text": "Explore content by topic"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 146,
+    "y": 312,
+    "w": 383,
+    "h": 574,
+    "n": 878,
+    "text": "economics economic forces shape our personal, business, and political situations",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_27493986 > div.s7responsiveContainer > img#dynamicmedia_27493986_resp",
+    "x": 146,
+    "y": 312,
+    "w": 363,
+    "h": 384,
+    "n": 883,
+    "text": "",
+    "file": "center-econ-image:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 146,
+    "y": 712,
+    "w": 363,
+    "h": 26,
+    "n": 885,
+    "level": 3,
+    "text": "economics"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 529,
+    "y": 312,
+    "w": 383,
+    "h": 571,
+    "n": 892,
+    "text": "sustainability your company’s sustainability strategy demonstrates your commitme",
+    "href": "/us/en/insights/topics/sustainability.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_129067858 > div.s7responsiveContainer > img#dynamicmedia_129067858_resp",
+    "x": 529,
+    "y": 312,
+    "w": 363,
+    "h": 384,
+    "n": 897,
+    "text": "",
+    "file": "di-banner-esg:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 529,
+    "y": 712,
+    "w": 363,
+    "h": 26,
+    "n": 899,
+    "level": 3,
+    "text": "sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 911,
+    "y": 312,
+    "w": 383,
+    "h": 593,
+    "n": 907,
+    "text": "operations what differentiates leading organizations from their less successful ",
+    "href": "/us/en/insights/topics/operations.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_196110962 > div.s7responsiveContainer > img#dynamicmedia_196110962_resp",
+    "x": 911,
+    "y": 312,
+    "w": 363,
+    "h": 384,
+    "n": 912,
+    "text": "",
+    "file": "di-banner-operations:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 911,
+    "y": 712,
+    "w": 363,
+    "h": 26,
+    "n": 914,
+    "level": 3,
+    "text": "operations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 146,
+    "y": 929,
+    "w": 383,
+    "h": 593,
+    "n": 923,
+    "text": "strategy strategy is an organization’s growth blueprint. it provides direction, ",
+    "href": "/us/en/insights/topics/business-strategy-growth.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_259171284 > div.s7responsiveContainer > img#dynamicmedia_259171284_resp",
+    "x": 146,
+    "y": 929,
+    "w": 363,
+    "h": 384,
+    "n": 928,
+    "text": "",
+    "file": "di-banner-strategy-business-growth:425-x"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 146,
+    "y": 1329,
+    "w": 363,
+    "h": 26,
+    "n": 930,
+    "level": 3,
+    "text": "strategy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 529,
+    "y": 929,
+    "w": 383,
+    "h": 615,
+    "n": 938,
+    "text": "technology management the global economy is driven by and dependent on rapidly e",
+    "href": "/us/en/insights/topics/technology-management.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_28558178 > div.s7responsiveContainer > img#dynamicmedia_28558178_resp",
+    "x": 529,
+    "y": 929,
+    "w": 363,
+    "h": 384,
+    "n": 943,
+    "text": "",
+    "file": "di-banner-tech-management:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 529,
+    "y": 1329,
+    "w": 363,
+    "h": 26,
+    "n": 945,
+    "level": 3,
+    "text": "technology management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 911,
+    "y": 929,
+    "w": 383,
+    "h": 681,
+    "n": 953,
+    "text": "workforce we’re operating in a world where work is no longer defined by jobs, th",
+    "href": "/us/en/insights/topics/talent.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_258721620 > div.s7responsiveContainer > img#dynamicmedia_258721620_resp",
+    "x": 911,
+    "y": 929,
+    "w": 363,
+    "h": 384,
+    "n": 958,
+    "text": "",
+    "file": "di-banner-talent:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 911,
+    "y": 1329,
+    "w": 363,
+    "h": 26,
+    "n": 960,
+    "level": 3,
+    "text": "workforce"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 130,
+    "y": 1798,
+    "w": 286,
+    "h": 90,
+    "n": 1228,
+    "text": "Deloitte Insights and our research centers deliver proprietary research designed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 137,
+    "y": 2485,
+    "w": 10,
+    "h": 23,
+    "n": 1236,
+    "text": "follow us on facebook-feb14",
+    "href": "/DeloitteUS/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 175,
+    "y": 2485,
+    "w": 18,
+    "h": 23,
+    "n": 1239,
+    "text": "follow us on x",
+    "href": "/company/deloitte-insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 216,
+    "y": 2485,
+    "w": 18,
+    "h": 23,
+    "n": 1242,
+    "text": "follow us on twitter",
+    "href": "/DeloitteInsight"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 257,
+    "y": 2485,
+    "w": 18,
+    "h": 23,
+    "n": 1245,
+    "text": "follow us on youtube",
+    "href": "/@DeloitteInsights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-footer__secondary-footer-links > div.cmp-di-footer__secondary-links > h4",
+    "x": 438,
+    "y": 1808,
+    "w": 273,
+    "h": 21,
+    "n": 1248,
+    "level": 4,
+    "text": "deloitte insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 1845,
+    "w": 42,
+    "h": 23,
+    "n": 1251,
+    "text": "home",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 1889,
+    "w": 183,
+    "h": 23,
+    "n": 1253,
+    "text": "deloitte insights magazine",
+    "href": "/us/en/insights/deloitte-insights-magazine.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 1933,
+    "w": 147,
+    "h": 23,
+    "n": 1255,
+    "text": "top 10 reading guide",
+    "href": "/us/en/insights/top-10-business-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 1977,
+    "w": 230,
+    "h": 23,
+    "n": 1257,
+    "text": "weekly global economic outlook",
+    "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2021,
+    "w": 159,
+    "h": 23,
+    "n": 1259,
+    "text": "about deloitte insights",
+    "href": "/us/en/insights/about/about-deloitte-insights.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-footer__secondary-footer-links > div.cmp-di-footer__secondary-links > h4",
+    "x": 733,
+    "y": 1808,
+    "w": 273,
+    "h": 21,
+    "n": 1261,
+    "level": 4,
+    "text": "deloitte research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 1845,
+    "w": 102,
+    "h": 23,
+    "n": 1264,
+    "text": "cross-industry",
+    "href": "/us/en/insights/research-centers/center-for-integrated-research.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 1889,
+    "w": 76,
+    "h": 23,
+    "n": 1266,
+    "text": "economics",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 1933,
+    "w": 72,
+    "h": 23,
+    "n": 1268,
+    "text": "consumer",
+    "href": "/us/en/insights/research-centers/consumer-industry-center.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 1977,
+    "w": 139,
+    "h": 23,
+    "n": 1270,
+    "text": "energy & industrials",
+    "href": "/us/en/insights/research-centers/center-energy-industrials.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2021,
+    "w": 125,
+    "h": 23,
+    "n": 1272,
+    "text": "financial services",
+    "href": "/us/en/insights/research-centers/center-for-financial-services.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2065,
+    "w": 209,
+    "h": 23,
+    "n": 1274,
+    "text": "government & public services",
+    "href": "/us/en/insights/research-centers/center-for-government-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2109,
+    "w": 191,
+    "h": 23,
+    "n": 1276,
+    "text": "life sciences & health care",
+    "href": "/us/en/insights/research-centers/center-for-health-solutions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2153,
+    "w": 158,
+    "h": 23,
+    "n": 1278,
+    "text": "tech, media & telecom",
+    "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "span > div.cmp-di-footer__logo > a",
+    "x": 1028,
+    "y": 1808,
+    "w": 86,
+    "h": 21,
+    "n": 1282,
+    "text": "deloitte logo",
+    "href": "/us/en.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 1028,
+    "y": 1849,
+    "w": 273,
+    "h": 113,
+    "n": 1290,
+    "text": "Learn about Deloitte’s offerings, people, and culture as a global provider of au"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 1028,
+    "y": 1979,
+    "w": 273,
+    "h": 45,
+    "n": 1291,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-text > p > a",
+    "x": 1111,
+    "y": 1979,
+    "w": 88,
+    "h": 23,
+    "n": 1292,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 1028,
+    "y": 2042,
+    "w": 273,
+    "h": 450,
+    "n": 1293,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-text > p > a",
+    "x": 1028,
+    "y": 2425,
+    "w": 165,
+    "h": 23,
+    "n": 1294,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 228,
+    "y": 2553,
+    "w": 69,
+    "h": 18,
+    "n": 1302,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 332,
+    "y": 2553,
+    "w": 39,
+    "h": 18,
+    "n": 1304,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 407,
+    "y": 2553,
+    "w": 130,
+    "h": 18,
+    "n": 1306,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 573,
+    "y": 2553,
+    "w": 76,
+    "h": 18,
+    "n": 1308,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 685,
+    "y": 2553,
+    "w": 84,
+    "h": 18,
+    "n": 1310,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 805,
+    "y": 2553,
+    "w": 179,
+    "h": 18,
+    "n": 1312,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1020,
+    "y": 2553,
+    "w": 157,
+    "h": 18,
+    "n": 1314,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 591,
+    "y": 2574,
+    "w": 242,
+    "h": 18,
+    "n": 1316,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 55,
+    "controls": 41,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/topics",
+  "at": "2026-12-19T17:32:38.382Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 2630,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-burger > button.di-burger-btn",
+    "x": 130,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "text": "open main menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-burger > button.di-burger-btn",
+    "x": 130,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "label": "open main menu",
+    "value": "open main menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-header-title > a",
+    "x": 190,
+    "y": 11,
+    "w": 68,
+    "h": 42,
+    "text": "deloitte insights logo",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 190,
+    "y": 16,
+    "w": 68,
+    "h": 32,
+    "text": "deloitte insights logo",
+    "file": "media_18c90d7860c43f1df833793ebedc8dda3e"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-0-btn",
+    "x": 533,
+    "y": 14,
+    "w": 125,
+    "h": 32,
+    "text": "spotlight"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-0-btn",
+    "x": 533,
+    "y": 14,
+    "w": 125,
+    "h": 32,
+    "label": "trigger",
+    "value": "spotlight",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-1-btn",
+    "x": 668,
+    "y": 14,
+    "w": 98,
+    "h": 32,
+    "text": "topics"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-1-btn",
+    "x": 668,
+    "y": 14,
+    "w": 98,
+    "h": 32,
+    "label": "trigger",
+    "value": "topics",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-2-btn",
+    "x": 776,
+    "y": 14,
+    "w": 89,
+    "h": 32,
+    "text": "more"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-2-btn",
+    "x": 776,
+    "y": 14,
+    "w": 89,
+    "h": 32,
+    "label": "trigger",
+    "value": "more",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-search > button.di-search-btn",
+    "x": 1140,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-search > button.di-search-btn",
+    "x": 1140,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-foryou > button.di-foryou-btn",
+    "x": 1233,
+    "y": 22,
+    "w": 77,
+    "h": 16,
+    "text": "for you"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-foryou > button.di-foryou-btn",
+    "x": 1233,
+    "y": 22,
+    "w": 77,
+    "h": 16,
+    "label": "trigger",
+    "value": "for you",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-intro-col > div.ins-intro-title > h1#all-topics",
+    "x": 146,
+    "y": 136,
+    "w": 755,
+    "h": 44,
+    "level": 1,
+    "text": "all topics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-intro-col > div.ins-intro-subtitle > h2#explore-content-by-topic",
+    "x": 146,
+    "y": 188,
+    "w": 755,
+    "h": 26,
+    "level": 2,
+    "text": "explore content by topic"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 146,
+    "y": 312,
+    "w": 383,
+    "h": 574,
+    "text": "economics economic forces shape our personal, business, and political situations",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 146,
+    "y": 312,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_1746626e1e70a9500ad0528bfc186f95a9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#economics",
+    "x": 146,
+    "y": 712,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "economics"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 529,
+    "y": 312,
+    "w": 383,
+    "h": 568,
+    "text": "sustainability your company’s sustainability strategy demonstrates your commitme",
+    "href": "/us/en/insights/topics/sustainability.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 529,
+    "y": 312,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_14c0c0667a31cac8fc8801672ed814ba69"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#sustainability",
+    "x": 529,
+    "y": 712,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 911,
+    "y": 312,
+    "w": 383,
+    "h": 590,
+    "text": "operations what differentiates leading organizations from their less successful ",
+    "href": "/us/en/insights/topics/operations.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 911,
+    "y": 312,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_1ee12259dd18dadb4790036322a9d0a02a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#operations",
+    "x": 911,
+    "y": 712,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "operations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 146,
+    "y": 926,
+    "w": 383,
+    "h": 590,
+    "text": "strategy strategy is an organization’s growth blueprint. it provides direction, ",
+    "href": "/us/en/insights/topics/business-strategy-growth.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 146,
+    "y": 926,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_19a4dd3efb76e2c6e3930209c768fc4401"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#strategy",
+    "x": 146,
+    "y": 1326,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "strategy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 529,
+    "y": 926,
+    "w": 383,
+    "h": 612,
+    "text": "technology management the global economy is driven by and dependent on rapidly e",
+    "href": "/us/en/insights/topics/technology-management.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 529,
+    "y": 926,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_1b6f2255faefaf26b0db70e7885c17f6fd"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#technology-management",
+    "x": 529,
+    "y": 1326,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "technology management"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 911,
+    "y": 926,
+    "w": 383,
+    "h": 678,
+    "text": "workforce we’re operating in a world where work is no longer defined by jobs, th",
+    "href": "/us/en/insights/topics/talent.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 911,
+    "y": 926,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_187bd698f28afadadd00613f0a09440401"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#workforce",
+    "x": 911,
+    "y": 1326,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "workforce"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-about > p",
+    "x": 130,
+    "y": 1792,
+    "w": 286,
+    "h": 90,
+    "text": "Deloitte Insights and our research centers deliver proprietary research designed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 130,
+    "y": 2479,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/DeloitteUS/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 171,
+    "y": 2479,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/company/deloitte-insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 212,
+    "y": 2479,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/DeloitteInsight"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 253,
+    "y": 2479,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/@DeloitteInsights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col > h4",
+    "x": 438,
+    "y": 1802,
+    "w": 273,
+    "h": 21,
+    "level": 4,
+    "text": "deloitte insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 1839,
+    "w": 42,
+    "h": 23,
+    "text": "home",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 1883,
+    "w": 183,
+    "h": 23,
+    "text": "deloitte insights magazine",
+    "href": "/us/en/insights/deloitte-insights-magazine.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 1927,
+    "w": 147,
+    "h": 23,
+    "text": "top 10 reading guide",
+    "href": "/us/en/insights/top-10-business-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 1971,
+    "w": 230,
+    "h": 23,
+    "text": "weekly global economic outlook",
+    "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2015,
+    "w": 159,
+    "h": 23,
+    "text": "about deloitte insights",
+    "href": "/us/en/insights/about/about-deloitte-insights.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col > h4",
+    "x": 733,
+    "y": 1802,
+    "w": 273,
+    "h": 21,
+    "level": 4,
+    "text": "deloitte research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 1839,
+    "w": 102,
+    "h": 23,
+    "text": "cross-industry",
+    "href": "/us/en/insights/research-centers/center-for-integrated-research.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 1883,
+    "w": 76,
+    "h": 23,
+    "text": "economics",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 1927,
+    "w": 72,
+    "h": 23,
+    "text": "consumer",
+    "href": "/us/en/insights/research-centers/consumer-industry-center.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 1971,
+    "w": 139,
+    "h": 23,
+    "text": "energy & industrials",
+    "href": "/us/en/insights/research-centers/center-energy-industrials.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2015,
+    "w": 125,
+    "h": 23,
+    "text": "financial services",
+    "href": "/us/en/insights/research-centers/center-for-financial-services.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2059,
+    "w": 209,
+    "h": 23,
+    "text": "government & public services",
+    "href": "/us/en/insights/research-centers/center-for-government-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2103,
+    "w": 191,
+    "h": 23,
+    "text": "life sciences & health care",
+    "href": "/us/en/insights/research-centers/center-for-health-solutions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2147,
+    "w": 158,
+    "h": 23,
+    "text": "tech, media & telecom",
+    "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > div.di-footer-logo > a",
+    "x": 1028,
+    "y": 1800,
+    "w": 83,
+    "h": 24,
+    "text": "deloitte logo",
+    "href": "/us/en"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 1028,
+    "y": 1843,
+    "w": 273,
+    "h": 113,
+    "text": "Learn about Deloitte’s offerings, people, and culture as a global provider of au"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 1028,
+    "y": 1973,
+    "w": 273,
+    "h": 45,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > p > a",
+    "x": 1111,
+    "y": 1972,
+    "w": 88,
+    "h": 23,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 1028,
+    "y": 2036,
+    "w": 273,
+    "h": 450,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > p > a",
+    "x": 1028,
+    "y": 2418,
+    "w": 164,
+    "h": 23,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 227,
+    "y": 2547,
+    "w": 69,
+    "h": 18,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 332,
+    "y": 2547,
+    "w": 39,
+    "h": 18,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 407,
+    "y": 2547,
+    "w": 130,
+    "h": 18,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 573,
+    "y": 2547,
+    "w": 76,
+    "h": 18,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a.optanon-show-settings",
+    "x": 685,
+    "y": 2547,
+    "w": 84,
+    "h": 18,
+    "text": "cookie settings",
+    "href": "/us/en/insights/topics"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 805,
+    "y": 2547,
+    "w": 179,
+    "h": 18,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 1021,
+    "y": 2547,
+    "w": 157,
+    "h": 18,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 591,
+    "y": 2568,
+    "w": 242,
+    "h": 18,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 5,
+    "textNodes": 59,
+    "controls": 41,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "all topics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "explore content by topic",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "economics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "sustainability",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "operations",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "strategy",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "technology management",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "workforce",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 549,
+    "y": 21,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 684,
+    "y": 21,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 792,
+    "y": 21,
+    "w": 41,
+    "h": 18
+   },
+   {
+    "x": 1233,
+    "y": 21,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 107,
+    "w": 129,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 130,
+    "w": 171,
+    "h": 55
+   },
+   {
+    "x": 146,
+    "y": 186,
+    "w": 201,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 710,
+    "w": 103,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 743,
+    "w": 360,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 765,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 787,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 809,
+    "w": 350,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 831,
+    "w": 355,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 853,
+    "w": 147,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 710,
+    "w": 134,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 743,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 765,
+    "w": 336,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 787,
+    "w": 329,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 809,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 831,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 865,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 710,
+    "w": 107,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 743,
+    "w": 362,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 765,
+    "w": 324,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 787,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 809,
+    "w": 354,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 831,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 853,
+    "w": 344,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 887,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1327,
+    "w": 84,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 1360,
+    "w": 360,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1382,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1404,
+    "w": 334,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1426,
+    "w": 352,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1448,
+    "w": 342,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1470,
+    "w": 182,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1504,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1327,
+    "w": 235,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 1360,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1382,
+    "w": 341,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1404,
+    "w": 332,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1426,
+    "w": 352,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1448,
+    "w": 335,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1470,
+    "w": 324,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1492,
+    "w": 115,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1526,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1327,
+    "w": 103,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 1360,
+    "w": 349,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1382,
+    "w": 333,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1404,
+    "w": 344,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1426,
+    "w": 352,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1448,
+    "w": 339,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1470,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1492,
+    "w": 348,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1514,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1536,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1558,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1592,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 130,
+    "y": 1797,
+    "w": 283,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 1819,
+    "w": 268,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 1842,
+    "w": 270,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 1864,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 1809,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 438,
+    "y": 1845,
+    "w": 42,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 1889,
+    "w": 183,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 1933,
+    "w": 147,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 1977,
+    "w": 230,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2021,
+    "w": 159,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 1809,
+    "w": 206,
+    "h": 18
+   },
+   {
+    "x": 733,
+    "y": 1845,
+    "w": 102,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 1889,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 1933,
+    "w": 72,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 1977,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2021,
+    "w": 125,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2065,
+    "w": 209,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2109,
+    "w": 191,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2153,
+    "w": 158,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1848,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1870,
+    "w": 270,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1893,
+    "w": 213,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1915,
+    "w": 257,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1938,
+    "w": 59,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1978,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 1111,
+    "y": 1978,
+    "w": 88,
+    "h": 23
+   },
+   {
+    "x": 1199,
+    "y": 1978,
+    "w": 61,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2001,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2041,
+    "w": 272,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2064,
+    "w": 264,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2086,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2109,
+    "w": 259,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2131,
+    "w": 246,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2154,
+    "w": 258,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2176,
+    "w": 218,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2199,
+    "w": 273,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2221,
+    "w": 271,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2244,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2266,
+    "w": 238,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2289,
+    "w": 255,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2311,
+    "w": 245,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2334,
+    "w": 253,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2356,
+    "w": 256,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2379,
+    "w": 260,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2401,
+    "w": 217,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2424,
+    "w": 165,
+    "h": 23
+   },
+   {
+    "x": 1193,
+    "y": 2424,
+    "w": 94,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2446,
+    "w": 247,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2469,
+    "w": 38,
+    "h": 23
+   },
+   {
+    "x": 228,
+    "y": 2553,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 332,
+    "y": 2553,
+    "w": 39,
+    "h": 18
+   },
+   {
+    "x": 407,
+    "y": 2553,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 573,
+    "y": 2553,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 685,
+    "y": 2553,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 805,
+    "y": 2553,
+    "w": 179,
+    "h": 18
+   },
+   {
+    "x": 1020,
+    "y": 2553,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 591,
+    "y": 2574,
+    "w": 242,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 549,
+    "y": 21,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 684,
+    "y": 21,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 792,
+    "y": 21,
+    "w": 41,
+    "h": 18
+   },
+   {
+    "x": 1233,
+    "y": 21,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 130,
+    "w": 171,
+    "h": 55
+   },
+   {
+    "x": 146,
+    "y": 186,
+    "w": 201,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 710,
+    "w": 103,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 743,
+    "w": 359,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 765,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 787,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 809,
+    "w": 350,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 831,
+    "w": 352,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 853,
+    "w": 147,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 710,
+    "w": 134,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 743,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 765,
+    "w": 336,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 787,
+    "w": 329,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 809,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 831,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 863,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 710,
+    "w": 107,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 743,
+    "w": 362,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 765,
+    "w": 323,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 787,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 809,
+    "w": 354,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 831,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 853,
+    "w": 339,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 885,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1324,
+    "w": 84,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 1357,
+    "w": 360,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1379,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1401,
+    "w": 333,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1423,
+    "w": 352,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1445,
+    "w": 342,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1467,
+    "w": 182,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1499,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1324,
+    "w": 235,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 1357,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1379,
+    "w": 341,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1401,
+    "w": 332,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1423,
+    "w": 351,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1445,
+    "w": 335,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1467,
+    "w": 324,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1489,
+    "w": 115,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1521,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1324,
+    "w": 103,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 1357,
+    "w": 349,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1379,
+    "w": 333,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1401,
+    "w": 344,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1423,
+    "w": 352,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1445,
+    "w": 338,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1467,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1489,
+    "w": 348,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1511,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1533,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1555,
+    "w": 280,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1587,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 130,
+    "y": 1791,
+    "w": 283,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 1813,
+    "w": 268,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 1836,
+    "w": 270,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 1858,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 1803,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 438,
+    "y": 1839,
+    "w": 42,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 1883,
+    "w": 183,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 1927,
+    "w": 147,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 1971,
+    "w": 230,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2015,
+    "w": 159,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 1803,
+    "w": 206,
+    "h": 18
+   },
+   {
+    "x": 733,
+    "y": 1839,
+    "w": 102,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 1883,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 1927,
+    "w": 72,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 1971,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2015,
+    "w": 125,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2059,
+    "w": 209,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2103,
+    "w": 191,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2147,
+    "w": 158,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1842,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1864,
+    "w": 270,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1887,
+    "w": 213,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1909,
+    "w": 257,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1932,
+    "w": 59,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1972,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 1111,
+    "y": 1972,
+    "w": 88,
+    "h": 23
+   },
+   {
+    "x": 1199,
+    "y": 1972,
+    "w": 61,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 1995,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2035,
+    "w": 272,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2058,
+    "w": 264,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2080,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2103,
+    "w": 259,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2125,
+    "w": 246,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2148,
+    "w": 258,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2170,
+    "w": 218,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2193,
+    "w": 273,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2215,
+    "w": 271,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2238,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2260,
+    "w": 238,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2283,
+    "w": 255,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2305,
+    "w": 245,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2328,
+    "w": 253,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2350,
+    "w": 256,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2373,
+    "w": 260,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2395,
+    "w": 217,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2418,
+    "w": 164,
+    "h": 23
+   },
+   {
+    "x": 1192,
+    "y": 2418,
+    "w": 94,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2440,
+    "w": 247,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2463,
+    "w": 38,
+    "h": 23
+   },
+   {
+    "x": 227,
+    "y": 2547,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 332,
+    "y": 2547,
+    "w": 39,
+    "h": 18
+   },
+   {
+    "x": 407,
+    "y": 2547,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 573,
+    "y": 2547,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 685,
+    "y": 2547,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 805,
+    "y": 2547,
+    "w": 179,
+    "h": 18
+   },
+   {
+    "x": 1021,
+    "y": 2547,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 591,
+    "y": 2568,
+    "w": 242,
+    "h": 18
+   }
+  ]
+ }
+}

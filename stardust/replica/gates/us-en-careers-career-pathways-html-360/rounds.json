@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-19T12-30-51-015Z",
+          "at": "2026-12-19T12:52:55.833Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-19T12-54-30-723Z",
+          "at": "2026-12-19T13:00:04.079Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T13-01-10-576Z",
+          "at": "2026-12-19T13:06:41.854Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T13-35-41-397Z",
+          "at": "2026-12-19T13:41:14.131Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T17-36-15-911Z",
+          "at": "2026-12-19T17:53:21.140Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cluster-program 360 residual after 3 rounds + confirmation: live mobile hero art-direction assets and per-component mobile layouts not in authored content (stardust/eds-conversion-log.md, cluster-program)",
+          "at": "2026-12-19T13:44:24.831Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

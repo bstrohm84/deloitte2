@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.deloitte.com/us/en/offices.html
+  shell     1512px  max-width #filterV2 > df-filter-page-office-details > div.cmp-office-region.responsivegrid  (tier 8, holds 100% of the text)
+  modules  2 sections: capped 1512 ×2 · full-bleed ×0
+  contentMaxWidth 1512px (shell) · shellMaxWidth 1512px · root div.cloudservice.generictracker > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer
+build  http://localhost:8791/us-en-offices-html-proposed.html
+  shell     1512px  max-width #main > div.ol-locator > div.ol-regions  (tier 2, holds 100% of the text)
+  modules  2 sections: capped 1512 ×2 · full-bleed ×0
+  contentMaxWidth 1512px (shell) · shellMaxWidth 1512px · root #main
+rows
+  ✓ wrapper cap: live 1512px = build 1512px (±20)
+  ✓ module 1/2: 1512px = 1512px
+  ✓ module 2/2: 1512px = 1512px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/us-en-offices-html-2560/cap-iter.json)

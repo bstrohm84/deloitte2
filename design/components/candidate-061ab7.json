@@ -1,0 +1,32 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-061ab7",
+  "title": "cta",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "description",
+      "type": "richtext"
+    },
+    {
+      "name": "primary-link",
+      "type": "link"
+    },
+    {
+      "name": "secondary-link",
+      "type": "link"
+    }
+  ]
+}

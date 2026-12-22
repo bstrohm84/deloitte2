@@ -1,0 +1,961 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-19T17:18:09.906Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.deloitte.com",
+    "eds": "https://main--9ca42fe4--aemcoder.aem.page",
+    "edsHostOverride": "https://main--9ca42fe4--aemcoder.aem.page",
+    "only": [
+      "us-en-html",
+      "us-en-services-html",
+      "us-en-careers-executive-jobs-html",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "us-en-insights-research-centers-html",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "us-en-offices-html",
+      "au-en-html",
+      "global-en-insights-html"
+    ]
+  },
+  "totals": {
+    "pages": 9,
+    "pass": 9,
+    "pixelOnlyPass": 9,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 9,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 9
+  },
+  "rows": [
+    {
+      "slug": "au-en-html",
+      "path": "/au/en",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.19,
+      "textPct": 10.12,
+      "heightDelta": -43,
+      "originH": 6784,
+      "edsH": 6827,
+      "alignedPct": 2.96,
+      "alignedUsed": true,
+      "totalShift": 71,
+      "steps": [
+        {
+          "y": 3263,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 3973,
+          "shift": 10,
+          "cumulative": 11
+        },
+        {
+          "y": 4356,
+          "shift": -5,
+          "cumulative": 6
+        },
+        {
+          "y": 4620,
+          "shift": 24,
+          "cumulative": 30
+        },
+        {
+          "y": 5362,
+          "shift": -8,
+          "cumulative": 22
+        },
+        {
+          "y": 5906,
+          "shift": -1,
+          "cumulative": 21
+        },
+        {
+          "y": 6784,
+          "shift": 22,
+          "cumulative": 43
+        }
+      ],
+      "offsetBound": 68,
+      "offsetTolerance": 339,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 71px total, largest step 24px (strict bound 68px, tolerance 339px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 900,
+      "maskReason": "captureState: video-hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop) — the archetype us-en-html section and mask, shared by the AU home fork",
+      "reference": "stardust/replica/gates/all-360/au-en-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "4000-4500:21.3%",
+        "4500-5000:43.6%",
+        "5000-5500:19.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "global-en-insights-html",
+      "path": "/global/en/insights",
+      "template": "insights",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 11.65,
+      "textPct": 15.81,
+      "heightDelta": 3,
+      "originH": 7416,
+      "edsH": 7413,
+      "alignedPct": 7.03,
+      "alignedUsed": true,
+      "totalShift": 39,
+      "steps": [
+        {
+          "y": 1505,
+          "shift": 2,
+          "cumulative": 2
+        },
+        {
+          "y": 2509,
+          "shift": -2,
+          "cumulative": 0
+        },
+        {
+          "y": 2679,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 2804,
+          "shift": -4,
+          "cumulative": -8
+        },
+        {
+          "y": 2969,
+          "shift": -5,
+          "cumulative": -13
+        },
+        {
+          "y": 3329,
+          "shift": -2,
+          "cumulative": -15
+        },
+        {
+          "y": 5068,
+          "shift": 2,
+          "cumulative": -13
+        },
+        {
+          "y": 5826,
+          "shift": 13,
+          "cumulative": 0
+        },
+        {
+          "y": 5879,
+          "shift": -4,
+          "cumulative": -4
+        },
+        {
+          "y": 7311,
+          "shift": 1,
+          "cumulative": -3
+        }
+      ],
+      "offsetBound": 74,
+      "offsetTolerance": 370,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/global-en-insights-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:28.5%",
+        "500-1000:24%",
+        "3000-3500:15.2%",
+        "4500-5000:16.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-careers-executive-jobs-html",
+      "path": "/us/en/careers/executive-jobs",
+      "template": "us-en-careers-executive-jobs-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.4,
+      "textPct": 5.42,
+      "heightDelta": 7,
+      "originH": 7801,
+      "edsH": 7794,
+      "alignedPct": 0.91,
+      "alignedUsed": true,
+      "totalShift": 51,
+      "steps": [
+        {
+          "y": 5584,
+          "shift": -2,
+          "cumulative": -2
+        },
+        {
+          "y": 5610,
+          "shift": -2,
+          "cumulative": -4
+        },
+        {
+          "y": 5636,
+          "shift": -2,
+          "cumulative": -6
+        },
+        {
+          "y": 5662,
+          "shift": -2,
+          "cumulative": -8
+        },
+        {
+          "y": 5688,
+          "shift": -2,
+          "cumulative": -10
+        },
+        {
+          "y": 5714,
+          "shift": -2,
+          "cumulative": -12
+        },
+        {
+          "y": 5740,
+          "shift": -2,
+          "cumulative": -14
+        },
+        {
+          "y": 5766,
+          "shift": -2,
+          "cumulative": -16
+        },
+        {
+          "y": 5792,
+          "shift": -2,
+          "cumulative": -18
+        },
+        {
+          "y": 5818,
+          "shift": -2,
+          "cumulative": -20
+        },
+        {
+          "y": 5844,
+          "shift": -2,
+          "cumulative": -22
+        },
+        {
+          "y": 5870,
+          "shift": -2,
+          "cumulative": -24
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 390,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/us-en-careers-executive-jobs-html-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "path": "/us/en/dbriefs-webcasts/dbriefs-cpe-information",
+      "template": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.9,
+      "textPct": 2.52,
+      "heightDelta": 1,
+      "originH": 5491,
+      "edsH": 5490,
+      "alignedPct": 0.33,
+      "alignedUsed": true,
+      "totalShift": 1,
+      "steps": [
+        {
+          "y": 4183,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 55,
+      "offsetTolerance": 274,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 3,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "path": "/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know",
+      "template": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.8,
+      "textPct": 3.37,
+      "heightDelta": 1,
+      "originH": 5166,
+      "edsH": 5165,
+      "alignedPct": 0.2,
+      "alignedUsed": true,
+      "totalShift": 1,
+      "steps": [
+        {
+          "y": 3858,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 52,
+      "offsetTolerance": 258,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-html",
+      "path": "/us/en",
+      "template": "us-en-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.33,
+      "textPct": 2.02,
+      "heightDelta": 0,
+      "originH": 7551,
+      "edsH": 7551,
+      "alignedPct": 0.2,
+      "alignedUsed": true,
+      "totalShift": 2,
+      "steps": [
+        {
+          "y": 4158,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 6221,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 76,
+      "offsetTolerance": 377,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 900,
+      "maskReason": "captureState: hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop) — the same --mask 948:900 the archetype gate rounds used",
+      "reference": "stardust/replica/gates/all-360/us-en-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-insights-research-centers-html",
+      "path": "/us/en/insights/research-centers",
+      "template": "us-en-insights-research-centers-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.75,
+      "textPct": 7.89,
+      "heightDelta": 0,
+      "originH": 6592,
+      "edsH": 6592,
+      "alignedPct": 1.9,
+      "alignedUsed": true,
+      "totalShift": 4,
+      "steps": [
+        {
+          "y": 1032,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 1305,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 3908,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 6302,
+          "shift": -1,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 66,
+      "offsetTolerance": 329,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/us-en-insights-research-centers-html-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-offices-html",
+      "path": "/us/en/offices",
+      "template": "us-en-offices-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.98,
+      "textPct": 13.58,
+      "heightDelta": 912,
+      "originH": 266494,
+      "edsH": 265582,
+      "alignedPct": 4.03,
+      "alignedUsed": true,
+      "totalShift": 1208,
+      "steps": [
+        {
+          "y": 1156,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 11818,
+          "shift": -12,
+          "cumulative": -11
+        },
+        {
+          "y": 13763,
+          "shift": -12,
+          "cumulative": -23
+        },
+        {
+          "y": 17939,
+          "shift": -1,
+          "cumulative": -24
+        },
+        {
+          "y": 18450,
+          "shift": 1,
+          "cumulative": -23
+        },
+        {
+          "y": 19729,
+          "shift": -12,
+          "cumulative": -35
+        },
+        {
+          "y": 20990,
+          "shift": -1,
+          "cumulative": -36
+        },
+        {
+          "y": 27567,
+          "shift": 1,
+          "cumulative": -35
+        },
+        {
+          "y": 29378,
+          "shift": -5,
+          "cumulative": -40
+        },
+        {
+          "y": 30422,
+          "shift": 4,
+          "cumulative": -36
+        },
+        {
+          "y": 32846,
+          "shift": 4,
+          "cumulative": -32
+        },
+        {
+          "y": 33111,
+          "shift": 4,
+          "cumulative": -28
+        }
+      ],
+      "offsetBound": 2665,
+      "offsetTolerance": 13324,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": true,
+      "maskedRows": 436,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+      "reference": "stardust/replica/gates/us-en-offices-html-360",
+      "noiseFloor": 0.01,
+      "variableRows": 436,
+      "hint": null,
+      "hotBands": [
+        "263500-264000:43.2%",
+        "264000-264500:94.9%",
+        "264500-265000:47.2%",
+        "265000-265500:89.5%",
+        "265500-265582:99.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-services-html",
+      "path": "/us/en/services",
+      "template": "us-en-services-html",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.82,
+      "textPct": 10.49,
+      "heightDelta": 33,
+      "originH": 10803,
+      "edsH": 10770,
+      "alignedPct": 0.36,
+      "alignedUsed": true,
+      "totalShift": 33,
+      "steps": [
+        {
+          "y": 2664,
+          "shift": -16,
+          "cumulative": -16
+        },
+        {
+          "y": 3576,
+          "shift": -16,
+          "cumulative": -32
+        },
+        {
+          "y": 9473,
+          "shift": -1,
+          "cumulative": -33
+        }
+      ],
+      "offsetBound": 108,
+      "offsetTolerance": 540,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/us-en-services-html-360",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

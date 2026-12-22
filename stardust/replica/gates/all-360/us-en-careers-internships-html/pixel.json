@@ -1,0 +1,298 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-careers-internships-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-careers-internships-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 9008,
+    "mode": "overlap"
+  },
+  "heightDelta": 59,
+  "differingPixels": 1180771,
+  "pct": 36.41,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/us-en-careers-internships-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 32.97,
+  "textBoxes": 181,
+  "textPixels": 836264,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 60
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 21.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 25.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 46
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 36.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 24.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 22.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 28.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 90.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 68.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 66.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 25.3
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 26.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 57.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 28.8
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 1.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 16.1
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 10.7
+    },
+    {
+      "y0": 9000,
+      "y1": 9008,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 31.98,
+    "differingPixels": 1066985,
+    "compared": {
+      "width": 360,
+      "height": 9269,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 744,
+        "shift": -75,
+        "cumulative": -75
+      },
+      {
+        "y": 1280,
+        "shift": -120,
+        "cumulative": -195
+      },
+      {
+        "y": 1503,
+        "shift": -41,
+        "cumulative": -236
+      },
+      {
+        "y": 1588,
+        "shift": -24,
+        "cumulative": -260
+      },
+      {
+        "y": 5569,
+        "shift": 70,
+        "cumulative": -190
+      },
+      {
+        "y": 7258,
+        "shift": 110,
+        "cumulative": -80
+      },
+      {
+        "y": 7759,
+        "shift": -1,
+        "cumulative": -81
+      },
+      {
+        "y": 9067,
+        "shift": 22,
+        "cumulative": -59
+      }
+    ],
+    "maxOffset": 260,
+    "totalShift": 463,
+    "insertedRows": 202,
+    "deletedRows": 261,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 60,
+        "unaligned": 60
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 20.7,
+        "unaligned": 21.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 31.3,
+        "unaligned": 25.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 16.1,
+        "unaligned": 46
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 24.2,
+        "unaligned": 36.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 21.9,
+        "unaligned": 24.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 26.6,
+        "unaligned": 22.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 29,
+        "unaligned": 28.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 54.4,
+        "unaligned": 90.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 73.9,
+        "unaligned": 68.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 64.8,
+        "unaligned": 66.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 38.8,
+        "unaligned": 25.3
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 27,
+        "unaligned": 26.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 43.1,
+        "unaligned": 57.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 41.1,
+        "unaligned": 28.8
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.3,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.9,
+        "unaligned": 16.1
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 9000,
+        "y1": 9067,
+        "pct": 24.7,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-careers-internships-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 91,
+    "totalShift": 463,
+    "pass": false
+  },
+  "reason": "pixel aligned 31.98% (unaligned 36.41%) > 10%"
+}

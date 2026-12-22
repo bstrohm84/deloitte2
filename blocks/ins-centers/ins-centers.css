@@ -1,0 +1,299 @@
+/* ins-centers — values lifted from the gated insights prototype (live DI clientlibs).
+   The grey bands above and below the sets are decorative (CSS only). */
+.ins-centers {
+  box-sizing: border-box;
+}
+
+.ins-centers *,
+.ins-centers *::before,
+.ins-centers *::after {
+  box-sizing: border-box;
+}
+
+.ins-centers::before,
+.ins-centers::after {
+  content: '';
+  display: block;
+  background: #f8f8f8;
+}
+
+.ins-centers::before {
+  height: 80px;
+}
+
+.ins-centers::after {
+  height: 136px;
+}
+
+.ins-centers .ins-centers-set {
+  padding: 40px 0 8px;
+  background: #f6f6f5;
+}
+
+.ins-centers .ins-centers-inner {
+  max-width: var(--di-max, 1180px);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.ins-centers .ins-centers-head {
+  width: 100%;
+  margin: 0 0 24px;
+}
+
+.ins-centers .ins-centers-head :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 26px;
+  letter-spacing: 0.5px;
+}
+
+.ins-centers .ins-centers-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  padding-top: 16px;
+  border-top: 1px solid #97999b;
+}
+
+.ins-centers .ins-centers-card {
+  padding-bottom: 20px;
+}
+
+.ins-centers .ins-centers-link {
+  display: flex;
+  flex-direction: column;
+  color: var(--di-ink, #1f1f1f);
+  text-decoration: none;
+}
+
+.ins-centers .ins-centers-media picture {
+  display: block;
+}
+
+.ins-centers .ins-centers-media img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 257px;
+  margin-bottom: 4.3px;
+  object-fit: cover;
+}
+
+.ins-centers .ins-centers-body {
+  padding-top: 12px;
+}
+
+.ins-centers .ins-centers-title :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0 0 4px;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: 0.5px;
+}
+
+.ins-centers .ins-centers-desc {
+  margin-bottom: 12px;
+}
+
+.ins-centers .ins-centers-desc p {
+  margin: 0 0 8px;
+  font-family: var(--di-serif, 'Sabon LT Pro', calibri, serif);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.22;
+}
+
+@media (width >= 769px) {
+  .ins-centers::after {
+    height: 116px;
+  }
+
+  .ins-centers .ins-centers-set {
+    padding-top: 32px;
+  }
+
+  .ins-centers .ins-centers-head {
+    width: calc(100% * 8 / 12);
+  }
+
+  .ins-centers .ins-centers-head :is(h1, h2, h3, h4, h5, h6, p) {
+    font-size: 36px;
+    line-height: 38px;
+  }
+
+  .ins-centers .ins-centers-grid {
+    grid-template-columns: repeat(3, 1fr);
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .ins-centers .ins-centers-card {
+    padding-bottom: 24px;
+  }
+
+  .ins-centers .ins-centers-media img {
+    height: 384px;
+  }
+
+  .ins-centers .ins-centers-desc p {
+    margin-bottom: 0;
+  }
+}
+
+@media (width >= 1201px) {
+  .ins-centers .ins-centers-media,
+  .ins-centers .ins-centers-body {
+    margin-right: 20px;
+  }
+}
+
+/* content-type label (sibling cards): Adelle Sans 14px uppercase grey */
+.ins-centers .ins-centers-type :is(p, h5, h6) {
+  margin: 0;
+  color: var(--di-grey, #707070);
+  font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.ins-centers .ins-centers-type strong {
+  font-weight: inherit;
+}
+
+/* variant plain: sets on white, no top band (topics, multimedia, industry) */
+.ins-centers.plain::before {
+  height: 0;
+}
+
+.ins-centers.plain .ins-centers-set {
+  padding-top: 64px;
+  background: none;
+}
+
+/* variant bands-below: both grey bands follow the sets (multimedia) */
+.ins-centers.bands-below {
+  display: flex;
+  flex-direction: column;
+}
+
+.ins-centers.bands-below::before {
+  order: 1;
+  height: 177px;
+}
+
+.ins-centers.bands-below::after {
+  order: 2;
+}
+
+/* variant listing: article listing grid (industry); the space of the source's client-side
+   filter bar and pagination (not migrated: dynamic) is kept so the grid sits where it did */
+.ins-centers.listing .ins-centers-set {
+  padding-top: 40px;
+}
+
+.ins-centers.two-up .ins-centers-set {
+  padding-top: 23px;
+}
+
+.ins-centers.listing .ins-centers-head {
+  margin-bottom: 192px;
+}
+
+.ins-centers.listing .ins-centers-head :is(h1, h2, h3, h4, h5, h6, p) {
+  font-size: 36px;
+  line-height: 38px;
+}
+
+.ins-centers.listing .ins-centers-grid {
+  padding: 0 0 95px;
+  border-top: 0;
+}
+
+.ins-centers.listing .ins-centers-card {
+  padding-bottom: 16px;
+}
+
+.ins-centers.listing .ins-centers-media img {
+  height: 285px;
+  background: #d9d9d9;
+}
+
+.ins-centers.listing .ins-centers-desc p {
+  margin: 4px 0 9px;
+  line-height: 21.6px;
+  letter-spacing: -0.18px;
+}
+
+.ins-centers.listing .ins-centers-type :is(p, h5, h6) {
+  line-height: 18px;
+}
+
+@media (width >= 769px) {
+  .ins-centers.plain .ins-centers-set {
+    padding-top: 32px;
+  }
+
+  .ins-centers.bands-below::before {
+    height: 80px;
+  }
+
+  .ins-centers.two-up .ins-centers-grid {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 20px;
+  }
+
+  .ins-centers.two-up .ins-centers-set {
+    padding-top: 24px;
+  }
+
+  .ins-centers.listing .ins-centers-set {
+    padding: 40px 0 0;
+  }
+
+  .ins-centers.listing .ins-centers-head {
+    margin-bottom: 135px;
+  }
+
+  .ins-centers.listing .ins-centers-grid {
+    gap: 10px 20px;
+    padding-bottom: 76px;
+  }
+
+  .ins-centers.listing .ins-centers-card {
+    min-height: 517px;
+    padding-bottom: 0;
+  }
+
+  .ins-centers.listing .ins-centers-media img {
+    height: 285px;
+  }
+
+  .ins-centers.listing .ins-centers-body {
+    padding-top: 12px;
+  }
+
+  .ins-centers.listing .ins-centers-desc {
+    margin-bottom: 0;
+  }
+
+  .ins-centers.listing .ins-centers-desc p {
+    margin: 4px 0 9px;
+  }
+}
+
+@media (width >= 1201px) {
+  .ins-centers.two-up .ins-centers-media,
+  .ins-centers.two-up .ins-centers-body,
+  .ins-centers.listing .ins-centers-media,
+  .ins-centers.listing .ins-centers-body {
+    margin-right: 0;
+  }
+}

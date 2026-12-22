@@ -1,0 +1,392 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-about-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-about-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 8878,
+    "mode": "overlap"
+  },
+  "heightDelta": -33,
+  "differingPixels": 431923,
+  "pct": 3.38,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/us-en-about-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 6.96,
+  "textBoxes": 146,
+  "textPixels": 1372729,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 5.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.2
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 13.2
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 10.4
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.4
+    },
+    {
+      "y0": 8500,
+      "y1": 8878,
+      "pct": 7.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.7,
+    "differingPixels": 346959,
+    "compared": {
+      "width": 1440,
+      "height": 8927,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4584,
+        "shift": 7,
+        "cumulative": 7
+      },
+      {
+        "y": 4969,
+        "shift": -8,
+        "cumulative": -1
+      },
+      {
+        "y": 6827,
+        "shift": -7,
+        "cumulative": -8
+      },
+      {
+        "y": 7868,
+        "shift": 20,
+        "cumulative": 12
+      },
+      {
+        "y": 8582,
+        "shift": -1,
+        "cumulative": 11
+      },
+      {
+        "y": 8878,
+        "shift": 22,
+        "cumulative": 33
+      }
+    ],
+    "maxOffset": 33,
+    "totalShift": 65,
+    "insertedRows": 49,
+    "deletedRows": 16,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.3,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.5,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.1,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.7,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 2,
+        "unaligned": 5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 2.7,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 10.8,
+        "unaligned": 13.2
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 10.7,
+        "unaligned": 10.4
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.3,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 8500,
+        "y1": 8878,
+        "pct": 6,
+        "unaligned": 7.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-about-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 89,
+    "totalShift": 65,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/about",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/about",
+      "source": "https://www.deloitte.com/us/en/about.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "47993041016edac2",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "290ea6ef35a027e7",
+      "instruments": "5014c7b0f991df80",
+      "page content": "3c096abc4a1082b1",
+      "shared code": "75d6b134435910fb",
+      "block feature-split": "f56f80f6789e20fe",
+      "block landing-collage": "f8187d7948bd5d49",
+      "block landing-people": "3d92ccd9e7dfe662",
+      "block landing-reveal": "125c86fc68cdaa75",
+      "block landing-stats": "b20319950a64c070",
+      "block landing-text": "c43ab340e7be1f8e"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 1,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 2,
+          "textNodes": 89,
+          "controls": 51,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.landing-reveal.block",
+            "path": "div.landing-reveal-track > ul.landing-reveal-cards > li > a.landing-reveal-card",
+            "text": "introducing: together makes progressdiscover the power of to",
+            "cutMin": 190,
+            "cutMax": 190
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.landing-reveal.block",
+            "path": "a.landing-reveal-card > div.landing-reveal-card-text > div.landing-reveal-card-title > h2#introducing-together-makes-progress",
+            "text": "introducing: together makes progress",
+            "cutMin": 124,
+            "cutMax": 124
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.landing-reveal.block",
+            "path": "a.landing-reveal-card > div.landing-reveal-card-text > div.landing-reveal-card-more > p",
+            "text": "discover the power of together",
+            "cutMin": 45,
+            "cutMax": 45
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 3,
+          "textNodes": 91,
+          "controls": 51,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:20:05.706Z"
+  }
+}

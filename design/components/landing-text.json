@@ -1,0 +1,60 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "landing-text",
+  "title": "Landing text",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "after",
+      "class": "after"
+    },
+    {
+      "name": "center",
+      "class": "center"
+    },
+    {
+      "name": "cta",
+      "class": "cta"
+    },
+    {
+      "name": "intro",
+      "class": "intro"
+    },
+    {
+      "name": "quote",
+      "class": "quote"
+    },
+    {
+      "name": "split",
+      "class": "split"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".landing-text-head",
+      "description": "left heading column (split)"
+    },
+    {
+      "part": "body",
+      "selector": ".landing-text-body",
+      "description": "text column"
+    },
+    {
+      "part": "actions",
+      "selector": ".landing-text-actions",
+      "description": "CTA row: button + arrow links"
+    }
+  ],
+  "properties": [
+    {
+      "name": "content",
+      "type": "richtext",
+      "required": true,
+      "part": "body",
+      "description": "headings, paragraphs, lists, a picture; CTA paragraphs become the action row"
+    }
+  ]
+}

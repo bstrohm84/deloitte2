@@ -1,0 +1,63 @@
+/* program-breadcrumb — live breadcrumbs: absolute over the hero, hidden below 1024 px */
+.program-breadcrumb-wrapper {
+  position: relative;
+  z-index: 1;
+  height: 0;
+}
+
+.program-breadcrumb {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: 50%;
+  color: #000;
+}
+
+.program-breadcrumb ul {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 24px 56px;
+  list-style: none;
+}
+
+.program-breadcrumb li {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.program-breadcrumb li::after {
+  content: '>';
+  padding: 0 8px;
+}
+
+.program-breadcrumb li:last-child::after {
+  display: none;
+}
+
+.program-breadcrumb a {
+  color: inherit;
+  font-size: 0.75em;
+  line-height: 1;
+  transition: all 0.3s ease;
+}
+
+.program-breadcrumb a:hover {
+  color: #007cb0;
+  text-decoration: underline;
+}
+
+@media (width >= 1024px) {
+  .program-breadcrumb {
+    display: block;
+  }
+}
+
+/* variant light — white trail over a dark hero (live breadcrumbs--white-text) */
+.program-breadcrumb.light {
+  color: #fff;
+}

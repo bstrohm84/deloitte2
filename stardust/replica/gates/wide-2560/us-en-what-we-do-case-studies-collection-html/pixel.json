@@ -1,0 +1,272 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-what-we-do-case-studies-collection-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-what-we-do-case-studies-collection-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4402,
+    "mode": "overlap"
+  },
+  "heightDelta": 24,
+  "differingPixels": 702502,
+  "pct": 6.23,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-what-we-do-case-studies-collection-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 14.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4402,
+      "pct": 20.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.79,
+    "differingPixels": 550164,
+    "compared": {
+      "width": 2560,
+      "height": 4482,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1295,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2347,
+        "shift": -28,
+        "cumulative": -27
+      },
+      {
+        "y": 3440,
+        "shift": -52,
+        "cumulative": -79
+      },
+      {
+        "y": 4375,
+        "shift": 52,
+        "cumulative": -27
+      },
+      {
+        "y": 4426,
+        "shift": 3,
+        "cumulative": -24
+      }
+    ],
+    "maxOffset": 79,
+    "totalShift": 136,
+    "insertedRows": 56,
+    "deletedRows": 80,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.4,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 6.9,
+        "unaligned": 6.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6.4,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 14.6,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 14.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4426,
+        "pct": 13,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-what-we-do-case-studies-collection-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 44,
+    "totalShift": 136,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 136px total — +1px at y=1295, −28px at y=2347, −52px at y=3440, +52px at y=4375, +3px at y=4426 (bound 44px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection",
+      "source": "https://www.deloitte.com/us/en/what-we-do/case-studies-collection.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "1f88b19272754603",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "dd7ac0993b8b3831",
+      "instruments": "5014c7b0f991df80",
+      "page content": "1633beeb5cb150cb",
+      "shared code": "75d6b134435910fb",
+      "block svc-breadcrumb": "82801edc14b39ea3",
+      "block svc-carousel": "f8c36f5713cd4e7d",
+      "block svc-feed": "db46cbd821705ff8",
+      "block svc-hero": "44616aa78ab00ce6",
+      "block svc-split": "bfb61931a57d4fb2"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 6,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 20,
+          "textNodes": 106,
+          "controls": 60,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 6,
+            "clipper": "div.svc-feed-desc",
+            "path": "a.svc-feed-link > div.svc-feed-top > div.svc-feed-desc > p",
+            "text": "a wealth management firm was ready to rebuild its cloud plat",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.svc-carousel-viewport",
+            "path": "li.svc-carousel-slide > div.svc-carousel-text > div.svc-carousel-title > h3#optimizing-a-global-biopharmaceutical-organizations-supply-chain",
+            "text": "optimizing a global biopharmaceutical organization’s supply ",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.svc-carousel-viewport",
+            "path": "li.svc-carousel-slide > div.svc-carousel-text > div.svc-carousel-body > p",
+            "text": "see how partnering with deloitte helped a multinational phar",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.svc-carousel-viewport",
+            "path": "div.svc-carousel-text > div.svc-carousel-action > p > a",
+            "text": "read the story",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.svc-carousel-viewport",
+            "path": "div.svc-carousel-text > div.svc-carousel-action > p > a",
+            "text": "read the story",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T19:30:37.489Z"
+  }
+}

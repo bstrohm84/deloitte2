@@ -1,0 +1,44 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-19T08:22:18.409Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 8,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 0,
+   "textNodes": 105,
+   "controls": 59,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 6,
+    "clipper": "div.svc-card__desc",
+    "path": "ul.svc-list__grid > li.svc-card.svc-card--green > a.svc-card__link > div.svc-card__desc",
+    "text": "we bring together the diverse skills and industry experience",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.svc-card__desc",
+    "path": "li.svc-card.svc-card--green > a.svc-card__link > div.svc-card__desc > p",
+    "text": "customized solutions in operational finance, hr & payroll, a",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

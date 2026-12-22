@@ -1,0 +1,330 @@
+[live-session] waiting to pace live navigations to www.deloitte.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 758 ms
+
+Content diff @ 360px (profile "generic", roots: .bodyresponsivegridcontainer, header, footer)
+root ".bodyresponsivegridcontainer"
+  source: 5418 text nodes — 357 headings, 0 eyebrows, 3170 CTAs, 1891 body; 0 img
+  build: 5425 text nodes — 357 headings, 0 eyebrows, 3177 CTAs, 1891 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3453 / build 3453
+  attributes (placeholder/aria-label/title): source 388 / build 518; icons: source 1894 / build 1894
+root "header"
+  source: 337 text nodes — 0 headings, 0 eyebrows, 320 CTAs, 17 body; 9 img
+  build: 500 text nodes — 0 headings, 0 eyebrows, 481 CTAs, 19 body; 5 img
+  editable texts (outermost h*/p/ul/ol): source 6 / build 4
+  attributes (placeholder/aria-label/title): source 44 / build 45; icons: source 86 / build 88
+root "footer"
+  source: 32 text nodes — 5 headings, 0 eyebrows, 25 CTAs, 2 body; 1 img
+  build: 32 text nodes — 5 headings, 0 eyebrows, 25 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 12 / build 12
+  attributes (placeholder/aria-label/title): source 28 / build 28; icons: source 7 / build 7
+
+Findings: 309 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 2 · accepted 🟢 0 (owner 0, auto 0) · advisory 307
+  🟠 EXTRA [.bodyresponsivegridcontainer]: build cta "All" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.bodyresponsivegridcontainer]: build cta "Africa" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.bodyresponsivegridcontainer]: build cta "Asia" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.bodyresponsivegridcontainer]: build cta "Europe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.bodyresponsivegridcontainer]: build cta "North America" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.bodyresponsivegridcontainer]: build cta "Oceania" has no source source — Unexpected node with no source.
+  🟠 EXTRA [.bodyresponsivegridcontainer]: build cta "South America" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "United States English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Global English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "África Lusófona Português" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Afrique Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Albania English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Angola English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Argentina Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Asia Pacific English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Australia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Österreich Deutsch" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Azərbaycan Azərbaycan" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Azerbaijan English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bahamas English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bahrain English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bangladesh English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Barbados English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Belgium English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Benin Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bermuda English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bolivia Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bosnia and Herzegovina English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Botswana English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Brasil Português" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "British Virgin Islands English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Brunei Darussalam English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Bulgaria English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cambodia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cameroon Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Canada English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Canada Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cape Verde English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Caribbean & Bermuda English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cayman Islands English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Central Europe English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Channel Islands and Isle of Man English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Chile español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "China English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "中国 简体中文" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Colombia Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Congo Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Costa Rica Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hrvatska Hrvatski" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Cyprus English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Czechia & Slovak Republic Czech" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Czechia & Slovak Republic English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Czechia & Slovak Republic Slovak" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Democratic Republic of the Congo Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Denmark English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dominican Republic Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Dutch Caribbean English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "EMEA English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ecuador Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Egypt English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "El Salvador Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Equatorial Guinea Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ethiopia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Suomi Suomi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "France Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Gabon Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Georgia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Deutschland Deutsch" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ghana English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Greece English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Guatemala Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Honduras Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hong Kong SAR English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hong Kong SAR Chinese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Hungary English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Magyarország magyar" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Iceland Icelandic" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "India English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "India – Deloitte US-India Offices English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Indonesia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Iraq English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ireland English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Israel English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "ישראל עִברִית" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Italia Italiano" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ivory Coast Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jamaica English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "日本 日本語" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Jordan English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kazakhstan English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Казахстан Русский" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kenya English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "대한민국 한국어" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Kuwait English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "S-Latam español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lao PDR English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Latvia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lebanon English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Libya English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Liechtenstein Deutsch" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Lithuania English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Luxembourg English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Macau SAR English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Macau SAR Chinese" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Malawi English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Malaysia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Malta English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mauritius English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "México Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Middle East English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Moldova Română" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Morocco Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Mozambique English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Myanmar English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Namibia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Netherlands English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nederland Nederlands" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "New Zealand English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nicaragua Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Nigeria English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Norge Norsk" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Oman English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Palestinian Ruled Territories English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Panamá Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Papua New Guinea English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Paraguay Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Perú Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Philippines English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Polska polski" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Portugal Português" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Qatar English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "România română" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Saudi Arabia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Senegal Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Србија Српски" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Singapore English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Slovak Republic English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Slovenia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "South Africa English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Southeast Asia English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "España Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sri Lanka English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Sverige svenska" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Schweiz Deutsch" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Suisse Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Switzerland English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Taiwan (China) English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "台灣 (中国) 中文" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tanzania English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Thailand English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Timor-Leste English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Togo French" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Trinidad and Tobago English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Tunisia Français" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Türkiye English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Türkiye Türkçe" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Uganda English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Ukraine English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Україна Українська" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "United Arab Emirates English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "United Kingdom English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "United States English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "United States Virgin Islands English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Uruguay Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Venezuela Español" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Vietnam English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Yemen English" has no source source — Unexpected node with no source.
+  🟠 EXTRA [header]: build cta "Zambia English" has no source source — Unexpected node with no source.
+  🟠 FONT FORK [header]: 5 matched line(s) render a DIFFERENT face: cta "Dashboard": source Open Sans vs build Dcom-EDE→sys (-19%); cta "Content feed": source Open Sans vs build Dcom-EDE→sys (-17%); cta "Subscriptions": source Open Sans vs build Dcom-EDE→sys (-15%); cta "Profile/Interests": source Open Sans vs build Dcom-EDE→sys (-15%); cta "Account settings": source Open Sans vs build Dcom-EDE→sys (-15%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING ARIA-LABEL [.bodyresponsivegridcontainer]: source <div> aria-label="1 / 2" has no build <div> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.bodyresponsivegridcontainer]: source <div> aria-label="2 / 2" has no build <div> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <aside> aria-label="Primary offices of Deloitte Global" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <nav> aria-label="Filter offices by region" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Albania" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Angola" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Argentina" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Australia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Austria" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Azerbaijan" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Bahamas" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Bahrain" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Bangladesh" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Barbados" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Belgium" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Benin" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Bermuda" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Bolivia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Bosnia and Herzegovina" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Botswana" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Brazil" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="British Virgin Islands" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Brunei Darussalam" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Bulgaria" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Cambodia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Cameroon" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Canada" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Cayman Islands" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Chile" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="China's Mainland" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Colombia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Costa Rica" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Croatia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Cyprus" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Czech Republic" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Democratic Republic of Congo" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Denmark" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Dominican Republic" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Dutch Caribbean" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Ecuador" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Egypt" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="El Salvador" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Ethiopia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Finland" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="France" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Gabon" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Georgia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Germany" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Ghana" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Gibraltar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Greece" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Guam" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Guatemala" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Honduras" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Hong Kong, China" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Hungary" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Iceland" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="India" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="India – Deloitte US-India Offices" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Indonesia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Iraq" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Ireland" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Israel" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Italy" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Ivory Coast" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Japan" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Jordan" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Kazakhstan" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Kenya" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Korea" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Kosovo" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Kuwait" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Lao PDR" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Latvia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Lebanon" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Libya" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Lithuania" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Luxembourg" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Macau, China" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Macedonia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Malawi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Malaysia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Malta" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Mauritius" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Mexico" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Montenegro" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Morocco" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Mozambique" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Myanmar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Namibia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Netherlands" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="New Zealand" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Nicaragua" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Nigeria" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Norway" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Oman" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Palestinian Ruled Territories" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Papua New Guinea" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Paraguay" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Peru" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Philippines" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Poland" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Portugal" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Qatar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Romania" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Saudi Arabia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Senegal" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Serbia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Singapore" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Slovak Republic" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Slovenia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="South Africa" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Spain" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Sri Lanka" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Sweden" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Switzerland" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Taiwan" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Tanzania" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Thailand" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Togo" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Trinidad and Tobago" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Tunisia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Türkiye" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Uganda" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Ukraine" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="United Arab Emirates" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="United Kingdom" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="United States" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="United States Virgin Islands" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Uruguay" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Venezuela" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Vietnam" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Yemen" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.bodyresponsivegridcontainer]: build <section> aria-label="Zambia" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA [header]: build body "Close" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [header]: build body "Available in 95 locations and 27 languages" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [header]: build has 4 outermost editable element(s) vs 6 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 EXTRA PLACEHOLDER [header]: build <input> placeholder="Search Deloitte.com for industries, services, ca" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F002 (Dcom-EDE, 0×0) at "close" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [header]: build icon-font glyph U+F00D (Dcom-EDE, 0×0) at "close" has no source source. Build-only icon — confirm it is intended.

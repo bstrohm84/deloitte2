@@ -1,0 +1,55 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ev-resources",
+  "title": "Ev resources",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "flush",
+      "class": "flush",
+      "description": "no empty accordion spacer above the list"
+    },
+    {
+      "name": "banded",
+      "class": "banded",
+      "description": "an empty grey band (live empty theme2-13 CTA) opens the band"
+    },
+    {
+      "name": "three-up",
+      "class": "three-up",
+      "description": "three profile cards per view above 1200px (live data-desktop-slides 3)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".ev-resources-list",
+      "description": "icon link list between rules"
+    },
+    {
+      "part": "item",
+      "selector": ".ev-resources-item",
+      "description": "icon + label, optionally a link"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "part": "item",
+      "of": [
+        {
+          "name": "icon",
+          "type": "image"
+        },
+        {
+          "name": "label",
+          "type": "link",
+          "description": "link or plain label"
+        }
+      ]
+    }
+  ]
+}

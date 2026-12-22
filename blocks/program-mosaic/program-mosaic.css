@@ -1,0 +1,270 @@
+/* program-mosaic — live mosaic-grid (leadership stories) + modal-v2 story dialogs */
+.program-mosaic {
+  box-sizing: border-box;
+  max-width: 1512px;
+  margin: 0 auto 40px;
+  padding: 40px 24px;
+  background: #fff;
+}
+
+.program-mosaic .icon-plus::before {
+  content: '\f067';
+}
+
+.program-mosaic-title :is(h2, h3) {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto 16px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+  text-align: center;
+}
+
+.program-mosaic-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -8px;
+}
+
+.program-mosaic-tile {
+  position: relative;
+  box-sizing: border-box;
+  width: calc(100% - 16px);
+  aspect-ratio: 1 / 1;
+  margin: 8px;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 3px 16px 0 rgb(0 0 0 / 25%);
+}
+
+.program-mosaic-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: #007cb0;
+  cursor: pointer;
+}
+
+.program-mosaic-media {
+  width: 100%;
+  height: 100%;
+  background: #000;
+}
+
+.program-mosaic-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.program-mosaic-media img {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.program-mosaic-panel {
+  position: absolute;
+  top: calc(100% - 70px);
+  left: 0;
+  display: flex;
+  width: 100%;
+  height: calc(100% + 2px);
+  background: #000;
+  transition: 0.4s ease-out;
+}
+
+.program-mosaic-inner {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px;
+  color: #d0d0ce;
+}
+
+.program-mosaic-head {
+  display: flex;
+  justify-content: space-between;
+  line-height: 34px;
+}
+
+.program-mosaic-head :is(h2, h3, h4, h5, h6) {
+  overflow: hidden;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+  text-overflow: ellipsis;
+}
+
+.program-mosaic-arrow {
+  display: flex;
+  flex: 0 0 20px;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  font-size: 16px;
+}
+
+.program-mosaic-body {
+  display: flex;
+  flex-direction: column;
+  height: 0;
+  overflow: hidden;
+  font-size: 16px;
+  line-height: 24px;
+  transition: opacity 0.4s;
+}
+
+/* live mobile: the role line stays out until the tile opens; the "Find out more" label is
+   rendered (below the clipped panel) */
+.program-mosaic-link:not(.is-open) .program-mosaic-body p {
+  display: none;
+}
+
+.program-mosaic-more {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 26px;
+}
+
+.program-mosaic-more i {
+  font-size: 14px;
+}
+
+.program-mosaic-link.is-open .program-mosaic-panel {
+  top: 0;
+}
+
+.program-mosaic-link.is-open .program-mosaic-body {
+  height: auto;
+  opacity: 1;
+}
+
+/* story dialog */
+.program-mosaic-dialog {
+  box-sizing: border-box;
+  width: 770px;
+  max-width: calc(100% - 48px);
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: #fff;
+  color: #000;
+  font-family: var(--font-body);
+}
+
+.program-mosaic-dialog::backdrop {
+  background: rgb(0 0 0 / 50%);
+}
+
+.program-mosaic-dialog-content {
+  padding: 24px;
+  transition: opacity 0.4s, transform 0.4s ease-out;
+}
+
+@starting-style {
+  .program-mosaic-dialog[open] .program-mosaic-dialog-content {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+.program-mosaic-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 32px;
+}
+
+.program-mosaic-dialog-title {
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-mosaic-close {
+  font-size: 24px;
+  line-height: 1;
+}
+
+/* stylelint-disable-next-line no-descending-specificity -- the dialog is not inside a tile link */
+.program-mosaic-dialog-body p {
+  margin-bottom: 24px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.program-mosaic-dialog-body a:any-link {
+  display: inline-block;
+  padding: 8px 40px;
+  border: 1px solid var(--c-blue);
+  border-radius: 100px;
+  background: var(--c-white);
+  color: var(--c-blue);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+@media (width >= 768px) {
+  .program-mosaic {
+    margin-bottom: 80px;
+    padding: 80px 56px;
+  }
+
+  .program-mosaic-title :is(h2, h3) {
+    width: 50%;
+    font-size: 40px;
+  }
+
+  .program-mosaic-tile {
+    width: calc(25% - 16px);
+  }
+
+  .program-mosaic-panel {
+    top: calc(100% - 72px);
+  }
+
+  .program-mosaic-inner {
+    gap: 8px;
+  }
+
+  .program-mosaic-head :is(h2, h3, h4, h5, h6) {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .program-mosaic-arrow {
+    display: none;
+  }
+
+  .program-mosaic-body {
+    opacity: 0;
+  }
+
+  .program-mosaic-link:not(.is-open) .program-mosaic-body p {
+    display: block;
+  }
+
+  .program-mosaic-dialog-content {
+    padding: 40px;
+  }
+
+  .program-mosaic-dialog-header {
+    padding-bottom: 24px;
+  }
+}

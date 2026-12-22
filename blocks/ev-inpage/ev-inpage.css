@@ -1,0 +1,66 @@
+/* in-page navigation: fixed at the right edge; with no anchors it collapses to 0x0, toggle hidden */
+.ev-inpage {
+  position: fixed;
+  top: 880px;
+  right: 20px;
+  z-index: 1500;
+  width: 0;
+  height: 0;
+}
+
+.ev-inpage .ev-inpage-toggle {
+  display: none;
+}
+
+.ev-inpage.ev-inpage-has-links .ev-inpage-toggle {
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.ev-inpage .ev-inpage-button {
+  width: 48px;
+  height: 48px;
+  border-radius: 100px;
+  background: var(--c-black);
+  color: var(--c-white);
+  font-size: 20px;
+}
+
+.ev-inpage .icon-plus::before {
+  content: '\f067';
+}
+
+.ev-inpage .ev-inpage-section {
+  position: absolute;
+  top: 56px;
+  right: 0;
+  width: 240px;
+  padding: 16px;
+  border-radius: 8px;
+  background: var(--c-white);
+  box-shadow: 0 3px 15px #00000029;
+}
+
+.ev-inpage .ev-inpage-section[hidden] {
+  display: none;
+}
+
+.ev-inpage .ev-inpage-title p {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.ev-inpage .ev-inpage-list a {
+  display: block;
+  padding: 4px 0;
+  color: var(--c-link);
+}
+
+@media (width >= 768px) {
+  .ev-inpage {
+    top: 360px;
+    right: 40px;
+  }
+}

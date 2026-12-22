@@ -1,0 +1,287 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-industries-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-industries-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5817,
+    "mode": "overlap"
+  },
+  "heightDelta": -85,
+  "differingPixels": 148009,
+  "pct": 7.07,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/us-en-industries-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 6.14,
+  "textBoxes": 134,
+  "textPixels": 543534,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 30.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 15.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 16.5
+    },
+    {
+      "y0": 5500,
+      "y1": 5817,
+      "pct": 13.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.39,
+    "differingPixels": 93321,
+    "compared": {
+      "width": 360,
+      "height": 5903,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2938,
+        "shift": 8,
+        "cumulative": 8
+      },
+      {
+        "y": 3650,
+        "shift": 40,
+        "cumulative": 48
+      },
+      {
+        "y": 4040,
+        "shift": 16,
+        "cumulative": 64
+      },
+      {
+        "y": 4509,
+        "shift": -1,
+        "cumulative": 63
+      },
+      {
+        "y": 5817,
+        "shift": 22,
+        "cumulative": 85
+      }
+    ],
+    "maxOffset": 85,
+    "totalShift": 87,
+    "insertedRows": 86,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 30.2,
+        "unaligned": 30.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.6,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.7,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 8.8,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.1,
+        "unaligned": 15.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.4,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.9,
+        "unaligned": 16.5
+      },
+      {
+        "y0": 5500,
+        "y1": 5817,
+        "pct": 6.5,
+        "unaligned": 13.2
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-industries-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 58,
+    "totalShift": 87,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 87px total — +8px at y=2938, +40px at y=3650, +16px at y=4040, −1px at y=4509, +22px at y=5817 (bound 58px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/industries",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/industries",
+      "source": "https://www.deloitte.com/us/en/industries.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "eb0c6aaf26517f0f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b26eae91d9a11c96",
+      "instruments": "5014c7b0f991df80",
+      "page content": "ea7a6da9cfe3727c",
+      "shared code": "75d6b134435910fb",
+      "block svc-help": "865268801e59abe9",
+      "block svc-hero": "44616aa78ab00ce6",
+      "block svc-list": "79e7627116aee2eb"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 2,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 59,
+          "controls": 42,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 8,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 2,
+          "textNodes": 61,
+          "controls": 42,
+          "total": 8
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:49:31.713Z"
+  }
+}

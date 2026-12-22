@@ -1,0 +1,129 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ins-columns",
+  "title": "Insights column sets",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "rail",
+      "class": "rail",
+      "description": "side column of grouped promos and lists (one row per group); lead-section grid with ins-stories"
+    },
+    {
+      "name": "spotlight",
+      "class": "spotlight",
+      "description": "titled three-up cards with link lists on #f8f8f8; images and lists desktop only"
+    },
+    {
+      "name": "videos",
+      "class": "videos",
+      "description": "intro text and video promos; desktop only"
+    },
+    {
+      "name": "top10",
+      "class": "top10",
+      "description": "image, intro and featured-articles column on #e6ffff"
+    },
+    {
+      "name": "collections",
+      "class": "collections",
+      "description": "four collections with article lists, then chapter lists; titles only on mobile"
+    },
+    {
+      "name": "promos",
+      "class": "promos",
+      "description": "three titled text promos with a bottom link on #f8f8f8; desktop only"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".ins-columns-inner",
+      "description": "content-width frame (--di-max)"
+    },
+    {
+      "part": "head",
+      "selector": ".ins-columns-head",
+      "description": "block title 36/38 (24/26 mobile) weight 900, optional subtitle"
+    },
+    {
+      "part": "row",
+      "selector": ".ins-columns-row",
+      "repeats": true,
+      "description": "a set of columns (equal grid from 769px, stacked below)"
+    },
+    {
+      "part": "col",
+      "selector": ".ins-columns-col",
+      "repeats": true,
+      "description": "one column; content stacked as items"
+    },
+    {
+      "part": "item",
+      "selector": ".ins-columns-item",
+      "repeats": true,
+      "description": "is-title / is-text / is-list / has-media by content"
+    },
+    {
+      "part": "link",
+      "selector": ".ins-columns-link",
+      "description": "card-as-link (EW6) of an item whose heading is linked"
+    },
+    {
+      "part": "media",
+      "selector": ".ins-columns-media",
+      "description": "item image"
+    },
+    {
+      "part": "type",
+      "selector": ".ins-columns-type",
+      "description": "content-type label, Adelle Sans 14px uppercase grey"
+    },
+    {
+      "part": "desc",
+      "selector": ".ins-columns-desc",
+      "description": "list-item description after a line break, Sabon"
+    }
+  ],
+  "properties": [
+    {
+      "name": "head",
+      "type": "list",
+      "part": "head",
+      "description": "first row when it holds only headings",
+      "of": [
+        {
+          "name": "title",
+          "type": "text"
+        },
+        {
+          "name": "subtitle",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "rows",
+      "type": "list",
+      "required": true,
+      "part": "row",
+      "of": [
+        {
+          "name": "columns",
+          "type": "list",
+          "required": true,
+          "description": "one cell per column; images, headings, paragraphs, lists read in order",
+          "of": [
+            {
+              "name": "content",
+              "type": "richtext",
+              "required": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

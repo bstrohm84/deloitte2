@@ -1,0 +1,300 @@
+/* feature-split — lifted from the gated prototype (us-en-proposed.css), mobile first */
+.feature-split .feature-split-inner {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.feature-split .feature-split-media {
+  width: 100%;
+  line-height: 0;
+}
+
+.feature-split .feature-split-media img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.feature-split .feature-split-image-lg {
+  display: none;
+}
+
+.feature-split .feature-split-media-single .feature-split-image-lg {
+  display: block;
+}
+
+.feature-split .feature-split-text {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 32px 0 0;
+}
+
+.feature-split .feature-split-title {
+  margin-bottom: 56px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 44px;
+}
+
+.feature-split .feature-split-title :is(h2, h3, h4) {
+  color: inherit;
+  font: inherit;
+}
+
+.feature-split .feature-split-body {
+  margin-bottom: 56px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.feature-split .feature-split-action a.button:any-link {
+  display: block;
+  padding: 12px 40px;
+  line-height: normal;
+}
+
+.feature-split .feature-split-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (width >= 768px) {
+  .feature-split .feature-split-actions {
+    flex-flow: row wrap;
+  }
+
+  .feature-split .feature-split-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .feature-split .feature-split-media {
+    width: 50%;
+  }
+
+  .feature-split .feature-split-image-lg {
+    display: block;
+  }
+
+  .feature-split .feature-split-image-sm {
+    display: none;
+  }
+
+  .feature-split .feature-split-text {
+    width: 50%;
+    padding: 0 0 0 56px;
+  }
+
+  .feature-split .feature-split-title {
+    margin-bottom: 32px;
+    font-size: 40px;
+    line-height: 54px;
+  }
+
+  .feature-split .feature-split-body {
+    margin-bottom: 32px;
+  }
+
+  .feature-split .feature-split-action a.button:any-link {
+    display: inline-block;
+  }
+}
+
+/* variant `panel` — the live black cta panel (alliances "Conversations that spark"): image left,
+   light text, inside a black box */
+.feature-split.panel {
+  padding: 40px 0;
+}
+
+.feature-split.panel .feature-split-inner {
+  padding: 16px;
+  margin: 0 var(--gutter);
+  background: #000;
+  color: var(--c-grey-1);
+}
+
+.feature-split.panel .feature-split-text {
+  padding: 24px 0 16px;
+}
+
+.feature-split.panel .feature-split-title {
+  margin-bottom: 16px;
+  font-size: 24px;
+  line-height: normal;
+}
+
+.feature-split.panel .feature-split-body {
+  margin-bottom: 32px;
+}
+
+@media (width >= 768px) {
+  .feature-split.panel {
+    box-sizing: border-box;
+    max-width: var(--content-max);
+    margin: 0 auto;
+    padding: 80px var(--gutter);
+  }
+
+  .feature-split.panel .feature-split-inner {
+    margin: 0;
+    padding: 32px 64px;
+  }
+
+  .feature-split.panel .feature-split-media {
+    flex: 0 0 552px;
+    width: 552px;
+  }
+
+  .feature-split.panel .feature-split-text {
+    flex: 1 1 auto;
+    width: auto;
+    padding: 0 0 0 64px;
+  }
+
+  .feature-split.panel .feature-split-title {
+    font-size: 32px;
+  }
+}
+
+/* variant `structure` — about "The structure of Deloitte US": square image, 20/30 text column */
+.feature-split.structure {
+  padding: 40px 0;
+}
+
+.feature-split.structure .feature-split-title {
+  margin-bottom: 24px;
+}
+
+.feature-split.structure .feature-split-body {
+  margin-bottom: 20px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.feature-split.structure .feature-split-body ul {
+  padding-left: 52px;
+  list-style: disc;
+}
+
+.feature-split.structure .feature-split-body li {
+  margin-bottom: 20px;
+}
+
+.feature-split.structure .feature-split-action {
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.feature-split.structure .feature-split-action a:any-link,
+.feature-split.news .feature-split-body a:any-link {
+  color: var(--c-link);
+}
+
+/* variant `news` — about "Deloitte in the news": mint band, text left, video right */
+.feature-split.news {
+  margin-top: 40px;
+  padding: 80px 0 40px;
+  background: rgb(242 255 239);
+}
+
+.feature-split.news .feature-split-inner {
+  flex-direction: column-reverse;
+}
+
+.feature-split.news .feature-split-text {
+  padding: 0 0 100px;
+  text-align: center;
+}
+
+.feature-split.news .feature-split-media {
+  position: relative;
+}
+
+.feature-split.news .feature-split-media-video picture,
+.feature-split.news .feature-split-source {
+  display: none;
+}
+
+.feature-split.news .feature-split-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.feature-split.news .feature-split-title {
+  margin-bottom: 16px;
+}
+
+.feature-split.news .feature-split-body {
+  margin-bottom: 24px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+@media (width >= 768px) {
+  .feature-split.structure .feature-split-inner {
+    align-items: flex-start;
+    padding: 0 0 0 16px;
+  }
+
+  .feature-split.structure .feature-split-media {
+    flex: 0 0 688px;
+    width: 688px;
+    margin-top: 66px;
+  }
+
+  .feature-split.structure .feature-split-text {
+    flex: 0 0 616px;
+    width: 616px;
+    padding: 0 0 0 136px;
+  }
+
+  .feature-split.structure .feature-split-title {
+    margin-bottom: 16px;
+    line-height: normal;
+  }
+
+  .feature-split.structure :is(.feature-split-body, .feature-split-action) {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .feature-split.news {
+    margin-top: 172px;
+    padding: 80px 0;
+  }
+
+  .feature-split.news .feature-split-inner {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+  }
+
+  .feature-split.news .feature-split-media {
+    flex: 0 0 636px;
+    width: 636px;
+    margin-right: 14px;
+  }
+
+  .feature-split.news .feature-split-text {
+    flex: 0 0 553px;
+    width: 553px;
+    padding: 0;
+    text-align: left;
+  }
+
+  .feature-split.news .feature-split-title {
+    line-height: normal;
+  }
+
+  .feature-split.news .feature-split-body {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}

@@ -1,0 +1,411 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-18T22:13:54.034Z",
+  "url": "https://www.deloitte.com/us/en/services.html",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.deloitte.com/us/en/services.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 4022,
+  "scrollWidth": 1440,
+  "root": "main, [role=\"main\"]",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+    "n": 100
+   }
+  ],
+  "loadedFaces": [
+   "Open Sans 300 normal",
+   "Open Sans 400 normal",
+   "Open Sans 600 normal",
+   "Open Sans 700 normal",
+   "Dcom-EDE 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "24/28.8 400 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 28.8,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 18,
+    "roles": {
+     "h3": 18
+    },
+    "sample": "AI & Engineering"
+   },
+   {
+    "key": "16/24 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 18,
+    "roles": {
+     "link": 18
+    },
+    "sample": "Leverage engineering-led design, deep industry knowledge, and AI and data-drive…"
+   },
+   {
+    "key": "16/normal 600 Open Sans",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 18,
+    "roles": {
+     "link": 18
+    },
+    "sample": "Find out more"
+   },
+   {
+    "key": "14/21 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "link": 10
+    },
+    "sample": "Case studies"
+   },
+   {
+    "key": "12/18 600 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "Terms of Use"
+   },
+   {
+    "key": "24/36 300 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "About Deloitte"
+   },
+   {
+    "key": "14/21 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Who we are"
+   },
+   {
+    "key": "12/18 400 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 2,
+     "link": 2
+    },
+    "sample": "© 2026. See Terms of Use for more information."
+   },
+   {
+    "key": "40/normal 300 Open Sans",
+    "fontSize": 40,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "Explore our services"
+   },
+   {
+    "key": "24/normal 300 Open Sans",
+    "fontSize": 24,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h4": 3
+    },
+    "sample": "What we do"
+   },
+   {
+    "key": "20/24 400 Open Sans",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Industries"
+   },
+   {
+    "key": "14/normal 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "button": 1,
+     "h5": 1
+    },
+    "sample": "US - EN"
+   },
+   {
+    "key": "40/54 300 Open Sans",
+    "fontSize": 40,
+    "lineHeight": 54,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Our services"
+   },
+   {
+    "key": "20/30 400 Open Sans",
+    "fontSize": 20,
+    "lineHeight": 30,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Whether you’re starting up or in the Fortune Global 500, tap into our broad ran…"
+   },
+   {
+    "key": "18/26 700 Open Sans",
+    "fontSize": 18,
+    "lineHeight": 26,
+    "fontWeight": "700",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Vast services. Rich experience. Real results."
+   },
+   {
+    "key": "18/26 400 Open Sans",
+    "fontSize": 18,
+    "lineHeight": 26,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "At Deloitte, we see every challenge as an opportunity for growth. Our people co…"
+   },
+   {
+    "key": "14/24 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 51
+   },
+   {
+    "color": "rgb(208, 208, 206)",
+    "n": 25
+   },
+   {
+    "color": "rgb(0, 124, 176)",
+    "n": 20
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 3
+   },
+   {
+    "color": "rgb(245, 246, 246)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 104,
+   "right": 88,
+   "content": 1248,
+   "leftCommon": {
+    "x": 104,
+    "n": 15
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":48,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#header","firstText":"Who we are"},
+  {"i":1,"region":"main","y":48,"h":440,"background":"image(service-deloitte-main-banner:1920-x-624)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Our services"},
+  {"i":2,"region":"main","y":488,"h":2249,"background":"rgb(245, 245, 245)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.dcom-theme2-11","firstText":"Explore our services"},
+  {"i":3,"region":"main","y":2737,"h":375,"background":"rgb(221, 239, 232)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.dcom-theme3-11","firstText":"How else we can help"},
+  {"i":4,"region":"footer","y":3112,"h":888,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#Footer","firstText":"Let's connect"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Deloitte logo return to homepage","x":56,"y":16,"w":86,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,56],"src":"https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg","href":"/us/en.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Who we are","x":192,"y":15,"w":97,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"What we do","x":329,"y":15,"w":97,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Our Thinking","x":466,"y":15,"w":104,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":610,"y":15,"w":70,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":1108,"y":10,"w":84,"h":28,"fontFamily":"Open Sans","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(208, 208, 206)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"US - EN","x":1208,"y":14,"w":96,"h":21,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(208, 208, 206)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":48,"w":1440,"h":440,"bg":true,"fit":"cover","src":"https://media.deloitte.com/is/image/deloitte/service-deloitte-main-banner:1920-x-624?$Responsive$&fmt=webp"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Our services","x":192,"y":131,"w":528,"h":54,"fontFamily":"Open Sans","fontSize":40,"lineHeight":54,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Vast services. Rich experience. Real results.","x":192,"y":201,"w":528,"h":26,"fontFamily":"Open Sans","fontSize":18,"lineHeight":26,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"At Deloitte, we see every challenge as an opportunity for growth. Our people co…","x":192,"y":243,"w":528,"h":130,"fontFamily":"Open Sans","fontSize":18,"lineHeight":26,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":5},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Explore our services","x":112,"y":568,"w":1216,"h":55,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Whether you’re starting up or in the Fortune Global 500, tap into our broad ran…","x":370,"y":568,"w":700,"h":161,"fontFamily":"Open Sans","fontSize":20,"lineHeight":30,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"AI & Engineering","x":104,"y":825,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/consulting/services/engineering-ai-data.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Leverage engineering-led design, deep industry knowledge, and AI and data-drive…","x":104,"y":899,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":6,"href":"/us/en/services/consulting/services/engineering-ai-data.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":104,"y":1099,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/consulting/services/engineering-ai-data.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Assurance","x":440,"y":825,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/audit-assurance/services/assurance.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Deloitte provides financial and non-financial assurance and related advisory se…","x":440,"y":899,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":6,"href":"/us/en/services/audit-assurance/services/assurance.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":440,"y":1099,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/audit-assurance/services/assurance.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Audit","x":776,"y":825,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/audit-assurance/services/audit.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"We bring together the diverse skills and industry experience of our people with…","x":776,"y":899,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":8,"href":"/us/en/services/audit-assurance/services/audit.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":776,"y":1099,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/audit-assurance/services/audit.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Business Process Solutions","x":1112,"y":825,"w":240,"h":58,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/services/tax/services/business-process-solutions.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Customized solutions in operational finance, HR & payroll, and tax compliance o…","x":1112,"y":899,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":8,"href":"/us/en/services/tax/services/business-process-solutions.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":1112,"y":1099,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/tax/services/business-process-solutions.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Customer","x":104,"y":1201,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.deloittedigital.com/us/en.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"We combine the discipline of Deloitte with the power of creativity to connect p…","x":104,"y":1275,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":9,"href":"https://www.deloittedigital.com/us/en.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":104,"y":1475,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www.deloittedigital.com/us/en.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Cyber","x":440,"y":1201,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/consulting/services/cyber.html"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":"link","text":"Deloitte uniquely understands your business and cybersecurity challenges and op…","x":440,"y":1275,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":11,"href":"/us/en/services/consulting/services/cyber.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":440,"y":1475,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/consulting/services/cyber.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Deloitte Private","x":776,"y":1201,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/deloitte-private.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Deloitte Private connects leaders of privately held businesses, family enterpri…","x":776,"y":1275,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":13,"href":"/us/en/services/deloitte-private.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":776,"y":1475,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/deloitte-private.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Direct Tax","x":1112,"y":1201,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/tax/services/direct-tax.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Enhance your strategic decision-making with Deloitte’s deep knowledge of direct…","x":1112,"y":1275,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4,"href":"/us/en/services/tax/services/direct-tax.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":1112,"y":1475,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/tax/services/direct-tax.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Enterprise Performance","x":104,"y":1577,"w":240,"h":58,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/services/consulting/services/enterprise-technology-performance.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Unlock outstanding value from your enterprise technology investments with Deloi…","x":104,"y":1651,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":5,"href":"/us/en/services/consulting/services/enterprise-technology-performance.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":104,"y":1851,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/consulting/services/enterprise-technology-performance.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Finance Transformation","x":440,"y":1577,"w":240,"h":58,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/services/consulting/services/finance-transformation.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Tackle the CFO’s expanding mandate with Deloitte’s world-class finance and glob…","x":440,"y":1651,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4,"href":"/us/en/services/consulting/services/finance-transformation.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":440,"y":1851,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/consulting/services/finance-transformation.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Global Employer Services","x":776,"y":1577,"w":240,"h":58,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/services/tax/services/global-employer-services.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Our innovative, multidisciplinary approach to reward, compensation, mobility ta…","x":776,"y":1651,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":7,"href":"/us/en/services/tax/services/global-employer-services.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":776,"y":1851,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/tax/services/global-employer-services.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Human Capital","x":1112,"y":1577,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/consulting/services/human-capital.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Unlocking human potential creates productive, adaptable organizations that are …","x":1112,"y":1651,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":5,"href":"/us/en/services/consulting/services/human-capital.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":1112,"y":1851,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/consulting/services/human-capital.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Indirect Tax","x":104,"y":1953,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/tax/services/indirect-tax.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Strategic and efficient indirect tax compliance and advisory services are essen…","x":104,"y":2027,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":6,"href":"/us/en/services/tax/services/indirect-tax.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":104,"y":2227,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/tax/services/indirect-tax.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Legal Business Services","x":440,"y":1953,"w":240,"h":58,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/services/legal.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Combining business experience and legal excellence, we deliver comprehensive so…","x":440,"y":2027,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":6,"href":"/us/en/services/legal.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":440,"y":2227,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/legal.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Operate US","x":776,"y":1953,"w":240,"h":29,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/consulting/services/managed-services.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Design, build and manage your core business services—with support when and wher…","x":776,"y":2027,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":12,"href":"/us/en/services/consulting/services/managed-services.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":776,"y":2227,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/consulting/services/managed-services.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Regulatory, Risk & Forensic","x":1112,"y":1953,"w":240,"h":58,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/services/consulting/services/deloitte-forensic.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"From guarding against financial crime to overseeing risk at every level, Deloit…","x":1112,"y":2027,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":6,"href":"/us/en/services/consulting/services/deloitte-forensic.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":1112,"y":2227,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/consulting/services/deloitte-forensic.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Strategy & Transactions","x":104,"y":2329,"w":240,"h":58,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/services/consulting/services/strategy-transactions.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Whether your growth plans are organic or inorganic, or whether you are looking …","x":104,"y":2403,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":9,"href":"/us/en/services/consulting/services/strategy-transactions.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":104,"y":2603,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/consulting/services/strategy-transactions.html"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":"h3","text":"Tax Transformation Consulting","x":440,"y":2329,"w":240,"h":58,"fontFamily":"Open Sans","fontSize":24,"lineHeight":28.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/services/tax/services/tax-technology-consulting.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"As global influences fundamentally shift how the tax function operates, tax lea…","x":440,"y":2403,"w":240,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":9,"href":"/us/en/services/tax/services/tax-technology-consulting.html"},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":"link","text":"Find out more","x":440,"y":2603,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/services/tax/services/tax-technology-consulting.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"How else we can help","x":370,"y":2817,"w":700,"h":55,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h3","text":"Industries","x":394,"y":2960,"w":294,"h":48,"fontFamily":"Open Sans","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/industries.html"},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"h3","text":"Alliances","x":752,"y":2960,"w":294,"h":48,"fontFamily":"Open Sans","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/alliances.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Let's connect","x":56,"y":3192,"w":1328,"h":55,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(245, 246, 246)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Deloitte","x":56,"y":3280,"w":155,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/about.html?icid=bn_about"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":56,"y":3332,"w":115,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/contact/contact-us.html?icid=bn_contact-us"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Submit RFP","x":56,"y":3384,"w":123,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/contact/rfp.html?icid=bn_rfp"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Newsroom","x":56,"y":3436,"w":118,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/about/recognition/news.html?icid=bn_news"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"View locations","x":56,"y":3488,"w":153,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/offices/us-locations.html?icid=bn_office-locator"},
+  {"section":4,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"What we do","x":291,"y":3279,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Case studies","x":291,"y":3331,"w":79,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/what-we-do/content/client-stories-and-successes.html?icid=bn_client-stories-and-successes"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Services","x":291,"y":3371,"w":51,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/what-we-do.html?icid=bn_what-we-do"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Industries","x":291,"y":3411,"w":62,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/industries.html?icid=bn_Industries"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alliances","x":291,"y":3451,"w":54,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/alliances/deloitte-alliances.html?icid=bn_deloitte-alliances"},
+  {"section":4,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"Our thinking","x":515,"y":3279,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Overview","x":515,"y":3331,"w":58,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/our-thinking.html?icid=bn_our-thinking"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Deloitte Insights","x":515,"y":3371,"w":101,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/insights.html?icid=bn_insights"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Dbriefs","x":515,"y":3411,"w":45,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=bn_upcoming-webcasts"},
+  {"section":4,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"Careers","x":739,"y":3279,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers home","x":739,"y":3331,"w":89,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/careers/careers.html?icid=bn_careers"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Job Search","x":739,"y":3371,"w":84,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"https://www.deloitte.com/us/en/careers/job-search.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alumni","x":739,"y":3411,"w":44,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/careers/alumni.html?icid=bn_alumni"},
+  {"section":4,"region":"footer","kind":"text","tag":"h5","role":"h5","text":"Follow us","x":1200,"y":3563,"w":184,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":56,"y":3706,"w":76,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/terms-of-use.html?icid=bn_terms-of-use"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":164,"y":3706,"w":42,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/privacy-index.html?icid=bn_privacy-index"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Data Privacy Framework","x":237,"y":3706,"w":141,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/data-privacy-framework.html?icid=bn_data-privacy-framework"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Notice","x":411,"y":3706,"w":95,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://cookienotice.deloitte.com/"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Settings","x":538,"y":3706,"w":89,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"javascript:void(0);"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal information for Job Seekers","x":56,"y":3740,"w":193,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=bn_join-deloitte-legal-information-for-job-seekers"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Labor Condition Applications","x":281,"y":3740,"w":167,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/about/content/labor-condition-applications.html?icid=bn_labor-condition-applications"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Do Not Sell or Share My Personal Information","x":56,"y":3774,"w":263,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/do-not-sell-my-personal-information.html?icid=bn_do-not-sell-my-personal-information"},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026. See Terms of Use for more information.","x":56,"y":3808,"w":664,"h":18,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":126,"y":3808,"w":73,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/legal/legal.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK privat…","x":56,"y":3838,"w":664,"h":126,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":7},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.deloitte.com/about","x":490,"y":3928,"w":138,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/about/governance/network-brand-alliances/about-the-network.html"}
+ ]
+}

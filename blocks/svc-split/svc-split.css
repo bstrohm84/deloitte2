@@ -1,0 +1,52 @@
+/* svc-split — live container row: title-v2 (6/12) beside text-v2 (5/12, offset 1), mobile first */
+.svc-split .svc-split-inner {
+  box-sizing: border-box;
+  max-width: 1512px;
+  margin: 0 auto;
+  padding: 40px 24px 32px;
+  color: var(--c-black);
+}
+
+.svc-split .svc-split-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0 0 16px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.svc-split .svc-split-text p {
+  margin: 0 0 20px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.svc-split .svc-split-text p:last-child {
+  margin-bottom: 0;
+}
+
+@media (width >= 768px) {
+  .svc-split .svc-split-inner {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: start;
+    padding: 80px 56px 64px;
+  }
+
+  .svc-split .svc-split-title {
+    grid-column: 1 / span 6;
+  }
+
+  .svc-split .svc-split-text {
+    grid-column: 8 / span 5;
+  }
+
+  .svc-split .svc-split-title :is(h1, h2, h3, h4, h5, h6) {
+    margin-bottom: 24px;
+    font-size: 40px;
+  }
+
+  .svc-split .svc-split-text p {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}

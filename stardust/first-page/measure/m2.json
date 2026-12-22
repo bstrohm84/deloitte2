@@ -1,0 +1,2064 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-12-18T20:48:37.821Z",
+    "urls": [
+      "https://www.deloitte.com/us/en.html"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      ".dcom-theme2-13",
+      ".dcom-theme2-13 .cmp-title__text",
+      ".promocontainerv2",
+      ".cmp-promo-container__content-item",
+      ".cmp-promo",
+      ".cmp-promo__content",
+      ".cmp-promo__content__title",
+      ".cmp-promo__content__desc",
+      ".cmp-promo__content__type",
+      ".cmp-promo__content-type__read-time",
+      ".cmp-promo img",
+      ".dual-slider-v2",
+      ".cmp-dual-slider-v2__slide-item",
+      ".cmp-dual-slider-v2__left-wrapper",
+      ".cmp-dual-slider-v2__right-wrapper",
+      ".cmp-dual-slider-v2 h4",
+      ".cmp-dual-slider-v2 p",
+      ".cmp-dual-slider-v2 .button-container a",
+      ".cmp-dual-slider-v2__right-wrapper img",
+      ".cmp-dual-slider-v2__controls",
+      ".cmp-dual-slider-v2__scrollbar",
+      ".swiper-scrollbar-drag",
+      ".cmp-dual-slider-v2__prevnext",
+      ".cmp-btn__link a"
+    ],
+    "props": [
+      "display",
+      "position",
+      "boxSizing",
+      "width",
+      "height",
+      "maxWidth",
+      "margin",
+      "padding",
+      "gap",
+      "backgroundColor",
+      "backgroundImage",
+      "color",
+      "fontFamily",
+      "fontSize",
+      "fontWeight",
+      "lineHeight",
+      "letterSpacing",
+      "textTransform",
+      "textAlign",
+      "borderRadius",
+      "border",
+      "boxShadow",
+      "opacity",
+      "objectFit"
+    ],
+    "allMatches": false,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    ".dcom-theme2-13",
+    ".dcom-theme2-13 .cmp-title__text",
+    ".promocontainerv2",
+    ".cmp-promo-container__content-item",
+    ".cmp-promo",
+    ".cmp-promo__content",
+    ".cmp-promo__content__title",
+    ".cmp-promo__content__desc",
+    ".cmp-promo__content__type",
+    ".cmp-promo__content-type__read-time",
+    ".cmp-promo img",
+    ".dual-slider-v2",
+    ".cmp-dual-slider-v2__slide-item",
+    ".cmp-dual-slider-v2__left-wrapper",
+    ".cmp-dual-slider-v2__right-wrapper",
+    ".cmp-dual-slider-v2 h4",
+    ".cmp-dual-slider-v2 p",
+    ".cmp-dual-slider-v2 .button-container a",
+    ".cmp-dual-slider-v2__right-wrapper img",
+    ".cmp-dual-slider-v2__controls",
+    ".cmp-dual-slider-v2__scrollbar",
+    ".swiper-scrollbar-drag",
+    ".cmp-dual-slider-v2__prevnext",
+    ".cmp-btn__link a"
+  ],
+  "root": {
+    "https://www.deloitte.com/us/en.html": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 7498,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 5242,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://www.deloitte.com/us/en.html": {
+      "360": {
+        ".dcom-theme2-13": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 1848,
+              "w": 360,
+              "h": 2310
+            },
+            "visible": true,
+            "text": "The latest from Deloitte Auditor attest…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "2309.5px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(245, 246, 246)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".dcom-theme2-13 .cmp-title__text": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 1938,
+              "w": 312,
+              "h": 86
+            },
+            "visible": true,
+            "text": "The latest from Deloitte",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "312px",
+              "height": "86px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "32px",
+              "fontWeight": "300",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".promocontainerv2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 2056,
+              "w": 312,
+              "h": 2062
+            },
+            "visible": true,
+            "text": "Auditor attestation rules could be evol…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "312px",
+              "height": "2061.5px",
+              "maxWidth": "none",
+              "margin": "0px 0px 40px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo-container__content-item": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 24,
+              "y": 2056,
+              "w": 312,
+              "h": 465
+            },
+            "visible": true,
+            "text": "Auditor attestation rules could be evol…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "312px",
+              "height": "465.375px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "0",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Blockchain & Digital Assets Service",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "16px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content__title": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Blockchain & Digital Assets",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "content-box",
+              "width": "fit-content",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "18.018px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content__desc": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 40,
+              "y": 2180,
+              "w": 280,
+              "h": 80
+            },
+            "visible": true,
+            "text": "Learn how a proposed SEC rule would rem…",
+            "props": {
+              "display": "flow-root",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "280px",
+              "height": "80px",
+              "maxWidth": "100%",
+              "margin": "0px 0px 16px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(83, 86, 90)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(83, 86, 90)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content__type": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Service",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content-type__read-time": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 40,
+              "y": 2284,
+              "w": 280,
+              "h": 19
+            },
+            "visible": true,
+            "text": "Perspective 6 minute read",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "280px",
+              "height": "19px",
+              "maxWidth": "none",
+              "margin": "0px 0px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(83, 86, 90)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(83, 86, 90)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo img": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 40,
+              "y": 2569,
+              "w": 70,
+              "h": 32
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "69.5625px",
+              "height": "32px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 124, 176)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "0px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 124, 176)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 400,
+              "naturalHeight": 184,
+              "currentSrc": "https://www.deloitte.com/content/dam/assets-shared/logos/svg/i-l/insights.svg"
+            }
+          }
+        ],
+        ".dual-slider-v2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 4248,
+              "w": 360,
+              "h": 632
+            },
+            "visible": true,
+            "text": "Rewriting the migration playbook…with h…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "632px",
+              "maxWidth": "1512px",
+              "margin": "0px",
+              "padding": "0px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__slide-item": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 4270,
+              "w": 312,
+              "h": 610
+            },
+            "visible": true,
+            "text": "Rewriting the migration playbook…with h…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "312px",
+              "height": "610px",
+              "maxWidth": "none",
+              "margin": "0px 8px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__left-wrapper": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 4518,
+              "w": 312,
+              "h": 362
+            },
+            "visible": true,
+            "text": "Rewriting the migration playbook…with h…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "312px",
+              "height": "362px",
+              "maxWidth": "none",
+              "margin": "40px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__right-wrapper": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 4270,
+              "w": 312,
+              "h": 208
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "312px",
+              "height": "208px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2 h4": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 4518,
+              "w": 312,
+              "h": 176
+            },
+            "visible": true,
+            "text": "Rewriting the migration playbook…with h…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "312px",
+              "height": "176px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "34px",
+              "fontWeight": "300",
+              "lineHeight": "44px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2 p": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 4710,
+              "w": 312,
+              "h": 96
+            },
+            "visible": true,
+            "text": "How do you shift a hodgepodge legacy li…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "312px",
+              "height": "96px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2 .button-container a": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 25,
+              "y": 4839,
+              "w": 310,
+              "h": 40
+            },
+            "visible": true,
+            "text": "Read the full story",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "310px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "8px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__right-wrapper img": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 4270,
+              "w": 312,
+              "h": 208
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "312px",
+              "height": "208px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 360,
+              "naturalHeight": 270,
+              "currentSrc": "https://media.deloitte.com/is/image/deloitte/healthcare-hub-page-promo?$Responsive$&wid=1024&fmt=webp&fit=stretch,1&dpr=on"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__controls": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Slide 1 of 3. This is the first slide. …",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "40px 0px 0px",
+              "padding": "0px",
+              "gap": "8px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__scrollbar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "4px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(208, 208, 206)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "10px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".swiper-scrollbar-drag": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "0px",
+              "height": "100%",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 154, 68)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "10px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__prevnext": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "1/3",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "4px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-btn__link a": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 64,
+              "y": 4881,
+              "w": 231,
+              "h": 26
+            },
+            "visible": true,
+            "text": "Explore more client stories",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "content-box",
+              "width": "231.25px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 4px",
+              "gap": "4px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 124, 176)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 124, 176)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      },
+      "1440": {
+        ".dcom-theme2-13": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 1848,
+              "w": 1440,
+              "h": 854
+            },
+            "visible": true,
+            "text": "The latest from Deloitte Auditor attest…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "853.688px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(245, 246, 246)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".dcom-theme2-13 .cmp-title__text": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 1976,
+              "w": 1328,
+              "h": 55
+            },
+            "visible": true,
+            "text": "The latest from Deloitte",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "1328px",
+              "height": "55px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "40px",
+              "fontWeight": "300",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".promocontainerv2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 2095,
+              "w": 1328,
+              "h": 527
+            },
+            "visible": true,
+            "text": "Auditor attestation rules could be evol…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1328px",
+              "height": "526.688px",
+              "maxWidth": "none",
+              "margin": "0px 0px 80px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo-container__content-item": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 56,
+              "y": 2095,
+              "w": 320,
+              "h": 527
+            },
+            "visible": true,
+            "text": "Auditor attestation rules could be evol…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "320px",
+              "height": "526.688px",
+              "maxWidth": "calc(25% - 12px)",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "0",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Blockchain & Digital Assets Service",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "16px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content__title": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Blockchain & Digital Assets",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "content-box",
+              "width": "fit-content",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "18.018px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content__desc": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 72,
+              "y": 2219,
+              "w": 288,
+              "h": 80
+            },
+            "visible": true,
+            "text": "Learn how a proposed SEC rule would rem…",
+            "props": {
+              "display": "flow-root",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "288px",
+              "height": "80px",
+              "maxWidth": "100%",
+              "margin": "0px 0px 16px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(83, 86, 90)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(83, 86, 90)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content__type": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Service",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo__content-type__read-time": [
+          {
+            "index": 0,
+            "of": 4,
+            "rect": {
+              "x": 72,
+              "y": 2323,
+              "w": 288,
+              "h": 19
+            },
+            "visible": true,
+            "text": "Perspective 6 minute read",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "288px",
+              "height": "19px",
+              "maxWidth": "none",
+              "margin": "0px 0px 8px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(83, 86, 90)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(83, 86, 90)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-promo img": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 408,
+              "y": 2127,
+              "w": 70,
+              "h": 32
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "69.5625px",
+              "height": "32px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 124, 176)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "0px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 124, 176)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 400,
+              "naturalHeight": 184,
+              "currentSrc": "https://www.deloitte.com/content/dam/assets-shared/logos/svg/i-l/insights.svg"
+            }
+          }
+        ],
+        ".dual-slider-v2": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 2830,
+              "w": 1440,
+              "h": 596
+            },
+            "visible": true,
+            "text": "Rewriting the migration playbook…with h…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "595.906px",
+              "maxWidth": "1512px",
+              "margin": "0px",
+              "padding": "0px 56px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__slide-item": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 56,
+              "y": 2852,
+              "w": 1328,
+              "h": 518
+            },
+            "visible": true,
+            "text": "Rewriting the migration playbook…with h…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1328px",
+              "height": "517.906px",
+              "maxWidth": "none",
+              "margin": "0px 24px 0px 0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__left-wrapper": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 56,
+              "y": 2852,
+              "w": 551,
+              "h": 518
+            },
+            "visible": true,
+            "text": "Rewriting the migration playbook…with h…",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "551.109px",
+              "height": "517.906px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 112.875px 0px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__right-wrapper": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 607,
+              "y": 2852,
+              "w": 777,
+              "h": 518
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "776.875px",
+              "height": "517.906px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2 h4": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 56,
+              "y": 2852,
+              "w": 438,
+              "h": 162
+            },
+            "visible": true,
+            "text": "Rewriting the migration playbook…with h…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "438.234px",
+              "height": "162px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "40px",
+              "fontWeight": "300",
+              "lineHeight": "54px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2 p": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 56,
+              "y": 3030,
+              "w": 438,
+              "h": 72
+            },
+            "visible": true,
+            "text": "How do you shift a hodgepodge legacy li…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "438.234px",
+              "height": "72px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2 .button-container a": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 57,
+              "y": 3135,
+              "w": 221,
+              "h": 40
+            },
+            "visible": true,
+            "text": "Read the full story",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "221.047px",
+              "height": "40px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "8px 40px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__right-wrapper img": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 607,
+              "y": 2852,
+              "w": 777,
+              "h": 518
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "776.875px",
+              "height": "517.906px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            },
+            "img": {
+              "naturalWidth": 1440,
+              "naturalHeight": 1080,
+              "currentSrc": "https://media.deloitte.com/is/image/deloitte/healthcare-hub-page-promo?$Responsive$&wid=1024&fmt=webp&fit=stretch,1&dpr=on"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__controls": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 3402,
+              "w": 1328,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Slide 1 of 3. This is the first slide. …",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1328px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "32px 0px 0px",
+              "padding": "0px",
+              "gap": "8px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__scrollbar": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 3412,
+              "w": 1224,
+              "h": 4
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1223.81px",
+              "height": "4px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(208, 208, 206)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "10px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".swiper-scrollbar-drag": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 3412,
+              "w": 403,
+              "h": 4
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "403.141px",
+              "height": "4px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(0, 154, 68)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "10px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__prevnext": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1288,
+              "y": 3402,
+              "w": 96,
+              "h": 24
+            },
+            "visible": true,
+            "text": "1 / 3",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "96.1875px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "4px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-btn__link a": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 1152,
+              "y": 3427,
+              "w": 231,
+              "h": 26
+            },
+            "visible": true,
+            "text": "Explore more client stories",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "content-box",
+              "width": "231.25px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 4px",
+              "gap": "4px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 124, 176)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 124, 176)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

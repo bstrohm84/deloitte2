@@ -1,0 +1,48 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "off-filter",
+  "title": "Office locator region filter",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "nav",
+      "selector": ".off-filter-nav",
+      "description": "sticky bar under the fixed header"
+    },
+    {
+      "part": "toggle",
+      "selector": ".off-filter-toggle",
+      "description": "dropdown button under 1024px; label copies the active tab"
+    },
+    {
+      "part": "tabs",
+      "selector": ".off-filter-tabs",
+      "description": "region tabs (row from 1024px, dropdown panel below)"
+    },
+    {
+      "part": "back-to-top",
+      "selector": ".off-filter-top .back-to-top",
+      "description": "generated back-to-top button, from 1024px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tabs",
+      "type": "list",
+      "required": true,
+      "part": "tabs",
+      "description": "first item shows every country; others filter on their lower-cased letters",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

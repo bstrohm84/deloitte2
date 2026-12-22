@@ -1,0 +1,266 @@
+/* landing-people — live profile-promo carousel / profile row, mobile first */
+.landing-people .landing-people-inner {
+  box-sizing: border-box;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 40px var(--gutter);
+  color: var(--c-black);
+}
+
+.landing-people .landing-people-head :is(h2, h3, h4, h5, h6) {
+  color: inherit;
+  font: inherit;
+}
+
+.landing-people .landing-people-title {
+  padding: 0 0 16px;
+  font-size: 28px;
+  text-align: center;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.landing-people .landing-people-viewport {
+  overflow: hidden;
+}
+
+.landing-people .landing-people-list {
+  display: flex;
+  transition: transform 0.3s ease-out;
+}
+
+.landing-people .landing-people-item {
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  padding: 16px 0 8px;
+}
+
+.landing-people .landing-people-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.landing-people .landing-people-photo {
+  flex: 0 0 96px;
+  line-height: 0;
+}
+
+.landing-people .landing-people-photo img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.landing-people .landing-people-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.landing-people .landing-people-name {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22.5px;
+}
+
+.landing-people .landing-people-name :is(h2, h3, h4, h5, h6) {
+  color: inherit;
+  font: inherit;
+}
+
+.landing-people .landing-people-name a:any-link {
+  color: var(--c-link);
+}
+
+.landing-people .landing-people-role {
+  margin-bottom: 8px;
+  color: var(--c-grey-2);
+  font-size: 14px;
+  line-height: normal;
+}
+
+.landing-people .landing-people-bio {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 21px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+}
+
+.landing-people .landing-people-social {
+  margin-top: 16px;
+}
+
+.landing-people .landing-people-linkedin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 32px;
+  height: 32px;
+  border: 2px solid #007bb6;
+  border-radius: 50%;
+  color: #007bb6;
+  font-size: 14px;
+  line-height: 28px;
+}
+
+.landing-people .landing-people-controls {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 24px;
+  padding: 16px 0;
+}
+
+.landing-people .landing-people-bar {
+  position: relative;
+  flex: 1 1 auto;
+  height: 4px;
+  border-radius: 10px;
+  background: rgb(0 0 0 / 10%);
+}
+
+.landing-people .landing-people-drag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  border-radius: 10px;
+  background: var(--c-green-bright);
+  transition: transform 0.3s;
+}
+
+.landing-people .landing-people-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.landing-people .landing-people-nav button:disabled {
+  opacity: 0.35;
+}
+
+/* centered: a centred row of large profiles (about) */
+.landing-people.centered .landing-people-head {
+  text-align: center;
+}
+
+.landing-people.centered .landing-people-eyebrow {
+  margin-bottom: 78px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.landing-people.centered .landing-people-title {
+  padding: 0 0 40px;
+  font-size: 32px;
+}
+
+.landing-people.centered .landing-people-inner {
+  padding-bottom: 300px;
+}
+
+.landing-people.centered .landing-people-photo img {
+  width: 306px;
+  height: 306px;
+}
+
+.landing-people.centered .landing-people-list {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px 0;
+}
+
+.landing-people.centered .landing-people-item {
+  padding: 0;
+  border: 0;
+}
+
+.landing-people.centered .landing-people-card {
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.landing-people.centered .landing-people-photo {
+  flex: 0 0 auto;
+}
+
+.landing-people.centered .landing-people-name {
+  margin-bottom: 8px;
+  font-size: 20px;
+  line-height: 25px;
+}
+
+.landing-people.centered .landing-people-role {
+  color: var(--c-black);
+  font-size: 14px;
+}
+
+.landing-people.centered .landing-people-social {
+  margin-top: 8px;
+}
+
+@media (width >= 768px) {
+  .landing-people .landing-people-inner {
+    padding: 80px var(--gutter);
+  }
+
+  .landing-people .landing-people-title {
+    padding: 0 16px 24px;
+    font-size: 40px;
+    text-align: left;
+  }
+
+  .landing-people .landing-people-item {
+    padding: 16px 64px 8px 24px;
+    border-right: 1px solid #e6e6e6;
+  }
+
+  .landing-people .landing-people-card {
+    flex-direction: row;
+  }
+
+  .landing-people.centered .landing-people-item {
+    flex: 0 0 50%;
+  }
+
+  .landing-people.centered .landing-people-inner {
+    padding-bottom: 328px;
+  }
+
+  .landing-people.centered .landing-people-eyebrow {
+    margin-bottom: 104px;
+  }
+
+  .landing-people.centered .landing-people-title {
+    padding-bottom: 72px;
+    font-size: 40px;
+  }
+
+  .landing-people.centered .landing-people-photo img {
+    width: 364px;
+    height: 364px;
+  }
+}
+
+@media (width >= 1024px) {
+  .landing-people .landing-people-item {
+    flex-basis: calc(100% / 3);
+  }
+
+  .landing-people.centered .landing-people-list {
+    margin: 0 -22px;
+  }
+
+  .landing-people.centered .landing-people-item {
+    flex-basis: 686px;
+  }
+}

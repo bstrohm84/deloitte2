@@ -1,0 +1,285 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-careers-deloitte-open-talent-faqs-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-careers-deloitte-open-talent-faqs-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5540,
+    "mode": "overlap"
+  },
+  "heightDelta": -36,
+  "differingPixels": 160395,
+  "pct": 2.01,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/us-en-careers-deloitte-open-talent-faqs-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 8.69,
+  "textBoxes": 138,
+  "textPixels": 1163132,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.7
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 6.3
+    },
+    {
+      "y0": 5500,
+      "y1": 5540,
+      "pct": 0.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.87,
+    "differingPixels": 70248,
+    "compared": {
+      "width": 1440,
+      "height": 5578,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1676,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 4652,
+        "shift": 16,
+        "cumulative": 15
+      },
+      {
+        "y": 5244,
+        "shift": -1,
+        "cumulative": 14
+      },
+      {
+        "y": 5540,
+        "shift": 22,
+        "cumulative": 36
+      }
+    ],
+    "maxOffset": 36,
+    "totalShift": 40,
+    "insertedRows": 38,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.1,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.3,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.5,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 5500,
+        "y1": 5540,
+        "pct": 35.5,
+        "unaligned": 0.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-careers-deloitte-open-talent-faqs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 55,
+    "totalShift": 40,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs",
+      "source": "https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "faf6f446bdf8d38a",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "8131f897dcbd7255",
+      "instruments": "5014c7b0f991df80",
+      "page content": "6548fca44c51b5a3",
+      "shared code": "75d6b134435910fb",
+      "block program-feedback": "cda6c938b15c36a6",
+      "block program-hero": "557d2f3aeff1e9c2",
+      "block program-in-page-nav": "d095abe16e9b3ca2",
+      "block program-share": "f2461311042dfa0e",
+      "block program-text": "9ba71ff2a2ce57e1",
+      "block static-fab": "2977187482e8f935"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 91,
+          "controls": 54,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 1,
+          "textNodes": 92,
+          "controls": 53,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:21:46.250Z"
+  }
+}

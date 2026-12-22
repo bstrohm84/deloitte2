@@ -1,0 +1,20 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html
+  shell     1512px  max-width div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.no-padding-mobile  (tier 2, holds 91% of the text)
+  content    812px  max-width div.aem-Grid.aem-Grid--12 > div.responsivegrid.no-padding-mobile > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn--tablet--12  (tier 4, holds 91% of the text)
+  modules  5 sections: capped 470 ×1 · full-bleed ×4
+  contentMaxWidth 812px (content) · shellMaxWidth 1512px · root div.cloudservice.generictracker > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer
+build  http://localhost:8791/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-proposed.html
+  shell     1512px  max-width #main > div.pi-wrap  (tier 1, holds 91% of the text)
+  content    812px  max-width #main > div.pi-wrap > div.pi-col  (tier 2, holds 91% of the text)
+  modules  5 sections: capped 470 ×1 · full-bleed ×4
+  contentMaxWidth 812px (content) · shellMaxWidth 1512px · root #main
+rows
+  ✓ wrapper cap: live 812px = build 812px (±20)
+  ⚠ outer shell: live 1512px (div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.no-padding-mobile) encloses the 812px wrapper cap — informational, no content bound of its own
+  ✓ module 1/5: full-bleed on both
+  ✓ module 2/5: full-bleed on both
+  ✓ module 3/5: full-bleed on both
+  ✓ module 4/5: 470px = 470px
+  ✓ module 5/5: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 7 rows failed (evidence stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-2560/cap-iter.json)

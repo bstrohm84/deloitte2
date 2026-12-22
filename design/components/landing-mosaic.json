@@ -1,0 +1,67 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "landing-mosaic",
+  "title": "Landing mosaic",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".landing-mosaic-head",
+      "description": "centred title + subtitle"
+    },
+    {
+      "part": "tile",
+      "selector": ".landing-mosaic-tile",
+      "description": "square linked tile: image + name band",
+      "repeats": true
+    },
+    {
+      "part": "panel",
+      "selector": ".landing-mosaic-panel",
+      "description": "black name band; rises on hover"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "head"
+    },
+    {
+      "name": "subtitle",
+      "type": "text",
+      "part": "head"
+    },
+    {
+      "name": "tiles",
+      "type": "list",
+      "required": true,
+      "part": "tile",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

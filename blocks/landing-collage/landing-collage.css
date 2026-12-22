@@ -1,0 +1,47 @@
+/* landing-collage — live photo-collage layout-3a, mobile first */
+.landing-collage .landing-collage-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  box-sizing: border-box;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter) 67px;
+}
+
+.landing-collage .landing-collage-item {
+  height: 222px;
+  overflow: hidden;
+}
+
+.landing-collage .landing-collage-item-1 {
+  grid-column: 1 / -1;
+  height: 204px;
+}
+
+.landing-collage .landing-collage-item picture {
+  display: block;
+  height: 100%;
+}
+
+.landing-collage .landing-collage-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (width >= 768px) {
+  .landing-collage .landing-collage-grid {
+    grid-template-columns: 2fr 1fr 1fr;
+    padding-bottom: 128px;
+  }
+
+  .landing-collage .landing-collage-item {
+    height: 490px;
+  }
+
+  .landing-collage .landing-collage-item-1 {
+    grid-column: auto;
+    height: 490px;
+  }
+}

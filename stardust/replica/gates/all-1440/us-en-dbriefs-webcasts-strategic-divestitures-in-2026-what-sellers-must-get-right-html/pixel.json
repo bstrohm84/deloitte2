@@ -1,0 +1,244 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4259,
+    "mode": "overlap"
+  },
+  "heightDelta": 49,
+  "differingPixels": 249093,
+  "pct": 4.06,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 4.41,
+  "textBoxes": 98,
+  "textPixels": 467405,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 10.2
+    },
+    {
+      "y0": 4000,
+      "y1": 4259,
+      "pct": 5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.28,
+    "differingPixels": 79344,
+    "compared": {
+      "width": 1440,
+      "height": 4308,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1862,
+        "shift": -48,
+        "cumulative": -48
+      },
+      {
+        "y": 4012,
+        "shift": -1,
+        "cumulative": -49
+      }
+    ],
+    "maxOffset": 49,
+    "totalShift": 49,
+    "insertedRows": 0,
+    "deletedRows": 49,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 9.6,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 8.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 10.2
+      },
+      {
+        "y0": 4000,
+        "y1": 4308,
+        "pct": 0.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 43,
+    "totalShift": 49,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 49px total — −48px at y=1862, −1px at y=4012 (bound 43px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "034328171c05260f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b39e6aec5704b089",
+      "instruments": "5014c7b0f991df80",
+      "page content": "ab05aad826ee64c1",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 79,
+          "controls": 63,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 1,
+          "textNodes": 83,
+          "controls": 57,
+          "total": 1
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:29:10.977Z"
+  }
+}

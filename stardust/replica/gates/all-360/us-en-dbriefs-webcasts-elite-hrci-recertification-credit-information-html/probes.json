@@ -1,0 +1,74 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-19T17:41:25.248Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/live-snapshot.json",
+  "capturedAt": "2026-12-19T10:57:43.715Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 2,
+   "extraLinks": 2,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 4,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 0,
+   "textNodes": 79,
+   "controls": 57,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "p",
+    "path": "div.static-sticky-info > div.static-sticky-title > div.static-sticky-text > p",
+    "text": "hrci recertification credit information",
+    "cutMin": 67,
+    "cutMax": 67
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 5,
+   "textNodes": 81,
+   "controls": 57,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

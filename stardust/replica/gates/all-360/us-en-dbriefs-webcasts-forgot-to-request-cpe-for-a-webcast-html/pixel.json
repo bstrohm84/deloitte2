@@ -1,0 +1,249 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3771,
+    "mode": "overlap"
+  },
+  "heightDelta": 31,
+  "differingPixels": 79002,
+  "pct": 5.82,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.12,
+  "textBoxes": 88,
+  "textPixels": 330178,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 7.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 5.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 10.9
+    },
+    {
+      "y0": 3500,
+      "y1": 3771,
+      "pct": 12.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.55,
+    "differingPixels": 21171,
+    "compared": {
+      "width": 360,
+      "height": 3804,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 573,
+        "shift": -32,
+        "cumulative": -32
+      },
+      {
+        "y": 800,
+        "shift": 2,
+        "cumulative": -30
+      },
+      {
+        "y": 2494,
+        "shift": -1,
+        "cumulative": -31
+      }
+    ],
+    "maxOffset": 32,
+    "totalShift": 35,
+    "insertedRows": 2,
+    "deletedRows": 33,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.1,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.1,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.9,
+        "unaligned": 10.9
+      },
+      {
+        "y0": 3500,
+        "y1": 3802,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 38,
+    "totalShift": 35,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "2e0ca4ab59810734",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b4d368d61c5397d7",
+      "instruments": "5014c7b0f991df80",
+      "page content": "03c3da11f3e80fc9",
+      "shared code": "75d6b134435910fb",
+      "block static-band": "6ee749e6389519fa",
+      "block static-fab": "2977187482e8f935",
+      "block static-feedback": "e1d090d6424b043d",
+      "block static-hero": "58d09bb0652fdedb",
+      "block static-links": "2ea00c93cd8cbeda",
+      "block static-sticky": "b4168c2ff37b1b65",
+      "block static-text": "e9cbbdd2a9223fc2",
+      "block static-title": "cee08417aee04e1a"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 2,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 2,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 1,
+          "offPage": 0,
+          "textNodes": 59,
+          "controls": 60,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "p",
+            "path": "div.static-sticky-info > div.static-sticky-title > div.static-sticky-text > p",
+            "text": "forgot to request cpe for a webcast?",
+            "cutMin": 57,
+            "cutMax": 57
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 5,
+          "textNodes": 61,
+          "controls": 60,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:41:45.286Z"
+  }
+}

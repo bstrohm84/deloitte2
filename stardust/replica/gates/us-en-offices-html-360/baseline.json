@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-19T06:29:38.673Z",
+  "url": "https://www.deloitte.com/us/en/offices.html",
+  "width": 360,
+  "vh": 900,
+  "height": 266494,
+  "settle": true,
+  "chunks": 297,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 5,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 37,
+    "intervals": 11,
+    "chains": 26,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      30000,
+      60000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 266494,
+    "pct": 0.01,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    266494,
+    266494
+  ],
+  "noiseFloor": 0.01,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 84352,
+      "h": 436,
+      "pct": 9.4
+    }
+  ],
+  "variableShare": 0.16,
+  "maskArg": "84352:436",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-19T06:43:04.785Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

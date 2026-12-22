@@ -1,0 +1,255 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-1440/vdiff-iter3/
+source side: the live snapshot stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-1440/live-snapshot.json (frozen 2026-12-18T23:32:00.161Z) — no live navigation; proto-full.png = stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3219,
+  "textLen": 1926,
+  "images": [
+   {
+    "src": "deloitte.svg",
+    "natural": "300x56",
+    "rendered": "86x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "deloitte-print.png",
+    "natural": "182x34",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "us-green-chart-res-2:1920-x-880?$Responsive$&fmt=webp&fit=stretch,1&dpr=on,1",
+    "natural": "1440x660",
+    "rendered": "1440x376",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Thanks_icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "200x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "2.2_Deloitte_Logo.png",
+    "natural": "200x41",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=211036876&Ver=2&mid=9d7102f9-3cdc-47d5-a658-85f093870f78&bo=1&sid=8971dc80fb2411f1b0aea521e0d459f8&vid=89729e90fb2411f184f8a3e3022e533c&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=1440&sh=900&sc=24&tl=Dbriefs%20%E2%80%93%20CPE%20Information%20%7C%20Deloitte%20US&p=https%3A%2F%2Fwww.deloitte.com%2Fus%2Fen%2Fdbriefs-webcasts%2Fdbriefs-cpe-information.html&r=&lt=451&evt=pageLoad&sv=2&cdb=AQER&rn=352816",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Dbriefs CPE information",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "aem-Grid",
+    "width": 1328,
+    "left": 56
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3219,
+  "textLen": 1926,
+  "images": [
+   {
+    "src": "deloitte.svg",
+    "natural": "300x56",
+    "rendered": "86x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "us-green-chart-res-2-1920-x-880.webp",
+    "natural": "1440x660",
+    "rendered": "1440x376",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Thanks_icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "200x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Dbriefs CPE information",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "pi-wrap",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ }
+}

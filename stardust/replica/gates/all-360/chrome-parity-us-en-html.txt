@@ -1,0 +1,17 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.deloitte.com/us/en.html (live side from the live snapshot stardust/replica/gates/all-360/us-en-html/live-snapshot.json, frozen 2026-12-19T09:10:25.022Z — no live navigation)
+  build: https://main--9ca42fe4--aemcoder.aem.page/us/en
+
+■ header: 2 delta(s) — 0 paired of 0/0 texts, 1/1 icons
+  region live:  header#header[role=banner] — [role=banner] landmark, box 0,0 360×48; selector #header
+  region build: header.header-wrapper — outermost <header>, box 0,0 360×48; selector body > header
+  REGION STYLE position static → fixed (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  EXTRA        "Skip to main content"  build hidden text "Skip to main content" on <a> has no live source in any channel
+  advisory     REST STATE: 2 live / 0 build text(s) inside panels not shown at rest left out (live: aria-hidden 2; build: none) — --strict-names counts them
+
+■ footer: 1 delta(s) — 32 paired of 32/32 texts, 1/0 icons
+  region live:  footer#Footer[role=contentinfo] — [role=contentinfo] landmark, box 0,5752 360×1777; selector #Footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,5753 360×1776; selector body > footer
+  ICONS        1 live vs 0 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+
+✗ 3 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

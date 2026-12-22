@@ -1,0 +1,56 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "svc-hero",
+  "title": "Services hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "background",
+      "selector": ".svc-hero-bg",
+      "description": "wide (desktop) and narrow (mobile) image"
+    },
+    {
+      "part": "overlay",
+      "selector": ".svc-hero-overlay",
+      "description": "dark gradient (left-to-right desktop, top-to-bottom mobile)"
+    },
+    {
+      "part": "title",
+      "selector": ".svc-hero-title",
+      "description": "page h1"
+    },
+    {
+      "part": "text",
+      "selector": ".svc-hero-text",
+      "description": "lede paragraphs"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image-wide",
+      "type": "image",
+      "required": true,
+      "part": "background"
+    },
+    {
+      "name": "image-narrow",
+      "type": "image",
+      "part": "background"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "text"
+    }
+  ]
+}

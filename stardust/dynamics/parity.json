@@ -1,0 +1,321 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics",
+    "writtenAt": "2026-12-19T19:41:04.174Z"
+  },
+  "method": "blocks rebuilt natively; office locator and promo cards from the settled DOM; media self-hosted; martech scaffolded with every part disabled",
+  "features": [
+    {
+      "id": "s-site-search",
+      "feature": "Header search",
+      "class": "S",
+      "pages": 65,
+      "disposition": "index-backed",
+      "reproducibility": "self",
+      "status": "interim",
+      "verifiedBy": "header search box opens and submits to the source site search results (www.deloitte.com/us/en/search-results.html); the results page is outside this run's 70-page plan",
+      "owner": "A1: proxy the source search API or index the migrated corpus with a results page (a page outside this run's scope)",
+      "checks": []
+    },
+    {
+      "id": "i18n-locale-selector",
+      "feature": "Select your location drawer",
+      "class": "I18N",
+      "pages": 65,
+      "disposition": "rebuild-native",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "verifiedBy": "drawer rebuilt in the header block; country links stay absolute to www.deloitte.com",
+      "owner": "A2: locale scope — only us/en, au/en and global/en/insights pages migrated",
+      "checks": []
+    },
+    {
+      "id": "m-header-megamenu",
+      "feature": "Header mega-menu",
+      "class": "M",
+      "pages": 65,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "45 mega triggers on /us/en; header contract parity recorded",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/us/en",
+          "selector": ".site-header a.has-levels",
+          "min": 40
+        }
+      ]
+    },
+    {
+      "id": "m-modal-experience-selector",
+      "feature": "Geo / experience-selector first-visit modal",
+      "class": "CR",
+      "pages": 1,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "interim",
+      "verifiedBy": "not rendered: a first-visit prompt with no content of its own",
+      "owner": "revisit: whether the first-visit geo prompt is wanted on the new host",
+      "checks": []
+    },
+    {
+      "id": "v-youtube",
+      "feature": "YouTube embeds",
+      "class": "V",
+      "pages": 6,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "program-embed renders the youtube.com/embed player",
+      "checks": [
+        {
+          "type": "video-plays",
+          "path": "/us/en/careers/internships",
+          "trigger": ".program-embed iframe",
+          "iframeSelector": ".program-embed iframe",
+          "playbackHost": "googlevideo|youtube"
+        }
+      ]
+    },
+    {
+      "id": "v-hero-video",
+      "feature": "Home hero autoplay loop video",
+      "class": "V",
+      "pages": 2,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "self-hosted mp4 muted autoplay loop on /us/en and /au/en, playing",
+      "checks": [
+        {
+          "type": "video-plays",
+          "path": "/us/en",
+          "videoSelector": ".video-hero video"
+        },
+        {
+          "type": "video-plays",
+          "path": "/au/en",
+          "videoSelector": "video"
+        }
+      ]
+    },
+    {
+      "id": "v-brand-film",
+      "feature": "About brand film (click to play, controls)",
+      "class": "V",
+      "pages": 2,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "self-hosted mp4 (avc1+mp4a, faststart) with poster, preload none, native controls; video.play() on live: readyState 4, currentTime 3.9s after 4s",
+      "checks": [],
+      "environmentLimit": "headless Chromium does not toggle native <video controls> on a click of the element, so the click flow is not replayable here; play() proves the media plays"
+    },
+    {
+      "id": "f-eloqua-form",
+      "feature": "Eloqua-backed form (talent network / subscription)",
+      "class": "F",
+      "pages": 0,
+      "disposition": "rebuild-native",
+      "reproducibility": "needs-backend",
+      "status": "scaffolded-awaiting-owner",
+      "verifiedBy": "no delivered page in the 70-page plan carries the form (its representative 301s to a page outside the plan)",
+      "owner": "A4: Eloqua form id, fields and consent text",
+      "checks": []
+    },
+    {
+      "id": "c-client-widgets",
+      "feature": "Accordions, tabs, sliders, in-page nav, back-to-top",
+      "class": "M",
+      "pages": 47,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "program-accordion on executive-jobs; offices region filter 8 controls",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/us/en/careers/executive-jobs",
+          "selector": ".program-accordion-item",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/us/en/offices",
+          "selector": ".off-filter-nav a, .off-filter-nav button",
+          "min": 5
+        }
+      ]
+    },
+    {
+      "id": "cr-office-locator",
+      "feature": "Office locations",
+      "class": "CR",
+      "pages": 1,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "754 office cards rendered from the settled DOM snapshot (source 469 visible + regional duplicates)",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/us/en/offices",
+          "selector": ".off-country-office",
+          "min": 469
+        }
+      ]
+    },
+    {
+      "id": "d-i18n-dict",
+      "feature": "AEM i18n dictionaries",
+      "class": "D",
+      "pages": 65,
+      "disposition": "data-fed",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "strings baked into the blocks; no dictionary fetch on the target",
+      "checks": []
+    },
+    {
+      "id": "a-cms-state",
+      "feature": "AEM / app globals",
+      "class": "A",
+      "pages": 65,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "platform state with no consumer on the target",
+      "checks": []
+    },
+    {
+      "id": "t-consent-onetrust",
+      "feature": "OneTrust CMP",
+      "class": "T",
+      "pages": 65,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "verifiedBy": "martech contract consent part carried over, disabled",
+      "owner": "A5: enable the OneTrust domain script for the new host",
+      "checks": []
+    },
+    {
+      "id": "t-tags",
+      "feature": "Tag stack (Launch, GTM, Analytics, pixels)",
+      "class": "T",
+      "pages": 65,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "verifiedBy": "martech contract: every part carried over, disabled; martech checks replayed from the contract",
+      "owner": "A5: which tags and properties run on the new host",
+      "checks": []
+    },
+    {
+      "id": "a-unknown-hosts",
+      "feature": "Unclassified XHR hosts",
+      "class": "A",
+      "pages": 7,
+      "disposition": "static-snapshot",
+      "reproducibility": "needs-human-capture",
+      "status": "scaffolded-awaiting-owner",
+      "verifiedBy": "no request to these hosts from the target",
+      "owner": "classify api.company-target.com, gigya, jnn-pa.googleapis.com",
+      "checks": []
+    },
+    {
+      "id": "x-sign-in",
+      "feature": "My Deloitte sign-in links",
+      "class": "X",
+      "pages": 6,
+      "disposition": "static-snapshot",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "verifiedBy": "links stay absolute to my.deloitte.com",
+      "owner": "A6: confirm auth stays external",
+      "checks": []
+    },
+    {
+      "id": "v-onetrust-iframe",
+      "feature": "OneTrust text-resize iframe",
+      "class": "V",
+      "pages": 7,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "scaffolded-awaiting-owner",
+      "verifiedBy": "belongs to the CMP (t-consent-onetrust)",
+      "checks": []
+    },
+    {
+      "id": "l-dbriefs-listing",
+      "feature": "Recent / Upcoming Dbriefs cross-links",
+      "class": "L",
+      "pages": 34,
+      "disposition": "index-backed",
+      "reproducibility": "self",
+      "status": "interim",
+      "verifiedBy": "authored snapshot links per webcast page (ev-related); the index-fed list needs the Dbriefs index page, outside the plan",
+      "owner": "a future Dbriefs index page",
+      "checks": []
+    },
+    {
+      "id": "m-hero-entrance",
+      "feature": "Home hero entrance + non-visible toggle",
+      "class": "M",
+      "pages": 1,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "built in the first page; motion-compare recorded",
+      "checks": []
+    },
+    {
+      "id": "m-aos-entrances",
+      "feature": "AOS scroll entrances",
+      "class": "M",
+      "pages": 5,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "fired selectors only, built in the first page",
+      "checks": []
+    },
+    {
+      "id": "cr-promo-recommendations",
+      "feature": "Adobe Target promo slot",
+      "class": "CR",
+      "pages": 10,
+      "disposition": "static-snapshot",
+      "reproducibility": "owner",
+      "status": "interim",
+      "verifiedBy": "captured curated cards authored",
+      "owner": "personalization stays with Adobe Target (martech contract target, off)",
+      "checks": []
+    },
+    {
+      "id": "page-errors",
+      "feature": "No uncaught exceptions on the archetypes",
+      "class": "A",
+      "pages": 7,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "0 page errors on 6 probed pages",
+      "checks": [
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/us/en",
+            "/us/en/services",
+            "/us/en/careers/executive-jobs",
+            "/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know",
+            "/us/en/legal/accessibility-statement",
+            "/global/en/insights",
+            "/us/en/offices"
+          ]
+        }
+      ]
+    }
+  ]
+}

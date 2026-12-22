@@ -1,0 +1,15 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.deloitte.com/us/en/offices.html (live side from cache stardust/replica/gates/us-en-offices-html-1440/chrome-live.json, probed 2026-12-18T23:24:26.029Z — delete the file to re-probe)
+  build: http://localhost:8791/us-en-offices-html-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 1/1 icons
+  region live:  header#header[role=banner] — [role=banner] landmark, box 0,0 1440×48; selector #header
+  region build: header#header.site-header[role=banner] — [role=banner] landmark, box 0,0 1440×48; selector #header
+  advisory     REST STATE: 1 live / 0 build text(s) inside panels not shown at rest left out (live: aria-hidden 1; build: none) — --strict-names counts them
+
+■ footer: ✓ parity — 32 paired of 32/32 texts, 1/1 icons
+  region live:  footer#Footer[role=contentinfo] — [role=contentinfo] landmark, box 0,157754 1440×888; selector #Footer
+  region build: footer#Footer.site-footer — outermost <footer>, box 0,157752 1440×887; selector #Footer
+  advisory     REGION OFFSET: page Δy -2px (157754→157752) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 2 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

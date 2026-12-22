@@ -1,0 +1,52 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-feedback",
+  "title": "Static feedback",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "panel",
+      "selector": ".static-feedback-panel",
+      "description": "hidden feedback fragment"
+    },
+    {
+      "part": "query",
+      "selector": ".static-feedback-query",
+      "description": "question + answers"
+    },
+    {
+      "part": "thanks",
+      "selector": ".static-feedback-thanks",
+      "description": "thank-you state"
+    },
+    {
+      "part": "consent",
+      "selector": ".static-feedback-consent",
+      "description": "cookie-consent state"
+    }
+  ],
+  "properties": [
+    {
+      "name": "query",
+      "type": "richtext",
+      "required": false,
+      "part": "query"
+    },
+    {
+      "name": "thanks",
+      "type": "richtext",
+      "required": false,
+      "part": "thanks"
+    },
+    {
+      "name": "consent",
+      "type": "richtext",
+      "required": false,
+      "part": "consent"
+    }
+  ]
+}

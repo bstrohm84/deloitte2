@@ -1,0 +1,691 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-19T12:25:30.753Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.deloitte.com",
+    "eds": "https://main--9ca42fe4--aemcoder.aem.page",
+    "edsHostOverride": "https://main--9ca42fe4--aemcoder.aem.page",
+    "only": [
+      "us-en-issues-generative-ai-html",
+      "us-en-careers-career-pathways-html",
+      "us-en-products-converge-html",
+      "us-en-products-mobility-advantage-html",
+      "us-en-careers-deloitte-open-talent-faqs-html",
+      "us-en-careers-internships-html"
+    ]
+  },
+  "totals": {
+    "pages": 6,
+    "pass": 3,
+    "pixelOnlyPass": 4,
+    "overridePass": 0,
+    "fail": 3,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 1,
+    "failClip": 2,
+    "failContent": 2,
+    "failUnits": 0,
+    "unitsNotDeclared": 6,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 2,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 3,
+    "referenceUnstable": 0,
+    "passWithOverrides": 3
+  },
+  "rows": [
+    {
+      "slug": "us-en-careers-career-pathways-html",
+      "path": "/us/en/careers/career-pathways",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.43,
+      "textPct": 5.74,
+      "heightDelta": -43,
+      "originH": 4767,
+      "edsH": 4810,
+      "alignedPct": 1.47,
+      "alignedUsed": true,
+      "totalShift": 55,
+      "steps": [
+        {
+          "y": 1750,
+          "shift": 26,
+          "cumulative": 26
+        },
+        {
+          "y": 3118,
+          "shift": -5,
+          "cumulative": 21
+        },
+        {
+          "y": 3879,
+          "shift": 1,
+          "cumulative": 22
+        },
+        {
+          "y": 4471,
+          "shift": -1,
+          "cumulative": 21
+        },
+        {
+          "y": 4767,
+          "shift": 22,
+          "cumulative": 43
+        }
+      ],
+      "offsetBound": 48,
+      "offsetTolerance": 238,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 55px total, largest step 26px (strict bound 48px, tolerance 238px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/us-en-careers-career-pathways-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:18.7%",
+        "2500-3000:15.9%",
+        "3000-3500:16%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+      "path": "/us/en/careers/deloitte-open-talent-faqs",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.02,
+      "textPct": 8.77,
+      "heightDelta": -36,
+      "originH": 5540,
+      "edsH": 5576,
+      "alignedPct": 0.9,
+      "alignedUsed": true,
+      "totalShift": 40,
+      "steps": [
+        {
+          "y": 1676,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 4652,
+          "shift": 16,
+          "cumulative": 15
+        },
+        {
+          "y": 5244,
+          "shift": -1,
+          "cumulative": 14
+        },
+        {
+          "y": 5540,
+          "shift": 22,
+          "cumulative": 36
+        }
+      ],
+      "offsetBound": 55,
+      "offsetTolerance": 277,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/us-en-careers-deloitte-open-talent-faqs-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-careers-internships-html",
+      "path": "/us/en/careers/internships",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 20.06,
+      "textPct": 14.24,
+      "heightDelta": 153,
+      "originH": 6758,
+      "edsH": 6605,
+      "alignedPct": 16.86,
+      "alignedUsed": true,
+      "totalShift": 197,
+      "steps": [
+        {
+          "y": 3402,
+          "shift": -22,
+          "cumulative": -22
+        },
+        {
+          "y": 5605,
+          "shift": -152,
+          "cumulative": -174
+        },
+        {
+          "y": 6462,
+          "shift": -1,
+          "cumulative": -175
+        },
+        {
+          "y": 6758,
+          "shift": 22,
+          "cumulative": -153
+        }
+      ],
+      "offsetBound": 68,
+      "offsetTolerance": 337,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 16.86% (unaligned 20.06%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/us-en-careers-internships-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:16%",
+        "1500-2000:43.7%",
+        "2000-2500:43.6%",
+        "2500-3000:45.6%",
+        "4000-4500:15.3%",
+        "5500-6000:37%",
+        "6000-6500:34.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-issues-generative-ai-html",
+      "path": "/us/en/issues/generative-ai",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 30.65,
+      "textPct": 18.95,
+      "heightDelta": 502,
+      "originH": 5955,
+      "edsH": 5453,
+      "alignedPct": 22.23,
+      "alignedUsed": true,
+      "totalShift": 570,
+      "steps": [
+        {
+          "y": 1144,
+          "shift": 34,
+          "cumulative": 34
+        },
+        {
+          "y": 3108,
+          "shift": -99,
+          "cumulative": -65
+        },
+        {
+          "y": 4487,
+          "shift": -335,
+          "cumulative": -400
+        },
+        {
+          "y": 5853,
+          "shift": -102,
+          "cumulative": -502
+        }
+      ],
+      "offsetBound": 60,
+      "offsetTolerance": 297,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 3,
+      "clipPass": false,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "clip",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "clip",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 22.23% (unaligned 30.65%) > 10%",
+        "Δh 502px > 5% of 5955",
+        "clipped 3 (text 3, controls 0)",
+        "content MISSING 6 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 3,
+          "clipper": "a",
+          "path": "li.program-cards-card > div.program-cards-body > p > a",
+          "text": "click here to connect via linkedin open in new window",
+          "cutMin": 1,
+          "cutMax": 1
+        }
+      ],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 6,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 1,
+        "hiddenButtons": 0,
+        "findings": 13,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/us-en-issues-generative-ai-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:22.6%",
+        "500-1000:17.5%",
+        "1000-1500:15.2%",
+        "2500-3000:19.7%",
+        "3000-3500:32.3%",
+        "3500-4000:26%",
+        "4500-5000:88.7%",
+        "5000-5453:86.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-products-converge-html",
+      "path": "/us/en/products/converge",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.1,
+      "textPct": 10.62,
+      "heightDelta": 92,
+      "originH": 4596,
+      "edsH": 4504,
+      "alignedPct": 7.75,
+      "alignedUsed": true,
+      "totalShift": 136,
+      "steps": [
+        {
+          "y": 3461,
+          "shift": -113,
+          "cumulative": -113
+        },
+        {
+          "y": 4300,
+          "shift": -1,
+          "cumulative": -114
+        },
+        {
+          "y": 4596,
+          "shift": 22,
+          "cumulative": -92
+        }
+      ],
+      "offsetBound": 46,
+      "offsetTolerance": 229,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 136px total, largest step 113px (strict bound 46px, tolerance 229px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/us-en-products-converge-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1500-2000:22.7%",
+        "3500-4000:23.1%",
+        "4000-4500:24%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-products-mobility-advantage-html",
+      "path": "/us/en/products/mobility-advantage",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 17.54,
+      "textPct": 13.2,
+      "heightDelta": 34,
+      "originH": 5470,
+      "edsH": 5436,
+      "alignedPct": 8.35,
+      "alignedUsed": true,
+      "totalShift": 206,
+      "steps": [
+        {
+          "y": 915,
+          "shift": -30,
+          "cumulative": -30
+        },
+        {
+          "y": 2557,
+          "shift": -60,
+          "cumulative": -90
+        },
+        {
+          "y": 3968,
+          "shift": -29,
+          "cumulative": -119
+        },
+        {
+          "y": 4582,
+          "shift": 64,
+          "cumulative": -55
+        },
+        {
+          "y": 5174,
+          "shift": -1,
+          "cumulative": -56
+        },
+        {
+          "y": 5470,
+          "shift": 22,
+          "cumulative": -34
+        }
+      ],
+      "offsetBound": 55,
+      "offsetTolerance": 273,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 2,
+      "clipPass": false,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "clip",
+        "content"
+      ],
+      "unwaived": [
+        "clip",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "clipped 2 (text 2, controls 0)",
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 206px total, largest step 64px (strict bound 55px, tolerance 273px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 2,
+          "clipper": "a",
+          "path": "div.program-columns-row.program-columns-4-cols > div.program-columns-col.program-columns-text > p > a",
+          "text": "click here to connect via linkedin open in new window",
+          "cutMin": 1,
+          "cutMax": 1
+        }
+      ],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 19,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/us-en-products-mobility-advantage-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "1000-1500:37.5%",
+        "1500-2000:20.1%",
+        "2500-3000:19.4%",
+        "4000-4500:45.7%",
+        "5000-5436:15.4%"
+      ],
+      "error": null
+    }
+  ]
+}

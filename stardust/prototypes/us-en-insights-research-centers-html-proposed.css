@@ -1,0 +1,56 @@
+/* insights archetype — us-en-insights-research-centers-html (Deloitte's Research Centers).
+   Chrome + DI type base: shared/us-en-insights-research-centers-html-di-chrome.css.
+   Values lifted from the live insights clientlibs and measured (stardust/replica/spec/us-en-insights-research-centers-html-*.json). */
+.di-page main * { box-sizing: border-box; }
+
+/* page intro: 8/12 column of the 1180 content width, 16px column padding */
+.di-intro { max-width: var(--di-max); margin: 0 auto; padding-bottom: 16px; }
+.di-intro__col { width: calc(100% * 8 / 12); padding: 48px 16px 0; }
+.di-intro__eyebrow { height: 20px; margin-bottom: 8px; }
+.di-intro__title { margin: 0 0 8px; font-size: 42px; line-height: 44px; font-weight: 900; letter-spacing: .5px; color: var(--di-ink); }
+.di-intro__subtitle { margin: 0; font-size: 22px; line-height: 26px; font-weight: 350; color: var(--di-grey); }
+.di-intro__divider { padding: 48px 16px 0; }
+.di-intro__divider div { border: 1px solid var(--di-grey); }
+
+.di-band { background: #f8f8f8; padding: 40px 0; }
+.di-band--bottom { box-sizing: border-box; height: 116px; padding: 40px 0 20px; }
+/* AEM grid columns float: the top band floats, the promo-set block starts under it and its first set clears it */
+.di-band--top { float: left; width: 100%; }
+.di-sets > .di-centers:first-child { clear: both; }
+.di-band__inner { max-width: var(--di-max); height: 56px; margin: 0 auto; }
+.di-band__title { height: 32px; }
+
+/* research-center promo sets (row-1-col-3 title, featured-detailed-opt2 main-promo-set) */
+.di-centers { background: #f6f6f5; padding: 32px 0 8px; }
+.di-centers__inner { max-width: var(--di-max); margin: 0 auto; padding: 0 16px; }
+.di-centers__header { width: 100%; }
+.di-centers__title { width: calc(100% * 8 / 12); margin: 0 0 24px; font-size: 36px; line-height: 38px; font-weight: 900; letter-spacing: .5px; color: var(--di-ink); }
+.di-centers__grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.di-card { padding-bottom: 24px; }
+.di-card__link { display: flex; flex-direction: column; color: var(--di-ink); }
+.di-card__media, .di-card__body { margin-right: 20px; }
+.di-card__media img { display: block; width: 100%; height: 384px; object-fit: cover; margin-bottom: 4.3px; } /* the live inline-image descender gap */
+.di-card__body { padding-top: 12px; }
+.di-card__title { margin: 0 0 4px; font-size: 22px; line-height: 1.18; font-weight: 800; letter-spacing: .5px; color: var(--di-ink); }
+.di-card__desc { margin-bottom: 12px; }
+.di-card__desc p { margin: 0; font-family: var(--di-serif); font-style: italic; font-size: 18px; line-height: 1.22; font-weight: 400; }
+
+@media (max-width: 1200px) {
+  .di-card__media, .di-card__body { margin-right: 0; }
+}
+@media (max-width: 768px) {
+  .di-intro { padding-bottom: 40px; }
+  .di-intro__col { width: 100%; padding-top: 40px; }
+  .di-intro__title { font-size: 30px; line-height: 32px; }
+  .di-intro__subtitle { line-height: 24px; }
+  .di-intro__divider { padding-top: 32px; }
+  .di-band--bottom { height: 136px; }
+  .di-band__inner { height: 76px; }
+  .di-centers { padding-top: 40px; }
+  .di-centers__title { width: 100%; margin: 0 0 24px; font-size: 24px; line-height: 26px; }
+  .di-centers__grid { border-top: 1px solid #97999b; padding-top: 16px; }
+  .di-centers__grid { grid-template-columns: 1fr; }
+  .di-card { padding-bottom: 20px; }
+  .di-card__media img { height: 257px; }
+  .di-card__desc p { margin-bottom: 8px; }
+}

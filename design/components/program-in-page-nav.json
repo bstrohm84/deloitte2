@@ -1,0 +1,47 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-in-page-nav",
+  "title": "Program in page nav",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "links",
+      "selector": ".program-in-page-nav-links",
+      "description": "collapsed links panel (width 0)"
+    },
+    {
+      "part": "title",
+      "selector": ".program-in-page-nav-title",
+      "description": "Jump to label"
+    },
+    {
+      "part": "dots",
+      "selector": ".program-in-page-nav-dots",
+      "description": "dot rail, one dot per link, scroll-spy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "required": true,
+      "part": "links",
+      "of": [
+        {
+          "name": "anchor",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

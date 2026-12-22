@@ -1,0 +1,192 @@
+/* Global office locations (unique archetype) — page modules. Shared chrome, base reset and icon glyph base come
+   from shared/canon.css. Values lifted from the live clientlibs (container, regional-numbers, promo-container,
+   office-details-promo, the df-root office-locator component styles) and measured with source-spec / measure.mjs
+   at 1440 and 360. The office list is the live page's JS-hydrated (Angular df-root) widget, re-authored as static
+   markup in its captured state ("All" tab, every country expanded). */
+
+/* Open Sans Bold (700): <strong>Phone:</strong> in the office cards; the canon ships 300/400/600 only. */
+@font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 700; font-display: swap;
+  src: url('assets/us-en-offices-html/OpenSans-Bold.woff2') format('woff2'); }
+
+.icon-angle-up::before { content: '\f106'; }
+.icon-map-pointer::before { content: '\e80b'; }
+.icon-office::before { content: '\e800'; }
+.icon-facebook::before { content: '\f09a'; }
+
+/* live root clipping (html overflow-x hidden, body overflow-x clip) */
+html { overflow-x: hidden; }
+body { overflow-x: clip; }
+
+.ol-page { display: flow-root; }
+
+/* ---------- hero: bg image band (container --bg--content-width --bg--bottom-right), intro + region numbers ---------- */
+.ol-hero { background-image: var(--ol-bg-lg); background-repeat: no-repeat; background-size: cover;
+  background-position: bottom right; }
+.ol-hero__inner { box-sizing: border-box; width: 100%; max-width: 1512px; margin: 0 auto; padding: 0 56px; }
+.ol-hero__row { display: flow-root; }
+.ol-hero__col { float: left; box-sizing: border-box; padding: 0 14px; }
+.ol-hero__intro { width: 58.3333%; margin-top: 96px; }
+.ol-hero__title { margin-bottom: 8px; font-size: 40px; font-weight: 300; line-height: normal; }
+.ol-hero__text { margin-bottom: 24px; font-size: 20px; line-height: 30px; }
+.ol-hero__numbers { width: 25%; margin: 96px 0 0 16.6667%; padding: 0 28px; }
+.ol-stats { display: flex; float: right; }
+.ol-stat { position: relative; padding: 0 38px; }
+.ol-stat::before { content: ''; position: absolute; top: 10%; right: 0; width: 1px; height: 80%; border-right: 1px solid #bbbcbc; }
+.ol-stat:last-child::before { display: none; }
+.ol-stat p { margin: 0; font-weight: 600; text-align: center; }
+.ol-stat__num { font-size: 70px; line-height: 70px; }
+.ol-stat__label { font-size: 20px; line-height: 30px; }
+.ol-stat:first-child .ol-stat__label { text-align: right; }
+.ol-stat:last-child .ol-stat__label { text-align: left; }
+.ol-hero__promo-col { width: 58.3333%; margin-bottom: 176px; }
+
+/* "Primary offices of Deloitte Global" (promo-container, office-details variant): hydrates empty; shown < 768 only */
+.ol-primary { display: none; box-sizing: border-box; margin: 0 0 144px; padding: 32px; border-radius: 16px; background: #f7f7f7; }
+.ol-primary__title { margin-bottom: 16px; font-size: 20px; font-weight: 600; line-height: normal; text-align: center; }
+.ol-primary__slide > * { display: flow-root; }
+.ol-primary__slide address { font-style: normal; }
+.ol-primary__slide p { margin: 0 0 16px; }
+
+@media (max-width: 1023px) {
+  .ol-hero { background-position: bottom center; background-size: 120%; background-image: var(--ol-bg-md); }
+  .ol-stats { flex-direction: column; }
+  .ol-stat { padding: 8px 0; border-bottom: 1px solid #bbbcbc; white-space: nowrap; text-align: right; }
+  .ol-stat:last-child { border: 0; }
+  .ol-stat::before { display: none; }
+  .ol-stat p, .ol-stat:last-child .ol-stat__label { text-align: right; }
+}
+@media (max-width: 767px) {
+  .ol-hero { background-size: cover; background-image: var(--ol-bg-sm); }
+  .ol-hero__inner { padding: 0 24px; }
+  .ol-hero__col { width: 100%; }
+  .ol-hero__intro { margin-top: 64px; }
+  .ol-hero__title { font-size: 32px; }
+  .ol-hero__numbers { margin-top: 64px; }
+  .ol-hero__promo-col { margin-bottom: 144px; }
+  .ol-primary { display: flex; flex-direction: column; }
+  .ol-primary__title { font-size: 14px; }  /* measured: 20px where hidden (1440), 14px where shown (360) */
+}
+
+/* ---------- filter bar (filter-v2 advanced filter bar: region tabs ≥ 1024, dropdown button below) ---------- */
+.ol-filter { position: relative; z-index: 2; box-sizing: border-box; height: 72px; border-bottom: 1px solid #707070; background: #fff; }
+.ol-filter.sticky { position: sticky; top: 48px; width: 100%; z-index: 3; }
+.ol-filter__inner { display: flex; align-items: center; box-sizing: border-box; height: 100%; max-width: 1512px;
+  margin: 0 auto; padding: 0 56px; }
+.ol-filter__nav { position: relative; height: 100%; }
+.ol-filter__toggle { display: none; align-items: center; box-sizing: border-box; min-width: 146px; height: 100%; padding: 16px;
+  background: #007cb0; color: #fff; font-size: 16px; line-height: normal; }
+.ol-filter__arrow { display: inline-block; margin: 0 0 0 auto; }
+.ol-filter__arrow i { display: inline-block; font-size: 22px; line-height: normal; transform: rotate(180deg);
+  transition: all .2s ease-out, outline 0s; }
+.ol-filter__toggle[aria-expanded='true'] .ol-filter__arrow i { transform: rotate(0); }
+.ol-filter__tabs { display: flex; align-items: center; height: 100%; line-height: 24px; }
+.ol-filter__tab { height: 100%; }
+.ol-filter__tab a { position: relative; display: flex; align-items: center; height: 100%; padding: 0 26px 0 24px;
+  color: #000; font-size: 16px; transition: all .3s ease, outline 0s; }
+.ol-filter__tab a::after { content: ''; position: absolute; right: 0; width: 0; height: 2em; border-right: 1px solid #bbbcbc; }
+.ol-filter__tab a:hover, .ol-filter__tab a.active { background: #007cb0; color: #fff;
+  -webkit-text-stroke-width: .55px; -webkit-text-stroke-color: currentColor; }
+.ol-filter__tab a.active:hover { background: #00638d; }
+.ol-filter__tab a:hover::after, .ol-filter__tab a.active::after { display: none; }
+
+@media (max-width: 1023px) {
+  .ol-filter { height: auto; }
+  .ol-filter__inner { height: auto; }
+  .ol-filter__toggle { display: flex; }
+  .ol-filter__tabs { position: absolute; top: 3.7em; z-index: 2; display: none; flex-direction: column; box-sizing: border-box;
+    width: 100%; height: auto; padding: 1em .5em .5em; border-radius: 8px; background: #fff; box-shadow: 0 5px 50px #00000029; }
+  .ol-filter__nav.is-open .ol-filter__tabs { display: flex; }
+  .ol-filter__tab { width: 100%; }
+  .ol-filter__tab a { justify-content: space-between; padding: .5em; }
+  .ol-filter__tab a::after { border-right: 0; }
+  .ol-filter__tab a:hover, .ol-filter__tab a.active { background: #f5f5f4; color: #007cb0; }
+}
+@media (max-width: 767px) {
+  .ol-filter__inner { padding: 0 24px; }
+  .ol-filter__toggle { white-space: nowrap; }
+}
+
+/* ---------- office regions (one section per country) ---------- */
+.ol-regions { box-sizing: border-box; max-width: 1512px; margin: 0 auto; padding: 0 56px 32px; }  /* + the widget's trailing empty 2em container */
+.ol-region { display: flow-root; margin-top: 32px; }
+.ol-region:first-child { margin-top: 80px; }
+.ol-region[hidden] { display: none; }
+.ol-region__title { font-size: 32px; font-weight: 600; line-height: 1.287; min-height: 41.1875px; }  /* live h3 box 41.1875 (measure.mjs), ours laid out at 41.1719: 1/64 px per region drifted 2 px over 130 regions */
+.ol-region__title span { margin-left: .5em; font-weight: 400; }
+.ol-region__info { display: flex; line-height: 19px; }
+.ol-region__links, .ol-region__social { margin-top: 12px; }
+.ol-region__links { color: #007cb0; font-weight: 600; }
+.ol-region__links a { color: #0076a8; }
+.ol-region__info li { display: inline-block; margin-bottom: 1em; font-size: 14px; line-height: 1.5; }
+.ol-region__links li { margin-right: 2.86em; }
+.ol-region__links a::before { font-family: var(--font-icon); font-size: 1.7em; font-weight: 400; vertical-align: middle; }
+.ol-region__langs > a:first-child::before { content: '\e80f'; margin-right: 4px; }
+.ol-region__about::before { content: '\e83c'; display: inline-block; margin-right: -4px; padding-right: 4px; }
+.ol-region__contact::before { content: '\e902'; margin-right: 4px; }
+.ol-region__sep { padding: 0 5px; color: #707377; }
+.ol-region__langs > span:last-child { display: none; }
+.ol-region__social li { padding: 0 9px; font-size: 19.2px; }
+.ol-region__social li:first-child { padding-left: 0; }
+.ol-region__social a { color: #000; }
+.ol-region__social a::before { font-size: 1.1em; }
+.ol-region__social a:hover, .ol-region__social a:focus { color: #53565a; transition: .3s ease; }
+.ol-region__lead { margin-bottom: 1em; color: #53565a; font-size: 20px; line-height: 30px; }
+.ol-region__subtitle { display: flow-root; margin-bottom: 16px; font-size: 24px; font-weight: 600; line-height: normal; }
+
+/* link underline-grow hover (office-details-promo / office-region: span::before border grows to 100%) */
+.ol-region__links a span, .ol-office__name span, .ol-office__phone, .ol-office__mail, .ol-office__links span {
+  position: relative; z-index: 1; }
+.ol-region__links a span::before, .ol-office__name span::before, .ol-office__phone::before, .ol-office__mail::before,
+.ol-office__links span::before { content: ''; position: absolute; bottom: 2px; left: 0; z-index: -1; display: flex; width: 0;
+  border-bottom: 2px solid #0076a8; opacity: 0; transition: width .5s ease, opacity .5s ease; }
+.ol-region__links a:hover span::before, .ol-office__name:hover span::before, .ol-office__phone:hover::before,
+.ol-office__mail:hover::before, .ol-office__links a:hover span::before { width: 100%; opacity: 1; }
+
+/* office cards: 3 / 2 / 1 per row (aem grid 4 / 6 / 12 columns), green left rule */
+.ol-offices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+.ol-office { margin-bottom: 48px; padding: 0 16px; border-left: 3px solid #86bc25; }
+.ol-office__name { display: block; color: #0076a8; }
+.ol-office__name h5 { margin: 0 0 16px; color: #007cb0; font-size: 20px; font-weight: 600; line-height: normal; }
+.ol-office__body { line-height: normal; }
+.ol-office__body p { margin: 0 0 1em; line-height: 1.5em; }
+/* authored inline styles in three RTE cards (kept as captured): margin 0 paragraphs, #222 text, a clipped 16px pasted line */
+.ol-office__body p:last-child { margin-bottom: 0; }
+.ol-office__body p.ol-rte-flush { margin: 0; }
+.ol-office__body > p:last-child { margin-top: 1em; }
+.ol-rte-c222 { color: #222; }
+.ol-rte-clip { width: 9000px; height: 16px; clip-path: inset(0); }  /* source: inline height 16px + overflow hidden cuts its own 24px line; painted the same with clip-path */
+.ol-office__body strong { font-weight: 700; }
+.ol-office__body sup { position: relative; top: -.5em; font-size: 75%; line-height: 0; vertical-align: baseline; }
+.ol-office__body a { color: #0076a8; }
+.ol-office__phone { margin-left: 8px; }
+.ol-office__links { display: flex; column-gap: 50.4px; margin-top: 16px; line-height: 1.5em; font-weight: 600; }
+.ol-office__links a { color: #0076a8; font-size: 14px; line-height: 24px; white-space: nowrap; }
+.ol-office__links i { margin-right: 2px; font-size: 1.2em; line-height: inherit; }
+
+@media (max-width: 1023px) {
+  .ol-offices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ol-office { margin-right: 20px; }
+  .ol-region__info { flex-direction: column; }
+  .ol-region__social li { padding: 0 8px; }
+  .ol-region__social li:first-child { padding-left: 0; }
+}
+@media (max-width: 767px) {
+  .ol-regions { padding: 0 24px 32px; }
+  .ol-region:first-child { margin-top: 2.86em; }
+  .ol-region__title { font-size: 24px; font-weight: 500; min-height: 0; }
+  .ol-region__links li { display: block; margin-top: 1.714em; }
+  .ol-region__links li:first-child { margin-top: 0; }
+  .ol-region__lead { font-size: 18px; }
+  .ol-offices { grid-template-columns: minmax(0, 1fr); }
+  .ol-office { margin-right: 0; }
+  .ol-office__links { display: inline-flex; }
+}
+
+/* ---------- back to top (scroll-to-top.css; active once scrollY >= innerHeight, not within 500 px of the end) ---------- */
+.back-to-top { position: fixed; right: 40px; bottom: 76px; z-index: 1500; width: 48px; height: 48px; padding: 0; cursor: pointer;
+  background-color: #000; border: 1px solid #000; border-radius: 100px; opacity: 0; transform: translateY(100px); transition: all .5s ease; }
+.back-to-top::after { content: '\e899'; display: inline-block; color: #fff; font-family: var(--font-icon); font-size: 24px;
+  font-style: normal; font-weight: 400; rotate: -90deg; }
+.back-to-top:focus { outline: 1px dashed #000; }
+.back-to-top--active, .back-to-top:focus { opacity: 1; transform: translateY(0); }
+@media (max-width: 1200px) { .back-to-top { display: none; } }

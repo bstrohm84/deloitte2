@@ -1,0 +1,31 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-text",
+  "title": "Static text",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "legal"
+    },
+    {
+      "name": "subtitle"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "body",
+      "selector": ".static-text-body",
+      "description": "rich text run, 20/30 (18/27 mobile)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "body",
+      "type": "richtext",
+      "required": true,
+      "part": "body"
+    }
+  ]
+}

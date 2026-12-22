@@ -1,0 +1,1484 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-12-18T20:48:33.048Z",
+    "urls": [
+      "https://www.deloitte.com/us/en.html"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      "#header",
+      ".cmp-header__container",
+      ".cmp-header__primary-nav-link",
+      ".cmp-header__logo img",
+      ".cmp-cta__homepage-fixed",
+      ".cmp-cta__homepage-fixed .cmp-cta__bg-img",
+      ".cmp-cta__homepage-fixed .cmp-cta__gradient",
+      ".cmp-cta__homepage-fixed .cmp-cta__overlay",
+      ".cmp-cta__homepage-fixed .cmp-cta__container-content",
+      ".cmp-cta__homepage-fixed h1",
+      ".cmp-cta__homepage-fixed p",
+      ".cmp-cta__homepage-fixed .button-container a",
+      ".cmp-video__homepage",
+      ".cmp-video__homepage video",
+      ".cmp-video__homepage a",
+      ".cmp-sticky-bar--homepage",
+      ".cmp-sticky-bar--homepage h3",
+      ".cmp-sticky-bar--homepage .cmp-sticky-bar__title"
+    ],
+    "props": [
+      "display",
+      "position",
+      "boxSizing",
+      "width",
+      "height",
+      "maxWidth",
+      "margin",
+      "padding",
+      "gap",
+      "backgroundColor",
+      "backgroundImage",
+      "color",
+      "fontFamily",
+      "fontSize",
+      "fontWeight",
+      "lineHeight",
+      "letterSpacing",
+      "textTransform",
+      "textAlign",
+      "borderRadius",
+      "border",
+      "boxShadow",
+      "opacity",
+      "objectFit"
+    ],
+    "allMatches": false,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    "#header",
+    ".cmp-header__container",
+    ".cmp-header__primary-nav-link",
+    ".cmp-header__logo img",
+    ".cmp-cta__homepage-fixed",
+    ".cmp-cta__homepage-fixed .cmp-cta__bg-img",
+    ".cmp-cta__homepage-fixed .cmp-cta__gradient",
+    ".cmp-cta__homepage-fixed .cmp-cta__overlay",
+    ".cmp-cta__homepage-fixed .cmp-cta__container-content",
+    ".cmp-cta__homepage-fixed h1",
+    ".cmp-cta__homepage-fixed p",
+    ".cmp-cta__homepage-fixed .button-container a",
+    ".cmp-video__homepage",
+    ".cmp-video__homepage video",
+    ".cmp-video__homepage a",
+    ".cmp-sticky-bar--homepage",
+    ".cmp-sticky-bar--homepage h3",
+    ".cmp-sticky-bar--homepage .cmp-sticky-bar__title"
+  ],
+  "root": {
+    "https://www.deloitte.com/us/en.html": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 7498,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 5242,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://www.deloitte.com/us/en.html": {
+      "360": {
+        "#header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 48
+            },
+            "visible": true,
+            "text": "Main Menu Select your location",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "360px",
+              "height": "48px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__container": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 48
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "48px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__primary-nav-link": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Who we are",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "24px",
+              "fontWeight": "300",
+              "lineHeight": "36px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__logo img": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 24,
+              "y": 16,
+              "w": 85,
+              "h": 16
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "85px",
+              "height": "15.875px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "0px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 300,
+              "naturalHeight": 56,
+              "currentSrc": "https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 48,
+              "w": 360,
+              "h": 900
+            },
+            "visible": true,
+            "text": "Holding pole position in the race towar…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 14px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .cmp-cta__bg-img": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 900
+            },
+            "visible": true,
+            "text": "Holding pole position in the race towar…",
+            "props": {
+              "display": "flex",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "url(\"https://media.deloitte.com/is/image/deloitte/mclaren-logo?$Responsive$&fmt=webp&fit=stretch,1&wid=375\")",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .cmp-cta__gradient": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 900
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "content-box",
+              "width": "360px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) 50%, rgb(0, 0, 0) 100%)",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .cmp-cta__overlay": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 14,
+              "y": 48,
+              "w": 332,
+              "h": 0
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "332px",
+              "height": "0px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .cmp-cta__container-content": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 360,
+              "h": 900
+            },
+            "visible": true,
+            "text": "Holding pole position in the race towar…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "900px",
+              "maxWidth": "1400px",
+              "margin": "0px",
+              "padding": "120px 24px 60px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed h1": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 522,
+              "w": 312,
+              "h": 132
+            },
+            "visible": true,
+            "text": "Holding pole position in the race towar…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "312px",
+              "height": "132px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "32px",
+              "fontWeight": "300",
+              "lineHeight": "44px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed p": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 670,
+              "w": 312,
+              "h": 96
+            },
+            "visible": true,
+            "text": "McLaren Mastercard Formula 1 Team’s moo…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "312px",
+              "height": "96px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .button-container a": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 85,
+              "y": 799,
+              "w": 189,
+              "h": 40
+            },
+            "visible": true,
+            "text": "Read the full story",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "141.047px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "8px 24px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-video__homepage": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 948,
+              "w": 360,
+              "h": 900
+            },
+            "visible": true,
+            "text": "Our approach Client stories Careers",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-video__homepage video": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 948,
+              "w": 360,
+              "h": 900
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "10px",
+              "fontWeight": "400",
+              "lineHeight": "10px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            }
+          }
+        ],
+        ".cmp-video__homepage a": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 86,
+              "y": 1761,
+              "w": 187,
+              "h": 46
+            },
+            "visible": true,
+            "text": "Our approach",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "107.062px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "12px 40px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(16, 118, 168)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(16, 118, 168)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-sticky-bar--homepage": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 1848,
+              "w": 360,
+              "h": 50
+            },
+            "visible": true,
+            "text": "Our thinking",
+            "props": {
+              "display": "block",
+              "position": "sticky",
+              "boxSizing": "border-box",
+              "width": "360px",
+              "height": "50px",
+              "maxWidth": "none",
+              "margin": "0px 0px 40px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(38, 137, 13)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-sticky-bar--homepage h3": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 1861,
+              "w": 312,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Our thinking",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "312px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(38, 137, 13)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-sticky-bar--homepage .cmp-sticky-bar__title": []
+      },
+      "1440": {
+        "#header": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 48
+            },
+            "visible": true,
+            "text": "Who we are What we do Our Thinking Care…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "1440px",
+              "height": "48px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__container": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 48
+            },
+            "visible": true,
+            "text": "Who we are What we do Our Thinking Care…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "48px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 56px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__primary-nav-link": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 192,
+              "y": 15,
+              "w": 97,
+              "h": 19
+            },
+            "visible": true,
+            "text": "Who we are",
+            "props": {
+              "display": "inline",
+              "position": "relative",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "21px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__logo img": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 56,
+              "y": 16,
+              "w": 86,
+              "h": 16
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "86px",
+              "height": "16.0625px",
+              "maxWidth": "100%",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "0px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            },
+            "img": {
+              "naturalWidth": 300,
+              "naturalHeight": 56,
+              "currentSrc": "https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 48,
+              "w": 1440,
+              "h": 900
+            },
+            "visible": true,
+            "text": "Holding pole position in the race towar…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 14px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .cmp-cta__bg-img": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 900
+            },
+            "visible": true,
+            "text": "Holding pole position in the race towar…",
+            "props": {
+              "display": "flex",
+              "position": "fixed",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "url(\"https://media.deloitte.com/is/image/deloitte/mclaren-mastercard-formula-1-team-1:1920-x-880?$Responsive$&fmt=webp&fit=stretch,1\")",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .cmp-cta__gradient": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 900
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "content-box",
+              "width": "1440px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "linear-gradient(90deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0))",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .cmp-cta__overlay": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 14,
+              "y": 48,
+              "w": 1412,
+              "h": 0
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "1412px",
+              "height": "0px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .cmp-cta__container-content": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 20,
+              "y": 0,
+              "w": 1400,
+              "h": 900
+            },
+            "visible": true,
+            "text": "Holding pole position in the race towar…",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1400px",
+              "height": "900px",
+              "maxWidth": "1400px",
+              "margin": "0px 20px",
+              "padding": "70px 56px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed h1": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 76,
+              "y": 362,
+              "w": 644,
+              "h": 108
+            },
+            "visible": true,
+            "text": "Holding pole position in the race towar…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "644px",
+              "height": "108px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "40px",
+              "fontWeight": "300",
+              "lineHeight": "54px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed p": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 76,
+              "y": 486,
+              "w": 644,
+              "h": 48
+            },
+            "visible": true,
+            "text": "McLaren Mastercard Formula 1 Team’s moo…",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "644px",
+              "height": "48px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-cta__homepage-fixed .button-container a": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 77,
+              "y": 567,
+              "w": 221,
+              "h": 40
+            },
+            "visible": true,
+            "text": "Read the full story",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "141.047px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "8px 40px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-video__homepage": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 948,
+              "w": 1440,
+              "h": 900
+            },
+            "visible": true,
+            "text": "Our approach Client stories Careers",
+            "props": {
+              "display": "block",
+              "position": "relative",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-video__homepage video": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 948,
+              "w": 1440,
+              "h": 900
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "900px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "10px",
+              "fontWeight": "400",
+              "lineHeight": "10px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "cover"
+            }
+          }
+        ],
+        ".cmp-video__homepage a": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 348,
+              "y": 1753,
+              "w": 187,
+              "h": 46
+            },
+            "visible": true,
+            "text": "Our approach",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "107.062px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "12px 40px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(16, 118, 168)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(16, 118, 168)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-sticky-bar--homepage": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 0,
+              "y": 1848,
+              "w": 1440,
+              "h": 48
+            },
+            "visible": true,
+            "text": "Our thinking",
+            "props": {
+              "display": "block",
+              "position": "sticky",
+              "boxSizing": "border-box",
+              "width": "1440px",
+              "height": "48px",
+              "maxWidth": "none",
+              "margin": "0px 0px 80px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(38, 137, 13)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-sticky-bar--homepage h3": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 56,
+              "y": 1860,
+              "w": 1328,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Our thinking",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "1328px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgb(38, 137, 13)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-sticky-bar--homepage .cmp-sticky-bar__title": []
+      }
+    }
+  }
+}

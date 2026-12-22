@@ -1,0 +1,217 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3871,
+    "mode": "overlap"
+  },
+  "heightDelta": 121,
+  "differingPixels": 1094124,
+  "pct": 11.04,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 14.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 27.9
+    },
+    {
+      "y0": 3500,
+      "y1": 3871,
+      "pct": 41.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.88,
+    "differingPixels": 606343,
+    "compared": {
+      "width": 2560,
+      "height": 4025,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 48,
+        "shift": -42,
+        "cumulative": -42
+      },
+      {
+        "y": 492,
+        "shift": -42,
+        "cumulative": -84
+      },
+      {
+        "y": 1088,
+        "shift": -10,
+        "cumulative": -94
+      },
+      {
+        "y": 1138,
+        "shift": -40,
+        "cumulative": -134
+      },
+      {
+        "y": 2974,
+        "shift": -20,
+        "cumulative": -154
+      },
+      {
+        "y": 3992,
+        "shift": 33,
+        "cumulative": -121
+      }
+    ],
+    "maxOffset": 154,
+    "totalShift": 187,
+    "insertedRows": 33,
+    "deletedRows": 154,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 12.8,
+        "unaligned": 14.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 7.1,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 10.1,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 27.9
+      },
+      {
+        "y0": 3500,
+        "y1": 3992,
+        "pct": 7.9,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 187,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 187px total — −42px at y=48, −42px at y=492, −10px at y=1088, −40px at y=1138, −20px at y=2974, +33px at y=3992 (bound 40px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "ef90072f8ee0cf92",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "2a6af7df07df3b88",
+      "instruments": "5014c7b0f991df80",
+      "page content": "716cf73592c98764",
+      "shared code": "75d6b134435910fb",
+      "block static-band": "6ee749e6389519fa",
+      "block static-fab": "2977187482e8f935",
+      "block static-feedback": "e1d090d6424b043d",
+      "block static-hero": "58d09bb0652fdedb",
+      "block static-sticky": "b4168c2ff37b1b65",
+      "block static-text": "e9cbbdd2a9223fc2",
+      "block static-title": "cee08417aee04e1a"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 84,
+          "controls": 57,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T18:24:02.951Z"
+  }
+}

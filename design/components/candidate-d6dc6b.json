@@ -1,0 +1,18 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-d6dc6b",
+  "title": "breadcrumb",
+  "properties": [
+    {
+      "name": "trail",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

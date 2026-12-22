@@ -1,0 +1,33 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-48603d",
+  "title": "event-details-header-banner",
+  "properties": [
+    {
+      "name": "background",
+      "type": "image"
+    },
+    {
+      "name": "event-type",
+      "type": "text"
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "required": true
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "time",
+      "type": "text"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

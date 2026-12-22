@@ -1,0 +1,33 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "landing-collage",
+  "title": "Landing collage",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".landing-collage-item",
+      "description": "one picture of the collage",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "pictures",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

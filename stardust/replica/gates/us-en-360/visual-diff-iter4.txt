@@ -1,0 +1,675 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/us-en-360/vdiff-iter4/
+source side: the live snapshot stardust/replica/gates/us-en-360/live-snapshot.json (frozen 2026-12-18T21:05:20.052Z) — no live navigation; proto-full.png = stardust/replica/gates/us-en-360/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5904,
+  "textLen": 1993,
+  "images": [
+   {
+    "src": "deloitte.svg",
+    "natural": "300x56",
+    "rendered": "85x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "deloitte-print.png",
+    "natural": "182x34",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Blog.svg",
+    "natural": "160x160",
+    "rendered": "16x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aa-pulse-blog-sec-regulation-sox-1920x880:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off&wid=320&hei=213",
+    "natural": "320x213",
+    "rendered": "280x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "insights.svg",
+    "natural": "400x184",
+    "rendered": "70x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US189549_Banner-1920x880:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off&wid=320&hei=213",
+    "natural": "320x213",
+    "rendered": "280x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "insights.svg",
+    "natural": "400x184",
+    "rendered": "70x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US189325_Banner-1920x880:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off&wid=320&hei=213",
+    "natural": "320x213",
+    "rendered": "280x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "insights.svg",
+    "natural": "400x184",
+    "rendered": "70x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AMER189387_Banner-1920x880:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off&wid=320&hei=213",
+    "natural": "320x213",
+    "rendered": "280x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "healthcare-hub-page-promo?$Responsive$&wid=375&fmt=webp&fit=stretch,1&dpr=on",
+    "natural": "360x270",
+    "rendered": "312x208",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "financial-services-provider-250?$Responsive$&wid=375&fmt=webp&fit=stretch,1&dpr=on",
+    "natural": "360x270",
+    "rendered": "257x172",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpp-wnba-v2?$Responsive$&wid=375&fmt=webp&fit=stretch,1&dpr=on",
+    "natural": "360x270",
+    "rendered": "257x172",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "careers-800x600?$Responsive$&fmt=webp&fit=stretch,1&wid=320&dpr=off",
+    "natural": "320x240",
+    "rendered": "312x234",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "200x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "2.2_Deloitte_Logo.png",
+    "natural": "200x41",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=211036876&Ver=2&mid=2d4e9c41-7fb4-4ef4-8d6b-08d608bad953&bo=1&sid=8971dc80fb2411f1b0aea521e0d459f8&vid=89729e90fb2411f184f8a3e3022e533c&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=360&sh=900&sc=24&tl=Deloitte%20US%20%7C%20Together%20Makes%20Progress&p=https%3A%2F%2Fwww.deloitte.com%2Fus%2Fen.html&r=&lt=1625&evt=pageLoad&sv=2&cdb=AQER&rn=731713",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "?adv=13ig8ev&ct=0:5psd7sl&fmt=3",
+    "natural": "1x1",
+    "rendered": "1x1",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Holding pole position in the rac",
+    "color": "rgb(208, 208, 206)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Connecting the dots. That’s how ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our thinking",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The latest from Deloitte",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Auditor attestation rules could ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Exploring an engagement opportun",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Beyond the single-model enterpri",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "2026 Deloitte Holiday Retail Sur",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our work",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Careers",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Join us",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-title",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "vjs-fluid",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "cmp-title",
+    "width": 276,
+    "left": 42
+   },
+   {
+    "sel": "cmp-title",
+    "width": 304,
+    "left": 28
+   },
+   {
+    "sel": "cmp-title",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-title",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-promo__content",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-promo__content",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-promo__content",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-promo__content",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-title",
+    "width": 312,
+    "left": 24
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5905,
+  "textLen": 2014,
+  "images": [
+   {
+    "src": "deloitte.svg",
+    "natural": "300x56",
+    "rendered": "85x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "Blog.svg",
+    "natural": "160x160",
+    "rendered": "16x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aa-pulse-blog-sec-regulation-sox-1920x880_720-x-480.webp",
+    "natural": "320x213",
+    "rendered": "280x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "insights.svg",
+    "natural": "400x184",
+    "rendered": "70x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US189549_Banner-1920x880_720-x-480.webp",
+    "natural": "320x213",
+    "rendered": "280x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "insights.svg",
+    "natural": "400x184",
+    "rendered": "70x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US189325_Banner-1920x880_720-x-480.webp",
+    "natural": "320x213",
+    "rendered": "280x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "insights.svg",
+    "natural": "400x184",
+    "rendered": "70x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AMER189387_Banner-1920x880_720-x-480.webp",
+    "natural": "320x213",
+    "rendered": "280x186",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "healthcare-hub-page-promo-sm.webp",
+    "natural": "375x282",
+    "rendered": "312x208",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "financial-services-provider-250-sm.webp",
+    "natural": "375x282",
+    "rendered": "257x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpp-wnba-v2-sm.webp",
+    "natural": "375x282",
+    "rendered": "257x171",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "careers-800x600-sm.webp",
+    "natural": "320x240",
+    "rendered": "312x234",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "200x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "1x1",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Holding pole position in the rac",
+    "color": "rgb(208, 208, 206)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Connecting the dots. That’s how ",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our thinking",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The latest from Deloitte",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Auditor attestation rules could ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Exploring an engagement opportun",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Beyond the single-model enterpri",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "2026 Deloitte Holiday Retail Sur",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our work",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Careers",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Join us",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-fixed__text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "video-hero__text",
+    "width": 304,
+    "left": 28
+   },
+   {
+    "sel": "promo-card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "promo-card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "promo-card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "promo-card",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "story-slide__text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "story-slide__text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "story-slide__text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "feature-split__text",
+    "width": 312,
+    "left": 24
+   }
+  ]
+ }
+}

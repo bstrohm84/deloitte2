@@ -1,0 +1,216 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-insights-multimedia-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-insights-multimedia-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3400,
+    "mode": "overlap"
+  },
+  "heightDelta": 44,
+  "differingPixels": 151589,
+  "pct": 12.38,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/us-en-insights-multimedia-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 16.31,
+  "textBoxes": 70,
+  "textPixels": 323322,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 24.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 20
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 14
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 11.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3400,
+      "pct": 8.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.04,
+    "differingPixels": 50109,
+    "compared": {
+      "width": 360,
+      "height": 3444,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 785,
+        "shift": -25,
+        "cumulative": -25
+      },
+      {
+        "y": 1286,
+        "shift": -19,
+        "cumulative": -44
+      }
+    ],
+    "maxOffset": 44,
+    "totalShift": 44,
+    "insertedRows": 0,
+    "deletedRows": 44,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.6,
+        "unaligned": 24.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.2,
+        "unaligned": 20
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1.5,
+        "unaligned": 14
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.5,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.3,
+        "unaligned": 11.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3444,
+        "pct": 1.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-insights-multimedia-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 34,
+    "totalShift": 44,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 44px total — −25px at y=785, −19px at y=1286 (bound 34px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/multimedia",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/multimedia",
+      "source": "https://www.deloitte.com/us/en/insights/multimedia.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "a1a9515d7da73b91",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "aa9f6213333e3c19",
+      "instruments": "5014c7b0f991df80",
+      "page content": "c3a8c24288763fcd",
+      "shared code": "75d6b134435910fb",
+      "block ins-centers": "311f748496f91083",
+      "block ins-intro": "22c0732d98b2569e"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 5,
+          "textNodes": 44,
+          "controls": 33,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 40,
+          "controls": 33,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:50:38.434Z"
+  }
+}

@@ -1,0 +1,53 @@
+/* perspective link list (live link-list v3, border--left border--theme-green) in the 7/12 column */
+.static-links {
+  display: flow-root;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto 32px;
+  padding: 0 24px;
+}
+
+.static-links .static-links-body {
+  padding: 0 14px 0 24px;
+  border-left: 3px solid #86bc25;
+}
+
+.static-links :is(h2, h3, h4, h5, h6) {
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.static-links ul {
+  margin-bottom: -8px;
+  padding-left: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  list-style-type: disc;
+}
+
+.static-links li {
+  margin-bottom: 8px;
+  line-height: 24px;
+}
+
+.static-links a {
+  color: var(--c-link);
+}
+
+.static-links a:hover {
+  text-decoration: underline;
+}
+
+.static-links .icon-external-link {
+  font-size: 16px;
+}
+
+@media (width >= 768px) {
+  .static-links {
+    width: min(812px, calc((min(100%, 1512px) - 112px) * 7 / 12));
+    margin-bottom: 64px;
+    padding: 0 56px;
+  }
+}

@@ -1,0 +1,5686 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:39:10.589Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/us-en-careers-deloitte-open-talent-faqs-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T12:36:30.405Z",
+   "contentHash": "sha256:d14d4e97900ecccbac1641d5daea5fe0aa872432f6a15cde77a110b9ff05c2e5"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html",
+  "at": "2026-12-19T12:36:30.405Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 7422,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-oe-search-bar > div#cmp-advanced-search > button#search-button",
+    "x": 220,
+    "y": 14,
+    "w": 20,
+    "h": 20,
+    "n": 1119,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__user-login > a",
+    "x": 268,
+    "y": 13,
+    "w": 20,
+    "h": 22,
+    "n": 1136,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-share-bar__container > div.cmp-share-bar__print > a.cmp-share-bar__print-link",
+    "x": 264,
+    "y": -52,
+    "w": 16,
+    "h": 32,
+    "n": 1254,
+    "text": "print",
+    "href": "window.print();"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-linkedin",
+    "x": 313,
+    "y": -52,
+    "w": 32,
+    "h": 32,
+    "n": 1263,
+    "text": "share on linkedin open in new window",
+    "href": "/us/en/careers/deloitte-open-talent-faqs.html"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-twitter",
+    "x": 353,
+    "y": -52,
+    "w": 32,
+    "h": 32,
+    "n": 1265,
+    "text": "share on twitter open in new window",
+    "href": "/us/en/careers/deloitte-open-talent-faqs.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cq-dd-image > div#image-v3-1e957882 > img.cmp-image__image",
+    "x": 0,
+    "y": 48,
+    "w": 360,
+    "h": 200,
+    "n": 1281,
+    "text": "",
+    "file": "deloitte-open-talent-faq-banner-1920-360"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-ea196ae > h1.cmp-title__text",
+    "x": 24,
+    "y": 288,
+    "w": 312,
+    "h": 86,
+    "n": 1289,
+    "level": 1,
+    "text": "deloitte open talent faqs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-ea196ae > h1.cmp-title__text > span",
+    "x": 24,
+    "y": 288,
+    "w": 297,
+    "h": 86,
+    "n": 1290,
+    "text": "Deloitte Open Talent FAQs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.subtitle-v2.title > div#subtitle-v2-ce53b3d0 > h2.cmp-subtitle__text",
+    "x": 24,
+    "y": 398,
+    "w": 312,
+    "h": 48,
+    "n": 1293,
+    "level": 2,
+    "text": "get answers to your questions about contractor opportunities at deloitte."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#subtitle-v2-ce53b3d0 > h2.cmp-subtitle__text > span",
+    "x": 24,
+    "y": 398,
+    "w": 299,
+    "h": 48,
+    "n": 1294,
+    "text": "Get answers to your questions about contractor opportunities at Deloitte."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-share-bar__container > div.cmp-share-bar__print > a.cmp-share-bar__print-link",
+    "x": 24,
+    "y": 505,
+    "w": 16,
+    "h": 32,
+    "n": 1301,
+    "text": "print",
+    "href": "window.print();"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-linkedin",
+    "x": 73,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "n": 1310,
+    "text": "share on linkedin open in new window",
+    "href": "/us/en/careers/deloitte-open-talent-faqs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-twitter",
+    "x": 113,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "n": 1312,
+    "text": "share on twitter open in new window",
+    "href": "/us/en/careers/deloitte-open-talent-faqs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-facebook",
+    "x": 153,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "n": 1314,
+    "text": "share on facebook open in new window",
+    "href": "/us/en/careers/deloitte-open-talent-faqs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-pinterest",
+    "x": 193,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "n": 1316,
+    "text": "share on pinterest open in new window",
+    "href": "/us/en/careers/deloitte-open-talent-faqs.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-email",
+    "x": 233,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "n": 1318,
+    "text": "share on email open in new window",
+    "href": "/us/en/careers/deloitte-open-talent-faqs.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cq-dd-image > div#image-v3-fb480da0 > img.cmp-image__image",
+    "x": 24,
+    "y": 580,
+    "w": 312,
+    "h": 312,
+    "n": 1324,
+    "text": "question mark made of “who/what/when/where/how/why” words on",
+    "file": "us-question-mark-how"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-cc27b4b4 > div#the-what > h3",
+    "x": 24,
+    "y": 924,
+    "w": 312,
+    "h": 32,
+    "n": 1329,
+    "level": 3,
+    "text": "the \"what\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-what > p > b",
+    "x": 24,
+    "y": 975,
+    "w": 207,
+    "h": 19,
+    "n": 1331,
+    "text": "What is Deloitte Open Talent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-cc27b4b4 > div#the-what > p",
+    "x": 24,
+    "y": 1013,
+    "w": 312,
+    "h": 96,
+    "n": 1332,
+    "text": "Deloitte Open Talent is a community of independent and freelance professionals w"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-cc27b4b4 > div#the-what > p",
+    "x": 24,
+    "y": 1125,
+    "w": 312,
+    "h": 168,
+    "n": 1333,
+    "text": "Professionals in the community have the flexibility to continue to build their o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-what > p > b",
+    "x": 24,
+    "y": 1310,
+    "w": 286,
+    "h": 46,
+    "n": 1335,
+    "text": "Can I be considered for a traditional role through Deloitte Open Talent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-cc27b4b4 > div#the-what > p",
+    "x": 24,
+    "y": 1373,
+    "w": 312,
+    "h": 144,
+    "n": 1336,
+    "text": "Deloitte Open Talent is not designed to be an avenue to full-time employment. We"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-cc27b4b4 > div#the-what > p",
+    "x": 24,
+    "y": 1533,
+    "w": 312,
+    "h": 72,
+    "n": 1337,
+    "text": "If you are interested in full-time employment, please visit our ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-what > p > a",
+    "x": 24,
+    "y": 1558,
+    "w": 296,
+    "h": 46,
+    "n": 1338,
+    "text": "job search site",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-100ae759 > div#the-why > h3",
+    "x": 24,
+    "y": 1645,
+    "w": 312,
+    "h": 32,
+    "n": 1342,
+    "level": 3,
+    "text": "the \"why\""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-100ae759 > div#the-why > h3",
+    "x": 24,
+    "y": 1693,
+    "w": 312,
+    "h": 108,
+    "n": 1343,
+    "level": 3,
+    "text": "why would someone choose to engage with deloitte as open talent rather than as a traditional employee?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-why > h3 > b",
+    "x": 24,
+    "y": 1701,
+    "w": 308,
+    "h": 94,
+    "n": 1344,
+    "text": "Why would someone choose to engage with Deloitte as open talent rather than as a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-100ae759 > div#the-why > p",
+    "x": 24,
+    "y": 1817,
+    "w": 312,
+    "h": 144,
+    "n": 1345,
+    "text": "Deloitte Open Talent is a great option for talented professionals not interested"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-100ae759 > div#the-why > p",
+    "x": 24,
+    "y": 1977,
+    "w": 312,
+    "h": 192,
+    "n": 1346,
+    "text": "Maybe you have your own business and work for multiple clients. Maybe you prefer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-100ae759 > div#the-why > p",
+    "x": 24,
+    "y": 2185,
+    "w": 312,
+    "h": 96,
+    "n": 1347,
+    "text": "Whatever your reason, Deloitte Open Talent is for you if you want to make a prof"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-a7ec8255 > div#the-how > h3",
+    "x": 24,
+    "y": 2321,
+    "w": 312,
+    "h": 32,
+    "n": 1351,
+    "level": 3,
+    "text": "the \"how\""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-a7ec8255 > div#the-how > h3",
+    "x": 24,
+    "y": 2369,
+    "w": 312,
+    "h": 72,
+    "n": 1352,
+    "level": 3,
+    "text": "how can i become a member of the deloitte open talent community?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-how > h3 > b",
+    "x": 24,
+    "y": 2377,
+    "w": 282,
+    "h": 58,
+    "n": 1353,
+    "text": "How can I become a member of the Deloitte Open Talent community?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-a7ec8255 > div#the-how > p",
+    "x": 24,
+    "y": 2457,
+    "w": 312,
+    "h": 336,
+    "n": 1354,
+    "text": "Deloitte Open Talent is looking to build a community of contracting professional"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-how > p > b",
+    "x": 24,
+    "y": 2810,
+    "w": 306,
+    "h": 70,
+    "n": 1356,
+    "text": "Can I work with other organizations in a similar capacity while I’m part of the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-a7ec8255 > div#the-how > p",
+    "x": 24,
+    "y": 2897,
+    "w": 312,
+    "h": 168,
+    "n": 1357,
+    "text": "Absolutely! Many individuals working in an open talent capacity work with multip"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > h3",
+    "x": 24,
+    "y": 3105,
+    "w": 312,
+    "h": 32,
+    "n": 1361,
+    "level": 3,
+    "text": "the details"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > h3",
+    "x": 24,
+    "y": 3153,
+    "w": 312,
+    "h": 36,
+    "n": 1362,
+    "level": 3,
+    "text": "what is the interview process like?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > h3 > b",
+    "x": 24,
+    "y": 3161,
+    "w": 276,
+    "h": 22,
+    "n": 1363,
+    "text": "What is the interview process like?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 3205,
+    "w": 312,
+    "h": 240,
+    "n": 1364,
+    "text": "Once you find a specific opportunity you are interested in pursuing, you can app"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > p > b",
+    "x": 24,
+    "y": 3462,
+    "w": 292,
+    "h": 22,
+    "n": 1366,
+    "text": "What is the contracting process like?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 3501,
+    "w": 312,
+    "h": 288,
+    "n": 1367,
+    "text": "Once the interview process is complete and you are aligned with a Deloitte proje"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 3805,
+    "w": 312,
+    "h": 144,
+    "n": 1368,
+    "text": "For independent contractors, MBO Partners (MBO) has been selected to manage many"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 3965,
+    "w": 312,
+    "h": 96,
+    "n": 1369,
+    "text": "A Deloitte Open Talent team member will confirm your specific contracting arrang"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > p > b",
+    "x": 24,
+    "y": 4078,
+    "w": 259,
+    "h": 22,
+    "n": 1371,
+    "text": "What is the onboarding process?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 4117,
+    "w": 312,
+    "h": 336,
+    "n": 1372,
+    "text": "Once your contracting process is complete and are ready to start your assignment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > p > b",
+    "x": 24,
+    "y": 4470,
+    "w": 281,
+    "h": 46,
+    "n": 1374,
+    "text": "How do I get paid when I work with Deloitte Open Talent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 4533,
+    "w": 312,
+    "h": 72,
+    "n": 1375,
+    "text": "Contractor pay rates will vary based on current market rates for the skills requ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 4621,
+    "w": 312,
+    "h": 168,
+    "n": 1376,
+    "text": "Contractors are typically paid on a fixed-fee basis or based on time and materia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > p > b",
+    "x": 24,
+    "y": 4806,
+    "w": 240,
+    "h": 46,
+    "n": 1378,
+    "text": "What are the hours and travel commitments like?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 4869,
+    "w": 312,
+    "h": 96,
+    "n": 1379,
+    "text": "Hours and travel requirements vary greatly depending on the individual project o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > p > b",
+    "x": 24,
+    "y": 4982,
+    "w": 279,
+    "h": 46,
+    "n": 1381,
+    "text": "Am I eligible for vacation, holidays, and benefits?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 5045,
+    "w": 312,
+    "h": 96,
+    "n": 1382,
+    "text": "Members of the Deloitte Open Talent community are not employees of Deloitte and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > p > b",
+    "x": 24,
+    "y": 5158,
+    "w": 292,
+    "h": 70,
+    "n": 1384,
+    "text": "How can I stay connected to Deloitte Open Talent when I’m not actively engaged o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 5245,
+    "w": 312,
+    "h": 168,
+    "n": 1385,
+    "text": "You can expect to hear from us in between projects, and we hope to hear from you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > p > b",
+    "x": 24,
+    "y": 5430,
+    "w": 268,
+    "h": 46,
+    "n": 1387,
+    "text": "Who can I contact with additional questions?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-3586619 > div#the-details > p",
+    "x": 24,
+    "y": 5493,
+    "w": 312,
+    "h": 72,
+    "n": 1388,
+    "text": "Feel free to reach out to with any questions about Deloitte Open Talent."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#the-details > p > a",
+    "x": 43,
+    "y": 5518,
+    "w": 189,
+    "h": 22,
+    "n": 1389,
+    "text": "opentalent@deloitte.com",
+    "href": "opentalent@deloitte.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.cmp-title.font-size-h3 > h3",
+    "x": 24,
+    "y": 5725,
+    "w": 312,
+    "h": 43,
+    "n": 1463,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5801,
+    "w": 143,
+    "h": 30,
+    "n": 1469,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5850,
+    "w": 105,
+    "h": 30,
+    "n": 1471,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5899,
+    "w": 113,
+    "h": 30,
+    "n": 1473,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5948,
+    "w": 108,
+    "h": 30,
+    "n": 1475,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5997,
+    "w": 140,
+    "h": 30,
+    "n": 1477,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 6069,
+    "w": 96,
+    "h": 24,
+    "n": 1480,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 6112,
+    "w": 79,
+    "h": 19,
+    "n": 1483,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 6152,
+    "w": 51,
+    "h": 19,
+    "n": 1485,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 6192,
+    "w": 62,
+    "h": 19,
+    "n": 1487,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 6232,
+    "w": 54,
+    "h": 19,
+    "n": 1489,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 6293,
+    "w": 101,
+    "h": 24,
+    "n": 1492,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 6336,
+    "w": 58,
+    "h": 19,
+    "n": 1495,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 6376,
+    "w": 101,
+    "h": 19,
+    "n": 1497,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 6416,
+    "w": 45,
+    "h": 19,
+    "n": 1499,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 6477,
+    "w": 89,
+    "h": 24,
+    "n": 1502,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 6520,
+    "w": 89,
+    "h": 19,
+    "n": 1505,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 6560,
+    "w": 84,
+    "h": 19,
+    "n": 1507,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 6600,
+    "w": 44,
+    "h": 19,
+    "n": 1511,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title-v2.font-weight__regular > div.cmp-title > h5.cmp-title__text",
+    "x": 24,
+    "y": 6717,
+    "w": 184,
+    "h": 19,
+    "n": 1520,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 24,
+    "y": 6747,
+    "w": 24,
+    "h": 22,
+    "n": 1523,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 64,
+    "y": 6747,
+    "w": 24,
+    "h": 22,
+    "n": 1526,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 104,
+    "y": 6747,
+    "w": 24,
+    "h": 22,
+    "n": 1529,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 144,
+    "y": 6747,
+    "w": 24,
+    "h": 22,
+    "n": 1532,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 184,
+    "y": 6747,
+    "w": 24,
+    "h": 22,
+    "n": 1535,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6860,
+    "w": 76,
+    "h": 17,
+    "n": 1544,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 6860,
+    "w": 42,
+    "h": 17,
+    "n": 1546,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6894,
+    "w": 141,
+    "h": 17,
+    "n": 1548,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 6894,
+    "w": 95,
+    "h": 17,
+    "n": 1550,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 6928,
+    "w": 89,
+    "h": 17,
+    "n": 1554,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6962,
+    "w": 193,
+    "h": 17,
+    "n": 1556,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6996,
+    "w": 167,
+    "h": 17,
+    "n": 1558,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7030,
+    "w": 263,
+    "h": 17,
+    "n": 1560,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 7072,
+    "w": 312,
+    "h": 18,
+    "n": 1568,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 94,
+    "y": 7072,
+    "w": 73,
+    "h": 17,
+    "n": 1569,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 7102,
+    "w": 312,
+    "h": 252,
+    "n": 1572,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 153,
+    "y": 7318,
+    "w": 138,
+    "h": 17,
+    "n": 1573,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 5,
+    "textNodes": 79,
+    "controls": 48,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ul.cmp-share-bar__list.no-padding",
+     "path": "div.cmp-share-bar__container > ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-linkedin",
+     "text": "",
+     "cutMin": 9,
+     "cutMax": 9
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ul.cmp-share-bar__list.no-padding",
+     "path": "div.cmp-share-bar__container > ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-twitter",
+     "text": "",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs",
+  "at": "2026-12-19T17:39:10.526Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7588,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-left > a.site-header-logo",
+    "x": 24,
+    "y": 8,
+    "w": 85,
+    "h": 32,
+    "text": "deloitte",
+    "href": "/us/en"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-search > button",
+    "x": 220,
+    "y": 10,
+    "w": 28,
+    "h": 28,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-login > a.site-header-icon-link",
+    "x": 268,
+    "y": 12,
+    "w": 20,
+    "h": 24,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-hero-image-lg > picture > img",
+    "x": 0,
+    "y": 48,
+    "w": 360,
+    "h": 200,
+    "text": "",
+    "file": "media_147603de0c575144d1abbb5099d352301c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.intro > div.program-text-body > h1#deloitte-open-talent-faqs",
+    "x": 24,
+    "y": 288,
+    "w": 312,
+    "h": 86,
+    "level": 1,
+    "text": "deloitte open talent faqs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.intro > div.program-text-body > h2#get-answers-to-your-questions-about-contractor-opportunities-at-deloitte",
+    "x": 24,
+    "y": 398,
+    "w": 312,
+    "h": 48,
+    "level": 2,
+    "text": "get answers to your questions about contractor opportunities at deloitte."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-share-bar > div.program-share-printwrap > a.program-share-print",
+    "x": 24,
+    "y": 505,
+    "w": 16,
+    "h": 32,
+    "text": "print",
+    "href": "/us/en/careers/deloitte-open-talent-faqs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-share-list > li > a.program-share-btn.program-share-linkedin",
+    "x": 73,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "text": "share on linkedin open in new window",
+    "href": "/shareArticle"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-share-list > li > a.program-share-btn.program-share-twitter",
+    "x": 113,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "text": "share on twitter open in new window",
+    "href": "/intent/tweet"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-share-list > li > a.program-share-btn.program-share-facebook",
+    "x": 153,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "text": "share on facebook open in new window",
+    "href": "/sharer/sharer.php"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-share-list > li > a.program-share-btn.program-share-pinterest",
+    "x": 193,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "text": "share on pinterest open in new window",
+    "href": "/pin/create/button/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-share-list > li > a.program-share-btn.program-share-email",
+    "x": 233,
+    "y": 505,
+    "w": 32,
+    "h": 32,
+    "text": "share on email open in new window",
+    "href": ""
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.program-share-group > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": -67,
+    "w": 224,
+    "h": 66,
+    "text": "search opportunities",
+    "href": "/careersDOT/SearchJobs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.program-share-bar.program-share-bar-sticky > div.program-share-printwrap > a.program-share-print",
+    "x": 248,
+    "y": -67,
+    "w": 16,
+    "h": 32,
+    "text": "print",
+    "href": "/us/en/careers/deloitte-open-talent-faqs"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > picture > img",
+    "x": 24,
+    "y": 580,
+    "w": 312,
+    "h": 312,
+    "text": "question mark made of “who/what/when/where/how/why” words on",
+    "file": "media_15a236151fad7cbc6655fc6dd67c427ef9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > h3#the-what",
+    "x": 24,
+    "y": 932,
+    "w": 312,
+    "h": 36,
+    "level": 3,
+    "text": "the \"what\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 985,
+    "w": 236,
+    "h": 22,
+    "text": "What is Deloitte Open Talent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 1024,
+    "w": 312,
+    "h": 96,
+    "text": "Deloitte Open Talent is a community of independent and freelance professionals w"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 1136,
+    "w": 312,
+    "h": 168,
+    "text": "Professionals in the community have the flexibility to continue to build their o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 1321,
+    "w": 286,
+    "h": 46,
+    "text": "Can I be considered for a traditional role through Deloitte Open Talent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 1384,
+    "w": 312,
+    "h": 144,
+    "text": "Deloitte Open Talent is not designed to be an avenue to full-time employment. We"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 1544,
+    "w": 312,
+    "h": 72,
+    "text": "If you are interested in full-time employment, please visit our ."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > a",
+    "x": 24,
+    "y": 1569,
+    "w": 296,
+    "h": 46,
+    "text": "job search site",
+    "href": "/"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > h3#the-why",
+    "x": 24,
+    "y": 1672,
+    "w": 312,
+    "h": 36,
+    "level": 3,
+    "text": "the \"why\""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > h3#why-would-someone-choose-to-engage-with-deloitte-as-open-talent-rather-than-as-a-traditional-employee",
+    "x": 24,
+    "y": 1724,
+    "w": 312,
+    "h": 117,
+    "level": 3,
+    "text": "why would someone choose to engage with deloitte as open talent rather than as a traditional employee?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > h3#why-would-someone-choose-to-engage-with-deloitte-as-open-talent-rather-than-as-a-traditional-employee > strong",
+    "x": 24,
+    "y": 1734,
+    "w": 308,
+    "h": 100,
+    "text": "Why would someone choose to engage with Deloitte as open talent rather than as a"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 1857,
+    "w": 312,
+    "h": 144,
+    "text": "Deloitte Open Talent is a great option for talented professionals not interested"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 2017,
+    "w": 312,
+    "h": 192,
+    "text": "Maybe you have your own business and work for multiple clients. Maybe you prefer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 2225,
+    "w": 312,
+    "h": 96,
+    "text": "Whatever your reason, Deloitte Open Talent is for you if you want to make a prof"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > h3#the-how",
+    "x": 24,
+    "y": 2377,
+    "w": 312,
+    "h": 36,
+    "level": 3,
+    "text": "the \"how\""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > h3#how-can-i-become-a-member-of-the-deloitte-open-talent-community",
+    "x": 24,
+    "y": 2429,
+    "w": 312,
+    "h": 78,
+    "level": 3,
+    "text": "how can i become a member of the deloitte open talent community?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > h3#how-can-i-become-a-member-of-the-deloitte-open-talent-community > strong",
+    "x": 24,
+    "y": 2439,
+    "w": 282,
+    "h": 61,
+    "text": "How can I become a member of the Deloitte Open Talent community?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 2523,
+    "w": 312,
+    "h": 336,
+    "text": "Deloitte Open Talent is looking to build a community of contracting professional"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 2876,
+    "w": 306,
+    "h": 70,
+    "text": "Can I work with other organizations in a similar capacity while I’m part of the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 2963,
+    "w": 312,
+    "h": 168,
+    "text": "Absolutely! Many individuals working in an open talent capacity work with multip"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > h3#the-details",
+    "x": 24,
+    "y": 3187,
+    "w": 312,
+    "h": 36,
+    "level": 3,
+    "text": "the details"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > h3#what-is-the-interview-process-like",
+    "x": 24,
+    "y": 3239,
+    "w": 312,
+    "h": 39,
+    "level": 3,
+    "text": "what is the interview process like?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > h3#what-is-the-interview-process-like > strong",
+    "x": 24,
+    "y": 3249,
+    "w": 276,
+    "h": 22,
+    "text": "What is the interview process like?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 3294,
+    "w": 312,
+    "h": 240,
+    "text": "Once you find a specific opportunity you are interested in pursuing, you can app"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 3551,
+    "w": 292,
+    "h": 22,
+    "text": "What is the contracting process like?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 3590,
+    "w": 312,
+    "h": 288,
+    "text": "Once the interview process is complete and you are aligned with a Deloitte proje"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 3894,
+    "w": 312,
+    "h": 144,
+    "text": "For independent contractors, MBO Partners (MBO) has been selected to manage many"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 4054,
+    "w": 312,
+    "h": 96,
+    "text": "A Deloitte Open Talent team member will confirm your specific contracting arrang"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 4167,
+    "w": 259,
+    "h": 22,
+    "text": "What is the onboarding process?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 4206,
+    "w": 312,
+    "h": 336,
+    "text": "Once your contracting process is complete and are ready to start your assignment"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 4559,
+    "w": 281,
+    "h": 46,
+    "text": "How do I get paid when I work with Deloitte Open Talent?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 4622,
+    "w": 312,
+    "h": 72,
+    "text": "Contractor pay rates will vary based on current market rates for the skills requ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 4710,
+    "w": 312,
+    "h": 168,
+    "text": "Contractors are typically paid on a fixed-fee basis or based on time and materia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 4895,
+    "w": 240,
+    "h": 46,
+    "text": "What are the hours and travel commitments like?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 4958,
+    "w": 312,
+    "h": 96,
+    "text": "Hours and travel requirements vary greatly depending on the individual project o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 5071,
+    "w": 279,
+    "h": 46,
+    "text": "Am I eligible for vacation, holidays, and benefits?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 5134,
+    "w": 312,
+    "h": 96,
+    "text": "Members of the Deloitte Open Talent community are not employees of Deloitte and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 5247,
+    "w": 292,
+    "h": 70,
+    "text": "How can I stay connected to Deloitte Open Talent when I’m not actively engaged o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 5334,
+    "w": 312,
+    "h": 168,
+    "text": "You can expect to hear from us in between projects, and we hope to hear from you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > strong",
+    "x": 24,
+    "y": 5519,
+    "w": 268,
+    "h": 46,
+    "text": "Who can I contact with additional questions?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.commit > div.program-text-body > p",
+    "x": 24,
+    "y": 5582,
+    "w": 312,
+    "h": 72,
+    "text": "Feel free to reach out to with any questions about Deloitte Open Talent."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text-body > p > a",
+    "x": 24,
+    "y": 5607,
+    "w": 189,
+    "h": 22,
+    "text": "opentalent@deloitte.com",
+    "href": "opentalent@deloitte.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-inner > h3#lets-connect",
+    "x": 24,
+    "y": 5870,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 5946,
+    "w": 143,
+    "h": 30,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 5995,
+    "w": 105,
+    "h": 30,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6044,
+    "w": 113,
+    "h": 30,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6093,
+    "w": 108,
+    "h": 30,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6142,
+    "w": 140,
+    "h": 30,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#what-we-do",
+    "x": 24,
+    "y": 6214,
+    "w": 96,
+    "h": 24,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6256,
+    "w": 79,
+    "h": 19,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6296,
+    "w": 51,
+    "h": 19,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6336,
+    "w": 62,
+    "h": 19,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6376,
+    "w": 54,
+    "h": 19,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#our-thinking",
+    "x": 24,
+    "y": 6438,
+    "w": 101,
+    "h": 24,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6480,
+    "w": 58,
+    "h": 19,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6520,
+    "w": 101,
+    "h": 19,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6560,
+    "w": 45,
+    "h": 19,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#careers",
+    "x": 24,
+    "y": 6622,
+    "w": 89,
+    "h": 24,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6664,
+    "w": 89,
+    "h": 19,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > em > a",
+    "x": 24,
+    "y": 6704,
+    "w": 85,
+    "h": 19,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6744,
+    "w": 44,
+    "h": 19,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social > div.site-footer-social-box > h5#follow-us",
+    "x": 24,
+    "y": 6862,
+    "w": 184,
+    "h": 19,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6892,
+    "w": 24,
+    "h": 24,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 64,
+    "y": 6892,
+    "w": 24,
+    "h": 24,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 104,
+    "y": 6892,
+    "w": 24,
+    "h": 24,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 144,
+    "y": 6892,
+    "w": 24,
+    "h": 24,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 184,
+    "y": 6892,
+    "w": 24,
+    "h": 24,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7004,
+    "w": 76,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 7004,
+    "w": 42,
+    "h": 17,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7038,
+    "w": 141,
+    "h": 17,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 7038,
+    "w": 96,
+    "h": 17,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 7072,
+    "w": 89,
+    "h": 17,
+    "text": "cookie settings",
+    "href": "/us/en/careers/deloitte-open-talent-faqs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7106,
+    "w": 193,
+    "h": 17,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7140,
+    "w": 167,
+    "h": 17,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7174,
+    "w": 263,
+    "h": 17,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 7216,
+    "w": 312,
+    "h": 18,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 94,
+    "y": 7216,
+    "w": 73,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 7246,
+    "w": 312,
+    "h": 252,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 153,
+    "y": 7462,
+    "w": 138,
+    "h": 17,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 78,
+    "controls": 44,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "deloitte open talent faqs",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "get answers to your questions about contractor opportunities at deloitte.",
+   "variable": false,
+   "origin": {
+    "link": 6,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 6,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "the \"what\"",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "the \"why\"",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "why would someone choose to engage with deloitte as open talent rather than as a traditional employee?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "the \"how\"",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "how can i become a member of the deloitte open talent community?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "the details",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "what is the interview process like?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 19,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 19,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 288,
+    "w": 297,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 331,
+    "w": 75,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 398,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 422,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 923,
+    "w": 134,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 975,
+    "w": 207,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1014,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1038,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1062,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1086,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1126,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1150,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1174,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1198,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1222,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1246,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1270,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1310,
+    "w": 286,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1334,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1374,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1398,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1422,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1446,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1470,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1494,
+    "w": 103,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1534,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1558,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 243,
+    "y": 1558,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1582,
+    "w": 26,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 1582,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1644,
+    "w": 124,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 1701,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1737,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1773,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1818,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1842,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1866,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1890,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1914,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1938,
+    "w": 97,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1978,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2002,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2026,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2050,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2074,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2098,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2122,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2146,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2186,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2210,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2234,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2258,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2320,
+    "w": 124,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 2377,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2413,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2458,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2482,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2506,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2530,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2554,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2578,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2602,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2626,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2650,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2674,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2698,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2722,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2746,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2770,
+    "w": 175,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2810,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2834,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2858,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2898,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2922,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2946,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2970,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2994,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3018,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3042,
+    "w": 142,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3104,
+    "w": 131,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 3161,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3206,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3230,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3254,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3278,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3302,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3326,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3350,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3374,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3398,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3422,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3462,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3502,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3526,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3550,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3574,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3598,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3622,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3646,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3670,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3694,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3718,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3742,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3766,
+    "w": 99,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3806,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3830,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3854,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3878,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3902,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3926,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3966,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3990,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4014,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4038,
+    "w": 70,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4078,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4118,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4142,
+    "w": 273,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4166,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4190,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4214,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4238,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4262,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4286,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4310,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4334,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4358,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4382,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4406,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4430,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4470,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4494,
+    "w": 173,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4534,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4558,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4582,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4622,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4646,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4670,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4694,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4718,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4742,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4766,
+    "w": 181,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4806,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4830,
+    "w": 153,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4870,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4894,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4918,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4942,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4982,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5006,
+    "w": 108,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5046,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5070,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5094,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5118,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5158,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5182,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5206,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5246,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5270,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5294,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5318,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5342,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5366,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5390,
+    "w": 146,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5430,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5454,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5494,
+    "w": 158,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5518,
+    "w": 19,
+    "h": 22
+   },
+   {
+    "x": 43,
+    "y": 5518,
+    "w": 189,
+    "h": 22
+   },
+   {
+    "x": 232,
+    "y": 5518,
+    "w": 67,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5542,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5725,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 5801,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5850,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5899,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5948,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5997,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6069,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6112,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6152,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6192,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6232,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6293,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6336,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6376,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6416,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6477,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6520,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6560,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6600,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6717,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6860,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 6860,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6894,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 6894,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6928,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6962,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6996,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7030,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7072,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 7072,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 7072,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7102,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7120,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7138,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7156,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7174,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7192,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7210,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7228,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7246,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7264,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7282,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7300,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7318,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 7318,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 7318,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7336,
+    "w": 307,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 288,
+    "w": 297,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 331,
+    "w": 75,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 398,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 422,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 110,
+    "y": -57,
+    "w": 52,
+    "h": 22
+   },
+   {
+    "x": 83,
+    "y": -33,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 933,
+    "w": 134,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 985,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1025,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1049,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1073,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1097,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1137,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1161,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1185,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1209,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1233,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1257,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1281,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1321,
+    "w": 286,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1345,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1385,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1409,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1433,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1457,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1481,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1505,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1545,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1569,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 243,
+    "y": 1569,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1593,
+    "w": 26,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 1593,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1673,
+    "w": 124,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 1734,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1773,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1812,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1858,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1882,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1906,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1930,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1954,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1978,
+    "w": 97,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2018,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2042,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2066,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2090,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2114,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2138,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2162,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2186,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2226,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2250,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2274,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2298,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2378,
+    "w": 124,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 2439,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2478,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2524,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2548,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2572,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2596,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2620,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2644,
+    "w": 283,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2668,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2692,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2716,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2740,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2764,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2788,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2812,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2836,
+    "w": 175,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2876,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2900,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2924,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2964,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2988,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3012,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3036,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3060,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3084,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3108,
+    "w": 142,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3188,
+    "w": 131,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 3249,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3295,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3319,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3343,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3367,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3391,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3415,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3439,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3463,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3487,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3511,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3551,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3591,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3615,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3639,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3663,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3687,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3711,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3735,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3759,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3783,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3807,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3831,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3855,
+    "w": 99,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3895,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3919,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3943,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3967,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3991,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4015,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4055,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4079,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4103,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4127,
+    "w": 70,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4167,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4207,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4231,
+    "w": 273,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4255,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4279,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4303,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4327,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4351,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4375,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4399,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4423,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4447,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4471,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4495,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4519,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4559,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4583,
+    "w": 173,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4623,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4647,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4671,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4711,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4735,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4759,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4783,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4807,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4831,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4855,
+    "w": 181,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4895,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4919,
+    "w": 153,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4959,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4983,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5007,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5031,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5071,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5095,
+    "w": 108,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5135,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5159,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5183,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5207,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5247,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5271,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5295,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5335,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5359,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5383,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5407,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5431,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5455,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5479,
+    "w": 142,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5519,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5543,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5583,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5607,
+    "w": 189,
+    "h": 22
+   },
+   {
+    "x": 213,
+    "y": 5607,
+    "w": 67,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5631,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5870,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 5946,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5995,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6044,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6093,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6142,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6214,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6256,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6296,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6336,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6376,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6438,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6480,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6520,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6560,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6622,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6664,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6704,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6744,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6862,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7004,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 7004,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7038,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 7038,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7072,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7106,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7140,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7174,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7216,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 7216,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 7216,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7246,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7264,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7282,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7300,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7318,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7336,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7354,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7372,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7390,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7408,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7426,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7444,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7462,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 7462,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 7462,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7480,
+    "w": 307,
+    "h": 17
+   }
+  ]
+ }
+}

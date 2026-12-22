@@ -1,0 +1,94 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "landing-cards",
+  "title": "Landing cards",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "blue",
+      "class": "blue"
+    },
+    {
+      "name": "green",
+      "class": "green"
+    },
+    {
+      "name": "lime",
+      "class": "lime"
+    },
+    {
+      "name": "navy",
+      "class": "navy"
+    },
+    {
+      "name": "teal3",
+      "class": "teal3"
+    },
+    {
+      "name": "teal5",
+      "class": "teal5"
+    },
+    {
+      "name": "wide",
+      "class": "wide"
+    },
+    {
+      "name": "yellow-green",
+      "class": "yellow-green"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".landing-cards-head",
+      "description": "centred title + intro"
+    },
+    {
+      "part": "card",
+      "selector": ".landing-card",
+      "description": "linked card with coloured left rule",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "head"
+    },
+    {
+      "name": "intro",
+      "type": "richtext",
+      "part": "head"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        },
+        {
+          "name": "colour",
+          "type": "text",
+          "description": "lime | green | navy | blue | teal3 | teal5 | yellow-green"
+        }
+      ]
+    }
+  ]
+}

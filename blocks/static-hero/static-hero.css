@@ -1,0 +1,62 @@
+/* hero image (live image--hero): full-bleed, 200px cover; 376px from 768 */
+.static-hero .static-hero-image img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.static-hero .static-hero-image-extra,
+.static-hero .static-hero-image-desktop,
+.static-hero .static-hero-image-tablet {
+  display: none;
+}
+
+.static-hero .static-hero-image-mobile {
+  display: block;
+}
+
+@media (width >= 768px) {
+  .static-hero .static-hero-image img {
+    height: 376px;
+  }
+
+  .static-hero .static-hero-image-mobile {
+    display: none;
+  }
+
+  .static-hero .static-hero-image-desktop,
+  .static-hero .static-hero-image-tablet {
+    display: block;
+  }
+
+  .static-hero .static-hero-image-desktop:has(+ .static-hero-image-tablet) {
+    display: none;
+  }
+}
+
+@media (width >= 1024px) {
+  .static-hero .static-hero-image-desktop:has(+ .static-hero-image-tablet) {
+    display: block;
+  }
+
+  .static-hero .static-hero-image-tablet {
+    display: none;
+  }
+}
+
+/* live root clipping (html overflow-x hidden, body overflow-x clip) — foundation request filed by
+   the article unit; scoped here to perspective pages until it lands */
+html:has(.static-hero) {
+  overflow-x: hidden;
+}
+
+body:has(.static-hero) {
+  overflow-x: clip;
+}
+
+/* perspective pages carry no trailing tracking-pixel line box under the footer (live
+   scrollHeight ends at the footer bottom) */
+body:has(.static-hero)::after {
+  content: none;
+}

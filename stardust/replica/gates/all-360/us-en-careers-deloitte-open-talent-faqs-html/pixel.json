@@ -1,0 +1,378 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-careers-deloitte-open-talent-faqs-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-careers-deloitte-open-talent-faqs-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7422,
+    "mode": "overlap"
+  },
+  "heightDelta": -166,
+  "differingPixels": 299450,
+  "pct": 11.21,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/us-en-careers-deloitte-open-talent-faqs-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.98,
+  "textBoxes": 217,
+  "textPixels": 1099377,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 4.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 10.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 7.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 11.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 9.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 11.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 9.6
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 30.8
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 28.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7422,
+      "pct": 10.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.73,
+    "differingPixels": 74551,
+    "compared": {
+      "width": 360,
+      "height": 7589,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 991,
+        "shift": 11,
+        "cumulative": 11
+      },
+      {
+        "y": 1652,
+        "shift": 18,
+        "cumulative": 29
+      },
+      {
+        "y": 1706,
+        "shift": 4,
+        "cumulative": 33
+      },
+      {
+        "y": 1742,
+        "shift": 3,
+        "cumulative": 36
+      },
+      {
+        "y": 1778,
+        "shift": 3,
+        "cumulative": 39
+      },
+      {
+        "y": 1823,
+        "shift": 1,
+        "cumulative": 40
+      },
+      {
+        "y": 2328,
+        "shift": 18,
+        "cumulative": 58
+      },
+      {
+        "y": 2382,
+        "shift": 4,
+        "cumulative": 62
+      },
+      {
+        "y": 2418,
+        "shift": 3,
+        "cumulative": 65
+      },
+      {
+        "y": 2463,
+        "shift": 1,
+        "cumulative": 66
+      },
+      {
+        "y": 3112,
+        "shift": 18,
+        "cumulative": 84
+      },
+      {
+        "y": 3166,
+        "shift": 4,
+        "cumulative": 88
+      },
+      {
+        "y": 3211,
+        "shift": 1,
+        "cumulative": 89
+      },
+      {
+        "y": 5645,
+        "shift": 56,
+        "cumulative": 145
+      },
+      {
+        "y": 6114,
+        "shift": -1,
+        "cumulative": 144
+      },
+      {
+        "y": 7422,
+        "shift": 22,
+        "cumulative": 166
+      }
+    ],
+    "maxOffset": 166,
+    "totalShift": 168,
+    "insertedRows": 167,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 4.5,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.7,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.6,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 4.9,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 11.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.4,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 11.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 10.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 9.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 9.6
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 10.6,
+        "unaligned": 30.8
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.4,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.9,
+        "unaligned": 28.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7422,
+        "pct": 5,
+        "unaligned": 10.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-careers-deloitte-open-talent-faqs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 168,
+    "pass": false
+  },
+  "reason": "offsets: 16 step(s), 168px total — +11px at y=991, +18px at y=1652, +4px at y=1706, +3px at y=1742, +3px at y=1778, +1px at y=1823, … 10 more (bound 74px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs",
+      "source": "https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "f444463baae83db8",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "32fa73a9f49cd2bd",
+      "instruments": "5014c7b0f991df80",
+      "page content": "6548fca44c51b5a3",
+      "shared code": "75d6b134435910fb",
+      "block program-feedback": "cda6c938b15c36a6",
+      "block program-hero": "557d2f3aeff1e9c2",
+      "block program-in-page-nav": "d095abe16e9b3ca2",
+      "block program-share": "f2461311042dfa0e",
+      "block program-text": "9ba71ff2a2ce57e1",
+      "block static-fab": "2977187482e8f935"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 78,
+          "controls": 44,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 5,
+          "textNodes": 79,
+          "controls": 48,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:39:12.385Z"
+  }
+}

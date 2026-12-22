@@ -1,0 +1,403 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-webcast-help-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-webcast-help-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 10853,
+    "mode": "overlap"
+  },
+  "heightDelta": 195,
+  "differingPixels": 919928,
+  "pct": 5.89,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-webcast-help-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 10.81,
+  "textBoxes": 259,
+  "textPixels": 2497531,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 3.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.9
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 2.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 3
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 3.2
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 3.2
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 3.2
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 2
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 7.5
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 32.2
+    },
+    {
+      "y0": 10500,
+      "y1": 10853,
+      "pct": 54.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.85,
+    "differingPixels": 293943,
+    "compared": {
+      "width": 1440,
+      "height": 11048,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 758,
+        "shift": -64,
+        "cumulative": -64
+      },
+      {
+        "y": 3053,
+        "shift": -50,
+        "cumulative": -114
+      },
+      {
+        "y": 9856,
+        "shift": -80,
+        "cumulative": -194
+      },
+      {
+        "y": 10752,
+        "shift": -1,
+        "cumulative": -195
+      }
+    ],
+    "maxOffset": 195,
+    "totalShift": 195,
+    "insertedRows": 0,
+    "deletedRows": 195,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 13,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 10,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 4
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 3
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 0,
+        "unaligned": 2
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 16,
+        "unaligned": 7.5
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.2,
+        "unaligned": 32.2
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0.5,
+        "unaligned": null
+      },
+      {
+        "y0": 11000,
+        "y1": 11048,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-webcast-help-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 110,
+    "totalShift": 195,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 195px total — −64px at y=758, −50px at y=3053, −80px at y=9856, −1px at y=10752 (bound 110px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/webcast-help.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "3bb46822624391fb",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "20da6842d03243ae",
+      "instruments": "5014c7b0f991df80",
+      "page content": "6f64f5181390bfb0",
+      "shared code": "75d6b134435910fb",
+      "block static-band": "6ee749e6389519fa",
+      "block static-fab": "2977187482e8f935",
+      "block static-feedback": "e1d090d6424b043d",
+      "block static-hero": "58d09bb0652fdedb",
+      "block static-links": "2ea00c93cd8cbeda",
+      "block static-sticky": "b4168c2ff37b1b65",
+      "block static-text": "e9cbbdd2a9223fc2",
+      "block static-title": "cee08417aee04e1a"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 186,
+          "controls": 67,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 1,
+          "textNodes": 192,
+          "controls": 70,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:31:09.893Z"
+  }
+}

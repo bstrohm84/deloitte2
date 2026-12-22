@@ -1,0 +1,821 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/us-en-insights-research-centers-html-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/us-en-insights-research-centers-html-360/live-snapshot.json (frozen 2026-12-18T23:54:52.703Z) — no live navigation; proto-full.png = stardust/replica/gates/us-en-insights-research-centers-html-360/baseline.png
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 38 images, build renders 17. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4725,
+  "textLen": 2275,
+  "images": [
+   {
+    "src": "deloitte-logo.svg",
+    "natural": "300x56",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US188555_Banner-1920x880",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US188546_Banner-1920x880-5",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US188394_Banner-1920x880",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "GLOB189288_Banner-1920x880",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DI-sizzle-header",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "glob187719-banner",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DEL_PRI_Insights_RGB.png",
+    "natural": "88x39",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "del-insights-logowhitergb.png",
+    "natural": "396x184",
+    "rendered": "68x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US188555_Banner-1920x880",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US188546_Banner-1920x880-5",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "US188394_Banner-1920x880",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "GLOB189288_Banner-1920x880",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DI-sizzle-header",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "glob187719-banner",
+    "natural": "1280x587",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-cir-image?$Responsive$&fmt=webp&fit=stretch,1&wid=480&hei=220&dpr=off",
+    "natural": "480x220",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-econ-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cic-center-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-eri-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fsi-center-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-cgi-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lshc-center-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-tmt-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DEL_SEC_RGB_70x15.png",
+    "natural": "70x15",
+    "rendered": "61x13",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "icon-alert.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2.2_Deloitte_Logo.png",
+    "natural": "200x41",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=211036876&Ver=2&mid=fee07ed9-b68a-4f3e-b264-895f75f94910&bo=1&sid=8971dc80fb2411f1b0aea521e0d459f8&vid=89729e90fb2411f184f8a3e3022e533c&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=360&sh=900&sc=24&tl=Deloitte%20Research%20Centers&p=https%3A%2F%2Fwww.deloitte.com%2Fus%2Fen%2Finsights%2Fresearch-centers.html&r=&lt=879&evt=pageLoad&sv=2&cdb=AQER&rn=448043",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Deloitte's Research Centers",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "30px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Get exclusive research, analysis",
+    "color": "rgb(112, 112, 112)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cross-industry research centers",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "24px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Integrated R",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Global Economics Resear",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Industry research centers",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "24px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Consumer Industry Cente",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Research Center for Ene",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Financial Se",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Government I",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Health Solut",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Technology, ",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "My Deloitte",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "36px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Article",
+    "color": "rgb(112, 112, 112)"
+   },
+   {
+    "text": "•",
+    "color": "rgb(112, 112, 112)"
+   },
+   {
+    "text": "9-min read",
+    "color": "rgb(112, 112, 112)"
+   },
+   {
+    "text": "Article",
+    "color": "rgb(112, 112, 112)"
+   },
+   {
+    "text": "•",
+    "color": "rgb(112, 112, 112)"
+   },
+   {
+    "text": "4-min read",
+    "color": "rgb(112, 112, 112)"
+   },
+   {
+    "text": "Collection",
+    "color": "rgb(112, 112, 112)"
+   },
+   {
+    "text": "Article",
+    "color": "rgb(112, 112, 112)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-subtitle",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-di-promo__content__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-di-promo__content__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-di-promo__content__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-di-promo__content__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-di-promo__content__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-di-promo__content__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-di-promo__content__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-di-promo__content__desc",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4725,
+  "textLen": 2268,
+  "images": [
+   {
+    "src": "deloitte-logo.svg",
+    "natural": "300x56",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "del-insights-logowhitergb.png",
+    "natural": "396x184",
+    "rendered": "68x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fy-US188555_Banner-1920x880.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fy-US188546_Banner-1920x880-5.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fy-US188394_Banner-1920x880.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fy-GLOB189288_Banner-1920x880.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fy-DI-sizzle-header.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fy-glob187719-banner.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-cir-image.webp",
+    "natural": "480x220",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-econ-image.webp",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cic-center-image.webp",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-eri-image.webp",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fsi-center-image.webp",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-cgi-image.webp",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lshc-center-image.webp",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "center-tmt-image.webp",
+    "natural": "425x425",
+    "rendered": "328x257",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "DEL_SEC_RGB_70x15.png",
+    "natural": "70x15",
+    "rendered": "61x13",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Deloitte's Research Centers",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "30px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Get exclusive research, analysis",
+    "color": "rgb(112, 112, 112)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cross-industry research centers",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "24px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Integrated R",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Global Economics Resear",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Industry research centers",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "24px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Consumer Industry Cente",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Research Center for Ene",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Financial Se",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Government I",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Health Solut",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Center for Technology, ",
+    "color": "rgb(31, 31, 31)",
+    "fontSize": "22px",
+    "family": "Adelle Sans Condensed",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "For You",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "di-intro__col",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "di-card__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "di-card__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "di-card__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "di-card__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "di-card__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "di-card__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "di-card__desc",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "di-card__desc",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ }
+}

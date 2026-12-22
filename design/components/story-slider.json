@@ -1,0 +1,75 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "story-slider",
+  "title": "Story slider",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "dual",
+      "class": "dual",
+      "description": "live cmp-dual-slider v1: inset text, 40/60 titles, 584px slides, lime bar"
+    },
+    {
+      "name": "flush",
+      "class": "flush",
+      "description": "with dual: flush text, 48/72 titles (alliances)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "slide",
+      "selector": ".story-slide",
+      "repeats": true,
+      "description": "one story: text + picture"
+    },
+    {
+      "part": "text",
+      "selector": ".story-slide-text",
+      "description": "heading, body, CTA"
+    },
+    {
+      "part": "media",
+      "selector": ".story-slide-media",
+      "description": "picture, next slide peeks in"
+    },
+    {
+      "part": "controls",
+      "selector": ".story-slider-controls",
+      "description": "progress bar, prev/next, count"
+    }
+  ],
+  "properties": [
+    {
+      "name": "slides",
+      "type": "list",
+      "required": true,
+      "part": "slide",
+      "of": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "body",
+          "type": "richtext"
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "image-mobile",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

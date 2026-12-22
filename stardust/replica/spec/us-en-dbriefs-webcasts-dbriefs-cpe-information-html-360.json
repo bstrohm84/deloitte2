@@ -1,0 +1,350 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-18T23:12:09.283Z",
+  "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 5491,
+  "scrollWidth": 360,
+  "root": "main, [role=\"main\"]",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+    "n": 80
+   }
+  ],
+  "loadedFaces": [
+   "Open Sans 300 normal",
+   "Open Sans 400 normal",
+   "Open Sans 600 normal",
+   "Open Sans 700 normal",
+   "Dcom-EDE 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/28 700 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 28,
+    "fontWeight": "700",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 16,
+    "roles": {
+     "p": 16
+    },
+    "sample": "Length of webcast (in minutes)"
+   },
+   {
+    "key": "16/24 600 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "link": 12
+    },
+    "sample": "Email Dbriefs"
+   },
+   {
+    "key": "18/27 400 Open Sans",
+    "fontSize": 18,
+    "lineHeight": 27,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "li": 6,
+     "p": 3,
+     "link": 2
+    },
+    "sample": "View the original live Webcast."
+   },
+   {
+    "key": "14/21 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "link": 10
+    },
+    "sample": "Case studies"
+   },
+   {
+    "key": "12/18 600 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "Terms of Use"
+   },
+   {
+    "key": "22/33 300 Open Sans",
+    "fontSize": 22,
+    "lineHeight": 33,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "About Deloitte"
+   },
+   {
+    "key": "20.25/29.24 600 Open Sans",
+    "fontSize": 20.25,
+    "lineHeight": 29.24,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h5": 5
+    },
+    "sample": "To be eligible for Continuing Professional Education credits, you must:"
+   },
+   {
+    "key": "12/18 400 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 2,
+     "link": 2
+    },
+    "sample": "© 2026. See Terms of Use for more information."
+   },
+   {
+    "key": "18/normal 300 Open Sans",
+    "fontSize": 18,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h4": 3
+    },
+    "sample": "What we do"
+   },
+   {
+    "key": "32/normal 300 Open Sans",
+    "fontSize": 32,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h1": 1,
+     "h3": 1
+    },
+    "sample": "Dbriefs CPE information"
+   },
+   {
+    "key": "28/normal 300 Open Sans",
+    "fontSize": 28,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h4": 1
+    },
+    "sample": "Dbriefs resources"
+   },
+   {
+    "key": "20/27 600 Open Sans",
+    "fontSize": 20,
+    "lineHeight": 27,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "Eligibility requirements for all Webcasts (Group Internet-Based Programs) are a…"
+   },
+   {
+    "key": "14/normal 600 Open Sans",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "span": 1
+    },
+    "sample": "Perspective"
+   },
+   {
+    "key": "14/normal 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h5": 1
+    },
+    "sample": "Follow us"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 44
+   },
+   {
+    "color": "rgb(208, 208, 206)",
+    "n": 19
+   },
+   {
+    "color": "rgb(0, 124, 176)",
+    "n": 16
+   },
+   {
+    "color": "rgb(245, 246, 246)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 24,
+   "right": 24,
+   "content": 312,
+   "leftCommon": {
+    "x": 71,
+    "n": 12
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":48,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#header","firstText":""},
+  {"i":1,"region":"main","y":48,"h":200,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.cmp-curated-nav--sibling","firstText":""},
+  {"i":2,"region":"main","y":48,"h":3554,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.content-width-1400--with-padding","firstText":"Perspective"},
+  {"i":3,"region":"main","y":3642,"h":72,"background":"rgb(242, 255, 239)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.dcom-theme5-11","firstText":""},
+  {"i":4,"region":"footer","y":3714,"h":1777,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#Footer","firstText":"Let's connect"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Deloitte logo return to homepage","x":24,"y":16,"w":85,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,56],"src":"https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg","href":"/us/en.html","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":48,"w":360,"h":200,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[360,540],"src":"https://media.deloitte.com/is/image/deloitte/us-green-chart-res-2:480-x-720?$Responsive$&fmt=webp&fit=stretch,1&dpr=on,1"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"Perspective","x":24,"y":296,"w":78,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Dbriefs CPE information","x":24,"y":331,"w":312,"h":86,"fontFamily":"Open Sans","fontSize":32,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h5","role":"h5","text":"To be eligible for Continuing Professional Education credits, you must:","x":24,"y":551,"w":312,"h":88,"fontFamily":"Open Sans","fontSize":20.25,"lineHeight":29.24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"View the original live Webcast.","x":76,"y":659,"w":260,"h":27,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Meet the eligibility requirements below.","x":76,"y":704,"w":260,"h":54,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"div","role":null,"text":"Eligibility requirements for all Webcasts (Group Internet-Based Programs) are a…","x":38,"y":808,"w":284,"h":108,"fontFamily":"Open Sans","fontSize":20,"lineHeight":27,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Length of webcast (in minutes)","x":70,"y":961,"w":39,"h":224,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Viewing Time (in minutes)","x":142,"y":961,"w":35,"h":224,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Polls Answered","x":211,"y":989,"w":26,"h":168,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":6},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Credits Received","x":270,"y":975,"w":23,"h":196,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"60","x":70,"y":1261,"w":39,"h":28,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"minimum 50","x":142,"y":1219,"w":35,"h":112,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"3 or more","x":211,"y":1219,"w":26,"h":112,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"1.0","x":270,"y":1261,"w":23,"h":28,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"90","x":70,"y":1407,"w":39,"h":28,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"minimum 75","x":142,"y":1365,"w":35,"h":112,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"5 or more","x":211,"y":1365,"w":26,"h":112,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"1.5","x":270,"y":1407,"w":23,"h":28,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"120","x":70,"y":1553,"w":39,"h":28,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"minimum 100","x":142,"y":1511,"w":35,"h":112,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"6 or more","x":211,"y":1511,"w":26,"h":112,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"2.0","x":270,"y":1553,"w":23,"h":28,"fontFamily":"Open Sans","fontSize":16,"lineHeight":28,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Pre-Requisite Education/Experience and Advance Preparation","x":24,"y":1676,"w":312,"h":88,"fontFamily":"Open Sans","fontSize":20.25,"lineHeight":29.24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"There are no Pre-Requisite Education/Experience and/or Advance Preparation requ…","x":24,"y":1783,"w":312,"h":108,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Important Notes","x":24,"y":1909,"w":312,"h":29,"fontFamily":"Open Sans","fontSize":20.25,"lineHeight":29.24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Eligible participants can download their CPE certificate immediately following …","x":76,"y":1959,"w":260,"h":216,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"CPE credit for Deloitte professionals is reflected in the Deloitte CPE Tracking…","x":76,"y":2193,"w":260,"h":108,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"We are unable to grant CPE credit in cases where technical difficulties preclud…","x":76,"y":2319,"w":260,"h":243,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"CPE credit is offered for every series.","x":76,"y":2580,"w":260,"h":54,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Cancellations / Concerns Contact","x":24,"y":2684,"w":312,"h":58,"fontFamily":"Open Sans","fontSize":20.25,"lineHeight":29.24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Contact Dbriefs for any concerns.","x":24,"y":2762,"w":312,"h":27,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Dbriefs","x":93,"y":2763,"w":61,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"mailto:usdbriefs@deloitte.com"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"There is no cost to attend Dbriefs, nor is there any cancellation policy.","x":24,"y":2807,"w":312,"h":54,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Official NASBA Sponsor Statement","x":24,"y":2879,"w":312,"h":58,"fontFamily":"Open Sans","fontSize":20.25,"lineHeight":29.24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Click here to access the NASBA Sponsor Statement","x":24,"y":2959,"w":257,"h":51,"fontFamily":"Open Sans","fontSize":18,"lineHeight":27,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":2,"href":"/us/en/about/governance/cpe-program-information-dpm.html"},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Dbriefs resources","x":51,"y":3044,"w":271,"h":38,"fontFamily":"Open Sans","fontSize":28,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Dbriefs","x":71,"y":3107,"w":123,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/resources/contact-dbriefs.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Subscribe to Dbriefs","x":71,"y":3139,"w":176,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/resources/us-dbriefs-q12017-social-cover-400x400-res.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Dbriefs Calendar","x":71,"y":3171,"w":150,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/dbriefs-webcast-calendar.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"CPE information","x":71,"y":3203,"w":125,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/dbriefs-webcasts/dbriefs-cpe-information.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"HRCI recertification credit information","x":71,"y":3235,"w":199,"h":46,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":2,"href":"/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Recent On-demand webcasts","x":71,"y":3291,"w":245,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/upcoming-webcasts.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Webcast help","x":71,"y":3323,"w":104,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/dbriefs-webcasts/webcast-help.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Dbriefs FAQs","x":71,"y":3355,"w":120,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/resources/dbriefs-faqs.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Dbriefs mobile viewing FAQs","x":71,"y":3387,"w":240,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/resources/webcast-mobile-viewing-faq.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Update profile, interests and subscriptions","x":71,"y":3419,"w":221,"h":46,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":2,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/resources/update-profile-interests-subscriptions.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Dbriefs series","x":71,"y":3475,"w":126,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/series.html?icid=learn_more_content_click"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Dbriefs homepage","x":71,"y":3507,"w":162,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"https://www2.deloitte.com/us/en/pages/dbriefs-webcasts/upcoming-webcasts.html?icid=learn_more_content_click"},
+  {"section":4,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Let's connect","x":24,"y":3794,"w":312,"h":43,"fontFamily":"Open Sans","fontSize":32,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(245, 246, 246)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Deloitte","x":24,"y":3870,"w":143,"h":30,"fontFamily":"Open Sans","fontSize":22,"lineHeight":33,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/about.html?icid=bn_about"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":24,"y":3919,"w":105,"h":30,"fontFamily":"Open Sans","fontSize":22,"lineHeight":33,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/contact/contact-us.html?icid=bn_contact-us"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Submit RFP","x":24,"y":3968,"w":113,"h":30,"fontFamily":"Open Sans","fontSize":22,"lineHeight":33,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/contact/rfp.html?icid=bn_rfp"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Newsroom","x":24,"y":4017,"w":108,"h":30,"fontFamily":"Open Sans","fontSize":22,"lineHeight":33,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/about/recognition/news.html?icid=bn_news"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"View locations","x":24,"y":4066,"w":140,"h":30,"fontFamily":"Open Sans","fontSize":22,"lineHeight":33,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/offices/us-locations.html?icid=bn_office-locator"},
+  {"section":4,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"What we do","x":24,"y":4138,"w":96,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Case studies","x":24,"y":4181,"w":79,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/what-we-do/content/client-stories-and-successes.html?icid=bn_client-stories-and-successes"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Services","x":24,"y":4221,"w":51,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/what-we-do.html?icid=bn_what-we-do"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Industries","x":24,"y":4261,"w":62,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/industries.html?icid=bn_Industries"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alliances","x":24,"y":4301,"w":54,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/alliances/deloitte-alliances.html?icid=bn_deloitte-alliances"},
+  {"section":4,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"Our thinking","x":24,"y":4362,"w":101,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Overview","x":24,"y":4405,"w":58,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/our-thinking.html?icid=bn_our-thinking"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Deloitte Insights","x":24,"y":4445,"w":101,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/insights.html?icid=bn_insights"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Dbriefs","x":24,"y":4485,"w":45,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=bn_upcoming-webcasts"},
+  {"section":4,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"Careers","x":24,"y":4546,"w":89,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers home","x":24,"y":4589,"w":89,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/careers/careers.html?icid=bn_careers"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Job Search","x":24,"y":4629,"w":84,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"https://www.deloitte.com/us/en/careers/job-search.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alumni","x":24,"y":4669,"w":44,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/careers/alumni.html?icid=bn_alumni"},
+  {"section":4,"region":"footer","kind":"text","tag":"h5","role":"h5","text":"Follow us","x":24,"y":4786,"w":184,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":24,"y":4929,"w":76,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/terms-of-use.html?icid=bn_terms-of-use"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":132,"y":4929,"w":42,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/privacy-index.html?icid=bn_privacy-index"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Data Privacy Framework","x":24,"y":4963,"w":141,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/data-privacy-framework.html?icid=bn_data-privacy-framework"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Notice","x":197,"y":4963,"w":95,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://cookienotice.deloitte.com/"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Settings","x":24,"y":4997,"w":89,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"javascript:void(0);"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal information for Job Seekers","x":24,"y":5031,"w":193,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=bn_join-deloitte-legal-information-for-job-seekers"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Labor Condition Applications","x":24,"y":5065,"w":167,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/about/content/labor-condition-applications.html?icid=bn_labor-condition-applications"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Do Not Sell or Share My Personal Information","x":24,"y":5099,"w":263,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/do-not-sell-my-personal-information.html?icid=bn_do-not-sell-my-personal-information"},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026. See Terms of Use for more information.","x":24,"y":5141,"w":312,"h":18,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":94,"y":5141,"w":73,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/legal/legal.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK privat…","x":24,"y":5171,"w":312,"h":252,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":14},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.deloitte.com/about","x":153,"y":5387,"w":138,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/about/governance/network-brand-alliances/about-the-network.html"}
+ ]
+}

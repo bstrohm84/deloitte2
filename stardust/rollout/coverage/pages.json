@@ -1,0 +1,2785 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-19T08:40:09.453Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-19T19:43:15.011Z",
+  "pages": [
+    {
+      "slug": "au-en-html",
+      "path": "/au/en",
+      "title": "Deloitte Australia | Audit, Economics, Strategy and Operations, Financial, Risk Management, Tax Services",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a92f8a506845919016bd630bf5c320a86c67283cbca13a79d69c87047dfa4412",
+        "currentStatePath": "stardust/current/pages/au-en-html.json",
+        "sourceUrl": "https://www.deloitte.com/au/en.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/au/en",
+        "deployedAt": "2026-12-19T13:34:10.376Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 10.19,
+          "heightDelta": -43,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "global-en-insights-html",
+      "path": "/global/en/insights",
+      "title": "Deloitte Insights",
+      "templateId": "insights",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:112c219294d60d1137b5c99098a761fa3fa88dba3ed170bf08c308e0005d565d",
+        "currentStatePath": "stardust/current/pages/global-en-insights-html.json",
+        "sourceUrl": "https://www.deloitte.com/global/en/insights.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/global/en/insights",
+        "deployedAt": "2026-12-19T10:54:21.353Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.65,
+          "heightDelta": 3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 8,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-about-html",
+      "path": "/us/en/about",
+      "title": "Who We Are | Deloitte",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b536bfcf5802f8761fa3eab35f17cfed8c621200cab09d5fea76cb6e47d3ef36",
+        "currentStatePath": "stardust/current/pages/us-en-about-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/about.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/about",
+        "deployedAt": "2026-12-19T14:04:54.285Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 22.19,
+          "heightDelta": 111,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 22.19% > 10%"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-about-sponsorships-html",
+      "path": "/us/en/about/sponsorships",
+      "title": "Our Sponsorships | Deloitte US",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:41640a8065d46a9f36ef19f14d51d9a7ca832f2c9465edaae6508dec4e1400d9",
+        "currentStatePath": "stardust/current/pages/us-en-about-sponsorships-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/about/sponsorships.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/about/sponsorships",
+        "deployedAt": "2026-12-19T13:42:49.353Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 39.25,
+          "heightDelta": -101,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 7,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-alliances-html",
+      "path": "/us/en/alliances",
+      "title": "Ecosystems & Alliances Overview | Deloitte US",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:179ef59cfd07bbb09c0b8d49b42816adb4d3e68ac062b832a5a103e9ad307e47",
+        "currentStatePath": "stardust/current/pages/us-en-alliances-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/alliances.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/alliances",
+        "deployedAt": "2026-12-19T13:53:26.303Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 23.13,
+          "heightDelta": 382,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [
+            "offsets: 29 step(s), 568px total — +2px at y=1010, −8px at y=1299, +2px at y=2131, +4px at y=2155, −14px at y=3390, −16px at y=3498, … 23 more (bound 110px) — over the roster tolerance 551px"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-careers-career-pathways-html",
+      "path": "/us/en/careers/career-pathways",
+      "title": "Career Pathways | Deloitte US",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5cafbf6c1bd7375540382b34521f17e8e983b0f0fab5cf34c7cc40c36ed10e58",
+        "currentStatePath": "stardust/current/pages/us-en-careers-career-pathways-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/careers/career-pathways.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways",
+        "deployedAt": "2026-12-19T13:42:28.984Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 28.34,
+          "heightDelta": -33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 16.01% (unaligned 28.34%) > 10%"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+      "path": "/us/en/careers/deloitte-open-talent-faqs",
+      "title": "Contractor Jobs - Frequently Asked Questions | Deloitte US",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4d10b955ab55c97e2d2fd59168486f969be407aff57356926ac34a413d4946f6",
+        "currentStatePath": "stardust/current/pages/us-en-careers-deloitte-open-talent-faqs-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/deloitte-open-talent-faqs",
+        "deployedAt": "2026-12-19T13:42:29.149Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.21,
+          "heightDelta": -166,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-careers-executive-jobs-html",
+      "path": "/us/en/careers/executive-jobs",
+      "title": "Executive Careers | Deloitte US",
+      "templateId": "us-en-careers-executive-jobs-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/us/en/careers/executive-jobs.html",
+        "metaJson": "stardust/migrated/us/en/careers/executive-jobs._meta.json",
+        "sourceHash": "sha256:6b1abe8faee67a3ff86495bc58dfbd5e90cb2b17a9e3a292c6d81de7ea314a7f",
+        "sourceUrl": "https://www.deloitte.com/us/en/careers/executive-jobs.html"
+      },
+      "blocks": [
+        "pg-breadcrumb",
+        "pg-in-page-nav",
+        "pg-sticky",
+        "pg-hero",
+        "pg-mosaic",
+        "pg-feedback"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs",
+        "deployedAt": "2026-12-19T09:57:14.641Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.4,
+          "heightDelta": 7,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-careers-internships-html",
+      "path": "/us/en/careers/internships",
+      "title": "Internships | Deloitte US",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2b003dfca001ba1bc616d4e7de8b12c43a74a67528f1c7706992dc94e2bb9ba4",
+        "currentStatePath": "stardust/current/pages/us-en-careers-internships-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/careers/internships.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/internships",
+        "deployedAt": "2026-12-19T13:42:29.208Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 36.41,
+          "heightDelta": 59,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 31.98% (unaligned 36.41%) > 10%"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+      "path": "/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study",
+      "title": "2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:561bf5984e612a2aa7f228431ac2cc4041009a4d159ee2a1209ecf533afb0335",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study",
+        "deployedAt": "2026-12-19T15:47:21.771Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.13,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+      "path": "/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights",
+      "title": "Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:981cc25da6dcca731d2edaa8a37be64ecdd1f3afef0ba20759e916ad0a0f73b8",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights",
+        "deployedAt": "2026-12-19T16:19:19.449Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.04,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+      "path": "/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures",
+      "title": "After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:17b32f3939b80b34d62c6ffe04cf7b3ff6dc0823dba88085d544f6cce37e3e29",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures",
+        "deployedAt": "2026-12-19T15:05:51.707Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.79,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+      "path": "/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics",
+      "title": "AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3ff6019f5ef3aa455c07a00d7791e61d9b082f19a9034c521760bef6c37260fd",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics",
+        "deployedAt": "2026-12-19T16:21:11.047Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.08,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+      "path": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution",
+      "title": "Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:760e2473dbe3676100807b8af0c66fc084da88f78bb7ed0f71ca961850f8ed41",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution",
+        "deployedAt": "2026-12-19T15:47:21.874Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.93,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+      "path": "/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance",
+      "title": "Beyond the numbers: How an AI-enabled FP&A is transforming finance: Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ae45e089da5fbbe3edd050dcabedfe3bdabcc24e99dd9f5c90f2a57801668204",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance",
+        "deployedAt": "2026-12-19T16:21:11.296Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.79,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+      "path": "/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility",
+      "title": "Bridging market rails: Interoperability and fungibility : Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6d484d358ec9bca7738470010d1da2615bc13662244738f63b2f368bc35dab81",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility",
+        "deployedAt": "2026-12-19T15:47:21.536Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.46,
+          "heightDelta": 23,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+      "path": "/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce",
+      "title": "Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9f571d829bd2a87f738645aee169ff19b6600d41f2278d6415a9b06f3160263f",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce",
+        "deployedAt": "2026-12-19T16:19:19.759Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.2,
+          "heightDelta": 23,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "path": "/us/en/dbriefs-webcasts/dbriefs-cpe-information",
+      "title": "Dbriefs – CPE Information | Deloitte US",
+      "templateId": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+        "metaJson": "stardust/migrated/us/en/dbriefs-webcasts/dbriefs-cpe-information._meta.json",
+        "sourceHash": "sha256:cfa5819955c6473b7680324731e018f110e472dafb3ed064114e6f676843272c",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html"
+      },
+      "blocks": [
+        "pi-fab",
+        "pi-sticky",
+        "pi-hero",
+        "pi-feedback",
+        "pi-band"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information",
+        "deployedAt": "2026-12-19T10:14:21.625Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.9,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "path": "/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+      "title": "HRCI Certification Credit Information | Deloitte US",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:37c7bf236b13e30f762ae28249f9ba3458d5819e6a2ee0eb4ac7e9c282714fca",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+        "deployedAt": "2026-12-19T10:30:30.504Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.01,
+          "heightDelta": 78,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+      "path": "/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management",
+      "title": "Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:eaa11500887b2c3f8465201cd1b1872c8e381f62aa3e6db31af1bc84198df7ba",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management",
+        "deployedAt": "2026-12-19T15:05:51.550Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.02,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+      "path": "/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast",
+      "title": "Dbriefs | Download CPE Certificate | Deloitte US",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:13919bf803cdff07c052ee2ce899e920721288d71259d91ba73cfe4c96f72f83",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast",
+        "deployedAt": "2026-12-19T10:30:30.964Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.82,
+          "heightDelta": 31,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+      "path": "/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention",
+      "title": "Frontline workforce in the AI era: Hiring, scheduling & retention: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a1f889afa38462253735761675038bbfc4869daa34bd031d540a46bbd1c55763",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention",
+        "deployedAt": "2026-12-19T15:47:21.667Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.05,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+      "path": "/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado",
+      "title": "Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a4c14506b83fbf721472ee5d081d695a899cfd18cf7cce317c1142e2bdf31888",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado",
+        "deployedAt": "2026-12-19T16:19:19.688Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.07,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+      "path": "/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets",
+      "title": "Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:232217a37a024559b09c19044ce9a46cac129f2fc1803774033a5a191eb70f3e",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets",
+        "deployedAt": "2026-12-19T15:05:51.783Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.96,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+      "path": "/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies",
+      "title": "Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:09f9d05bbc1514e85a12537a9bf8a7261d241bba6c8eafed0ebacb541f8fc14d",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies",
+        "deployedAt": "2026-12-19T16:19:19.503Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.34,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+      "path": "/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance",
+      "title": "Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9793fcd7a366684e4cee769e715d8b3dad48215ebcf31d9ff6c866d60b85695e",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance",
+        "deployedAt": "2026-12-19T16:19:19.384Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.01,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+      "path": "/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations",
+      "title": "Navigating private credit structures: Federal & state tax considerations: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9da78791314fbed32a331d0f8c2bec070db8b855f3ee4946f7e6247bcc8494fa",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations",
+        "deployedAt": "2026-12-19T16:21:10.981Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.12,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+      "path": "/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness",
+      "title": "Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d54f75a3a24158e3f9007d1115476f0f36f56674c31ffac02bab51f311068201",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness",
+        "deployedAt": "2026-12-19T16:21:11.178Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.81,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+      "path": "/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026",
+      "title": "Private companies tax update: Pillar Two, GI3/R&D, and M&A : Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:73d0af093ba5918971aac4cb37ee7956a42873ffdfa1f14e8d4cb08edce73160",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026",
+        "deployedAt": "2026-12-19T15:47:21.979Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.91,
+          "heightDelta": 23,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+      "path": "/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments",
+      "title": "Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:42daf8b6808a646a98cf3165dfc9c23997279f0f3affdcc2b8a5d30c8fbde7d3",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments",
+        "deployedAt": "2026-12-19T16:19:19.831Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.01,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+      "path": "/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model",
+      "title": "Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:50df21d447c6b19d46949d2cc9fed9f243a046b6717ae5236aed21e880ac433f",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model",
+        "deployedAt": "2026-12-19T15:05:51.306Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.36,
+          "heightDelta": 25,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+      "path": "/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era",
+      "title": "Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:365dab50c9c26de98256c6af44782607e1cc91517d24e564e2172843472b4ebe",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era",
+        "deployedAt": "2026-12-19T16:21:11.413Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.25,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+      "path": "/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems",
+      "title": "Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2d51a0470fa08d6281a80906e34dc21fa1354d8e238e2a2428a053ac9257f2be",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems",
+        "deployedAt": "2026-12-19T16:19:19.621Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.99,
+          "heightDelta": 25,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+      "path": "/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right",
+      "title": "Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:807aa7756ed70cb71efeffaa8c3a0b9358089d4804aa5ae9745c26ed5b22e680",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right",
+        "deployedAt": "2026-12-19T15:05:51.628Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.71,
+          "heightDelta": 49,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+      "path": "/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy",
+      "title": "Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d8ca5f97e0574cf278a95749b9333ecd16669f41f170436c9ab3022d63981244",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy",
+        "deployedAt": "2026-12-19T15:47:22.171Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.57,
+          "heightDelta": 28,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+      "path": "/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai",
+      "title": "Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a2e41b5e11724028f37235260e234193acea23c47414307a5cd4ea34d996ecef",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai",
+        "deployedAt": "2026-12-19T16:21:11.239Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.07,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "path": "/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know",
+      "title": "Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US",
+      "templateId": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+        "metaJson": "stardust/migrated/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know._meta.json",
+        "sourceHash": "sha256:50f8cb997d636289ab7c7f8c51f60335071447789ecc7b13d52619f48a37f38b",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html"
+      },
+      "blocks": [
+        "ev-in-page-nav",
+        "ev-sticky",
+        "ev-hero",
+        "ev-banner",
+        "ev-learn",
+        "ev-resources",
+        "ev-related"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know",
+        "deployedAt": "2026-12-19T10:00:14.301Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.8,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+      "path": "/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era",
+      "title": "The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:71069133a7a21b5db33f7a001dba7327cf95bd5f352b98bbecab0ee46648a5f2",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era",
+        "deployedAt": "2026-12-19T15:05:51.385Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.81,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+      "path": "/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value",
+      "title": "The 14% club: Turning cost transformation potential into value : Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dc48cdf9f79c319c6a9de6ce9a15cf37fdc76cf6cfe9fc0a2e83c3ec12dbf5c3",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value",
+        "deployedAt": "2026-12-19T15:47:21.445Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.29,
+          "heightDelta": 25,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+      "path": "/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization",
+      "title": "The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:117669973804972c90ab819c153a0a4d3f88dca1c955ad3cef67cd2edb1e724d",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization",
+        "deployedAt": "2026-12-19T16:19:19.556Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.07,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+      "path": "/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live",
+      "title": "Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ee4db19f08271dd01db5f39b11f06e57f11f34e22b1c9842be9312eb0d2e3da8",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live",
+        "deployedAt": "2026-12-19T15:05:51.463Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.8,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+      "path": "/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance",
+      "title": "Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9f6256c269f03a921641ab77952890392faed08d69ed2ecee3ce6e6393faf03a",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance",
+        "deployedAt": "2026-12-19T16:21:11.110Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.02,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+      "path": "/us/en/dbriefs-webcasts/webcast-help",
+      "title": "Dbriefs | Webcast Help | Deloitte US",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:acc8ef01e9a05a4426996af123bacd4724cdda7fcc7191bce79c92bbe966114b",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-webcast-help-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/webcast-help.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/webcast-help",
+        "deployedAt": "2026-12-19T10:30:30.584Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.85,
+          "heightDelta": 118,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+      "path": "/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services",
+      "title": "What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6e4b66b65bea846e421d8c9da951d0d7d4424ac6478ecd55b509380c8c37bb3a",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services",
+        "deployedAt": "2026-12-19T15:47:22.070Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 5.57,
+          "heightDelta": 25,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+      "path": "/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements",
+      "title": "Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7ffd3e467e3fc00e65ffc11fc574050e59d277eb9ecfcd23d64effd325b6f6a6",
+        "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements",
+        "deployedAt": "2026-12-19T16:21:11.357Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.11,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-events-html",
+      "path": "/us/en/events",
+      "title": "Connect with our events",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2a57af1ad5a7eff9fecd99405b3283b82f02ddc2a2f3314d75d18fbed3b9aaf8",
+        "currentStatePath": "stardust/current/pages/us-en-events-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/events.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/events",
+        "deployedAt": "2026-12-19T11:40:43.116Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 9.25,
+          "heightDelta": 19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+      "path": "/us/en/events/legals-role-in-the-race-to-embrace-genai",
+      "title": "From vision to value: Legal’s role in the race to embrace GenAI",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:26640b84dc5106f5fc8cb901b7d9a57acb6a95be0ee4eb30175de130b028b470",
+        "currentStatePath": "stardust/current/pages/us-en-events-legals-role-in-the-race-to-embrace-genai-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/events/legals-role-in-the-race-to-embrace-genai.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai",
+        "deployedAt": "2026-12-19T15:05:51.214Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.8,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-html",
+      "path": "/us/en",
+      "title": "Deloitte US | Together Makes Progress",
+      "templateId": "us-en-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/us/en.html",
+        "metaJson": "stardust/migrated/us/en._meta.json",
+        "sourceHash": "sha256:8b2561b260a336d0f962523be972846edacf7a05c92fb766a6efb85279c38e7d",
+        "sourceUrl": "https://www.deloitte.com/us/en.html"
+      },
+      "blocks": [
+        "hero-fixed",
+        "video-hero",
+        "section-bar",
+        "band"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en",
+        "deployedAt": "2026-12-19T09:39:27.572Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.33,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-industries-html",
+      "path": "/us/en/industries",
+      "title": "Industries | Deloitte",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4a833a9a3a73a2e2c09b910a03fee3a72213864a819ef27545ea2b4b001c1a64",
+        "currentStatePath": "stardust/current/pages/us-en-industries-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/industries.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/industries",
+        "deployedAt": "2026-12-19T11:40:43.066Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.07,
+          "heightDelta": -85,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-insights-industry-html",
+      "path": "/us/en/insights/industry",
+      "title": "Industry | Deloitte Insights",
+      "templateId": "insights",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e7be55ff0c780f774425d3f5dca34b596e0a051577b7c01c89e07184a80eedfa",
+        "currentStatePath": "stardust/current/pages/us-en-insights-industry-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/insights/industry.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/industry",
+        "deployedAt": "2026-12-19T10:21:23.222Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 11.18,
+          "heightDelta": -20,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 9,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-insights-multimedia-html",
+      "path": "/us/en/insights/multimedia",
+      "title": "Multimedia",
+      "templateId": "insights",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e243a6ea7e359fa6bbb8e2b0110247e6cd0a7e3ab2978a070add69d300f8d329",
+        "currentStatePath": "stardust/current/pages/us-en-insights-multimedia-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/insights/multimedia.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/multimedia",
+        "deployedAt": "2026-12-19T10:21:23.130Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.38,
+          "heightDelta": 44,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-insights-research-centers-html",
+      "path": "/us/en/insights/research-centers",
+      "title": "Deloitte Research Centers",
+      "templateId": "us-en-insights-research-centers-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/us/en/insights/research-centers.html",
+        "metaJson": "stardust/migrated/us/en/insights/research-centers._meta.json",
+        "sourceHash": "sha256:2b4a7904a501625a439f5b3348d7db5a74023d28b097726be77094928f508630",
+        "sourceUrl": "https://www.deloitte.com/us/en/insights/research-centers.html"
+      },
+      "blocks": [
+        "di-intro",
+        "di-band",
+        "di-sets",
+        "di-subscribe"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/research-centers",
+        "deployedAt": "2026-12-19T10:09:12.097Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.75,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-insights-topics-html",
+      "path": "/us/en/insights/topics",
+      "title": "Topics",
+      "templateId": "insights",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1bb5b92ac8ac719ce877db970c61be72a58965ba1e11b537b921ba0cd87e86bc",
+        "currentStatePath": "stardust/current/pages/us-en-insights-topics-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/insights/topics.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/topics",
+        "deployedAt": "2026-12-19T10:21:23.040Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 23.7,
+          "heightDelta": 72,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-issues-generative-ai-html",
+      "path": "/us/en/issues/generative-ai",
+      "title": "Generative AI | Deloitte Global",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9ed87c8d683d661417035e6b57d06c2332b494d560a381fc97b3f71e28920d90",
+        "currentStatePath": "stardust/current/pages/us-en-issues-generative-ai-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/issues/generative-ai.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai",
+        "deployedAt": "2026-12-19T13:42:28.930Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 40.99,
+          "heightDelta": 683,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 38.35% (unaligned 40.99%) > 10%",
+            "Δh 683px > 5% of 8653",
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-legal-accessibility-statement-html",
+      "path": "/us/en/legal/accessibility-statement",
+      "title": "Accessibility statement",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:10b8a7bc85edacc8b1d6d28761a23dfe7118401c5e4d136fe7783e652d7df3c2",
+        "currentStatePath": "stardust/current/pages/us-en-legal-accessibility-statement-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/legal/accessibility-statement.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/accessibility-statement",
+        "deployedAt": "2026-12-19T10:30:30.716Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.98,
+          "heightDelta": 73,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-legal-deloitte-ethics-contacts-html",
+      "path": "/us/en/legal/deloitte-ethics-contacts",
+      "title": "Report an ethics concern | Deloitte | Ethics contacts",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c0057e1ea10ab7af9060fae0d5895e99151e0f6ad6fe65623f16bef69232b582",
+        "currentStatePath": "stardust/current/pages/us-en-legal-deloitte-ethics-contacts-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/legal/deloitte-ethics-contacts.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/deloitte-ethics-contacts",
+        "deployedAt": "2026-12-19T10:30:30.653Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.81,
+          "heightDelta": -26,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-legal-global-report-legal-html",
+      "path": "/us/en/legal/global-report-legal",
+      "title": "Legal terms | Deloitte | Global report",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:26c7b6472206bea701133c67911aa5fc595b80e17b6a2e7929f2bd707717cdeb",
+        "currentStatePath": "stardust/current/pages/us-en-legal-global-report-legal-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/legal/global-report-legal.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/global-report-legal",
+        "deployedAt": "2026-12-19T10:30:30.781Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.94,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-legal-predictrisk-privacy-notice-html",
+      "path": "/us/en/legal/predictrisk-privacy-notice",
+      "title": "Data Analytics Privacy Notice | Deloitte US",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:531b1d7916129344ed44df714e97b3d69025aac6fc3d8a43c0900afc31c912d3",
+        "currentStatePath": "stardust/current/pages/us-en-legal-predictrisk-privacy-notice-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/legal/predictrisk-privacy-notice.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/predictrisk-privacy-notice",
+        "deployedAt": "2026-12-19T10:30:30.884Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 8.33,
+          "heightDelta": 95,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+      "path": "/us/en/legal/sustainability-fusion-framework-terms-of-use",
+      "title": "Sustainability Fusion Framework Terms of Use | Deloitte US",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2657d3bb8dc2b356e7d220dda79b10ceb866b035f496bf7c02968519a928eae0",
+        "currentStatePath": "stardust/current/pages/us-en-legal-sustainability-fusion-framework-terms-of-use-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/legal/sustainability-fusion-framework-terms-of-use.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/sustainability-fusion-framework-terms-of-use",
+        "deployedAt": "2026-12-19T10:30:31.041Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.57,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-offices-html",
+      "path": "/us/en/offices",
+      "title": "Global office locations",
+      "templateId": "us-en-offices-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/us/en/offices.html",
+        "metaJson": "stardust/migrated/us/en/offices._meta.json",
+        "sourceHash": "sha256:927aacefcbbb8303f997122b32866d73ee91e77aa930447a7899a1c2eac26299",
+        "sourceUrl": "https://www.deloitte.com/us/en/offices.html"
+      },
+      "blocks": [
+        "office-locator"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/offices",
+        "deployedAt": "2026-12-19T11:22:38.061Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.98,
+          "heightDelta": 912,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-our-thinking-html",
+      "path": "/us/en/our-thinking",
+      "title": "Business insights, analyses, and perspectives | Deloitte US",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ed9b88995f88b5a4dae0977c86d2fb1de11d78af93c3e4e718c6fd41c1de1a1a",
+        "currentStatePath": "stardust/current/pages/us-en-our-thinking-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/our-thinking.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking",
+        "deployedAt": "2026-12-19T11:40:43.167Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 13.68,
+          "heightDelta": 38,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-products-converge-html",
+      "path": "/us/en/products/converge",
+      "title": "Converge: Solutions for Industry Convergence | Deloitte US",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:657bdbfcc0544c6259d34e22b5af91b9bc30cf44478f5cd290f74d3fc2a95230",
+        "currentStatePath": "stardust/current/pages/us-en-products-converge-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/products/converge.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/products/converge",
+        "deployedAt": "2026-12-19T13:42:29.044Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 38,
+          "heightDelta": 1174,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [
+            "pixel 38% > 10%",
+            "Δh 1174px > 5% of 8059"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-products-mobility-advantage-html",
+      "path": "/us/en/products/mobility-advantage",
+      "title": "MobilityAdvantage | Deloitte US",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6268c28deadaefa0220f119e9dcb748cd4f680bcb8d9773a909db607c2bcfa4a",
+        "currentStatePath": "stardust/current/pages/us-en-products-mobility-advantage-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/products/mobility-advantage.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/products/mobility-advantage",
+        "deployedAt": "2026-12-19T13:42:29.096Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 24.15,
+          "heightDelta": -360,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 5,
+            "hiddenButtons": 0,
+            "findings": 26,
+            "variable": []
+          },
+          "reasons": [
+            "pixel aligned 20.66% (unaligned 24.15%) > 10%"
+          ],
+          "override": "accept-residual",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-services-html",
+      "path": "/us/en/services",
+      "title": "Our services | Deloitte US",
+      "templateId": "us-en-services-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/us/en/services.html",
+        "metaJson": "stardust/migrated/us/en/services._meta.json",
+        "sourceHash": "sha256:f7f195a9c1bee9d16fe8cede6962c60c662fc924a1c907127891a069da2f990b",
+        "sourceUrl": "https://www.deloitte.com/us/en/services.html"
+      },
+      "blocks": [
+        "svc-breadcrumb",
+        "svc-hero",
+        "service-list",
+        "help-band"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/services",
+        "deployedAt": "2026-12-19T09:55:54.875Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.82,
+          "heightDelta": 33,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    },
+    {
+      "slug": "us-en-what-we-do-case-studies-collection-html",
+      "path": "/us/en/what-we-do/case-studies-collection",
+      "title": "Stories of Impact | Deloitte",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:874bcd9b6f590f828b0713ab789a20d02669d87ab47ca343c9bd6ed0d7ad9b9c",
+        "currentStatePath": "stardust/current/pages/us-en-what-we-do-case-studies-collection-html.json",
+        "sourceUrl": "https://www.deloitte.com/us/en/what-we-do/case-studies-collection.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/what-we-do/case-studies-collection",
+        "deployedAt": "2026-12-19T11:40:43.215Z",
+        "verifiedAt": "2026-12-19T19:43:15.011Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 26.77,
+          "heightDelta": 45,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-19T19:31:38.005Z"
+        }
+      }
+    }
+  ]
+}

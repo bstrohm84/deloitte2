@@ -1,0 +1,264 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-careers-executive-jobs-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-careers-executive-jobs-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 5869,
+    "mode": "overlap"
+  },
+  "heightDelta": 41,
+  "differingPixels": 2030813,
+  "pct": 13.52,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-careers-executive-jobs-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 25.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 25.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 31.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 22.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 11.7
+    },
+    {
+      "y0": 5500,
+      "y1": 5869,
+      "pct": 27.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.84,
+    "differingPixels": 434308,
+    "compared": {
+      "width": 2560,
+      "height": 5965,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 48,
+        "shift": -42,
+        "cumulative": -42
+      },
+      {
+        "y": 500,
+        "shift": -42,
+        "cumulative": -84
+      },
+      {
+        "y": 4812,
+        "shift": -8,
+        "cumulative": -92
+      },
+      {
+        "y": 4848,
+        "shift": -2,
+        "cumulative": -94
+      },
+      {
+        "y": 4874,
+        "shift": -2,
+        "cumulative": -96
+      },
+      {
+        "y": 5859,
+        "shift": 55,
+        "cumulative": -41
+      }
+    ],
+    "maxOffset": 96,
+    "totalShift": 151,
+    "insertedRows": 55,
+    "deletedRows": 96,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 9.9,
+        "unaligned": 9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.5,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 25.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 25.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 31.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2.9,
+        "unaligned": 22.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.1,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 5500,
+        "y1": 5910,
+        "pct": 13.4,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-careers-executive-jobs-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 59,
+    "totalShift": 151,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 151px total — −42px at y=48, −42px at y=500, −8px at y=4812, −2px at y=4848, −2px at y=4874, +55px at y=5859 (bound 59px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/executive-jobs",
+      "source": "https://www.deloitte.com/us/en/careers/executive-jobs.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "13521aec4deac42a",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0e0a2cf5b40514bd",
+      "instruments": "5014c7b0f991df80",
+      "page content": "61c2ff81fe3c1db2",
+      "shared code": "75d6b134435910fb",
+      "block program-accordion": "32eb6a5945a14c16",
+      "block program-breadcrumb": "566825620f811957",
+      "block program-cta": "74069a213ebc402d",
+      "block program-feedback": "cda6c938b15c36a6",
+      "block program-hero": "557d2f3aeff1e9c2",
+      "block program-in-page-nav": "d095abe16e9b3ca2",
+      "block program-mosaic": "0ddf57e32491df79",
+      "block program-share": "f2461311042dfa0e",
+      "block program-stats": "59c709e125bf776e",
+      "block program-text": "9ba71ff2a2ce57e1"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 98,
+          "controls": 58,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T18:08:39.579Z"
+  }
+}

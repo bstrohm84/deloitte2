@@ -1,0 +1,214 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3784,
+    "mode": "overlap"
+  },
+  "heightDelta": 51,
+  "differingPixels": 1147516,
+  "pct": 11.85,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 45.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 1.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 16.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.2
+    },
+    {
+      "y0": 3500,
+      "y1": 3784,
+      "pct": 19.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.44,
+    "differingPixels": 340925,
+    "compared": {
+      "width": 2560,
+      "height": 3868,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 48,
+        "shift": -42,
+        "cumulative": -42
+      },
+      {
+        "y": 466,
+        "shift": -42,
+        "cumulative": -84
+      },
+      {
+        "y": 3835,
+        "shift": 33,
+        "cumulative": -51
+      }
+    ],
+    "maxOffset": 84,
+    "totalShift": 117,
+    "insertedRows": 33,
+    "deletedRows": 84,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.7,
+        "unaligned": 45.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2,
+        "unaligned": 4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.5,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 16.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 3500,
+        "y1": 3835,
+        "pct": 11.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 38,
+    "totalShift": 117,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 117px total — −42px at y=48, −42px at y=466, +33px at y=3835 (bound 38px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "0461d623d05297fd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9f8ec6f72c9b46ed",
+      "instruments": "5014c7b0f991df80",
+      "page content": "f9632e40892399b8",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 86,
+          "controls": 63,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-person-bio",
+            "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+            "text": "michael wyatt is a cyber principal at deloitte. he has over ",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T18:11:15.652Z"
+  }
+}

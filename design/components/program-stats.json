@@ -1,0 +1,47 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-stats",
+  "title": "Program stats",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "card",
+      "selector": ".program-stats-card",
+      "description": "one statistic card"
+    },
+    {
+      "part": "number",
+      "selector": ".program-stats-num",
+      "description": "the figure"
+    },
+    {
+      "part": "description",
+      "selector": ".program-stats-desc",
+      "description": "the description"
+    }
+  ],
+  "properties": [
+    {
+      "name": "stats",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "number",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

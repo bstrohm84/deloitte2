@@ -1,0 +1,20 @@
+{
+  "us-en-html": {
+    "masks": [
+      "948:900"
+    ],
+    "reason": "captureState: hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop) — the same --mask 948:900 the archetype gate rounds used"
+  },
+  "au-en-html": {
+    "masks": [
+      "948:900"
+    ],
+    "reason": "captureState: video-hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop) — the archetype us-en-html section and mask, shared by the AU home fork"
+  },
+  "us-en-about-sponsorships-html": {
+    "masks": [
+      "48:600"
+    ],
+    "reason": "captureState: landing-hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop, as the archetype video-hero promise)"
+  }
+}

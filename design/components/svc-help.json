@@ -1,0 +1,44 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "svc-help",
+  "title": "Services help band",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".svc-help-title",
+      "description": "centred band title"
+    },
+    {
+      "part": "card",
+      "selector": ".svc-help-card",
+      "repeats": true,
+      "description": "arrow link card"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "heading",
+          "type": "link",
+          "required": true,
+          "description": "heading holding the card link"
+        }
+      ]
+    }
+  ]
+}

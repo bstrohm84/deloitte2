@@ -1,0 +1,376 @@
+{
+  "a": "stardust/replica/gates/all-360/global-en-insights-html/origin.png",
+  "b": "stardust/replica/gates/all-360/global-en-insights-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7413,
+    "mode": "overlap"
+  },
+  "heightDelta": 3,
+  "differingPixels": 310906,
+  "pct": 11.65,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/global-en-insights-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 15.81,
+  "textBoxes": 192,
+  "textPixels": 775667,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 28.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 24
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 15.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 9.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 9.9
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 16.4
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 10.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 7.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 3.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 5.7
+    },
+    {
+      "y0": 7000,
+      "y1": 7413,
+      "pct": 7.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 7.03,
+    "differingPixels": 188159,
+    "compared": {
+      "width": 360,
+      "height": 7434,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1505,
+        "shift": 2,
+        "cumulative": 2
+      },
+      {
+        "y": 2509,
+        "shift": -2,
+        "cumulative": 0
+      },
+      {
+        "y": 2679,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 2804,
+        "shift": -4,
+        "cumulative": -8
+      },
+      {
+        "y": 2969,
+        "shift": -5,
+        "cumulative": -13
+      },
+      {
+        "y": 3329,
+        "shift": -2,
+        "cumulative": -15
+      },
+      {
+        "y": 5068,
+        "shift": 2,
+        "cumulative": -13
+      },
+      {
+        "y": 5826,
+        "shift": 13,
+        "cumulative": 0
+      },
+      {
+        "y": 5879,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 7311,
+        "shift": 1,
+        "cumulative": -3
+      }
+    ],
+    "maxOffset": 15,
+    "totalShift": 39,
+    "insertedRows": 18,
+    "deletedRows": 21,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 28.5,
+        "unaligned": 28.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 24,
+        "unaligned": 24
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 8.2,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2,
+        "unaligned": 10.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 8.4,
+        "unaligned": 12
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.4,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 5.1,
+        "unaligned": 15.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.8,
+        "unaligned": 9.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 3.3,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 2,
+        "unaligned": 16.4
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.6,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 7.8,
+        "unaligned": 7.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.2,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 1.8,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 7000,
+        "y1": 7416,
+        "pct": 2.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/global-en-insights-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 74,
+    "totalShift": 39,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/global/en/insights",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/global/en/insights",
+      "source": "https://www.deloitte.com/global/en/insights.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "9eb84fbff623b752",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0078bb3723f11a8d",
+      "instruments": "5014c7b0f991df80",
+      "page content": "4dc88dfe741cf645",
+      "shared code": "75d6b134435910fb",
+      "block ins-columns": "e5f1b1130ff55f4b",
+      "block ins-intro": "22c0732d98b2569e",
+      "block ins-stories": "bcc35d9d4f6a5b48"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 1,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 6,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 8,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 3,
+          "offPage": 10,
+          "textNodes": 88,
+          "controls": 50,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "div.ins-stories.strip > div.ins-stories-list > div.ins-stories-item > a.ins-stories-link.has-media",
+            "text": "private capital–fueled economic growth might be knocking on ",
+            "cutMin": 62,
+            "cutMax": 62
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "a.ins-stories-link.has-media > div.ins-stories-body > div.ins-stories-title > h3#private-capitalfueled-economic-growth-might-be-knocking-on-indias-doors-soon",
+            "text": "private capital–fueled economic growth might be knocking on ",
+            "cutMin": 53,
+            "cutMax": 53
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "div.ins-stories-body > div.ins-stories-type > p > strong",
+            "text": "article • 11-min read",
+            "cutMin": 27,
+            "cutMax": 27
+          }
+        ],
+        "origin": {
+          "textClipped": 5,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 0,
+          "textNodes": 99,
+          "controls": 47,
+          "total": 5
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:02:49.492Z"
+  }
+}

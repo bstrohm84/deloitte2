@@ -1,0 +1,54 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-19T17:54:35.851Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 1,
+   "textNodes": 188,
+   "controls": 115,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ins-stories-list",
+    "path": "div.ins-stories.strip > div.ins-stories-list > div.ins-stories-item > a.ins-stories-link.has-media",
+    "text": "frontier ai agents are testing enterprise control limits: 4 ",
+    "cutMin": 57,
+    "cutMax": 57
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ins-stories-list",
+    "path": "a.ins-stories-link.has-media > div.ins-stories-body > div.ins-stories-title > h3#frontier-ai-agents-are-testing-enterprise-control-limits-4-questions-for-leaders",
+    "text": "frontier ai agents are testing enterprise control limits: 4 ",
+    "cutMin": 30,
+    "cutMax": 30
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ins-stories-list",
+    "path": "div.ins-stories-body > div.ins-stories-type > p > strong",
+    "text": "article • 9-min read",
+    "cutMin": 22,
+    "cutMax": 22
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

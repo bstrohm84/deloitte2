@@ -1,0 +1,3429 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:02:45.089Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/au-en-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T14:21:08.445Z",
+   "contentHash": "sha256:a98ec324374f888cd26700971619e2f46b43bcf353c8e6f1eab5641ba01360cc"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/au/en.html",
+  "at": "2026-12-19T14:21:08.445Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 6784,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-oe-search-bar > div#cmp-advanced-search > button#search-button",
+    "x": 268,
+    "y": 14,
+    "w": 20,
+    "h": 20,
+    "n": 1683,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1700,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1700,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.font-size__md > div.cmp-title.font-size-h1 > h1.cmp-title__text",
+    "x": 24,
+    "y": 619,
+    "w": 312,
+    "h": 43,
+    "n": 1753,
+    "level": 1,
+    "text": "future of finance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.subtitle-v2.font-size__xs > div.cmp-title.font-size-h2 > h2.cmp-title__text",
+    "x": 24,
+    "y": 678,
+    "w": 312,
+    "h": 24,
+    "n": 1756,
+    "level": 2,
+    "text": "from steward to strategist"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-252d6996 > div.cmp-text.anim-end > p",
+    "x": 24,
+    "y": 718,
+    "w": 312,
+    "h": 48,
+    "n": 1760,
+    "text": "How will the role of finance change by 2030?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.button.cmp-btn > div#btn--ac5755cd > a",
+    "x": 114,
+    "y": 799,
+    "w": 132,
+    "h": 40,
+    "n": 1764,
+    "text": "read more",
+    "href": "/au/en/Industries/financial-services/solutions/future-of-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.button.cmp-btn > div#be8bed68-1 > a",
+    "x": 94,
+    "y": 1721,
+    "w": 171,
+    "h": 46,
+    "n": 1846,
+    "text": "who we are",
+    "href": "/au/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.button.cmp-btn > div#be8bed68-2 > a",
+    "x": 94,
+    "y": 1793,
+    "w": 171,
+    "h": 46,
+    "n": 1849,
+    "text": "what we do",
+    "href": "/au/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.button.cmp-btn > div#be8bed68-3 > a",
+    "x": 110,
+    "y": 1865,
+    "w": 139,
+    "h": 46,
+    "n": 1852,
+    "text": "careers",
+    "href": "/au/en/careers.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-ada8f9de > h3.cmp-title__text",
+    "x": 24,
+    "y": 1861,
+    "w": 312,
+    "h": 24,
+    "n": 1861,
+    "level": 3,
+    "text": "our thinking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-ada8f9de > h3.cmp-title__text > span",
+    "x": 24,
+    "y": 1861,
+    "w": 110,
+    "h": 24,
+    "n": 1862,
+    "text": "Our thinking"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-4790852f > h3.cmp-title__text",
+    "x": 24,
+    "y": 1938,
+    "w": 312,
+    "h": 86,
+    "n": 1869,
+    "level": 3,
+    "text": "the latest from deloitte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-4790852f > h3.cmp-title__text > span",
+    "x": 72,
+    "y": 1938,
+    "w": 217,
+    "h": 86,
+    "n": 1870,
+    "text": "The latest from Deloitte"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-7cdc3395",
+    "x": 40,
+    "y": 2080,
+    "w": 280,
+    "h": 397,
+    "n": 1881,
+    "text": "aasb s2 climate reporting software – sustainnext sustainnext helps australian or",
+    "href": "/au/en/products/sustainnext-climate-reporting-aasb-s2.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-7cdc3395 > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 2080,
+    "w": 280,
+    "h": 56,
+    "n": 1884,
+    "level": 3,
+    "text": "aasb s2 climate reporting software – sustainnext"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-7cdc3395 > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 2291,
+    "w": 280,
+    "h": 186,
+    "n": 1894,
+    "text": "",
+    "file": "sustain-next-climate-reporting-esg-1920x"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-9371a8dc",
+    "x": 40,
+    "y": 2533,
+    "w": 280,
+    "h": 397,
+    "n": 1898,
+    "text": "the future of sport 2027 and beyond sport is at a pivotal moment; deloitte's fut",
+    "href": "/au/en/Industries/tmt/perspectives/the-future-of-sport-2027-and-beyond.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-9371a8dc > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 2533,
+    "w": 280,
+    "h": 56,
+    "n": 1901,
+    "level": 3,
+    "text": "the future of sport 2027 and beyond"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-9371a8dc > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 2744,
+    "w": 280,
+    "h": 186,
+    "n": 1911,
+    "text": "",
+    "file": "future-of-sport-2026-promo:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-618c2aae",
+    "x": 40,
+    "y": 2987,
+    "w": 280,
+    "h": 369,
+    "n": 1915,
+    "text": "tmt download the tmt download is a podcast series bringing you inside the trends",
+    "href": "/au/en/Industries/tmt/perspectives/tmt-download.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-618c2aae > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 2987,
+    "w": 280,
+    "h": 28,
+    "n": 1918,
+    "level": 3,
+    "text": "tmt download"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-618c2aae > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 3170,
+    "w": 280,
+    "h": 186,
+    "n": 1928,
+    "text": "",
+    "file": "tmt-about:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-daba5086",
+    "x": 40,
+    "y": 3412,
+    "w": 280,
+    "h": 369,
+    "n": 1932,
+    "text": "the ai blueprint introducing the deloitte agentic ai blueprint. a powerful platf",
+    "href": "/au/en/issues/generative-ai/ai-blueprint.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-daba5086 > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 3412,
+    "w": 280,
+    "h": 28,
+    "n": 1935,
+    "level": 3,
+    "text": "the ai blueprint"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-daba5086 > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 3595,
+    "w": 280,
+    "h": 186,
+    "n": 1943,
+    "text": "",
+    "file": "ai-dossier-promo:720-x-480"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-5d6518bb > h3.cmp-title__text",
+    "x": 24,
+    "y": 3883,
+    "w": 312,
+    "h": 24,
+    "n": 1952,
+    "level": 3,
+    "text": "featured insights"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-5d6518bb > h3.cmp-title__text > span",
+    "x": 24,
+    "y": 3883,
+    "w": 150,
+    "h": 24,
+    "n": 1953,
+    "text": "Featured insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.font-size__x-large > div.cmp-title.font-size-h3 > h3.cmp-title__text",
+    "x": 38,
+    "y": 4210,
+    "w": 284,
+    "h": 192,
+    "n": 1972,
+    "level": 3,
+    "text": "where ai and simulation can improve transport decisions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-72c69bac > div.cmp-text > p",
+    "x": 38,
+    "y": 4418,
+    "w": 284,
+    "h": 144,
+    "n": 1976,
+    "text": "Australian transport agencies have spent much of the past decade bringing their "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-btn.cmp-btn__rounded > div#btn--38f04c81 > a",
+    "x": 47,
+    "y": 4579,
+    "w": 132,
+    "h": 40,
+    "n": 1980,
+    "text": "read more",
+    "href": "/au/en/our-thinking/featured-insights/where-ai-simulation-improve-transport-decisions.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cq-dd-image > div#image-v3-2eecf8f9 > img.cmp-image__image",
+    "x": 24,
+    "y": 3960,
+    "w": 312,
+    "h": 235,
+    "n": 2044,
+    "text": "",
+    "file": "ai-simulation-improve-transport-homepage"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cq-dd-image > div#image-v3-59ebc86f > img.cmp-image__image",
+    "x": 344,
+    "y": 4006,
+    "w": 250,
+    "h": 188,
+    "n": 2050,
+    "text": "",
+    "file": "12-trillion-force-reshaping-homepage-pro"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-efa92c57 > h3.cmp-title__text",
+    "x": 24,
+    "y": 4665,
+    "w": 312,
+    "h": 24,
+    "n": 2086,
+    "level": 3,
+    "text": "careers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-efa92c57 > h3.cmp-title__text > span",
+    "x": 24,
+    "y": 4665,
+    "w": 67,
+    "h": 24,
+    "n": 2087,
+    "text": "Careers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_95578818 > div.s7responsiveContainer > img#dynamicmedia_95578818_resp",
+    "x": 24,
+    "y": 4742,
+    "w": 312,
+    "h": 209,
+    "n": 2103,
+    "text": "",
+    "file": "careers-homepage-4x3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.cmp-title > div.cmp-title.font-size-h3 > h3.cmp-title__text",
+    "x": 24,
+    "y": 4983,
+    "w": 312,
+    "h": 43,
+    "n": 2108,
+    "level": 3,
+    "text": "join us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-bde58ae0 > div.cmp-text > p",
+    "x": 24,
+    "y": 5082,
+    "w": 312,
+    "h": 168,
+    "n": 2112,
+    "text": "Become part of a global organisation that is making an impact every day. A workp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-btn.cmp-btn__rounded > div#btn--c2a4d173 > a",
+    "x": 25,
+    "y": 5307,
+    "w": 310,
+    "h": 46,
+    "n": 2117,
+    "text": "explore careers",
+    "href": "/au/en/au-careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-btn.cmp-btn__rounded > div#btn--ff8654bf > a",
+    "x": 25,
+    "y": 5379,
+    "w": 310,
+    "h": 46,
+    "n": 2120,
+    "text": "search and apply",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-button__modal > div#button-cdc3c93a > a",
+    "x": 83,
+    "y": 5459,
+    "w": 194,
+    "h": 26,
+    "n": 2126,
+    "text": "awards & recognition",
+    "href": "/au/en/about/recognition/accolades.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.cmp-title.font-size-h3 > h3",
+    "x": 24,
+    "y": 5606,
+    "w": 312,
+    "h": 43,
+    "n": 2139,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5682,
+    "w": 121,
+    "h": 30,
+    "n": 2145,
+    "text": "get in touch",
+    "href": "/au/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5731,
+    "w": 154,
+    "h": 30,
+    "n": 2147,
+    "text": "explore careers",
+    "href": "/au/en/au-careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5780,
+    "w": 140,
+    "h": 30,
+    "n": 2149,
+    "text": "view locations",
+    "href": "/au/en/offices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5829,
+    "w": 203,
+    "h": 30,
+    "n": 2151,
+    "text": "learn about deloitte",
+    "href": "/au/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 5904,
+    "w": 75,
+    "h": 19,
+    "n": 2156,
+    "text": "who we are",
+    "href": "/au/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 5944,
+    "w": 74,
+    "h": 19,
+    "n": 2158,
+    "text": "what we do",
+    "href": "/au/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 5984,
+    "w": 78,
+    "h": 19,
+    "n": 2160,
+    "text": "our thinking",
+    "href": "/au/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 6024,
+    "w": 72,
+    "h": 19,
+    "n": 2162,
+    "text": "submit rfp",
+    "href": "/au/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 6088,
+    "w": 90,
+    "h": 19,
+    "n": 2167,
+    "text": "press releases",
+    "href": "/au/en/about/press-room.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 6128,
+    "w": 41,
+    "h": 19,
+    "n": 2169,
+    "text": "events",
+    "href": "/au/en/events.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 6168,
+    "w": 44,
+    "h": 19,
+    "n": 2171,
+    "text": "alumni",
+    "href": "/au/en/about/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title-v2.font-weight__regular > div.cmp-title > h5.cmp-title__text",
+    "x": 24,
+    "y": 6285,
+    "w": 104,
+    "h": 19,
+    "n": 2180,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 24,
+    "y": 6315,
+    "w": 24,
+    "h": 22,
+    "n": 2183,
+    "text": "linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 64,
+    "y": 6315,
+    "w": 24,
+    "h": 22,
+    "n": 2186,
+    "text": "instagram open in new window",
+    "href": "/deloitteaus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 104,
+    "y": 6315,
+    "w": 24,
+    "h": 22,
+    "n": 2189,
+    "text": "youtube open in new window",
+    "href": "/user/DeloitteAustralia"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6428,
+    "w": 76,
+    "h": 17,
+    "n": 2198,
+    "text": "terms of use",
+    "href": "/au/en/legal/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 6428,
+    "w": 45,
+    "h": 17,
+    "n": 2200,
+    "text": "cookies",
+    "href": "/au/en/legal/cookies.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 209,
+    "y": 6428,
+    "w": 42,
+    "h": 17,
+    "n": 2202,
+    "text": "privacy",
+    "href": "/au/en/legal/privacy.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 6470,
+    "w": 312,
+    "h": 216,
+    "n": 2210,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited (“DTTL”), its"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 24,
+    "y": 6668,
+    "w": 138,
+    "h": 17,
+    "n": 2211,
+    "text": "www.deloitte.com/about",
+    "href": "/au/en/about/governance/network-brand-alliances/about-the-network.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 6698,
+    "w": 312,
+    "h": 18,
+    "n": 2214,
+    "text": "© 2026. For information, contact Deloitte Global."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 1,
+    "controlClipped": 0,
+    "clamped": 3,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 2,
+    "textNodes": 56,
+    "controls": 33,
+    "total": 1
+   },
+   "groups": [
+    {
+     "kind": "CONTROL HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.video.cmp-video",
+     "path": "div.cmp-video__cta.aos-init > div.button.cmp-btn > div#be8bed68-3 > a",
+     "text": "careers",
+     "cutMin": 46,
+     "cutMax": 46
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 3,
+     "clipper": "div.cmp-promo__content__desc.dot-ellipsis",
+     "path": "div.promo.cmp-promo--featured-primary > a#promo-v3-7cdc3395 > div.cmp-promo__content.img-position-bottom__content > div.cmp-promo__content__desc.dot-ellipsis",
+     "text": "sustainnext helps australian organisations meet aasb s2 mand",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/au/en",
+  "at": "2026-12-19T17:02:45.027Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6827,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-left > a.site-header-logo",
+    "x": 24,
+    "y": 8,
+    "w": 85,
+    "h": 32,
+    "text": "deloitte",
+    "href": "/au/en"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-search > button",
+    "x": 268,
+    "y": 10,
+    "w": 28,
+    "h": 28,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-fixed-image-sm > picture > img",
+    "x": 0,
+    "y": 0,
+    "w": 360,
+    "h": 900,
+    "text": "",
+    "file": "media_12cb421896b62432026ab2b69798613954"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-fixed-text > div.hero-fixed-title.anim-end > h1#future-of-finance",
+    "x": 24,
+    "y": 609,
+    "w": 312,
+    "h": 44,
+    "level": 1,
+    "text": "future of finance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-fixed-text > div.hero-fixed-subtitle.anim-end > h2#from-steward-to-strategist",
+    "x": 24,
+    "y": 669,
+    "w": 312,
+    "h": 33,
+    "level": 2,
+    "text": "from steward to strategist"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-fixed-text > div.hero-fixed-lede.anim-end > p",
+    "x": 24,
+    "y": 718,
+    "w": 312,
+    "h": 48,
+    "text": "How will the role of finance change by 2030?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-fixed-actions.anim-end > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 798,
+    "w": 312,
+    "h": 42,
+    "text": "read more",
+    "href": "/au/en/Industries/financial-services/solutions/future-of-finance.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-hero-cta.aos-init > p.button-wrapper > a.button.secondary",
+    "x": 28,
+    "y": 1528,
+    "w": 304,
+    "h": 48,
+    "text": "who we are",
+    "href": "/au/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-hero-cta.aos-init > p.button-wrapper > a.button.secondary",
+    "x": 28,
+    "y": 1600,
+    "w": 304,
+    "h": 48,
+    "text": "what we do",
+    "href": "/au/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.video-hero-cta.aos-init > p.button-wrapper > a.button.secondary",
+    "x": 28,
+    "y": 1672,
+    "w": 304,
+    "h": 48,
+    "text": "careers",
+    "href": "/au/en/careers.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bar-green.section > div.default-content-wrapper > h3#our-thinking",
+    "x": 24,
+    "y": 1861,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "our thinking"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-cards-body > div.promo-cards-title > h3#the-latest-from-deloitte",
+    "x": 24,
+    "y": 1938,
+    "w": 312,
+    "h": 86,
+    "level": 3,
+    "text": "the latest from deloitte"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 2080,
+    "w": 280,
+    "h": 398,
+    "text": "aasb s2 climate reporting software – sustainnext sustainnext helps australian or",
+    "href": "/au/en/products/sustainnext-climate-reporting-aasb-s2.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#aasb-s2-climate-reporting-software--sustainnext",
+    "x": 40,
+    "y": 2080,
+    "w": 249,
+    "h": 55,
+    "level": 3,
+    "text": "aasb s2 climate reporting software – sustainnext"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 2291,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_12c56ab27fff669f7b5cfd8df69ab89763"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 2534,
+    "w": 280,
+    "h": 398,
+    "text": "the future of sport 2027 and beyond sport is at a pivotal moment; deloitte's fut",
+    "href": "/au/en/Industries/tmt/perspectives/the-future-of-sport-2027-and-beyond.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#the-future-of-sport-2027-and-beyond",
+    "x": 40,
+    "y": 2534,
+    "w": 272,
+    "h": 55,
+    "level": 3,
+    "text": "the future of sport 2027 and beyond"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 2745,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_120d8cce0d1f0fabc509589613958d1dc2"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 2987,
+    "w": 280,
+    "h": 370,
+    "text": "tmt download the tmt download is a podcast series bringing you inside the trends",
+    "href": "/au/en/Industries/tmt/perspectives/tmt-download.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#tmt-download",
+    "x": 40,
+    "y": 2987,
+    "w": 140,
+    "h": 27,
+    "level": 3,
+    "text": "tmt download"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 3170,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1f20665945e5ca373e69d8f4dcc2fe4780"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 3413,
+    "w": 280,
+    "h": 370,
+    "text": "the ai blueprint introducing the deloitte agentic ai blueprint. a powerful platf",
+    "href": "/au/en/issues/generative-ai/ai-blueprint.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#the-ai-blueprint",
+    "x": 40,
+    "y": 3413,
+    "w": 150,
+    "h": 27,
+    "level": 3,
+    "text": "the ai blueprint"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 3596,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1a8f8bbc6a1590c47c97c90bc606974d74"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bar-blue.section > div.default-content-wrapper > h3#featured-insights",
+    "x": 24,
+    "y": 3885,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "featured insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-text > div.story-slide-title > h3#where-ai-and-simulation-can-improve-transport-decisions",
+    "x": 38,
+    "y": 4232,
+    "w": 284,
+    "h": 176,
+    "level": 3,
+    "text": "where ai and simulation can improve transport decisions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-text > div.story-slide-body > p",
+    "x": 38,
+    "y": 4424,
+    "w": 284,
+    "h": 144,
+    "text": "Australian transport agencies have spent much of the past decade bringing their "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-action > p.button-wrapper > a.button.primary",
+    "x": 38,
+    "y": 4600,
+    "w": 166,
+    "h": 42,
+    "text": "read more",
+    "href": "/au/en/our-thinking/featured-insights/where-ai-simulation-improve-transport-decisions.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-image-lg > picture > img",
+    "x": 24,
+    "y": 3984,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_16064225aebd90dc59f64ee97cceb0497f"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-image-lg > picture > img",
+    "x": 344,
+    "y": 4020,
+    "w": 257,
+    "h": 171,
+    "text": "",
+    "file": "media_192c73679f50d2f6c5b2cdf3d6179a0982"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.bar-teal.section > div.default-content-wrapper > h3#careers",
+    "x": 24,
+    "y": 4695,
+    "w": 312,
+    "h": 24,
+    "level": 3,
+    "text": "careers"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-split-image-lg > picture > img",
+    "x": 24,
+    "y": 4772,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_1435827f27cbf9d3b2f7b53dcf1507e885"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-split-text > div.feature-split-title > h3#join-us",
+    "x": 24,
+    "y": 5012,
+    "w": 312,
+    "h": 44,
+    "level": 3,
+    "text": "join us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-split-text > div.feature-split-body > p",
+    "x": 24,
+    "y": 5112,
+    "w": 312,
+    "h": 168,
+    "text": "Become part of a global organisation that is making an impact every day. A workp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-split-action > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 5336,
+    "w": 312,
+    "h": 48,
+    "text": "explore careers",
+    "href": "/au/en/au-careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.feature-split-action > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 5400,
+    "w": 312,
+    "h": 48,
+    "text": "search and apply",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 83,
+    "y": 5481,
+    "w": 194,
+    "h": 26,
+    "text": "awards & recognition",
+    "href": "/au/en/about/recognition/accolades.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-inner > h3#lets-connect",
+    "x": 24,
+    "y": 5628,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 5704,
+    "w": 121,
+    "h": 30,
+    "text": "get in touch",
+    "href": "/au/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 5753,
+    "w": 154,
+    "h": 30,
+    "text": "explore careers",
+    "href": "/au/en/au-careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 5802,
+    "w": 140,
+    "h": 30,
+    "text": "view locations",
+    "href": "/au/en/offices.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 5851,
+    "w": 203,
+    "h": 30,
+    "text": "learn about deloitte",
+    "href": "/au/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5925,
+    "w": 75,
+    "h": 19,
+    "text": "who we are",
+    "href": "/au/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5965,
+    "w": 74,
+    "h": 19,
+    "text": "what we do",
+    "href": "/au/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6005,
+    "w": 78,
+    "h": 19,
+    "text": "our thinking",
+    "href": "/au/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6045,
+    "w": 72,
+    "h": 19,
+    "text": "submit rfp",
+    "href": "/au/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6109,
+    "w": 90,
+    "h": 19,
+    "text": "press releases",
+    "href": "/au/en/about/press-room.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6149,
+    "w": 41,
+    "h": 19,
+    "text": "events",
+    "href": "/au/en/events.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6189,
+    "w": 44,
+    "h": 19,
+    "text": "alumni",
+    "href": "/au/en/about/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social > div.site-footer-social-box > h5#follow-us",
+    "x": 24,
+    "y": 6307,
+    "w": 184,
+    "h": 19,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6337,
+    "w": 24,
+    "h": 24,
+    "text": "linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 64,
+    "y": 6337,
+    "w": 24,
+    "h": 24,
+    "text": "instagram open in new window",
+    "href": "/deloitteaus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 104,
+    "y": 6337,
+    "w": 24,
+    "h": 24,
+    "text": "youtube open in new window",
+    "href": "/user/DeloitteAustralia"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6449,
+    "w": 76,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/au/en/legal/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 6449,
+    "w": 45,
+    "h": 17,
+    "text": "cookies",
+    "href": "/au/en/legal/cookies.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 209,
+    "y": 6449,
+    "w": 42,
+    "h": 17,
+    "text": "privacy",
+    "href": "/au/en/legal/privacy.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 6491,
+    "w": 312,
+    "h": 216,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited (“DTTL”), its"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 24,
+    "y": 6689,
+    "w": 138,
+    "h": 17,
+    "text": "www.deloitte.com/about",
+    "href": "/au/en/about/governance/network-brand-alliances/about-the-network.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 6719,
+    "w": 312,
+    "h": 18,
+    "text": "© 2026. For information, contact Deloitte Global."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 3,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 54,
+    "controls": 33,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 3,
+     "clipper": "div.promo-card-desc",
+     "path": "li.promo-card > a > div.promo-card-desc > p",
+     "text": "sustainnext helps australian organisations meet aasb s2 mand",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "li.promo-card > a > div.promo-card-desc > p",
+     "text": "sustainnext helps australian organisations meet aasb s2 mand",
+     "clipper": "div.promo-card-desc",
+     "rect": {
+      "l": 40,
+      "t": 2152,
+      "r": 318,
+      "b": 2171,
+      "w": 278,
+      "h": 19
+     },
+     "clip": {
+      "l": 40,
+      "t": 2152,
+      "r": 320,
+      "b": 2232,
+      "w": 280,
+      "h": 80
+     },
+     "lines": 5
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "li.promo-card > a > div.promo-card-desc > p",
+     "text": "the tmt download is a podcast series bringing you inside the",
+     "clipper": "div.promo-card-desc",
+     "rect": {
+      "l": 40,
+      "t": 3031,
+      "r": 288,
+      "b": 3050,
+      "w": 248,
+      "h": 19
+     },
+     "clip": {
+      "l": 40,
+      "t": 3031,
+      "r": 320,
+      "b": 3111,
+      "w": 280,
+      "h": 80
+     },
+     "lines": 6
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "li.promo-card > a > div.promo-card-desc > p",
+     "text": "introducing the deloitte agentic ai blueprint. a powerful pl",
+     "clipper": "div.promo-card-desc",
+     "rect": {
+      "l": 40,
+      "t": 3457,
+      "r": 263,
+      "b": 3476,
+      "w": 223,
+      "h": 19
+     },
+     "clip": {
+      "l": 40,
+      "t": 3457,
+      "r": 320,
+      "b": 3537,
+      "w": 280,
+      "h": 80
+     },
+     "lines": 6
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "future of finance",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "from steward to strategist",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 4,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "our thinking",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "the latest from deloitte",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "aasb s2 climate reporting software – sustainnext",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "the future of sport 2027 and beyond",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "tmt download",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "the ai blueprint",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "featured insights",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "where ai and simulation can improve transport decisions",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "careers",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "join us",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"careers\" served in band \"from steward to strategist\", no origin link or button",
+   "band": 2,
+   "n": 1,
+   "text": "careers"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 619,
+    "w": 250,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 678,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 719,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 743,
+    "w": 43,
+    "h": 22
+   },
+   {
+    "x": 138,
+    "y": 808,
+    "w": 84,
+    "h": 22
+   },
+   {
+    "x": 134,
+    "y": 1733,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 134,
+    "y": 1805,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1861,
+    "w": 110,
+    "h": 24
+   },
+   {
+    "x": 72,
+    "y": 1938,
+    "w": 217,
+    "h": 43
+   },
+   {
+    "x": 124,
+    "y": 1981,
+    "w": 112,
+    "h": 43
+   },
+   {
+    "x": 40,
+    "y": 2080,
+    "w": 249,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2108,
+    "w": 215,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2152,
+    "w": 278,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2172,
+    "w": 218,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2192,
+    "w": 276,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2212,
+    "w": 223,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2256,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 110,
+    "y": 2256,
+    "w": 91,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2533,
+    "w": 272,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2561,
+    "w": 70,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2605,
+    "w": 252,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2625,
+    "w": 242,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2645,
+    "w": 275,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2665,
+    "w": 199,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2709,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 135,
+    "y": 2709,
+    "w": 91,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2987,
+    "w": 140,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3031,
+    "w": 248,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3051,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3071,
+    "w": 213,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3091,
+    "w": 273,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3091,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3135,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 135,
+    "y": 3135,
+    "w": 91,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3412,
+    "w": 150,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3456,
+    "w": 223,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3476,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3496,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3516,
+    "w": 272,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3516,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3560,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3883,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 38,
+    "y": 4212,
+    "w": 194,
+    "h": 43
+   },
+   {
+    "x": 38,
+    "y": 4260,
+    "w": 208,
+    "h": 43
+   },
+   {
+    "x": 38,
+    "y": 4308,
+    "w": 261,
+    "h": 43
+   },
+   {
+    "x": 38,
+    "y": 4356,
+    "w": 134,
+    "h": 43
+   },
+   {
+    "x": 38,
+    "y": 4419,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4443,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4467,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4491,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4515,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4539,
+    "w": 135,
+    "h": 22
+   },
+   {
+    "x": 71,
+    "y": 4588,
+    "w": 84,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4665,
+    "w": 67,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4983,
+    "w": 95,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 5083,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5107,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5131,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5155,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5179,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5203,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5227,
+    "w": 32,
+    "h": 22
+   },
+   {
+    "x": 120,
+    "y": 5319,
+    "w": 119,
+    "h": 22
+   },
+   {
+    "x": 104,
+    "y": 5391,
+    "w": 136,
+    "h": 22
+   },
+   {
+    "x": 83,
+    "y": 5459,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5606,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 5682,
+    "w": 121,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5731,
+    "w": 154,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5780,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5829,
+    "w": 203,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5904,
+    "w": 75,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 5944,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 5984,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6024,
+    "w": 72,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6088,
+    "w": 90,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6128,
+    "w": 41,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6168,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6285,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6428,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 6428,
+    "w": 45,
+    "h": 17
+   },
+   {
+    "x": 209,
+    "y": 6428,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6470,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6488,
+    "w": 266,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6506,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6524,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6542,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6560,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6578,
+    "w": 290,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6596,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6614,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6632,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6650,
+    "w": 208,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6668,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 162,
+    "y": 6668,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6698,
+    "w": 271,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 609,
+    "w": 250,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 669,
+    "w": 307,
+    "h": 33
+   },
+   {
+    "x": 24,
+    "y": 719,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 743,
+    "w": 43,
+    "h": 22
+   },
+   {
+    "x": 138,
+    "y": 808,
+    "w": 84,
+    "h": 22
+   },
+   {
+    "x": 134,
+    "y": 1541,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 134,
+    "y": 1613,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 150,
+    "y": 1685,
+    "w": 59,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1861,
+    "w": 110,
+    "h": 24
+   },
+   {
+    "x": 72,
+    "y": 1938,
+    "w": 217,
+    "h": 43
+   },
+   {
+    "x": 124,
+    "y": 1981,
+    "w": 112,
+    "h": 43
+   },
+   {
+    "x": 40,
+    "y": 2080,
+    "w": 249,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2108,
+    "w": 215,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2152,
+    "w": 278,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2172,
+    "w": 218,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2192,
+    "w": 276,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2212,
+    "w": 223,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2256,
+    "w": 53,
+    "h": 19
+   },
+   {
+    "x": 110,
+    "y": 2256,
+    "w": 91,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2534,
+    "w": 272,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2562,
+    "w": 70,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2606,
+    "w": 252,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2626,
+    "w": 242,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2646,
+    "w": 275,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2666,
+    "w": 199,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2710,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 135,
+    "y": 2710,
+    "w": 91,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2987,
+    "w": 140,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3031,
+    "w": 248,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3051,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3071,
+    "w": 213,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3091,
+    "w": 273,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3091,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3135,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 135,
+    "y": 3135,
+    "w": 91,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3413,
+    "w": 150,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3457,
+    "w": 223,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3477,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3497,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3517,
+    "w": 272,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3517,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3561,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3885,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 38,
+    "y": 4231,
+    "w": 206,
+    "h": 46
+   },
+   {
+    "x": 38,
+    "y": 4275,
+    "w": 221,
+    "h": 46
+   },
+   {
+    "x": 38,
+    "y": 4319,
+    "w": 278,
+    "h": 46
+   },
+   {
+    "x": 38,
+    "y": 4363,
+    "w": 142,
+    "h": 46
+   },
+   {
+    "x": 38,
+    "y": 4425,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4449,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4473,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4497,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4521,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 4545,
+    "w": 135,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 4610,
+    "w": 84,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4695,
+    "w": 67,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5012,
+    "w": 95,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 5113,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5137,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5161,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5185,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5209,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5233,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5257,
+    "w": 32,
+    "h": 22
+   },
+   {
+    "x": 120,
+    "y": 5349,
+    "w": 119,
+    "h": 22
+   },
+   {
+    "x": 114,
+    "y": 5413,
+    "w": 132,
+    "h": 22
+   },
+   {
+    "x": 83,
+    "y": 5481,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5628,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 5704,
+    "w": 121,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5753,
+    "w": 154,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5802,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5851,
+    "w": 203,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 5925,
+    "w": 75,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 5965,
+    "w": 74,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6005,
+    "w": 78,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6045,
+    "w": 72,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6109,
+    "w": 90,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6149,
+    "w": 41,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6189,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6307,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6449,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 6449,
+    "w": 45,
+    "h": 17
+   },
+   {
+    "x": 209,
+    "y": 6449,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6491,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6509,
+    "w": 266,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6527,
+    "w": 312,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6545,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6563,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6581,
+    "w": 294,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6599,
+    "w": 290,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6617,
+    "w": 298,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6635,
+    "w": 309,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6653,
+    "w": 301,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6671,
+    "w": 208,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6689,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 162,
+    "y": 6689,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 6719,
+    "w": 271,
+    "h": 17
+   }
+  ]
+ }
+}

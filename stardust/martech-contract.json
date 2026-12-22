@@ -1,0 +1,710 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-18T21:38:04.837Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.deloitte.com"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "OneTrust",
+   "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+   "attrs": {
+    "data-domain-script": "0196012b-fc7d-749d-8e76-3b09297be422"
+   },
+   "groups": "OnetrustActiveGroups",
+   "event": "OneTrustGroupsUpdated",
+   "viaTagManager": false,
+   "enabled": false
+  },
+  "model": "owner-decision",
+  "categories": [
+   {
+    "id": "1",
+    "name": "Strictly necessary cookies",
+    "status": "always active"
+   },
+   {
+    "id": "2",
+    "name": "Analytics and performance cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "3",
+    "name": "Functional cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "5",
+    "name": "Social Media Cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "4",
+    "name": "Advertising and targeting cookies",
+    "status": "inactive"
+   },
+   {
+    "id": "6",
+    "name": "Test",
+    "status": "inactive"
+   }
+  ],
+  "ruleSets": 2,
+  "consentMode": {
+   "pages": 0,
+   "of": 7,
+   "libraries": [
+    "tags/www.googletagmanager.com-gtm-GTM-M3GCS24P.js",
+    "tags/www.googletagmanager.com-gtm-GTM-5KS878.js"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "adobe-launch",
+   "vendor": "Adobe Launch",
+   "src": "https://assets.adobedtm.com/867a1b8828a8/7a15730b46dc/launch-670b0f7c7fb6.min.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [
+    "2",
+    "4"
+   ],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-M3GCS24P&l=psDelDataLayer",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads",
+  "analytics: session replay",
+  "RUM: Akamai mPulse",
+  "feedback: survey / VoC badge",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Adobe Launch",
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "adobeDataLayer",
+  "dataLayer",
+  "psDelDataLayer"
+ ],
+ "tagNotes": {
+  "GTM-M3GCS24P": {
+   "rules": [
+    {
+     "name": "Floodlight counter tags (42 × __flc)",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "gtm.click",
+      "gtm.linkClick",
+      "gtm.scrollDepth"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-M3GCS24P.js resource.tags[function=__flc], triggers __cl (43) / __lcl (30) / __sdl (5)"
+    },
+    {
+     "name": "Google Ads conversion linker + Google tag (AW-933697776, AW-11469236030, AW-1070328667)",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "gtm.js"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-M3GCS24P.js resource.tags[function=__googtag|__gclidw]"
+    },
+    {
+     "name": "Bing UET (2 × __baut) and LinkedIn Insight (2 × __bzi)",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "gtm.js"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-M3GCS24P.js resource.tags[function=__baut|__bzi]"
+    },
+    {
+     "name": "Custom HTML tags (36 × __html)",
+     "paths": [],
+     "selectors": [],
+     "events": [],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-M3GCS24P.js resource.tags[function=__html]"
+    },
+    {
+     "name": "YouTube video listener (__ytl) and timer (__tl)",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "gtm.video",
+      "gtm.timer"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-M3GCS24P.js resource.tags[function=__ytl|__tl]"
+    }
+   ],
+   "dataElements": [],
+   "notes": [
+    {
+     "text": "Click / link-click / scroll-depth triggers read page DOM; the owner re-checks their selectors against the new pages.",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-M3GCS24P.js resource.tags[function=__cl|__lcl|__sdl]"
+    }
+   ]
+  },
+  "GTM-5KS878": {
+   "rules": [
+    {
+     "name": "Google tag G-VCBZ6K45WC + Ads conversion (__awct) + conversion linker",
+     "paths": [],
+     "selectors": [],
+     "events": [
+      "gtm.js"
+     ],
+     "consentGroups": [],
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-5KS878.js resource.tags[function=__googtag|__awct|__gclidw]"
+    }
+   ],
+   "dataElements": [],
+   "notes": []
+  }
+ },
+ "rewrite": {
+  "rules": [
+   {
+    "id": "RL013a7f0b1ddf4791913428b911b9ebde",
+    "name": "ACDL search page, search results click, no search results",
+    "paths": [],
+    "selectors": [
+     ".cmp-oe-search-page__search .cmp-search-list .cmp-search-list__item .cmp-search-list__content a, .cmp-di-search-list__headline a, .cmp-search-list li .cmp-search-list__item.BI-search\\u2014result a"
+    ]
+   },
+   {
+    "id": "RL09c082927e8f40babd66dfb318a46520",
+    "name": "ACDL - mydeloitte unsubFeedback",
+    "paths": [],
+    "selectors": [
+     "#unsubscribe-modal-button.aac-unsubscribe-survey"
+    ]
+   },
+   {
+    "id": "RL0a6cf6dc2e7b489a91af4d93a89f41de",
+    "name": "SDK -promo animation slider - button click",
+    "paths": [],
+    "selectors": [
+     ".cmp-promo .cmp-btn .button-container a"
+    ]
+   },
+   {
+    "id": "RL15ee99d3316d4bb8bb668727fafa6a86",
+    "name": "ACDL - mydeloitte ProgressiveProfileSaveClick",
+    "paths": [],
+    "selectors": [
+     ".progressive-profile-wrapper .progressive-profile-form #email-updates-btn-finish,.progressive-profile-wrapper .progressive-profile-form #email-updates-btn-continue",
+     "#complete-reg-btn"
+    ]
+   },
+   {
+    "id": "RL315fb3c3e13847bbab084d65b60f1b57",
+    "name": "SDK - Hamburger Navigation - L1, L2, L3, L4  Clicks Tracking - DI",
+    "paths": [],
+    "selectors": [
+     ".cmp-di-header--hamburger-menu__list > .cmp-di-header--hamburger-menu__list-item > a, .cmp-di-header--hamburger-menu__accordion-trigger, .cmp-di-header--hamburger-menu-sub__list > .cmp-di-header--hamburger-menu__list-item > a, .cmp-di-header--hamburger-menu__accordion-trigger-child, .cmp-di-header--hamburger-menu-tertiary__list > .cmp-di-header--hamburger-menu-tertiary__list-item > a"
+    ]
+   },
+   {
+    "id": "RL3261042c5a584cafa6b9143b56c2669d",
+    "name": "ACDL - Accordion, Tab, Slider, Dual-slider, Mosaic, filter load more ,show more",
+    "paths": [],
+    "selectors": [
+     ".cmp-premium-event-speaker__load-more-button, .cmp-sessions__load-more-button, .cmp-press-releases__loadmore-button, .cmp-blog-post__load-more-button,.cmp-di-aside__control__label.js-cmp-di-aside__control__label, .cmp-event-details__load-more-button",
+     ".cmp-di-accordion__item cmp-di-accordion__item--icon-right.active",
+     ".cmp-slider__controls .cmp-slider__prevnext .cmp-slider__next, .cmp-slider__controls .cmp-slider__prevnext .cmp-slider__prev, .cmp-dual-slider-v2__prevnext .cmp-dual-slider-v2__prev ,  .cmp-dual-slider-v2__prevnext .cmp-dual-slider-v2__next"
+    ]
+   },
+   {
+    "id": "RL34c3d0aab7904c98943de2490c9b21cd",
+    "name": "ACDL -MyDEmailSubscriptionsonSubPage",
+    "paths": [],
+    "selectors": [
+     "#collapseEmailPref .card-body .Primary-button"
+    ]
+   },
+   {
+    "id": "RL3f67dcf293ec4fc5a20d8356d0aa5ca3",
+    "name": "ACDL - mydDbrief Retry click",
+    "paths": [],
+    "selectors": [
+     "#dbriefModal #retry-button"
+    ]
+   },
+   {
+    "id": "RL4314adb2386a40dfa69c4af6f2a8d5c0",
+    "name": "ACDL - profile modal DI",
+    "paths": [],
+    "selectors": [
+     ".cmp-di-profile-promo__name a"
+    ]
+   },
+   {
+    "id": "RL46c3da9c8a4b480e9c9399caf50f347e",
+    "name": "ACDL - MyDAcctDeactivate &deactivate survey",
+    "paths": [],
+    "selectors": [
+     "#modal-close-account .aac-close-account",
+     "#modal-close-account-survey .aac-close-account-survey"
+    ]
+   },
+   {
+    "id": "RL4d2f9d6c00cd4df09cd196ff0f6fc5f2",
+    "name": "ACDL - disable motion",
+    "paths": [],
+    "selectors": [
+     ".custom--playpause--icon, .reduce-motion-toggle .cmp-reduce-motion__toggle-button"
+    ]
+   },
+   {
+    "id": "RL5deba2f29c0445bbb20a90a99f6fed8b",
+    "name": "SDK Mosaic",
+    "paths": [],
+    "selectors": [
+     ".cmp-mosaic-grid__cell a:not([data-bs-toggle]), .cmp-modal__basic .cmp-modal__footer a, .cmp-mosaic-grid__panel__inner .cmp-mosaic-grid__title h4"
+    ]
+   },
+   {
+    "id": "RL6bdcb5af28904215bee06ffdbd727191",
+    "name": "ACDL multimedia promo video end",
+    "paths": [],
+    "selectors": [
+     ".cmp-multimedia-promo__container-video video"
+    ]
+   },
+   {
+    "id": "RL79b315cfca8d4d3b9f2db2796e77203b",
+    "name": "ACDL Multi-step Form |  Complete",
+    "paths": [],
+    "selectors": [
+     ".guideFieldWidget button.submit"
+    ]
+   },
+   {
+    "id": "RL7ee0fbbc6e1548aebfe50ede0242d598",
+    "name": "ACDL - Nudge Impression",
+    "paths": [],
+    "selectors": [
+     ".cmp-cta__img--popover.cmp-cta--visible"
+    ]
+   },
+   {
+    "id": "RL881ac368bb4d4f4581252c37982b878f",
+    "name": "SDK local and footer nav",
+    "paths": [],
+    "selectors": [
+     ".cmp-local-nav__subnav-item a,.cmp-linklist-multinav__subnav-item a"
+    ]
+   },
+   {
+    "id": "RL8fa3ec1cc4e94aa7b7fe4fc973bad021",
+    "name": "ACDL filter apply button",
+    "paths": [],
+    "selectors": [
+     ".cmp-floating-filter__btn, .cmp-filter-popup__footer-button"
+    ]
+   },
+   {
+    "id": "RL93656eafa4334647bc98fcec2a722baf",
+    "name": "SDK|Multistep form Start",
+    "paths": [],
+    "selectors": [
+     ".col-md-1.col-sm-1.wizard-nav-arrow.wizard-nav-next"
+    ]
+   },
+   {
+    "id": "RL9437d0c3612f4b92bcbd3775476b7dc0",
+    "name": "ACDL - mydeloitte standardRecommendation&targetedPromoClick",
+    "paths": [],
+    "selectors": [
+     "a[href*='?icid=mf_sr']",
+     "a[href*='?icid=md_']",
+     "a[href*='?mdc=Feed_Click']"
+    ]
+   },
+   {
+    "id": "RL9b9e1d530b1340608b4c67c9a1e77187",
+    "name": "ACDL - Search Pagination",
+    "paths": [],
+    "selectors": [
+     ".cmp-search-pagination .cmp-search-pagination__item"
+    ]
+   },
+   {
+    "id": "RLa4dfefd47eeb4c689120c0368eafbc12",
+    "name": "ACDL - myD Bookmark click",
+    "paths": [],
+    "selectors": [
+     ".aac-bookmark",
+     ".aac-unbookmark"
+    ]
+   },
+   {
+    "id": "RLacf3675230a94792956b663582a4765c",
+    "name": "ACDL - mydeloitte progressiveProfileSubSave",
+    "paths": [],
+    "selectors": [
+     ".progressive-profile-wrapper .progressive-profile-form #profile-subscriptions #save-new-profile-page"
+    ]
+   },
+   {
+    "id": "RLc59d11d0a12946aa98127c7e358dd99b",
+    "name": "ACDL - Search Facet",
+    "paths": [],
+    "selectors": [
+     ".cmp-search-page-facets__item"
+    ]
+   },
+   {
+    "id": "RLc6894deae82948e09c6ff37a806b657a",
+    "name": "SDK - Nudge CTA Click",
+    "paths": [],
+    "selectors": [
+     ".cmp-cta__img--popover .cmp-cta__button-container a"
+    ]
+   },
+   {
+    "id": "RLc6f69d3612844f2892a9059710e7cc8b",
+    "name": "ContactUs submit - emailHash",
+    "paths": [],
+    "selectors": [
+     "#guideContainer-rootPanel-submit___widget"
+    ]
+   },
+   {
+    "id": "RLcd7fdf0dd3e146cd862ffeec80293e62",
+    "name": "ACDL Multi Use Filter Facet",
+    "paths": [],
+    "selectors": [
+     ".cmp-advanced-filter-bar__nav-list-item a"
+    ]
+   },
+   {
+    "id": "RLceeaf3ea8bf8465fa8ce42ee397e7731",
+    "name": "SDK CTA & promo",
+    "paths": [],
+    "selectors": [
+     "a.promo-focus,a.cmp-promo-tracking,.headerBanner a.cmp-promo-tracking,#filter-results a.cmp-promo-tracking,.featuredauthor a.cmp-promo-tracking, #section-trending  .img-container a,  #section-trending .details-list a, .multimediapromov2 .cmp-multimedia-promo__link a, .cmp-header__featured-articles .promo a, .promocontainerv2  .cmp-multimedia-promo__container-text a, .multimedia-promo a, .dynamic-promo-container .cmp-promo-container__content .cmp-promo-container__content-item, .eventspromo .cmp-events-promo__links a.cmp-events-promo__view-details ,#filterV2 .cmp-all-content-events__card-wrapper .promo a, .cmp-profile-promo__name a, .cmp-profile-promo__image a, .cmp-profile-promo__container .cmp-profile-promo__speaker-link",
+     ".cmp-cta__.cmp-cta .button-container a, .cmp-sticky-bar__inner .button-container a:not([data-eventtype]), .cmp-cta__button-container .cmp-btn .button-container a, .button-container a[data-btn-linktype], .cmp-btn__link .button-container a",
+     ".standard-copy-call-to-action a"
+    ]
+   },
+   {
+    "id": "RLcf71f553054345c98d62775b1794ce91",
+    "name": "SDK - Primary Navigation - L1, L2, L3, L4  Clicks Tracking",
+    "paths": [],
+    "selectors": [
+     ".cmp-header__primary-nav-link, .cmp-header__subnav-tab ul li a, .cmp-header__subnav-tab-content-list a[href], .cmp-local-nav__list a, a.cmp-link-list-v3__content__list-item-label, .cmp-linklist-multinav__list-item a[href]"
+    ]
+   },
+   {
+    "id": "RLd76d4d2bd32b4a508a841951ee576b89",
+    "name": "ACDL Custom Form | Start",
+    "paths": [],
+    "selectors": [
+     "#guideContainerForm"
+    ]
+   },
+   {
+    "id": "RLd990b6a0b3b34a15bb2243d562425c5a",
+    "name": "ACDL Clear Filter",
+    "paths": [],
+    "selectors": [
+     ".cmp-filter-popup__footer-button.cmp-filter-popup__footer-button--outline"
+    ]
+   },
+   {
+    "id": "RLeb7f4b5613f24449912827a2c53f89f2",
+    "name": "SDK - Primary Navigation - L1, L2, L3, L4  Clicks Tracking - DI",
+    "paths": [],
+    "selectors": [
+     ".cmp-di-header__primary-nav-link, .cmp-di-header__subnav-link"
+    ]
+   },
+   {
+    "id": "RLf3d80dfb67e6464eba9e333eee8b6584",
+    "name": "ACDL - MyDEmailUnsubscriptiononSubPage",
+    "paths": [],
+    "selectors": [
+     "#unsubscribe-button",
+     "#collapseEmailPref .card-body .Primary-button"
+    ]
+   },
+   {
+    "id": "RLf52d2b904881452fbf320c2c58421785",
+    "name": "MyDsub/unsub direct call",
+    "paths": [],
+    "selectors": [
+     ".email-subscriptions .aac-subscriptions-page-save"
+    ]
+   },
+   {
+    "id": "RLf80406c82184420bb69d6bff7d45e39b",
+    "name": "Session storage event registration start",
+    "paths": [],
+    "selectors": [
+     ".event-details-header-banner .button-container a,.eventspromo .cmp-events-promo__links a, .events-sticky-bar-btn .button-container a, .dynamic-promo-container .eventspromo .cmp-events-promo__link"
+    ]
+   },
+   {
+    "id": "RLf946caaa1f9b4f33bb2ea5f319a3ed7b",
+    "name": "ACDL inpage nav, breadcrumbs,linklist",
+    "paths": [],
+    "selectors": [
+     ".cmp-breadcrumbs .cmp-breadcrumbs__list .cmp-breadcrumbs__list-item a ",
+     ".cmp-in-page-nav__links li a"
+    ]
+   },
+   {
+    "id": "RLfb172c5f304a428badcd1b0f5fa51d31",
+    "name": "session storage link list",
+    "paths": [],
+    "selectors": [
+     ".cmp-link-list-v3__content__list-container .cmp-link-list-v3__content__list-item-label, .cmp-link-list-v3__dropdown-item a, .cmp-link-list-v3__content__list-item a"
+    ]
+   }
+  ],
+  "dataElements": [
+   {
+    "name": "sliderpromopostion",
+    "selectors": [
+     ".cmp-promo .cmp-btn .button-container a"
+    ]
+   },
+   {
+    "name": "formSubmissionError",
+    "selectors": [
+     ".guideFieldError"
+    ]
+   },
+   {
+    "name": "duplicate-step-tracker",
+    "selectors": [
+     ".wizard-navigators li[aria-selected="
+    ]
+   }
+  ],
+  "library": "Adobe Launch",
+  "dataLayer": [
+   {
+    "id": "RL1582c0ca32c14bf59ac970a33a751cb3",
+    "name": "SDK - Nudge - Impression & Dismiss",
+    "events": [
+     "nudge view",
+     "nudge close"
+    ]
+   },
+   {
+    "id": "RL19a4256c5bca4d56a95fb922f51bce77",
+    "name": "Target - Custom Form Complete - Render Proposition",
+    "events": [
+     "contact us completes",
+     "custom form completes",
+     "rfp completes"
+    ]
+   },
+   {
+    "id": "RL1f0e31ef022643d0b9af98a8e30ae9e6",
+    "name": "SDK (profile,phone,email) &forms(start&complete)&form error",
+    "events": [
+     "phone number clicks",
+     "email link click",
+     "social interactions",
+     "get in touch starts",
+     "get in touch completes",
+     "contact us starts",
+     "rfp starts",
+     "contact us completes",
+     "rfp completes",
+     "custom form completes",
+     "event registration completes",
+     "event registration starts",
+     "forms|form error",
+     "custom form starts",
+     "event registration external",
+     "profile modal open",
+     "office location phone click",
+     "view webinar",
+     "multi step form complete",
+     "multi step form start",
+     "subscribe starts",
+     "subscribe complete"
+    ]
+   },
+   {
+    "id": "RL2734dc7d838140b7b522f323711a2afb",
+    "name": "SDK call(video ,podcast,infogram,download)",
+    "events": [
+     "podcast starts",
+     "podcast completes",
+     "video complete",
+     "file downloads",
+     "video starts",
+     "infographic interactions",
+     "print",
+     "video transcript downloads",
+     "50% video view"
+    ]
+   },
+   {
+    "id": "RL41099ecb62f34b5da29ba31749004ae2",
+    "name": "SDK call(MyDeloitte - Unsubscriptions) ",
+    "events": [
+     "unsubscriptions"
+    ]
+   },
+   {
+    "id": "RL5cdeba2abbf542698cb7a7a09b9df58c",
+    "name": "SDK call(usability &navigation actions,polls)",
+    "events": [
+     "social share",
+     "tab click",
+     "accordion click",
+     "slider click",
+     "dual animation slider click",
+     "mosaic click",
+     "filter show more click",
+     "breadcrumbs click",
+     "apply filter click",
+     "internal search result clicks",
+     "in-page navigation click",
+     "show more click",
+     "link list click",
+     "play motion button",
+     "pause motion button",
+     "enable motion",
+     "disable motion",
+     "useful poll-yes",
+     "useful poll-no",
+     "internal search pagination click",
+     "internal search facet click",
+     "filter facet click"
+    ]
+   },
+   {
+    "id": "RL63b72273d9c04605ba2765837ed06e4a",
+    "name": "SDK call(MyDeloitte)",
+    "events": [
+     "Account Login Start",
+     "Account Registration Start",
+     "Dbrief Signin",
+     "mydeloitte login",
+     "mydeloitte registration success",
+     "bookmark",
+     "unbookmark",
+     "dbriefs retry click",
+     "dbriefs registration success",
+     "dbriefs login success",
+     "profile additional details submit",
+     "profile error",
+     "profile save",
+     "myd thank you form load",
+     "mydeloitte promo click",
+     "subscription error",
+     "unsubscribe survey",
+     "myDeloitte Account Deactivation survey",
+     "myDeloitte Account Deactivation",
+     "Dashboard",
+     "subscribe start"
+    ]
+   },
+   {
+    "id": "RL68666089749e4b6198658d763df72f5b",
+    "name": "SDK call(MyDeloitte - Subscriptions)",
+    "events": [
+     "subscriptions"
+    ]
+   },
+   {
+    "id": "RLa37aff8f4dd04c76a33e0b4e3d12e53b",
+    "name": "SDK call(scroll&Search)",
+    "events": [
+     "scroll 25%",
+     "scroll 50%",
+     "scroll 75%",
+     "internal searches",
+     "no search results"
+    ]
+   },
+   {
+    "id": "RLe1d237bee64a433a8c19f3aec4b86d33",
+    "name": "SDK call(pageload)",
+    "events": [
+     "pageload"
+    ]
+   }
+  ],
+  "dataLayerPaths": []
+ },
+ "aemMartech": {
+  "plugin": {
+   "name": "aem-martech",
+   "repo": "https://github.com/adobe-rnd/aem-martech.git",
+   "path": "plugins/martech",
+   "edge": "edge.adobedc.net",
+   "sdkDefaultConsent": "in",
+   "launchExtensions": [
+    "Adobe Client Data Layer"
+   ]
+  },
+  "config": {
+   "orgId": "BEAD1EB7647ED25F0A495C7C@AdobeOrg",
+   "datastreamId": "58313e33-9188-4f2a-930a-f1a46a5db721",
+   "alloyInstanceName": "alloy",
+   "edgeDomain": null,
+   "defaultConsent": "%Cookie consent%",
+   "launchUrls": [
+    "https://assets.adobedtm.com/867a1b8828a8/7a15730b46dc/launch-670b0f7c7fb6.min.js"
+   ]
+  },
+  "candidates": {
+   "datastreamId": [
+    "58313e33-9188-4f2a-930a-f1a46a5db721"
+   ],
+   "stagingDatastreamId": [
+    "91e115a4-debe-4efb-b8ca-45fd9447d34c"
+   ]
+  },
+  "extension": {
+   "version": "2.38.0",
+   "selfHostable": true,
+   "library": "managed"
+  },
+  "missingExtensions": [],
+  "category": null,
+  "enabled": false
+ },
+ "target": {
+  "atjs": null,
+  "webSdk": {
+   "renderRules": [
+    {
+     "id": "RLd0802c883d724e86be936a911296baf4",
+     "name": "Fetch Propositon"
+    }
+   ],
+   "prehiding": false
+  },
+  "enabled": false
+ }
+}

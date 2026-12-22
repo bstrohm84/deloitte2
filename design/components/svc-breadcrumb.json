@@ -1,0 +1,33 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "svc-breadcrumb",
+  "title": "Services breadcrumb",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "nav",
+      "selector": ".svc-breadcrumb-nav",
+      "description": "breadcrumb landmark laid over the hero (desktop only)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "crumbs",
+      "type": "list",
+      "required": true,
+      "part": "nav",
+      "description": "one list item per crumb; the last is the current page",
+      "of": [
+        {
+          "name": "crumb",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

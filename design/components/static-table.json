@@ -1,0 +1,43 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-table",
+  "title": "Static table",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".static-table-title",
+      "description": "table title"
+    },
+    {
+      "part": "table",
+      "selector": ".static-table-scroll",
+      "description": "rounded striped table"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": false,
+      "part": "title"
+    },
+    {
+      "name": "rows",
+      "type": "list",
+      "required": true,
+      "part": "table",
+      "of": [
+        {
+          "name": "cell",
+          "type": "richtext",
+          "description": "one cell per column"
+        }
+      ]
+    }
+  ]
+}

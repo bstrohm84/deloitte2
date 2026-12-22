@@ -1,0 +1,255 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4354,
+    "mode": "overlap"
+  },
+  "heightDelta": 25,
+  "differingPixels": 205176,
+  "pct": 3.27,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 6.49,
+  "textBoxes": 130,
+  "textPixels": 501637,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.5
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.3
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1
+    },
+    {
+      "y0": 4000,
+      "y1": 4354,
+      "pct": 10.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.78,
+    "differingPixels": 48911,
+    "compared": {
+      "width": 1440,
+      "height": 4379,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1554,
+        "shift": -24,
+        "cumulative": -24
+      },
+      {
+        "y": 4083,
+        "shift": -1,
+        "cumulative": -25
+      }
+    ],
+    "maxOffset": 25,
+    "totalShift": 25,
+    "insertedRows": 0,
+    "deletedRows": 25,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 8.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.3,
+        "unaligned": 1
+      },
+      {
+        "y0": 4000,
+        "y1": 4379,
+        "pct": 0.6,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 44,
+    "totalShift": 25,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "56ecac2beecf16b8",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b86ab64684575a09",
+      "instruments": "5014c7b0f991df80",
+      "page content": "0446e29b231eef9c",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 92,
+          "controls": 71,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.ev-resources-person-bio",
+            "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+            "text": "kevin is a tax partner based in dallas with more than 20 yea",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 1,
+          "textNodes": 96,
+          "controls": 65,
+          "total": 1
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:26:55.804Z"
+  }
+}

@@ -1,0 +1,4685 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.deloitte.com/us/en.html",
+ "at": "2026-12-18T21:15:23.630Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "390": {
+   "root": "#modern-homepage-da3e8d7f23>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div>div>div>div",
+   "controls": [
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#search-button",
+     "expanded": null,
+     "rect": [
+      250,
+      14,
+      20,
+      20
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         72
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.cmp-search__main"
+        }
+       ],
+       "shot": "390-001-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         390,
+         72
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.cmp-search__main"
+        }
+       ],
+       "shot": "390-002-Search-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Search Deloitte.com for industries, services, careers and more…",
+       "key": "search deloittecom for industries services careers and more",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search-input",
+       "expanded": "false",
+       "rect": [
+        64,
+        7,
+        270,
+        25
+       ],
+       "actions": {},
+       "search": {
+        "probe": "what",
+        "typeahead": {
+         "links": 0,
+         "options": 5
+        },
+        "submit": "https://www.deloitte.com/us/en/search-results.html?qr={q}"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Join My Deloitte",
+     "key": "join my deloitte",
+     "role": "link",
+     "kind": "account",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(2)>div>ul>li:nth-of-type(4)>a",
+     "href": "https://my.deloitte.com/?site=us-en",
+     "expanded": null,
+     "rect": [
+      298,
+      13,
+      20,
+      22
+     ],
+     "actions": {}
+    },
+    {
+     "name": "menu",
+     "key": "menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(2)>div>ul>li:nth-of-type(6)>button",
+     "expanded": "false",
+     "rect": [
+      346,
+      11,
+      20,
+      27
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Who we are",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "What we do",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Our Thinking",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Careers",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Let's Connect",
+          "href": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "US - EN"
+        ],
+        "options": 0,
+        "rect": [
+         24,
+         8,
+         342,
+         814
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "nav.cmp-header__primary-nav-wrapper"
+        }
+       ],
+       "shot": "390-003-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Who we are",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "What we do",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Our Thinking",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Careers",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Let's Connect",
+          "href": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "US - EN"
+        ],
+        "options": 0,
+        "rect": [
+         24,
+         8,
+         342,
+         814
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "nav.cmp-header__primary-nav-wrapper"
+        }
+       ],
+       "shot": "390-004-menu-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Who we are",
+       "key": "who we are",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(2)>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        24,
+        80,
+        342,
+        36
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 4,
+         "panel": {
+          "links": [
+           {
+            "text": "Main menu",
+            "href": "https://www.deloitte.com/us/en.html#"
+           },
+           {
+            "text": "Who we are",
+            "href": "https://www.deloitte.com/us/en/about.html?icid=top_about"
+           },
+           {
+            "text": "Overview",
+            "href": "https://www.deloitte.com/us/en.html#"
+           },
+           {
+            "text": "Governance",
+            "href": "https://www.deloitte.com/us/en.html#"
+           },
+           {
+            "text": "Recognition",
+            "href": "https://www.deloitte.com/us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition"
+           },
+           {
+            "text": "Newsroom",
+            "href": "https://www.deloitte.com/us/en/about/recognition/news.html?icid=top_news"
+           },
+           {
+            "text": "Contact Us",
+            "href": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           24,
+           80,
+           342,
+           332
+          ]
+         },
+         "expanded": "true",
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-005-Who-we-are-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 4,
+         "panel": {
+          "links": [
+           {
+            "text": "Main menu",
+            "href": "https://www.deloitte.com/us/en.html#"
+           },
+           {
+            "text": "Who we are",
+            "href": "https://www.deloitte.com/us/en/about.html?icid=top_about"
+           },
+           {
+            "text": "Overview",
+            "href": "https://www.deloitte.com/us/en.html#"
+           },
+           {
+            "text": "Governance",
+            "href": "https://www.deloitte.com/us/en.html#"
+           },
+           {
+            "text": "Recognition",
+            "href": "https://www.deloitte.com/us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition"
+           },
+           {
+            "text": "Newsroom",
+            "href": "https://www.deloitte.com/us/en/about/recognition/news.html?icid=top_news"
+           },
+           {
+            "text": "Contact Us",
+            "href": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           24,
+           80,
+           342,
+           332
+          ]
+         },
+         "expanded": "true",
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "390-006-Who-we-are-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 48,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 48,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 48,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 48,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 6,
+   "truncated": "request-budget",
+   "loads": 9,
+   "requests": 694,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8012,
+    "samples": 16,
+    "excluded": 0,
+    "regions": []
+   }
+  },
+  "1440": {
+   "root": "#modern-homepage-da3e8d7f23>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div:nth-of-type(1)>div>div>div>div>div",
+   "controls": [
+    {
+     "name": "Who we are",
+     "key": "who we are",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(1)>a",
+     "expanded": "false",
+     "rect": [
+      192,
+      15,
+      97,
+      19
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Overview",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Governance",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Recognition",
+          "href": "https://www.deloitte.com/us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition"
+         },
+         {
+          "text": "Newsroom",
+          "href": "https://www.deloitte.com/us/en/about/recognition/news.html?icid=top_news"
+         },
+         {
+          "text": "Contact Us",
+          "href": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us"
+         },
+         {
+          "text": "About Deloitte",
+          "href": "https://www.deloitte.com/us/en/about.html?icid=top_about"
+         },
+         {
+          "text": "Our shared values",
+          "href": "https://www.deloitte.com/us/en/about/articles/shared-values.html?icid=top_shared-values"
+         },
+         {
+          "text": "Facts & figures",
+          "href": "https://www.deloitte.com/us/en/about/story/facts-and-figures.html?icid=top_facts-and-figures"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         48,
+         1440,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-header__primary-nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-header__primary-nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.icon-chevron-down"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "li.active"
+        }
+       ],
+       "shot": "1440-001-Who-we-are-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Overview",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Governance",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Recognition",
+          "href": "https://www.deloitte.com/us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition"
+         },
+         {
+          "text": "Newsroom",
+          "href": "https://www.deloitte.com/us/en/about/recognition/news.html?icid=top_news"
+         },
+         {
+          "text": "Contact Us",
+          "href": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us"
+         },
+         {
+          "text": "About Deloitte",
+          "href": "https://www.deloitte.com/us/en/about.html?icid=top_about"
+         },
+         {
+          "text": "Our shared values",
+          "href": "https://www.deloitte.com/us/en/about/articles/shared-values.html?icid=top_shared-values"
+         },
+         {
+          "text": "Facts & figures",
+          "href": "https://www.deloitte.com/us/en/about/story/facts-and-figures.html?icid=top_facts-and-figures"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         48,
+         1440,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.icon-chevron-down"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "li.active"
+        }
+       ],
+       "shot": "1440-002-Who-we-are-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Overview",
+       "key": "overview",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(1)>div>div>div>nav>ul>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        96,
+        133,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Governance",
+       "key": "governance",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(1)>div>div>div>nav>ul>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        154,
+        133,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Network, brands & alliances",
+            "href": "https://www.deloitte.com/us/en/about/governance/network-brand-alliances.html?icid=top_network-brand-alliances"
+           },
+           {
+            "text": "Transparency report",
+            "href": "https://www.deloitte.com/us/en/services/audit-assurance/articles/transparency-report.html?icid=top_transparency-report"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           213,
+           48,
+           1227,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          }
+         ],
+         "shot": "1440-003-Governance-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "Network, brands & alliances",
+            "href": "https://www.deloitte.com/us/en/about/governance/network-brand-alliances.html?icid=top_network-brand-alliances"
+           },
+           {
+            "text": "Transparency report",
+            "href": "https://www.deloitte.com/us/en/services/audit-assurance/articles/transparency-report.html?icid=top_transparency-report"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           213,
+           48,
+           1227,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          }
+         ],
+         "shot": "1440-004-Governance-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Recognition",
+       "key": "recognition",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(1)>div>div>div>nav>ul>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        212,
+        133,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition"
+        }
+       }
+      },
+      {
+       "name": "Newsroom",
+       "key": "newsroom",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(1)>div>div>div>nav>ul>li:nth-of-type(4)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        270,
+        133,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/about/recognition/news.html?icid=top_news"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/about/recognition/news.html?icid=top_news"
+        }
+       }
+      },
+      {
+       "name": "Contact Us",
+       "key": "contact us",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(1)>div>div>div>nav>ul>li:nth-of-type(5)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        328,
+        133,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "What we do",
+     "key": "what we do",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(2)>a",
+     "expanded": "false",
+     "rect": [
+      329,
+      15,
+      97,
+      19
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Case studies",
+          "href": "https://www.deloitte.com/us/en/what-we-do/content/client-stories-and-successes.html?icid=top_client-stories-and-successes"
+         },
+         {
+          "text": "Services",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Industries",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Alliances",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Blockchain & Digital Assets Service",
+          "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html"
+         }
+        ],
+        "headings": [
+         "Blockchain & Digital Assets"
+        ],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         48,
+         1440,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-header__primary-nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-header__primary-nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.icon-chevron-down"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "li.active"
+        }
+       ],
+       "shot": "1440-005-What-we-do-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Case studies",
+          "href": "https://www.deloitte.com/us/en/what-we-do/content/client-stories-and-successes.html?icid=top_client-stories-and-successes"
+         },
+         {
+          "text": "Services",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Industries",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Alliances",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Blockchain & Digital Assets Service",
+          "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html"
+         }
+        ],
+        "headings": [
+         "Blockchain & Digital Assets"
+        ],
+        "images": 1,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         48,
+         1440,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.icon-chevron-down"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "li.active"
+        }
+       ],
+       "shot": "1440-006-What-we-do-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Case studies",
+       "key": "case studies",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(2)>div>div>div>nav>ul>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        96,
+        128,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/what-we-do/content/client-stories-and-successes.html?icid=top_client-stories-and-successes"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/what-we-do/content/client-stories-and-successes.html?icid=top_client-stories-and-successes"
+        }
+       }
+      },
+      {
+       "name": "Services",
+       "key": "services",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(2)>div>div>div>nav>ul>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        180,
+        128,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "AI & Engineering",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/engineering-ai-data.html?icid=top_/content/websites/us/en/services/consulting/services/engineering-ai-data"
+           },
+           {
+            "text": "Assurance",
+            "href": "https://www.deloitte.com/us/en/services/audit-assurance/services/assurance.html?icid=top_assurance"
+           },
+           {
+            "text": "Audit",
+            "href": "https://www.deloitte.com/us/en/services/audit-assurance.html?icid=top_audit"
+           },
+           {
+            "text": "Business Process Solutions",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview"
+           },
+           {
+            "text": "Customer",
+            "href": "https://www.deloittedigital.com/us/en.html"
+           },
+           {
+            "text": "Cyber",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/cyber.html?icid=top_cyber-risk"
+           },
+           {
+            "text": "Deloitte Private",
+            "href": "https://www.deloitte.com/us/en/services/deloitte-private.html?icid=top_deloitte-private"
+           },
+           {
+            "text": "Direct Tax",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/direct-tax.html?icid=top_direct-tax"
+           },
+           {
+            "text": "Enterprise Performance",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/enterprise-technology-performance.html?icid=top_enterprise-technology-performance"
+           },
+           {
+            "text": "Finance",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/finance.html?icid=top_finance"
+           },
+           {
+            "text": "Global Employer Services",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/global-employer-services.html?icid=top_global-employer-service"
+           },
+           {
+            "text": "Human Capital",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/human-capital.html?icid=top_human-capital"
+           },
+           {
+            "text": "Indirect Tax",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/indirect-tax.html?icid=top_indirect-tax"
+           },
+           {
+            "text": "Infrastructure",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/infrastructure.html?icid=top_infrastructure"
+           },
+           {
+            "text": "Legal Business Services",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/legal-business.html?icid=top_legal-business"
+           },
+           {
+            "text": "Merger & Acquisition Services",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/mergers-acquisitions/services/mergers-acquisitions-restructuring-services.html?icid=top_mergers-acquisitions-restructuring-services"
+           },
+           {
+            "text": "Operate",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/operate-services.html?icid=top_operate-services"
+           },
+           {
+            "text": "Regulatory, Risk & Forensic",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/deloitte-forensic.html?icid=top_/content/websites/us/en/services/consulting/services/deloitte-forensic"
+           },
+           {
+            "text": "Strategy & Transactions",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/strategy-transactions.html?icid=top_strategy-transactions"
+           },
+           {
+            "text": "Sustainability",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/sustainability.html?icid=top_sustainability"
+           },
+           {
+            "text": "Tax Transformation Consulting",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/technology-consulting.html?icid=top_technology-consulting"
+           },
+           {
+            "text": "Trade and Tariffs",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/trade-tariffs-supply-chain.html?icid=top_trade-tariffs-supply-chain"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           208,
+           48,
+           1232,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          }
+         ],
+         "shot": "1440-007-Services-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "AI & Engineering",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/engineering-ai-data.html?icid=top_/content/websites/us/en/services/consulting/services/engineering-ai-data"
+           },
+           {
+            "text": "Assurance",
+            "href": "https://www.deloitte.com/us/en/services/audit-assurance/services/assurance.html?icid=top_assurance"
+           },
+           {
+            "text": "Audit",
+            "href": "https://www.deloitte.com/us/en/services/audit-assurance.html?icid=top_audit"
+           },
+           {
+            "text": "Business Process Solutions",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview"
+           },
+           {
+            "text": "Customer",
+            "href": "https://www.deloittedigital.com/us/en.html"
+           },
+           {
+            "text": "Cyber",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/cyber.html?icid=top_cyber-risk"
+           },
+           {
+            "text": "Deloitte Private",
+            "href": "https://www.deloitte.com/us/en/services/deloitte-private.html?icid=top_deloitte-private"
+           },
+           {
+            "text": "Direct Tax",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/direct-tax.html?icid=top_direct-tax"
+           },
+           {
+            "text": "Enterprise Performance",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/enterprise-technology-performance.html?icid=top_enterprise-technology-performance"
+           },
+           {
+            "text": "Finance",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/finance.html?icid=top_finance"
+           },
+           {
+            "text": "Global Employer Services",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/global-employer-services.html?icid=top_global-employer-service"
+           },
+           {
+            "text": "Human Capital",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/human-capital.html?icid=top_human-capital"
+           },
+           {
+            "text": "Indirect Tax",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/indirect-tax.html?icid=top_indirect-tax"
+           },
+           {
+            "text": "Infrastructure",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/infrastructure.html?icid=top_infrastructure"
+           },
+           {
+            "text": "Legal Business Services",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/legal-business.html?icid=top_legal-business"
+           },
+           {
+            "text": "Merger & Acquisition Services",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/mergers-acquisitions/services/mergers-acquisitions-restructuring-services.html?icid=top_mergers-acquisitions-restructuring-services"
+           },
+           {
+            "text": "Operate",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/operate-services.html?icid=top_operate-services"
+           },
+           {
+            "text": "Regulatory, Risk & Forensic",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/deloitte-forensic.html?icid=top_/content/websites/us/en/services/consulting/services/deloitte-forensic"
+           },
+           {
+            "text": "Strategy & Transactions",
+            "href": "https://www.deloitte.com/us/en/services/consulting/services/strategy-transactions.html?icid=top_strategy-transactions"
+           },
+           {
+            "text": "Sustainability",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/sustainability.html?icid=top_sustainability"
+           },
+           {
+            "text": "Tax Transformation Consulting",
+            "href": "https://www.deloitte.com/us/en/services/tax/services/technology-consulting.html?icid=top_technology-consulting"
+           },
+           {
+            "text": "Trade and Tariffs",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/trade-tariffs-supply-chain.html?icid=top_trade-tariffs-supply-chain"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           208,
+           48,
+           1232,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          }
+         ],
+         "shot": "1440-008-Services-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Industries",
+       "key": "industries",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(2)>div>div>div>nav>ul>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        238,
+        128,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "IndustryAdvantageᵀᴹ",
+            "href": "https://www.deloitte.com/us/en/industries/industry-advantage-business-transformation.html?icid=top_industry-advantage-business-transformation"
+           },
+           {
+            "text": "Consumer",
+            "href": "https://www.deloitte.com/us/en/industries/consumer/about.html?icid=top_about"
+           },
+           {
+            "text": "Energy, Resources & Industrials",
+            "href": "https://www.deloitte.com/us/en/industries/energy/about.html?icid=top_about"
+           },
+           {
+            "text": "Financial Services",
+            "href": "https://www.deloitte.com/us/en/industries/financial-services/about.html?icid=top_about"
+           },
+           {
+            "text": "Government & Public Services",
+            "href": "https://www.deloitte.com/us/en/industries/government-public/about.html?icid=top_about"
+           },
+           {
+            "text": "Life Sciences & Health Care",
+            "href": "https://www.deloitte.com/us/en/industries/life-sciences-health-care/about.html?icid=top_about"
+           },
+           {
+            "text": "Private Equity",
+            "href": "https://www.deloitte.com/us/en/industries/investment-management/about/private-equity.html?icid=top_private-equity"
+           },
+           {
+            "text": "Space",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/space.html?icid=top_space"
+           },
+           {
+            "text": "Sports",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry"
+           },
+           {
+            "text": "Technology, Media & Telecommunications",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about.html?icid=top_about"
+           },
+           {
+            "text": "Blockchain & Digital Assets Service",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html"
+           }
+          ],
+          "headings": [
+           "Blockchain & Digital Assets"
+          ],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           208,
+           48,
+           1232,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          }
+         ],
+         "shot": "1440-009-Industries-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "IndustryAdvantageᵀᴹ",
+            "href": "https://www.deloitte.com/us/en/industries/industry-advantage-business-transformation.html?icid=top_industry-advantage-business-transformation"
+           },
+           {
+            "text": "Consumer",
+            "href": "https://www.deloitte.com/us/en/industries/consumer/about.html?icid=top_about"
+           },
+           {
+            "text": "Energy, Resources & Industrials",
+            "href": "https://www.deloitte.com/us/en/industries/energy/about.html?icid=top_about"
+           },
+           {
+            "text": "Financial Services",
+            "href": "https://www.deloitte.com/us/en/industries/financial-services/about.html?icid=top_about"
+           },
+           {
+            "text": "Government & Public Services",
+            "href": "https://www.deloitte.com/us/en/industries/government-public/about.html?icid=top_about"
+           },
+           {
+            "text": "Life Sciences & Health Care",
+            "href": "https://www.deloitte.com/us/en/industries/life-sciences-health-care/about.html?icid=top_about"
+           },
+           {
+            "text": "Private Equity",
+            "href": "https://www.deloitte.com/us/en/industries/investment-management/about/private-equity.html?icid=top_private-equity"
+           },
+           {
+            "text": "Space",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/space.html?icid=top_space"
+           },
+           {
+            "text": "Sports",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry"
+           },
+           {
+            "text": "Technology, Media & Telecommunications",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about.html?icid=top_about"
+           },
+           {
+            "text": "Blockchain & Digital Assets Service",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html"
+           }
+          ],
+          "headings": [
+           "Blockchain & Digital Assets"
+          ],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           208,
+           48,
+           1232,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          }
+         ],
+         "shot": "1440-010-Industries-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Blockchain & Digital Assets Service",
+         "key": "blockchain digital assets service",
+         "role": "link",
+         "kind": "link",
+         "sel": "#promo-v3-eb1c70ec",
+         "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html",
+         "expanded": null,
+         "rect": [
+          1182,
+          88,
+          218,
+          214
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Alliances",
+       "key": "alliances",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(2)>div>div>div>nav>ul>li:nth-of-type(4)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        296,
+        128,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "AWS",
+            "href": "https://www.deloitte.com/us/en/alliances/aws.html?icid=top_aws"
+           },
+           {
+            "text": "Google",
+            "href": "https://www.deloitte.com/us/en/alliances/google.html?icid=top_google"
+           },
+           {
+            "text": "Oracle",
+            "href": "https://www.deloitte.com/us/en/alliances/oracle.html?icid=top_oracle"
+           },
+           {
+            "text": "Salesforce",
+            "href": "https://www.deloitte.com/us/en/alliances/salesforce.html?icid=top_salesforce"
+           },
+           {
+            "text": "SAP",
+            "href": "https://www.deloitte.com/us/en/alliances/sap.html?icid=top_sap"
+           },
+           {
+            "text": "ServiceNow",
+            "href": "https://www.deloitte.com/us/en/alliances/servicenow.html?icid=top_servicenow"
+           },
+           {
+            "text": "Workday",
+            "href": "https://www.deloitte.com/us/en/alliances/workday.html?icid=top_workday"
+           },
+           {
+            "text": "All Alliances",
+            "href": "https://www.deloitte.com/us/en/alliances/deloitte-alliances.html?icid=top_deloitte-alliances"
+           },
+           {
+            "text": "Blockchain & Digital Assets Service",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html"
+           }
+          ],
+          "headings": [
+           "Blockchain & Digital Assets"
+          ],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           208,
+           48,
+           1232,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          }
+         ],
+         "shot": "1440-011-Alliances-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 3,
+         "panel": {
+          "links": [
+           {
+            "text": "AWS",
+            "href": "https://www.deloitte.com/us/en/alliances/aws.html?icid=top_aws"
+           },
+           {
+            "text": "Google",
+            "href": "https://www.deloitte.com/us/en/alliances/google.html?icid=top_google"
+           },
+           {
+            "text": "Oracle",
+            "href": "https://www.deloitte.com/us/en/alliances/oracle.html?icid=top_oracle"
+           },
+           {
+            "text": "Salesforce",
+            "href": "https://www.deloitte.com/us/en/alliances/salesforce.html?icid=top_salesforce"
+           },
+           {
+            "text": "SAP",
+            "href": "https://www.deloitte.com/us/en/alliances/sap.html?icid=top_sap"
+           },
+           {
+            "text": "ServiceNow",
+            "href": "https://www.deloitte.com/us/en/alliances/servicenow.html?icid=top_servicenow"
+           },
+           {
+            "text": "Workday",
+            "href": "https://www.deloitte.com/us/en/alliances/workday.html?icid=top_workday"
+           },
+           {
+            "text": "All Alliances",
+            "href": "https://www.deloitte.com/us/en/alliances/deloitte-alliances.html?icid=top_deloitte-alliances"
+           },
+           {
+            "text": "Blockchain & Digital Assets Service",
+            "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html"
+           }
+          ],
+          "headings": [
+           "Blockchain & Digital Assets"
+          ],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           208,
+           48,
+           1232,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          }
+         ],
+         "shot": "1440-012-Alliances-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Blockchain & Digital Assets Service",
+         "key": "blockchain digital assets service",
+         "role": "link",
+         "kind": "link",
+         "sel": "#promo-v3-1f708bea",
+         "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html",
+         "expanded": null,
+         "rect": [
+          1182,
+          88,
+          218,
+          214
+         ],
+         "actions": {}
+        }
+       ]
+      },
+      {
+       "name": "Blockchain & Digital Assets Service",
+       "key": "blockchain digital assets service",
+       "role": "link",
+       "kind": "link",
+       "sel": "#promo-v3-bb8be18e",
+       "href": "https://www.deloitte.com/us/en/what-we-do/capabilities/blockchain-digital-assets.html",
+       "expanded": null,
+       "rect": [
+        1182,
+        88,
+        218,
+        214
+       ],
+       "actions": {}
+      }
+     ]
+    },
+    {
+     "name": "Our Thinking",
+     "key": "our thinking",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(3)>a",
+     "expanded": "false",
+     "rect": [
+      466,
+      15,
+      104,
+      19
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Overview",
+          "href": "https://www.deloitte.com/us/en/our-thinking.html?icid=top_our-thinking"
+         },
+         {
+          "text": "Industry thinking",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Deloitte Insights",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Dbriefs",
+          "href": "https://www.deloitte.com/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=top_upcoming-webcasts"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         48,
+         1440,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-header__primary-nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-header__primary-nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.icon-chevron-down"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "li.active"
+        }
+       ],
+       "shot": "1440-013-Our-Thinking-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Overview",
+          "href": "https://www.deloitte.com/us/en/our-thinking.html?icid=top_our-thinking"
+         },
+         {
+          "text": "Industry thinking",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Deloitte Insights",
+          "href": "https://www.deloitte.com/us/en.html#"
+         },
+         {
+          "text": "Dbriefs",
+          "href": "https://www.deloitte.com/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=top_upcoming-webcasts"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         48,
+         1440,
+         385
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.icon-chevron-down"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "li.active"
+        }
+       ],
+       "shot": "1440-014-Our-Thinking-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Overview",
+       "key": "overview",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(3)>div>div>div>nav>ul>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        96,
+        158,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/our-thinking.html?icid=top_our-thinking"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/our-thinking.html?icid=top_our-thinking"
+        }
+       }
+      },
+      {
+       "name": "Industry thinking",
+       "key": "industry thinking",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(3)>div>div>div>nav>ul>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        154,
+        158,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Automotive",
+            "href": "https://www.deloitte.com/us/en/industries/automotive/about.html?icid=top_about"
+           },
+           {
+            "text": "Banking & Capital Markets",
+            "href": "https://www.deloitte.com/us/en/industries/banking-capital-markets/about.html?icid=top_about"
+           },
+           {
+            "text": "Consumer Products",
+            "href": "https://www.deloitte.com/us/en/industries/consumer-products/about.html?icid=top_about"
+           },
+           {
+            "text": "Energy & Chemicals",
+            "href": "https://www.deloitte.com/us/en/industries/energy-chemicals/about.html?icid=top_about"
+           },
+           {
+            "text": "Government & Public Services",
+            "href": "https://www.deloitte.com/us/en/industries/government-public/about.html?icid=top_about"
+           },
+           {
+            "text": "Health Care",
+            "href": "https://www.deloitte.com/us/en/industries/health-care/about.html?icid=top_about"
+           },
+           {
+            "text": "Industrial Products & Construction",
+            "href": "https://www.deloitte.com/us/en/industries/industrial-construction/about.html?icid=top_about"
+           },
+           {
+            "text": "Insurance",
+            "href": "https://www.deloitte.com/us/en/industries/insurance/about.html?icid=top_about"
+           },
+           {
+            "text": "Interactive Gaming",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/interactive-gaming.html?icid=top_interactive-gaming"
+           },
+           {
+            "text": "Investment Management & Private Equity",
+            "href": "https://www.deloitte.com/us/en/industries/investment-management/about.html?icid=top_about"
+           },
+           {
+            "text": "Life Sciences",
+            "href": "https://www.deloitte.com/us/en/industries/life-sciences/about.html?icid=top_about"
+           },
+           {
+            "text": "Media & Entertainment",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/media-entertainment.html?icid=top_media-entertainment"
+           },
+           {
+            "text": "Mining & Metals",
+            "href": "https://www.deloitte.com/us/en/industries/mining-metals/about.html?icid=top_about"
+           },
+           {
+            "text": "Power, Utilities & Renewables",
+            "href": "https://www.deloitte.com/us/en/industries/power-utilities-renewables/about.html?icid=top_about"
+           },
+           {
+            "text": "Real Estate",
+            "href": "https://www.deloitte.com/us/en/industries/real-estate/about.html?icid=top_about"
+           },
+           {
+            "text": "Retail, Wholesale & Distribution",
+            "href": "https://www.deloitte.com/us/en/industries/retail/about.html?icid=top_about"
+           },
+           {
+            "text": "Semiconductor",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/semiconductor-industry.html?icid=top_semiconductor-industry"
+           },
+           {
+            "text": "Sports",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry"
+           },
+           {
+            "text": "Technology",
+            "href": "https://www.deloitte.com/us/en/industries/technology/about.html?icid=top_about"
+           },
+           {
+            "text": "Telecommunications",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/telecom-industry.html?icid=top_telecom-industry"
+           },
+           {
+            "text": "Transportation, Hospitality & Services",
+            "href": "https://www.deloitte.com/us/en/industries/transportation/about.html?icid=top_about"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           238,
+           48,
+           1202,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          }
+         ],
+         "shot": "1440-015-Industry-thinking-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Automotive",
+            "href": "https://www.deloitte.com/us/en/industries/automotive/about.html?icid=top_about"
+           },
+           {
+            "text": "Banking & Capital Markets",
+            "href": "https://www.deloitte.com/us/en/industries/banking-capital-markets/about.html?icid=top_about"
+           },
+           {
+            "text": "Consumer Products",
+            "href": "https://www.deloitte.com/us/en/industries/consumer-products/about.html?icid=top_about"
+           },
+           {
+            "text": "Energy & Chemicals",
+            "href": "https://www.deloitte.com/us/en/industries/energy-chemicals/about.html?icid=top_about"
+           },
+           {
+            "text": "Government & Public Services",
+            "href": "https://www.deloitte.com/us/en/industries/government-public/about.html?icid=top_about"
+           },
+           {
+            "text": "Health Care",
+            "href": "https://www.deloitte.com/us/en/industries/health-care/about.html?icid=top_about"
+           },
+           {
+            "text": "Industrial Products & Construction",
+            "href": "https://www.deloitte.com/us/en/industries/industrial-construction/about.html?icid=top_about"
+           },
+           {
+            "text": "Insurance",
+            "href": "https://www.deloitte.com/us/en/industries/insurance/about.html?icid=top_about"
+           },
+           {
+            "text": "Interactive Gaming",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/interactive-gaming.html?icid=top_interactive-gaming"
+           },
+           {
+            "text": "Investment Management & Private Equity",
+            "href": "https://www.deloitte.com/us/en/industries/investment-management/about.html?icid=top_about"
+           },
+           {
+            "text": "Life Sciences",
+            "href": "https://www.deloitte.com/us/en/industries/life-sciences/about.html?icid=top_about"
+           },
+           {
+            "text": "Media & Entertainment",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/media-entertainment.html?icid=top_media-entertainment"
+           },
+           {
+            "text": "Mining & Metals",
+            "href": "https://www.deloitte.com/us/en/industries/mining-metals/about.html?icid=top_about"
+           },
+           {
+            "text": "Power, Utilities & Renewables",
+            "href": "https://www.deloitte.com/us/en/industries/power-utilities-renewables/about.html?icid=top_about"
+           },
+           {
+            "text": "Real Estate",
+            "href": "https://www.deloitte.com/us/en/industries/real-estate/about.html?icid=top_about"
+           },
+           {
+            "text": "Retail, Wholesale & Distribution",
+            "href": "https://www.deloitte.com/us/en/industries/retail/about.html?icid=top_about"
+           },
+           {
+            "text": "Semiconductor",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/semiconductor-industry.html?icid=top_semiconductor-industry"
+           },
+           {
+            "text": "Sports",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry"
+           },
+           {
+            "text": "Technology",
+            "href": "https://www.deloitte.com/us/en/industries/technology/about.html?icid=top_about"
+           },
+           {
+            "text": "Telecommunications",
+            "href": "https://www.deloitte.com/us/en/industries/tmt/about/telecom-industry.html?icid=top_telecom-industry"
+           },
+           {
+            "text": "Transportation, Hospitality & Services",
+            "href": "https://www.deloitte.com/us/en/industries/transportation/about.html?icid=top_about"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           238,
+           48,
+           1202,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          }
+         ],
+         "shot": "1440-016-Industry-thinking-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Deloitte Insights",
+       "key": "deloitte insights",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(3)>div>div>div>nav>ul>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        238,
+        158,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Home",
+            "href": "https://www.deloitte.com/us/en/insights.html?icid=top_insights"
+           },
+           {
+            "text": "Explore by Topic",
+            "href": "https://www.deloitte.com/us/en/insights/topics.html?icid=top_topics"
+           },
+           {
+            "text": "Research Centers",
+            "href": "https://www.deloitte.com/us/en/insights/research-centers.html?icid=top_research-centers"
+           },
+           {
+            "text": "Top 10 Reading Guide",
+            "href": "https://www.deloitte.com/us/en/insights/top-10-business-insights.html?icid=top_top-10-business-insights"
+           },
+           {
+            "text": "Weekly Economic Update",
+            "href": "https://www.deloitte.com/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=top_weekly-update"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           238,
+           48,
+           1202,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a.cmp-header__primary-nav-link"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": null,
+           "delay": null,
+           "easing": null,
+           "target": "a"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          }
+         ],
+         "shot": "1440-017-Deloitte-Insights-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Home",
+            "href": "https://www.deloitte.com/us/en/insights.html?icid=top_insights"
+           },
+           {
+            "text": "Explore by Topic",
+            "href": "https://www.deloitte.com/us/en/insights/topics.html?icid=top_topics"
+           },
+           {
+            "text": "Research Centers",
+            "href": "https://www.deloitte.com/us/en/insights/research-centers.html?icid=top_research-centers"
+           },
+           {
+            "text": "Top 10 Reading Guide",
+            "href": "https://www.deloitte.com/us/en/insights/top-10-business-insights.html?icid=top_top-10-business-insights"
+           },
+           {
+            "text": "Weekly Economic Update",
+            "href": "https://www.deloitte.com/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=top_weekly-update"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           238,
+           48,
+           1202,
+           385
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li"
+          },
+          {
+           "kind": "transition",
+           "prop": "background-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "li.active"
+          }
+         ],
+         "shot": "1440-018-Deloitte-Insights-key.png",
+         "tabReachesPanel": true
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": true,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Dbriefs",
+       "key": "dbriefs",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(3)>div>div>div>nav>ul>li:nth-of-type(4)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        322,
+        158,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=top_upcoming-webcasts"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=top_upcoming-webcasts"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(4)>a",
+     "expanded": "false",
+     "rect": [
+      610,
+      15,
+      70,
+      19
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Careers home",
+          "href": "https://www.deloitte.com/us/en/careers/careers.html?icid=top_careers"
+         },
+         {
+          "text": "Job search",
+          "href": "https://apply.deloitte.com/"
+         },
+         {
+          "text": "Early careers and students",
+          "href": "https://www.deloitte.com/us/en/careers/student-careers.html?icid=top_student-careers"
+         },
+         {
+          "text": "Experienced professionals",
+          "href": "https://www.deloitte.com/us/en/careers/experienced-professionals.html?icid=top_experienced-professionals"
+         },
+         {
+          "text": "Life at Deloitte",
+          "href": "https://www.deloitte.com/us/en/careers/life-at-deloitte.html?icid=top_life-at-deloitte"
+         },
+         {
+          "text": "Alumni",
+          "href": "https://www.deloitte.com/us/en/careers/alumni.html?icid=top_alumni"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         48,
+         1440,
+         464
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-header__primary-nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.cmp-header__primary-nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.icon-chevron-down"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "li.active"
+        }
+       ],
+       "shot": "1440-019-Careers-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Careers home",
+          "href": "https://www.deloitte.com/us/en/careers/careers.html?icid=top_careers"
+         },
+         {
+          "text": "Job search",
+          "href": "https://apply.deloitte.com/"
+         },
+         {
+          "text": "Early careers and students",
+          "href": "https://www.deloitte.com/us/en/careers/student-careers.html?icid=top_student-careers"
+         },
+         {
+          "text": "Experienced professionals",
+          "href": "https://www.deloitte.com/us/en/careers/experienced-professionals.html?icid=top_experienced-professionals"
+         },
+         {
+          "text": "Life at Deloitte",
+          "href": "https://www.deloitte.com/us/en/careers/life-at-deloitte.html?icid=top_life-at-deloitte"
+         },
+         {
+          "text": "Alumni",
+          "href": "https://www.deloitte.com/us/en/careers/alumni.html?icid=top_alumni"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         48,
+         1440,
+         464
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "i.icon-chevron-down"
+        },
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "li.active"
+        }
+       ],
+       "shot": "1440-020-Careers-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Careers home",
+       "key": "careers home",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(4)>div>div>div>nav>ul>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        96,
+        223,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/careers.html?icid=top_careers"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/careers.html?icid=top_careers"
+        }
+       }
+      },
+      {
+       "name": "Job search",
+       "key": "job search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(4)>div>div>div>nav>ul>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        154,
+        223,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Early careers and students",
+       "key": "early careers and students",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(4)>div>div>div>nav>ul>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        212,
+        223,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/student-careers.html?icid=top_student-careers"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/student-careers.html?icid=top_student-careers"
+        }
+       }
+      },
+      {
+       "name": "Experienced professionals",
+       "key": "experienced professionals",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(4)>div>div>div>nav>ul>li:nth-of-type(4)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        296,
+        223,
+        52
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/experienced-professionals.html?icid=top_experienced-professionals"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/experienced-professionals.html?icid=top_experienced-professionals"
+        }
+       }
+      },
+      {
+       "name": "Life at Deloitte",
+       "key": "life at deloitte",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(4)>div>div>div>nav>ul>li:nth-of-type(5)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        380,
+        223,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/life-at-deloitte.html?icid=top_life-at-deloitte"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/life-at-deloitte.html?icid=top_life-at-deloitte"
+        }
+       }
+      },
+      {
+       "name": "Alumni",
+       "key": "alumni",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header>div:nth-of-type(1)>div:nth-of-type(1)>div>nav>ul:nth-of-type(1)>li:nth-of-type(4)>div>div>div>nav>ul>li:nth-of-type(6)>a",
+       "expanded": null,
+       "rect": [
+        56,
+        438,
+        223,
+        26
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/alumni.html?icid=top_alumni"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.deloitte.com/us/en/careers/alumni.html?icid=top_alumni"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#search-button",
+     "expanded": null,
+     "rect": [
+      1108,
+      10,
+      84,
+      28
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         72
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-advanced-search__label"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-advanced-search__label"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.cmp-search__main"
+        }
+       ],
+       "shot": "1440-021-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1440,
+         72
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "linear",
+         "target": "div.cmp-search__main"
+        }
+       ],
+       "shot": "1440-022-Search-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Search Deloitte.com for industries, services, careers and more…",
+       "key": "search deloittecom for industries services careers and more",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search-input",
+       "expanded": "false",
+       "rect": [
+        519,
+        7,
+        495,
+        25
+       ],
+       "actions": {},
+       "search": {
+        "probe": "what",
+        "typeahead": {
+         "links": 0,
+         "options": 5
+        },
+        "submit": "https://www.deloitte.com/us/en/search-results.html?qr={q}"
+       }
+      }
+     ]
+    },
+    {
+     "name": "US - EN",
+     "key": "us en",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(2)>div>ul>li:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      1208,
+      14,
+      96,
+      21
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "United States English",
+          "href": "https://www.deloitte.com/us/en.html?icid=site_selector_us"
+         },
+         {
+          "text": "Global English",
+          "href": "https://www.deloitte.com/global/en.html?icid=site_selector_global"
+         },
+         {
+          "text": "África Lusófona Português",
+          "href": "https://www.deloitte.com/africa-lusofona/pt.html?icid=site_selector_africa-lusofona"
+         },
+         {
+          "text": "Afrique Français",
+          "href": "https://www.deloitte.com/afrique/fr.html?icid=site_selector_afrique"
+         },
+         {
+          "text": "Albania English",
+          "href": "https://www.deloitte.com/al/en.html?icid=site_selector_al"
+         },
+         {
+          "text": "Angola English",
+          "href": "https://www.deloitte.com/africa-lusofona/pt.html"
+         },
+         {
+          "text": "Argentina Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-argentina"
+         },
+         {
+          "text": "Asia Pacific English",
+          "href": "https://www.deloitte.com/ap/en.html?icid=site_selector_ap"
+         },
+         {
+          "text": "Australia English",
+          "href": "https://www.deloitte.com/au/en.html?icid=site_selector_au"
+         },
+         {
+          "text": "Österreich Deutsch",
+          "href": "https://www.deloitte.com/at/de.html?icid=site_selector_at"
+         },
+         {
+          "text": "Azərbaycan Azərbaycan",
+          "href": "https://www.deloitte.com/az/az.html?icid=site_selector_az"
+         },
+         {
+          "text": "Azerbaijan English",
+          "href": "https://www.deloitte.com/az/en.html?icid=site_selector_az"
+         },
+         {
+          "text": "Bahamas English",
+          "href": "https://www.deloitte.com/cbc/en/about/bahamas.html"
+         },
+         {
+          "text": "Bahrain English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Bangladesh English",
+          "href": "https://www.deloitte.com/bd/en.html?icid=site_selector_bd"
+         },
+         {
+          "text": "Barbados English",
+          "href": "https://www.deloitte.com/cbc/en/about/barbados.html"
+         },
+         {
+          "text": "Belgium English",
+          "href": "https://www.deloitte.com/be/en.html?icid=site_selector_be"
+         },
+         {
+          "text": "Benin Français",
+          "href": "https://www.deloitte.com/bj/fr.html?icid=site_selector_bj"
+         },
+         {
+          "text": "Bermuda English",
+          "href": "https://www.deloitte.com/cbc/en/about/bermuda.html"
+         },
+         {
+          "text": "Bolivia Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-bolivia"
+         },
+         {
+          "text": "Bosnia and Herzegovina English",
+          "href": "https://www.deloitte.com/ba/en.html?icid=site_selector_ba"
+         },
+         {
+          "text": "Botswana English",
+          "href": "http://www2.deloitte.com/za/en/footerlinks/deloitte-botswana.html?icid=site_selector_bw"
+         },
+         {
+          "text": "Brasil Português",
+          "href": "https://www.deloitte.com/br/pt.html?icid=site_selector_br"
+         },
+         {
+          "text": "British Virgin Islands English",
+          "href": "https://www.deloitte.com/cbc/en/about/british-virgin-islands.html"
+         },
+         {
+          "text": "Brunei Darussalam English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/brunei-darussalam.html"
+         },
+         {
+          "text": "Bulgaria English",
+          "href": "https://www.deloitte.com/bg/en.html?icid=site_selector_bg"
+         },
+         {
+          "text": "Cambodia English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/cambodia.html"
+         },
+         {
+          "text": "Cameroon Français",
+          "href": "https://www.deloitte.com/cm/fr.html?icid=site_selector_cm"
+         },
+         {
+          "text": "Canada English",
+          "href": "https://www.deloitte.com/ca/en.html?icid=site_selector_ca"
+         },
+         {
+          "text": "Canada Français",
+          "href": "https://www.deloitte.com/ca/fr.html?icid=site_selector_ca"
+         },
+         {
+          "text": "Cape Verde English",
+          "href": "https://www.deloitte.com/africa-lusofona/pt.html?icid=site_selector_africa-lusofona"
+         },
+         {
+          "text": "Caribbean & Bermuda English",
+          "href": "https://www.deloitte.com/cbc/en.html?icid=site_selector_cbc"
+         },
+         {
+          "text": "Cayman Islands English",
+          "href": "https://www.deloitte.com/cbc/en/about/cayman-islands.html"
+         },
+         {
+          "text": "Central Europe English",
+          "href": "https://www.deloitte.com/ce/en.html?icid=site_selector_ce"
+         },
+         {
+          "text": "Channel Islands and Isle of Man English",
+          "href": "http://www2.deloitte.com/uk/en.html?icid=site_selector_xb"
+         },
+         {
+          "text": "Chile español",
+          "href": "https://www.deloitte.com/cl/es.html?icid=site_selector_cl"
+         },
+         {
+          "text": "China English",
+          "href": "https://www.deloitte.com/cn/en.html?icid=site_selector_cn"
+         },
+         {
+          "text": "中国 简体中文",
+          "href": "https://www.deloitte.com/cn/zh.html?icid=site_selector_cn"
+         },
+         {
+          "text": "Colombia Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-colombia"
+         },
+         {
+          "text": "Congo Français",
+          "href": "https://www.deloitte.com/cg/fr.html?icid=site_selector_cg"
+         },
+         {
+          "text": "Costa Rica Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-costa-rica"
+         },
+         {
+          "text": "Hrvatska Hrvatski",
+          "href": "https://www.deloitte.com/ce/en/about/story/our-markets/deloitte-croatia.html?icid=site_selector_hr"
+         },
+         {
+          "text": "Cyprus English",
+          "href": "https://www.deloitte.com/cy/en.html?icid=site_selector_cy"
+         },
+         {
+          "text": "Czechia & Slovak Republic Czech",
+          "href": "https://www.deloitte.com/cz-sk/cs.html?icid=site_selector_cz-sk"
+         },
+         {
+          "text": "Czechia & Slovak Republic English",
+          "href": "https://www.deloitte.com/cz-sk/en.html?icid=site_selector_cz-sk"
+         },
+         {
+          "text": "Czechia & Slovak Republic Slovak",
+          "href": "https://www.deloitte.com/cz-sk/sk.html?icid=site_selector_cz-sk"
+         },
+         {
+          "text": "Democratic Republic of the Congo Français",
+          "href": "https://www.deloitte.com/cd/fr.html?icid=site_selector_cd"
+         },
+         {
+          "text": "Denmark English",
+          "href": "https://www.deloitte.com/dk/en.html?icid=site_selector_dk"
+         },
+         {
+          "text": "Dominican Republic Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-republica-dominicana"
+         },
+         {
+          "text": "Dutch Caribbean English",
+          "href": "https://www.deloitte.com/an/en.html?icid=site_selector_an"
+         },
+         {
+          "text": "EMEA English",
+          "href": "https://www.deloitte.com/emea/en.html?icid=site_selector_emea"
+         },
+         {
+          "text": "Ecuador Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-ecuador"
+         },
+         {
+          "text": "Egypt English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "El Salvador Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-el-salvador"
+         },
+         {
+          "text": "Equatorial Guinea Français",
+          "href": "https://www2.deloitte.com/afrique/fr/footerlinks/deloitte-gabon.html?icid=site_selector_gq"
+         },
+         {
+          "text": "Ethiopia English",
+          "href": "https://www.deloitte.com/et/en.html?icid=site_selector_et"
+         },
+         {
+          "text": "Suomi Suomi",
+          "href": "https://www.deloitte.com/fi/fi.html?icid=site_selector_fi"
+         },
+         {
+          "text": "France Français",
+          "href": "https://www.deloitte.com/fr/fr/pages/home.html?icid=site_selector_fr"
+         },
+         {
+          "text": "Gabon Français",
+          "href": "https://www.deloitte.com/ga/fr.html?icid=site_selector_ga"
+         },
+         {
+          "text": "Georgia English",
+          "href": "https://www.deloitte.com/ge/en.html?icid=site_selector_ge"
+         },
+         {
+          "text": "Deutschland Deutsch",
+          "href": "https://www.deloitte.com/de/de.html?icid=site_selector_de"
+         },
+         {
+          "text": "Ghana English",
+          "href": "https://www.deloitte.com/gh/en.html?icid=site_selector_gh"
+         },
+         {
+          "text": "Greece English",
+          "href": "https://www.deloitte.com/gr/en.html?icid=site_selector_gr"
+         },
+         {
+          "text": "Guatemala Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-guatemala"
+         },
+         {
+          "text": "Honduras Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-honduras"
+         },
+         {
+          "text": "Hong Kong SAR English",
+          "href": "http://www2.deloitte.com/cn/en.html?icid=site_selector_hk"
+         },
+         {
+          "text": "Hong Kong SAR Chinese",
+          "href": "http://www2.deloitte.com/cn/zh.html?icid=site_selector_hk"
+         },
+         {
+          "text": "Hungary English",
+          "href": "https://www.deloitte.com/hu/en.html?icid=site_selector_hu"
+         },
+         {
+          "text": "Magyarország magyar",
+          "href": "https://www.deloitte.com/hu/hu.html?icid=site_selector_hu"
+         },
+         {
+          "text": "Iceland Icelandic",
+          "href": "https://www.deloitte.com/is/is.html?icid=site_selector_is"
+         },
+         {
+          "text": "India English",
+          "href": "https://www.deloitte.com/in/en.html?icid=site_selector_in"
+         },
+         {
+          "text": "India – Deloitte US-India Offices English",
+          "href": "https://www.deloitte.com/ui/en.html?icid=site_selector_ui"
+         },
+         {
+          "text": "Indonesia English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/indonesia.html"
+         },
+         {
+          "text": "Iraq English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Ireland English",
+          "href": "https://www.deloitte.com/ie/en.html?icid=site_selector_ie"
+         },
+         {
+          "text": "Israel English",
+          "href": "https://www.deloitte.com/il/en.html?icid=site_selector_il"
+         },
+         {
+          "text": "ישראל עִברִית",
+          "href": "https://www.deloitte.com/il/he.html?icid=site_selector_il"
+         },
+         {
+          "text": "Italia Italiano",
+          "href": "https://www.deloitte.com/it/it.html?icid=site_selector_it"
+         },
+         {
+          "text": "Ivory Coast Français",
+          "href": "https://www.deloitte.com/ci/fr.html?icid=site_selector_ci"
+         },
+         {
+          "text": "Jamaica English",
+          "href": "https://www.deloitte.com/cbc/en/about/deloitte-jamaica.html"
+         },
+         {
+          "text": "日本 日本語",
+          "href": "https://www.deloitte.com/jp/ja.html?icid=site_selector_jp"
+         },
+         {
+          "text": "Jordan English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Kazakhstan English",
+          "href": "https://www.deloitte.com/kz/en.html?icid=site_selector_kz"
+         },
+         {
+          "text": "Казахстан Русский",
+          "href": "https://www.deloitte.com/kz/ru.html?icid=site_selector_kz"
+         },
+         {
+          "text": "Kenya English",
+          "href": "https://www.deloitte.com/ke/en.html?icid=site_selector_ke"
+         },
+         {
+          "text": "대한민국 한국어",
+          "href": "https://www.deloitte.com/kr/ko.html?icid=site_selector_kr"
+         },
+         {
+          "text": "Kuwait English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "S-Latam español",
+          "href": "https://www.deloitte.com/latam/es.html?icid=site_selector_latam"
+         },
+         {
+          "text": "Lao PDR English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/lao-pdr.html"
+         },
+         {
+          "text": "Latvia English",
+          "href": "https://www.deloitte.com/lv/en.html?icid=site_selector_lv"
+         },
+         {
+          "text": "Lebanon English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Libya English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Liechtenstein Deutsch",
+          "href": "http://www2.deloitte.com/ch/de.html?icid=site_selector_li"
+         },
+         {
+          "text": "Lithuania English",
+          "href": "https://www.deloitte.com/lt/en.html?icid=site_selector_lt"
+         },
+         {
+          "text": "Luxembourg English",
+          "href": "https://www.deloitte.com/lu/en.html?icid=site_selector_lu"
+         },
+         {
+          "text": "Macau SAR English",
+          "href": "http://www2.deloitte.com/cn/en.html?icid=site_selector_mo"
+         },
+         {
+          "text": "Macau SAR Chinese",
+          "href": "http://www2.deloitte.com/cn/zh.html?icid=site_selector_mo"
+         },
+         {
+          "text": "Malawi English",
+          "href": "https://www.deloitte.com/mw/en.html?icid=site_selector_mw"
+         },
+         {
+          "text": "Malaysia English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/malaysia.html"
+         },
+         {
+          "text": "Malta English",
+          "href": "https://www.deloitte.com/mt/en.html?icid=site_selector_mt"
+         },
+         {
+          "text": "Mauritius English",
+          "href": "https://www.deloitte.com/mu/en.html?icid=site_selector_mu"
+         },
+         {
+          "text": "México Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-mexico"
+         },
+         {
+          "text": "Middle East English",
+          "href": "https://www.deloitte.com/middle-east/en.html?icid=site_selector_middle-east"
+         },
+         {
+          "text": "Moldova Română",
+          "href": "http://www2.deloitte.com/ro/ro.html?icid=site_selector_md"
+         },
+         {
+          "text": "Morocco Français",
+          "href": "https://www.deloitte.com/ma/fr.html?icid=site_selector_ma"
+         },
+         {
+          "text": "Mozambique English",
+          "href": "https://www.deloitte.com/africa-lusofona/pt.html?icid=site_selector_africa-lusofona"
+         },
+         {
+          "text": "Myanmar English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/myanmar.html"
+         },
+         {
+          "text": "Namibia English",
+          "href": "https://www.deloitte.com/na/en.html?icid=site_selector_na"
+         },
+         {
+          "text": "Netherlands English",
+          "href": "https://www.deloitte.com/nl/en.html?icid=site_selector_nl"
+         },
+         {
+          "text": "Nederland Nederlands",
+          "href": "https://www.deloitte.com/nl/nl.html?icid=site_selector_nl"
+         },
+         {
+          "text": "New Zealand English",
+          "href": "https://www.deloitte.com/nz/en.html?icid=site_selector_nz"
+         },
+         {
+          "text": "Nicaragua Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-nicaragua"
+         },
+         {
+          "text": "Nigeria English",
+          "href": "https://www.deloitte.com/ng/en.html?icid=site_selector_ng"
+         },
+         {
+          "text": "Norge Norsk",
+          "href": "https://www.deloitte.com/no/no.html?icid=site_selector_no"
+         },
+         {
+          "text": "Oman English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Palestinian Ruled Territories English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Panamá Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-panama"
+         },
+         {
+          "text": "Papua New Guinea English",
+          "href": "https://www.deloitte.com/pg/en.html?icid=site_selector_pg"
+         },
+         {
+          "text": "Paraguay Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-paraguay"
+         },
+         {
+          "text": "Perú Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-peru"
+         },
+         {
+          "text": "Philippines English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/philippines.html"
+         },
+         {
+          "text": "Polska polski",
+          "href": "https://www.deloitte.com/pl/pl.html?icid=site_selector_pl"
+         },
+         {
+          "text": "Portugal Português",
+          "href": "https://www.deloitte.com/pt/pt.html?icid=site_selector_pt"
+         },
+         {
+          "text": "Qatar English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "România română",
+          "href": "https://www.deloitte.com/ro/ro.html?icid=site_selector_ro"
+         },
+         {
+          "text": "Saudi Arabia English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Senegal Français",
+          "href": "https://www.deloitte.com/sn/fr.html?icid=site_selector_sn"
+         },
+         {
+          "text": "Србија Српски",
+          "href": "https://www.deloitte.com/rs/sr.html?icid=site_selector_rs"
+         },
+         {
+          "text": "Singapore English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/singapore.html"
+         },
+         {
+          "text": "Slovak Republic English",
+          "href": "https://www.deloitte.com/sk/en.html?icid=site_selector_sk"
+         },
+         {
+          "text": "Slovenia English",
+          "href": "https://www.deloitte.com/si/en.html?icid=site_selector_si"
+         },
+         {
+          "text": "South Africa English",
+          "href": "https://www.deloitte.com/za/en.html?icid=site_selector_za"
+         },
+         {
+          "text": "Southeast Asia English",
+          "href": "https://www.deloitte.com/southeast-asia/en.html?icid=site_selector_southeast-asia"
+         },
+         {
+          "text": "España Español",
+          "href": "https://www.deloitte.com/es/es.html?icid=site_selector_es"
+         },
+         {
+          "text": "Sri Lanka English",
+          "href": "https://www.deloitte.com/lk/en.html?icid=site_selector_lk"
+         },
+         {
+          "text": "Sverige svenska",
+          "href": "https://www.deloitte.com/se/sv.html?icid=site_selector_se"
+         },
+         {
+          "text": "Schweiz Deutsch",
+          "href": "https://www.deloitte.com/ch/de.html?icid=site_selector_ch"
+         },
+         {
+          "text": "Suisse Français",
+          "href": "https://www.deloitte.com/ch/fr.html?icid=site_selector_ch"
+         },
+         {
+          "text": "Switzerland English",
+          "href": "https://www.deloitte.com/ch/en.html?icid=site_selector_ch"
+         },
+         {
+          "text": "Taiwan (China) English",
+          "href": "https://www.deloitte.com/tw/en.html?icid=site_selector_tw"
+         },
+         {
+          "text": "台灣 (中国) 中文",
+          "href": "https://www.deloitte.com/tw/tc.html?icid=site_selector_tw"
+         },
+         {
+          "text": "Tanzania English",
+          "href": "https://www.deloitte.com/tz/en.html?icid=site_selector_tz"
+         },
+         {
+          "text": "Thailand English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/thailand.html"
+         },
+         {
+          "text": "Timor-Leste English",
+          "href": "https://www.deloitte.com/tl/en.html?icid=site_selector_tl"
+         },
+         {
+          "text": "Togo French",
+          "href": "https://www.deloitte.com/tg/fr.html?icid=site_selector_tg"
+         },
+         {
+          "text": "Trinidad and Tobago English",
+          "href": "https://www.deloitte.com/cbc/en/about/trinidad-and-tobago.html"
+         },
+         {
+          "text": "Tunisia Français",
+          "href": "https://www.deloitte.com/tn/fr.html?icid=site_selector_tn"
+         },
+         {
+          "text": "Türkiye English",
+          "href": "https://www.deloitte.com/tr/en.html?icid=site_selector_tr"
+         },
+         {
+          "text": "Türkiye Türkçe",
+          "href": "https://www.deloitte.com/tr/tr.html?icid=site_selector_tr"
+         },
+         {
+          "text": "Uganda English",
+          "href": "https://www.deloitte.com/ug/en.html?icid=site_selector_ug"
+         },
+         {
+          "text": "Ukraine English",
+          "href": "https://www.deloitte.com/ua/en.html?icid=site_selector_ua"
+         },
+         {
+          "text": "Україна Українська",
+          "href": "https://www.deloitte.com/ua/uk.html?icid=site_selector_ua"
+         },
+         {
+          "text": "United Arab Emirates English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "United Kingdom English",
+          "href": "https://www2.deloitte.com/uk/en.html?icid=site_selector_uk"
+         },
+         {
+          "text": "United States English",
+          "href": "https://www.deloitte.com/us/en.html?icid=site_selector_us"
+         },
+         {
+          "text": "United States Virgin Islands English",
+          "href": "https://www.deloitte.com/vi/en.html?icid=site_selector_vi"
+         },
+         {
+          "text": "Uruguay Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-uruguay"
+         },
+         {
+          "text": "Venezuela Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-venezuela"
+         },
+         {
+          "text": "Vietnam English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/vietnam.html"
+         },
+         {
+          "text": "Yemen English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Zambia English",
+          "href": "https://www.deloitte.com/zm/en.html?icid=site_selector_zm"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "input"
+        ],
+        "buttons": [
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         938,
+         0,
+         502,
+         900
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-header__location-selected"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-header__location-selected"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "div.cmp-exp-selector"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 400,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-exp-selector__overlay"
+        }
+       ],
+       "shot": "1440-023-US---EN-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "United States English",
+          "href": "https://www.deloitte.com/us/en.html?icid=site_selector_us"
+         },
+         {
+          "text": "Global English",
+          "href": "https://www.deloitte.com/global/en.html?icid=site_selector_global"
+         },
+         {
+          "text": "África Lusófona Português",
+          "href": "https://www.deloitte.com/africa-lusofona/pt.html?icid=site_selector_africa-lusofona"
+         },
+         {
+          "text": "Afrique Français",
+          "href": "https://www.deloitte.com/afrique/fr.html?icid=site_selector_afrique"
+         },
+         {
+          "text": "Albania English",
+          "href": "https://www.deloitte.com/al/en.html?icid=site_selector_al"
+         },
+         {
+          "text": "Angola English",
+          "href": "https://www.deloitte.com/africa-lusofona/pt.html"
+         },
+         {
+          "text": "Argentina Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-argentina"
+         },
+         {
+          "text": "Asia Pacific English",
+          "href": "https://www.deloitte.com/ap/en.html?icid=site_selector_ap"
+         },
+         {
+          "text": "Australia English",
+          "href": "https://www.deloitte.com/au/en.html?icid=site_selector_au"
+         },
+         {
+          "text": "Österreich Deutsch",
+          "href": "https://www.deloitte.com/at/de.html?icid=site_selector_at"
+         },
+         {
+          "text": "Azərbaycan Azərbaycan",
+          "href": "https://www.deloitte.com/az/az.html?icid=site_selector_az"
+         },
+         {
+          "text": "Azerbaijan English",
+          "href": "https://www.deloitte.com/az/en.html?icid=site_selector_az"
+         },
+         {
+          "text": "Bahamas English",
+          "href": "https://www.deloitte.com/cbc/en/about/bahamas.html"
+         },
+         {
+          "text": "Bahrain English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Bangladesh English",
+          "href": "https://www.deloitte.com/bd/en.html?icid=site_selector_bd"
+         },
+         {
+          "text": "Barbados English",
+          "href": "https://www.deloitte.com/cbc/en/about/barbados.html"
+         },
+         {
+          "text": "Belgium English",
+          "href": "https://www.deloitte.com/be/en.html?icid=site_selector_be"
+         },
+         {
+          "text": "Benin Français",
+          "href": "https://www.deloitte.com/bj/fr.html?icid=site_selector_bj"
+         },
+         {
+          "text": "Bermuda English",
+          "href": "https://www.deloitte.com/cbc/en/about/bermuda.html"
+         },
+         {
+          "text": "Bolivia Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-bolivia"
+         },
+         {
+          "text": "Bosnia and Herzegovina English",
+          "href": "https://www.deloitte.com/ba/en.html?icid=site_selector_ba"
+         },
+         {
+          "text": "Botswana English",
+          "href": "http://www2.deloitte.com/za/en/footerlinks/deloitte-botswana.html?icid=site_selector_bw"
+         },
+         {
+          "text": "Brasil Português",
+          "href": "https://www.deloitte.com/br/pt.html?icid=site_selector_br"
+         },
+         {
+          "text": "British Virgin Islands English",
+          "href": "https://www.deloitte.com/cbc/en/about/british-virgin-islands.html"
+         },
+         {
+          "text": "Brunei Darussalam English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/brunei-darussalam.html"
+         },
+         {
+          "text": "Bulgaria English",
+          "href": "https://www.deloitte.com/bg/en.html?icid=site_selector_bg"
+         },
+         {
+          "text": "Cambodia English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/cambodia.html"
+         },
+         {
+          "text": "Cameroon Français",
+          "href": "https://www.deloitte.com/cm/fr.html?icid=site_selector_cm"
+         },
+         {
+          "text": "Canada English",
+          "href": "https://www.deloitte.com/ca/en.html?icid=site_selector_ca"
+         },
+         {
+          "text": "Canada Français",
+          "href": "https://www.deloitte.com/ca/fr.html?icid=site_selector_ca"
+         },
+         {
+          "text": "Cape Verde English",
+          "href": "https://www.deloitte.com/africa-lusofona/pt.html?icid=site_selector_africa-lusofona"
+         },
+         {
+          "text": "Caribbean & Bermuda English",
+          "href": "https://www.deloitte.com/cbc/en.html?icid=site_selector_cbc"
+         },
+         {
+          "text": "Cayman Islands English",
+          "href": "https://www.deloitte.com/cbc/en/about/cayman-islands.html"
+         },
+         {
+          "text": "Central Europe English",
+          "href": "https://www.deloitte.com/ce/en.html?icid=site_selector_ce"
+         },
+         {
+          "text": "Channel Islands and Isle of Man English",
+          "href": "http://www2.deloitte.com/uk/en.html?icid=site_selector_xb"
+         },
+         {
+          "text": "Chile español",
+          "href": "https://www.deloitte.com/cl/es.html?icid=site_selector_cl"
+         },
+         {
+          "text": "China English",
+          "href": "https://www.deloitte.com/cn/en.html?icid=site_selector_cn"
+         },
+         {
+          "text": "中国 简体中文",
+          "href": "https://www.deloitte.com/cn/zh.html?icid=site_selector_cn"
+         },
+         {
+          "text": "Colombia Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-colombia"
+         },
+         {
+          "text": "Congo Français",
+          "href": "https://www.deloitte.com/cg/fr.html?icid=site_selector_cg"
+         },
+         {
+          "text": "Costa Rica Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-costa-rica"
+         },
+         {
+          "text": "Hrvatska Hrvatski",
+          "href": "https://www.deloitte.com/ce/en/about/story/our-markets/deloitte-croatia.html?icid=site_selector_hr"
+         },
+         {
+          "text": "Cyprus English",
+          "href": "https://www.deloitte.com/cy/en.html?icid=site_selector_cy"
+         },
+         {
+          "text": "Czechia & Slovak Republic Czech",
+          "href": "https://www.deloitte.com/cz-sk/cs.html?icid=site_selector_cz-sk"
+         },
+         {
+          "text": "Czechia & Slovak Republic English",
+          "href": "https://www.deloitte.com/cz-sk/en.html?icid=site_selector_cz-sk"
+         },
+         {
+          "text": "Czechia & Slovak Republic Slovak",
+          "href": "https://www.deloitte.com/cz-sk/sk.html?icid=site_selector_cz-sk"
+         },
+         {
+          "text": "Democratic Republic of the Congo Français",
+          "href": "https://www.deloitte.com/cd/fr.html?icid=site_selector_cd"
+         },
+         {
+          "text": "Denmark English",
+          "href": "https://www.deloitte.com/dk/en.html?icid=site_selector_dk"
+         },
+         {
+          "text": "Dominican Republic Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-republica-dominicana"
+         },
+         {
+          "text": "Dutch Caribbean English",
+          "href": "https://www.deloitte.com/an/en.html?icid=site_selector_an"
+         },
+         {
+          "text": "EMEA English",
+          "href": "https://www.deloitte.com/emea/en.html?icid=site_selector_emea"
+         },
+         {
+          "text": "Ecuador Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-ecuador"
+         },
+         {
+          "text": "Egypt English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "El Salvador Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-el-salvador"
+         },
+         {
+          "text": "Equatorial Guinea Français",
+          "href": "https://www2.deloitte.com/afrique/fr/footerlinks/deloitte-gabon.html?icid=site_selector_gq"
+         },
+         {
+          "text": "Ethiopia English",
+          "href": "https://www.deloitte.com/et/en.html?icid=site_selector_et"
+         },
+         {
+          "text": "Suomi Suomi",
+          "href": "https://www.deloitte.com/fi/fi.html?icid=site_selector_fi"
+         },
+         {
+          "text": "France Français",
+          "href": "https://www.deloitte.com/fr/fr/pages/home.html?icid=site_selector_fr"
+         },
+         {
+          "text": "Gabon Français",
+          "href": "https://www.deloitte.com/ga/fr.html?icid=site_selector_ga"
+         },
+         {
+          "text": "Georgia English",
+          "href": "https://www.deloitte.com/ge/en.html?icid=site_selector_ge"
+         },
+         {
+          "text": "Deutschland Deutsch",
+          "href": "https://www.deloitte.com/de/de.html?icid=site_selector_de"
+         },
+         {
+          "text": "Ghana English",
+          "href": "https://www.deloitte.com/gh/en.html?icid=site_selector_gh"
+         },
+         {
+          "text": "Greece English",
+          "href": "https://www.deloitte.com/gr/en.html?icid=site_selector_gr"
+         },
+         {
+          "text": "Guatemala Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-guatemala"
+         },
+         {
+          "text": "Honduras Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-honduras"
+         },
+         {
+          "text": "Hong Kong SAR English",
+          "href": "http://www2.deloitte.com/cn/en.html?icid=site_selector_hk"
+         },
+         {
+          "text": "Hong Kong SAR Chinese",
+          "href": "http://www2.deloitte.com/cn/zh.html?icid=site_selector_hk"
+         },
+         {
+          "text": "Hungary English",
+          "href": "https://www.deloitte.com/hu/en.html?icid=site_selector_hu"
+         },
+         {
+          "text": "Magyarország magyar",
+          "href": "https://www.deloitte.com/hu/hu.html?icid=site_selector_hu"
+         },
+         {
+          "text": "Iceland Icelandic",
+          "href": "https://www.deloitte.com/is/is.html?icid=site_selector_is"
+         },
+         {
+          "text": "India English",
+          "href": "https://www.deloitte.com/in/en.html?icid=site_selector_in"
+         },
+         {
+          "text": "India – Deloitte US-India Offices English",
+          "href": "https://www.deloitte.com/ui/en.html?icid=site_selector_ui"
+         },
+         {
+          "text": "Indonesia English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/indonesia.html"
+         },
+         {
+          "text": "Iraq English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Ireland English",
+          "href": "https://www.deloitte.com/ie/en.html?icid=site_selector_ie"
+         },
+         {
+          "text": "Israel English",
+          "href": "https://www.deloitte.com/il/en.html?icid=site_selector_il"
+         },
+         {
+          "text": "ישראל עִברִית",
+          "href": "https://www.deloitte.com/il/he.html?icid=site_selector_il"
+         },
+         {
+          "text": "Italia Italiano",
+          "href": "https://www.deloitte.com/it/it.html?icid=site_selector_it"
+         },
+         {
+          "text": "Ivory Coast Français",
+          "href": "https://www.deloitte.com/ci/fr.html?icid=site_selector_ci"
+         },
+         {
+          "text": "Jamaica English",
+          "href": "https://www.deloitte.com/cbc/en/about/deloitte-jamaica.html"
+         },
+         {
+          "text": "日本 日本語",
+          "href": "https://www.deloitte.com/jp/ja.html?icid=site_selector_jp"
+         },
+         {
+          "text": "Jordan English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Kazakhstan English",
+          "href": "https://www.deloitte.com/kz/en.html?icid=site_selector_kz"
+         },
+         {
+          "text": "Казахстан Русский",
+          "href": "https://www.deloitte.com/kz/ru.html?icid=site_selector_kz"
+         },
+         {
+          "text": "Kenya English",
+          "href": "https://www.deloitte.com/ke/en.html?icid=site_selector_ke"
+         },
+         {
+          "text": "대한민국 한국어",
+          "href": "https://www.deloitte.com/kr/ko.html?icid=site_selector_kr"
+         },
+         {
+          "text": "Kuwait English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "S-Latam español",
+          "href": "https://www.deloitte.com/latam/es.html?icid=site_selector_latam"
+         },
+         {
+          "text": "Lao PDR English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/lao-pdr.html"
+         },
+         {
+          "text": "Latvia English",
+          "href": "https://www.deloitte.com/lv/en.html?icid=site_selector_lv"
+         },
+         {
+          "text": "Lebanon English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Libya English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Liechtenstein Deutsch",
+          "href": "http://www2.deloitte.com/ch/de.html?icid=site_selector_li"
+         },
+         {
+          "text": "Lithuania English",
+          "href": "https://www.deloitte.com/lt/en.html?icid=site_selector_lt"
+         },
+         {
+          "text": "Luxembourg English",
+          "href": "https://www.deloitte.com/lu/en.html?icid=site_selector_lu"
+         },
+         {
+          "text": "Macau SAR English",
+          "href": "http://www2.deloitte.com/cn/en.html?icid=site_selector_mo"
+         },
+         {
+          "text": "Macau SAR Chinese",
+          "href": "http://www2.deloitte.com/cn/zh.html?icid=site_selector_mo"
+         },
+         {
+          "text": "Malawi English",
+          "href": "https://www.deloitte.com/mw/en.html?icid=site_selector_mw"
+         },
+         {
+          "text": "Malaysia English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/malaysia.html"
+         },
+         {
+          "text": "Malta English",
+          "href": "https://www.deloitte.com/mt/en.html?icid=site_selector_mt"
+         },
+         {
+          "text": "Mauritius English",
+          "href": "https://www.deloitte.com/mu/en.html?icid=site_selector_mu"
+         },
+         {
+          "text": "México Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-mexico"
+         },
+         {
+          "text": "Middle East English",
+          "href": "https://www.deloitte.com/middle-east/en.html?icid=site_selector_middle-east"
+         },
+         {
+          "text": "Moldova Română",
+          "href": "http://www2.deloitte.com/ro/ro.html?icid=site_selector_md"
+         },
+         {
+          "text": "Morocco Français",
+          "href": "https://www.deloitte.com/ma/fr.html?icid=site_selector_ma"
+         },
+         {
+          "text": "Mozambique English",
+          "href": "https://www.deloitte.com/africa-lusofona/pt.html?icid=site_selector_africa-lusofona"
+         },
+         {
+          "text": "Myanmar English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/myanmar.html"
+         },
+         {
+          "text": "Namibia English",
+          "href": "https://www.deloitte.com/na/en.html?icid=site_selector_na"
+         },
+         {
+          "text": "Netherlands English",
+          "href": "https://www.deloitte.com/nl/en.html?icid=site_selector_nl"
+         },
+         {
+          "text": "Nederland Nederlands",
+          "href": "https://www.deloitte.com/nl/nl.html?icid=site_selector_nl"
+         },
+         {
+          "text": "New Zealand English",
+          "href": "https://www.deloitte.com/nz/en.html?icid=site_selector_nz"
+         },
+         {
+          "text": "Nicaragua Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-nicaragua"
+         },
+         {
+          "text": "Nigeria English",
+          "href": "https://www.deloitte.com/ng/en.html?icid=site_selector_ng"
+         },
+         {
+          "text": "Norge Norsk",
+          "href": "https://www.deloitte.com/no/no.html?icid=site_selector_no"
+         },
+         {
+          "text": "Oman English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Palestinian Ruled Territories English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Panamá Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-panama"
+         },
+         {
+          "text": "Papua New Guinea English",
+          "href": "https://www.deloitte.com/pg/en.html?icid=site_selector_pg"
+         },
+         {
+          "text": "Paraguay Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-paraguay"
+         },
+         {
+          "text": "Perú Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-peru"
+         },
+         {
+          "text": "Philippines English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/philippines.html"
+         },
+         {
+          "text": "Polska polski",
+          "href": "https://www.deloitte.com/pl/pl.html?icid=site_selector_pl"
+         },
+         {
+          "text": "Portugal Português",
+          "href": "https://www.deloitte.com/pt/pt.html?icid=site_selector_pt"
+         },
+         {
+          "text": "Qatar English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "România română",
+          "href": "https://www.deloitte.com/ro/ro.html?icid=site_selector_ro"
+         },
+         {
+          "text": "Saudi Arabia English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Senegal Français",
+          "href": "https://www.deloitte.com/sn/fr.html?icid=site_selector_sn"
+         },
+         {
+          "text": "Србија Српски",
+          "href": "https://www.deloitte.com/rs/sr.html?icid=site_selector_rs"
+         },
+         {
+          "text": "Singapore English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/singapore.html"
+         },
+         {
+          "text": "Slovak Republic English",
+          "href": "https://www.deloitte.com/sk/en.html?icid=site_selector_sk"
+         },
+         {
+          "text": "Slovenia English",
+          "href": "https://www.deloitte.com/si/en.html?icid=site_selector_si"
+         },
+         {
+          "text": "South Africa English",
+          "href": "https://www.deloitte.com/za/en.html?icid=site_selector_za"
+         },
+         {
+          "text": "Southeast Asia English",
+          "href": "https://www.deloitte.com/southeast-asia/en.html?icid=site_selector_southeast-asia"
+         },
+         {
+          "text": "España Español",
+          "href": "https://www.deloitte.com/es/es.html?icid=site_selector_es"
+         },
+         {
+          "text": "Sri Lanka English",
+          "href": "https://www.deloitte.com/lk/en.html?icid=site_selector_lk"
+         },
+         {
+          "text": "Sverige svenska",
+          "href": "https://www.deloitte.com/se/sv.html?icid=site_selector_se"
+         },
+         {
+          "text": "Schweiz Deutsch",
+          "href": "https://www.deloitte.com/ch/de.html?icid=site_selector_ch"
+         },
+         {
+          "text": "Suisse Français",
+          "href": "https://www.deloitte.com/ch/fr.html?icid=site_selector_ch"
+         },
+         {
+          "text": "Switzerland English",
+          "href": "https://www.deloitte.com/ch/en.html?icid=site_selector_ch"
+         },
+         {
+          "text": "Taiwan (China) English",
+          "href": "https://www.deloitte.com/tw/en.html?icid=site_selector_tw"
+         },
+         {
+          "text": "台灣 (中国) 中文",
+          "href": "https://www.deloitte.com/tw/tc.html?icid=site_selector_tw"
+         },
+         {
+          "text": "Tanzania English",
+          "href": "https://www.deloitte.com/tz/en.html?icid=site_selector_tz"
+         },
+         {
+          "text": "Thailand English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/thailand.html"
+         },
+         {
+          "text": "Timor-Leste English",
+          "href": "https://www.deloitte.com/tl/en.html?icid=site_selector_tl"
+         },
+         {
+          "text": "Togo French",
+          "href": "https://www.deloitte.com/tg/fr.html?icid=site_selector_tg"
+         },
+         {
+          "text": "Trinidad and Tobago English",
+          "href": "https://www.deloitte.com/cbc/en/about/trinidad-and-tobago.html"
+         },
+         {
+          "text": "Tunisia Français",
+          "href": "https://www.deloitte.com/tn/fr.html?icid=site_selector_tn"
+         },
+         {
+          "text": "Türkiye English",
+          "href": "https://www.deloitte.com/tr/en.html?icid=site_selector_tr"
+         },
+         {
+          "text": "Türkiye Türkçe",
+          "href": "https://www.deloitte.com/tr/tr.html?icid=site_selector_tr"
+         },
+         {
+          "text": "Uganda English",
+          "href": "https://www.deloitte.com/ug/en.html?icid=site_selector_ug"
+         },
+         {
+          "text": "Ukraine English",
+          "href": "https://www.deloitte.com/ua/en.html?icid=site_selector_ua"
+         },
+         {
+          "text": "Україна Українська",
+          "href": "https://www.deloitte.com/ua/uk.html?icid=site_selector_ua"
+         },
+         {
+          "text": "United Arab Emirates English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "United Kingdom English",
+          "href": "https://www2.deloitte.com/uk/en.html?icid=site_selector_uk"
+         },
+         {
+          "text": "United States English",
+          "href": "https://www.deloitte.com/us/en.html?icid=site_selector_us"
+         },
+         {
+          "text": "United States Virgin Islands English",
+          "href": "https://www.deloitte.com/vi/en.html?icid=site_selector_vi"
+         },
+         {
+          "text": "Uruguay Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-uruguay"
+         },
+         {
+          "text": "Venezuela Español",
+          "href": "https://www.deloitte.com/content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-venezuela"
+         },
+         {
+          "text": "Vietnam English",
+          "href": "https://www.deloitte.com/southeast-asia/en/about/vietnam.html"
+         },
+         {
+          "text": "Yemen English",
+          "href": "https://www.deloitte.com/middle-east/en.html"
+         },
+         {
+          "text": "Zambia English",
+          "href": "https://www.deloitte.com/zm/en.html?icid=site_selector_zm"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "input"
+        ],
+        "buttons": [
+         "Close"
+        ],
+        "options": 0,
+        "rect": [
+         938,
+         0,
+         502,
+         900
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "div.cmp-exp-selector"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 400,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.cmp-exp-selector__overlay"
+        }
+       ],
+       "shot": "1440-024-US---EN-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Close",
+       "key": "close",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#cmp-site-selector-dialog>div>div:nth-of-type(1)>div:nth-of-type(1)>div>button",
+       "expanded": null,
+       "rect": [
+        1364,
+        56,
+        20,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "hides": 163
+        },
+        "key": {
+         "opened": false,
+         "hides": 163
+        }
+       }
+      },
+      {
+       "name": "search_location",
+       "key": "searchlocation",
+       "role": "input",
+       "kind": "search",
+       "sel": "#cmp-site-selector-dialog>div>div:nth-of-type(1)>div:nth-of-type(4)>div>input",
+       "expanded": null,
+       "rect": [
+        994,
+        226,
+        390,
+        39
+       ],
+       "actions": {},
+       "search": {
+        "probe": "what",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Let's Connect",
+     "key": "lets connect",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(2)>div>ul>li:nth-of-type(3)>a",
+     "href": "https://www.deloitte.com/us/en/contact/contact-us.html?icid=top_contact-us",
+     "expanded": null,
+     "rect": [
+      1320,
+      14,
+      24,
+      22
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Join My Deloitte",
+     "key": "join my deloitte",
+     "role": "link",
+     "kind": "account",
+     "sel": "#header>div:nth-of-type(1)>div:nth-of-type(2)>div>ul>li:nth-of-type(4)>a",
+     "href": "https://my.deloitte.com/?site=us-en",
+     "expanded": null,
+     "rect": [
+      1360,
+      14,
+      24,
+      22
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 48,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 48,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 48,
+     "position": "fixed",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 48,
+     "position": "fixed",
+     "inView": true
+    }
+   ],
+   "states": 24,
+   "truncated": null,
+   "loads": 5,
+   "requests": 372,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8056,
+    "samples": 16,
+    "excluded": 0,
+    "regions": []
+   }
+  }
+ },
+ "probe": "what"
+}

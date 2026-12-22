@@ -1,0 +1,59 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/diff-iter1.png",
+    "json": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/pixel-iter1.json",
+    "pct": 1.84,
+    "alignedPct": 0.46,
+    "alignedUsed": true,
+    "totalShift": 8,
+    "steps": [
+      {
+        "y": 3642,
+        "shift": 8,
+        "cumulative": 8
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-18T23:36:14.027Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/clip-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/live-snapshot.json",
+    "capturedAt": "2026-12-18T23:35:17.967Z",
+    "contentHash": "sha256:333efc141840dcfb8dbf7364e6b49b70f7c0217233456a9d33443aec20f6508e"
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-18T23:37:31.184Z"
+}

@@ -1,0 +1,266 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-products-mobility-advantage-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-products-mobility-advantage-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8349,
+    "mode": "overlap"
+  },
+  "heightDelta": -360,
+  "differingPixels": 725900,
+  "pct": 24.15,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/us-en-products-mobility-advantage-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 25.79,
+  "textBoxes": 186,
+  "textPixels": 715312,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 38.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 58.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 53.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 16.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 6.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 26.1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 12.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 11.5
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 11
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 39.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 38.1
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 46.1
+    },
+    {
+      "y0": 8000,
+      "y1": 8349,
+      "pct": 31.4
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 20.66,
+    "differingPixels": 648784,
+    "compared": {
+      "width": 360,
+      "height": 8725,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 5932,
+        "shift": 47,
+        "cumulative": 47
+      },
+      {
+        "y": 5966,
+        "shift": 93,
+        "cumulative": 140
+      },
+      {
+        "y": 6025,
+        "shift": 214,
+        "cumulative": 354
+      },
+      {
+        "y": 6542,
+        "shift": -15,
+        "cumulative": 339
+      },
+      {
+        "y": 7041,
+        "shift": -1,
+        "cumulative": 338
+      },
+      {
+        "y": 8349,
+        "shift": 22,
+        "cumulative": 360
+      }
+    ],
+    "maxOffset": 360,
+    "totalShift": 392,
+    "insertedRows": 376,
+    "deletedRows": 16,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 38.6,
+        "unaligned": 38.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 58.9,
+        "unaligned": 58.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 8.1,
+        "unaligned": 8.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 53.3,
+        "unaligned": 53.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 16.4,
+        "unaligned": 16.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5.9,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.8,
+        "unaligned": 6.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6.7,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 26.1,
+        "unaligned": 26.1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 12.9,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 11.5,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 30.3,
+        "unaligned": 11
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 47.4,
+        "unaligned": 39.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 3.3,
+        "unaligned": 38.1
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0.4,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.9,
+        "unaligned": 46.1
+      },
+      {
+        "y0": 8000,
+        "y1": 8349,
+        "pct": 5.9,
+        "unaligned": 31.4
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-products-mobility-advantage-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 83,
+    "totalShift": 392,
+    "pass": false
+  },
+  "reason": "pixel aligned 20.66% (unaligned 24.15%) > 10%"
+}

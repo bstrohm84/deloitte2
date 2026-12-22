@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.deloitte.com/us/en/insights/research-centers.html",
+  "width": 360,
+  "vh": 900,
+  "height": 6592,
+  "chunks": 8,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 14,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 21,
+    "intervals": 7,
+    "chains": 14,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/us-en-insights-research-centers-html-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-18T23:54:52.703Z",
+    "contentHash": "sha256:08019cc4acdd39756855b0b208e9239bc02417142c9d894046fda59c3d7506ac"
+  },
+  "at": "2026-12-18T23:54:59.437Z"
+}

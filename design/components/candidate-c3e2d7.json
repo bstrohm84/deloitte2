@@ -1,0 +1,17 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-c3e2d7",
+  "title": "button",
+  "properties": [
+    {
+      "name": "label",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-59c736",
+  "title": "list-image",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

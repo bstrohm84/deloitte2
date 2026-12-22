@@ -1,0 +1,2851 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 70,
+    "selection": "pages",
+    "source": "pages",
+    "max": 25,
+    "concurrency": 2
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [
+      {
+        "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html",
+        "slug": "us-en-dbriefs-webcasts-finance-dealmakers-divestitures-and-carve-outs-getting-to-success-html",
+        "errorClass": "HTTPError",
+        "message": "HTTP 404",
+        "status": 404,
+        "at": "2026-12-18T20:43:43.620Z"
+      }
+    ],
+    "degraded": [],
+    "redirects": [
+      {
+        "url": "https://www.deloitte.com/us/en/careers/experienced-hires.html",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.deloitte.com/us/en/careers/experienced-hires.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/careers/experienced-professionals.html",
+            "status": 200
+          }
+        ],
+        "target": "https://www.deloitte.com/us/en/careers/experienced-professionals.html"
+      },
+      {
+        "url": "https://www.deloitte.com/us/en/careers/join-deloitte-stride-cpa-licensure-program.html",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.deloitte.com/us/en/careers/join-deloitte-stride-cpa-licensure-program.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/careers/join-deloitte/stride-cpa-licensure-program.html",
+            "status": 200
+          }
+        ],
+        "target": "https://www.deloitte.com/us/en/careers/join-deloitte/stride-cpa-licensure-program.html"
+      },
+      {
+        "url": "https://www.deloitte.com/us/en/careers/join-deloitte-talent-networks.html",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.deloitte.com/us/en/careers/join-deloitte-talent-networks.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/careers/talent-network.html",
+            "status": 200
+          }
+        ],
+        "target": "https://www.deloitte.com/us/en/careers/talent-network.html"
+      },
+      {
+        "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-depot-maintenance-reducing-operational-friction.html",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-depot-maintenance-reducing-operational-friction.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-sustainment-and-maintenance.html",
+            "status": 200
+          }
+        ],
+        "target": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-sustainment-and-maintenance.html"
+      }
+    ],
+    "notFound": {
+      "url": "https://www.deloitte.com/stardust-404-7dc7aed5",
+      "status": 404,
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 90000,
+    "retries": [
+      {
+        "at": "2026-12-18T20:48:20.198Z",
+        "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html",
+        "result": "still HTTP 404"
+      }
+    ],
+    "recaptures": [
+      {
+        "at": "2026-12-18T21:09:15.426Z",
+        "waitMode": "slow",
+        "reason": "Phase 2.5 vision mismatch (overlay / viewport-only / heading)",
+        "pages": 8,
+        "failures": []
+      }
+    ]
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 69,
+    "pagesWithSameSiteData": 62,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 69,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/0196012b-fc7d-749d-8e76-3b09297be422/0196012b-fc7d-749d-8e76-3b09297be422.json",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.go-mpulse.net",
+        "path": "/api/config.json",
+        "query": [
+          "acao",
+          "ak.ai",
+          "d",
+          "key",
+          "plugins",
+          "si",
+          "sl",
+          "t",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://c.go-mpulse.net/api/config.json",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202611.1.0/assets/otFloatingRoundedCorner.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/otFloatingRoundedCorner.json",
+        "pages": 68,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202611.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/otCommonStyles.css",
+        "pages": 68,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202611.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/v2/otPcCenter.json",
+        "pages": 68,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "edge.adobedc.net",
+        "path": "/ee/or2/v1/interact",
+        "query": [
+          "configId",
+          "requestId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://edge.adobedc.net/ee/or2/v1/interact",
+        "pages": 68,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en-us.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/0196012b-fc7d-749d-8e76-3b09297be422/01a260f0-2f3b-7813-af14-ced1873a9904/en-us.json",
+        "pages": 67,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdns.gigya.com",
+        "path": "/sdk.config.get",
+        "query": [
+          "apiKey",
+          "httpStatusCodes",
+          "ver"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://cdns.gigya.com/sdk.config.get",
+        "pages": 63,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdns.eu1.gigya.com",
+        "path": "/sdk.config.get",
+        "query": [
+          "apiKey",
+          "httpStatusCodes",
+          "ver"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://cdns.eu1.gigya.com/sdk.config.get",
+        "pages": 63,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "content.hotjar.io",
+        "path": "/",
+        "query": [
+          "gzip",
+          "site_id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://content.hotjar.io/",
+        "pages": 63,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "geolocation.onetrust.com",
+        "path": "/cookieconsentpub/v1/geo/location",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+        "pages": 61,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "siteintercept.qualtrics.com",
+        "path": "/WRSiteInterceptEngine/Targeting.php",
+        "query": [
+          "Q_CLIENTTYPE",
+          "Q_CLIENTVERSION",
+          "Q_ZoneID"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php",
+        "pages": 50,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-events-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/libs/dam/components/scene7/common/clientlibs/i18n.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/javascript",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/libs/dam/components/scene7/common/clientlibs/i18n.js",
+        "pages": 20,
+        "examples": [
+          "us-en-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/libs/cq/i18n/dict.en.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/libs/cq/i18n/dict.en.json",
+        "pages": 16,
+        "examples": [
+          "us-en-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 9,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/rmkt/collect/933697776/",
+        "pages": 9,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "pages": 9,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "configs.knotch.com",
+        "path": "/v2/{uuid}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "binary/octet-stream",
+        "sameSite": false,
+        "example": "https://configs.knotch.com/v2/ee5970f2-da52-4d79-ae59-96f05f2f1642",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frontdoor.knotch.it",
+        "path": "/ingress",
+        "query": [
+          "account_id",
+          "browser_url",
+          "canonical_url",
+          "color_depth",
+          "content_height",
+          "content_width",
+          "cs_render_id",
+          "cs_visitor_id",
+          "ktag_version",
+          "language",
+          "platform",
+          "privacy_mode",
+          "referrer_url",
+          "root_browser_url",
+          "screen_resolution",
+          "session_time_stamp",
+          "set_cookie",
+          "time_stamp",
+          "time_zone",
+          "type",
+          "user_agent"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://frontdoor.knotch.it/ingress",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "carddealer.knotch.com",
+        "path": "/cards",
+        "query": [
+          "account_id",
+          "browser_url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://carddealer.knotch.com/cards",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ib.adnxs.com",
+        "path": "/pixie/up",
+        "query": [
+          "pi"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/xml",
+        "sameSite": false,
+        "example": "https://ib.adnxs.com/pixie/up",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "pixel-config.reddit.com",
+        "path": "/pixels/t2_g7fdjsi2/config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://pixel-config.reddit.com/pixels/t2_g7fdjsi2/config",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://alb.reddit.com/rp",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.company-target.com",
+        "path": "/api/v3/ip.json",
+        "query": [
+          "page",
+          "page_title",
+          "referrer"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.company-target.com/api/v3/ip.json",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "tag-logger.demandbase.com",
+        "path": "/bg9s",
+        "query": [
+          "api-version",
+          "x-amz-cf-id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://tag-logger.demandbase.com/bg9s",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "insight.adsrvr.org",
+        "path": "/track/realtimeconversion",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://insight.adsrvr.org/track/realtimeconversion",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "o.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://o.clarity.ms/collect",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.company-target.com",
+        "path": "/api/v3/ip.json",
+        "query": [
+          "key",
+          "x"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.company-target.com/api/v3/ip.json",
+        "pages": 5,
+        "examples": [
+          "us-en-insights-multimedia-html",
+          "us-en-insights-industry-html",
+          "us-en-insights-research-centers-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/{n}/{uuid}.mp4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/370/370a01bd-8d5a-4232-956d-a43b946699c1.mp4.m3u8",
+        "pages": 4,
+        "examples": [
+          "us-en-html",
+          "us-en-issues-generative-ai-html",
+          "us-en-products-mobility-advantage-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/{n}/{uuid}.mp4Frag1Num0.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/370/370a01bd-8d5a-4232-956d-a43b946699c1.mp4Frag1Num0.ts",
+        "pages": 4,
+        "examples": [
+          "us-en-html",
+          "us-en-issues-generative-ai-html",
+          "us-en-products-mobility-advantage-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.deloitte.com",
+        "path": "/modern-prod-english/_search",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/modern-prod-english/_search",
+        "pages": 4,
+        "examples": [
+          "us-en-events-html",
+          "us-en-offices-html",
+          "us-en-what-we-do-case-studies-collection-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/libs/cq/i18n/dict.en-us.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/libs/cq/i18n/dict.en-us.json",
+        "pages": 4,
+        "examples": [
+          "us-en-insights-multimedia-html",
+          "us-en-insights-industry-html",
+          "us-en-insights-research-centers-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "accounts.eu1.gigya.com",
+        "path": "/accounts.webSdkBootstrap",
+        "query": [
+          "apiKey",
+          "format",
+          "pageURL",
+          "sdk",
+          "sdkBuild"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://accounts.eu1.gigya.com/accounts.webSdkBootstrap",
+        "pages": 3,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-about-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/content/dam/localized-text-translation/localized-text-data.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/content/dam/localized-text-translation/localized-text-data.json",
+        "pages": 3,
+        "examples": [
+          "us-en-about-html",
+          "us-en-issues-generative-ai-html",
+          "us-en-products-mobility-advantage-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/PC_dbriefs-banner-ringhand-black-1920x360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/PC_dbriefs-banner-ringhand-black-1920x360",
+        "pages": 3,
+        "examples": [
+          "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/{n}/{uuid}.mp4Frag1Num1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/370/370a01bd-8d5a-4232-956d-a43b946699c1.mp4Frag1Num1.ts",
+        "pages": 2,
+        "examples": [
+          "us-en-html",
+          "au-en-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "adobedc.demdex.net",
+        "path": "/ee/v1/interact",
+        "query": [
+          "configId",
+          "requestId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://adobedc.demdex.net/ee/v1/interact",
+        "pages": 2,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/mar-banner-2026",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/mar-banner-2026",
+        "pages": 2,
+        "examples": [
+          "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/ai-tokenomics-05272026-1920x360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/ai-tokenomics-05272026-1920x360",
+        "pages": 2,
+        "examples": [
+          "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/LRC-1920x360px-2026",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/LRC-1920x360px-2026",
+        "pages": 2,
+        "examples": [
+          "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 2,
+        "examples": [
+          "us-en-issues-generative-ai-html",
+          "au-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/def86fc9-f72f-4206-b462-c4d1f3e4863b/d8538cbc-f0f8-4430-abf7-bbc19cb33e42/en.json",
+        "pages": 2,
+        "examples": [
+          "au-en-html",
+          "global-en-insights-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/content/deloitte/homepage-loop-AVS.mpd",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/dash+xml",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/content/deloitte/homepage-loop-AVS.mpd",
+        "pages": 1,
+        "examples": [
+          "us-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/is/content/deloitte/_media_/{n}/{uuid}-stream.mp4",
+        "query": [
+          "utm_medium"
+        ],
+        "resourceType": "xhr",
+        "contentType": "video/mp4",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/is/content/deloitte/_media_/370/370a01bd-8d5a-4232-956d-a43b946699c1-stream.mp4",
+        "pages": 1,
+        "examples": [
+          "us-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/content/deloitte/homepage-loop-AVS.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/content/deloitte/homepage-loop-AVS.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/{n}/{uuid}.mp4Frag2Num2.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/370/370a01bd-8d5a-4232-956d-a43b946699c1.mp4Frag2Num2.ts",
+        "pages": 1,
+        "examples": [
+          "us-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/{n}/{uuid}.mp4Frag3Num3.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/370/370a01bd-8d5a-4232-956d-a43b946699c1.mp4Frag3Num3.ts",
+        "pages": 1,
+        "examples": [
+          "us-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/{n}/{uuid}.mp4Frag4Num4.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/370/370a01bd-8d5a-4232-956d-a43b946699c1.mp4Frag4Num4.ts",
+        "pages": 1,
+        "examples": [
+          "us-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/etc.clientlibs/toggles.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/etc.clientlibs/toggles.json",
+        "pages": 1,
+        "examples": [
+          "us-en-alliances-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/libs/granite/csrf/token.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/libs/granite/csrf/token.json",
+        "pages": 1,
+        "examples": [
+          "us-en-alliances-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/content/dam/html/us/scripts/current-release/gdpr-related/gdpr-country-list.js",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/javascript",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/content/dam/html/us/scripts/current-release/gdpr-related/gdpr-country-list.js",
+        "pages": 1,
+        "examples": [
+          "us-en-alliances-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/content/deloitte/6322981908112_Deloitte-BrandFilm-1080p-NoCaptions-AVS.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/content/deloitte/6322981908112_Deloitte-BrandFilm-1080p-NoCaptions-AVS.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-en-about-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/b36/{uuid}.mp4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/b36/b36a010a-5f17-4f4f-90e0-cd4351c3586a.mp4.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-en-about-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/b36/{uuid}.mp4Frag1Num0.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/b36/b36a010a-5f17-4f4f-90e0-cd4351c3586a.mp4Frag1Num0.ts",
+        "pages": 1,
+        "examples": [
+          "us-en-about-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/reward-elite-1",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/reward-elite-1",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/us-safe-tyre-res-1920-x-880-1",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/us-safe-tyre-res-1920-x-880-1",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-webcast-help-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/embrace-genai-primary",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/embrace-genai-primary",
+        "pages": 1,
+        "examples": [
+          "us-en-events-legals-role-in-the-race-to-embrace-genai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/content/dam/insights/dev/{n}/filter-component/scripts/allImageUrls.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/content/dam/insights/dev/2024/filter-component/scripts/allImageUrls.json",
+        "pages": 1,
+        "examples": [
+          "us-en-insights-industry-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/July_cfc",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/July_cfc",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/careers-executives-headerbanner",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/careers-executives-headerbanner",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-executive-jobs-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/June_cfc",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/June_cfc",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/EnA_meg-webinar-promo-1920x880",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/EnA_meg-webinar-promo-1920x880",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/Dbriefs_may2026_IRC_banner",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/Dbriefs_may2026_IRC_banner",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/TAC-1920x360px-2026",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/TAC-1920x360px-2026",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/content/deloitte/Sponsorship_Hub_1920x600_2025-0527-AVS.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/content/deloitte/Sponsorship_Hub_1920x600_2025-0527-AVS.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-en-about-sponsorships-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/34d/{uuid}.mp4.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-mpegurl",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/34d/34dc35f2-a24e-41fa-994a-01f7bb166636.mp4.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-en-about-sponsorships-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/34d/{uuid}.mp4Frag1Num0.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/34d/34dc35f2-a24e-41fa-994a-01f7bb166636.mp4Frag1Num0.ts",
+        "pages": 1,
+        "examples": [
+          "us-en-about-sponsorships-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s7mbrstream-g1.scene7.com",
+        "path": "/hls-vod/deloitte/_media_/34d/{uuid}.mp4Frag1Num1.ts",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp2t",
+        "sameSite": false,
+        "example": "https://s7mbrstream-g1.scene7.com/hls-vod/deloitte/_media_/34d/34dc35f2-a24e-41fa-994a-01f7bb166636.mp4Frag1Num1.ts",
+        "pages": 1,
+        "examples": [
+          "us-en-about-sponsorships-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/us-green-chart-res-2",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/us-green-chart-res-2",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/us-diamond-stone-1",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/us-diamond-stone-1",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/aug_dbrief",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/aug_dbrief",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/CFPA-dbriefs",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/CFPA-dbriefs",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/transfer-pricing1_1920x360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/transfer-pricing1_1920x360",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/CSMR_SalesCommercialOpt_banner_1920x360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/CSMR_SalesCommercialOpt_banner_1920x360",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/us-globe-tree-res-2",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/us-globe-tree-res-2",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/content/deloitte/genaI-mind-and-heart-AVS.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/content/deloitte/genaI-mind-and-heart-AVS.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-en-issues-generative-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/content/dam/assets-shared/docs/captions/services/consulting/{n}/genai-mind-and-heart.vtt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/vtt",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/content/dam/assets-shared/docs/captions/services/consulting/2024/genai-mind-and-heart.vtt",
+        "pages": 1,
+        "examples": [
+          "us-en-issues-generative-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/MARS_1920x360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/MARS_1920x360",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/Dbriefs-IRC-2026-banner",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/Dbriefs-IRC-2026-banner",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/sept_dbrief-1",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/sept_dbrief-1",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/a-updated-rebe",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/a-updated-rebe",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/Vigilant_Debrief_Web_Banner_1920x360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/Vigilant_Debrief_Web_Banner_1920x360",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/content/deloitte/new-logos-mobility-advantage-AVS.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/content/deloitte/new-logos-mobility-advantage-AVS.m3u8",
+        "pages": 1,
+        "examples": [
+          "us-en-products-mobility-advantage-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/quarterly-accounting-roundup-banner-1",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/quarterly-accounting-roundup-banner-1",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/MnAR%205.7",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/MnAR%205.7",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/Digital%20revolution",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/Digital%20revolution",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/d-ea-workday-frontline-dbrief-1920x360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/d-ea-workday-frontline-dbrief-1920x360",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/AnA-AI-Dbriefs-COSO-Banner",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/AnA-AI-Dbriefs-COSO-Banner",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/deloitte-open-talent-faq-banner-1920-360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/deloitte-open-talent-faq-banner-1920-360",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-deloitte-open-talent-faqs-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/DEV_Dbriefs",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/DEV_Dbriefs",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "googleads.g.doubleclick.net",
+        "path": "/pagead/id",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://googleads.g.doubleclick.net/pagead/id",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-internships-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.gstatic.com",
+        "path": "/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://www.gstatic.com/youtube/img/icons/mweb/youtube_fill/logo/v2/67px.svg",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-internships-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "jnn-pa.googleapis.com",
+        "path": "/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json+protobuf",
+        "sameSite": false,
+        "example": "https://jnn-pa.googleapis.com/$rpc/google.internal.waa.v1.Waa/GenerateIT",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-internships-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.youtube.com",
+        "path": "/youtubei/v1/log_event",
+        "query": [
+          "alt"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://www.youtube.com/youtubei/v1/log_event",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-internships-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.youtube.com",
+        "path": "/embed/establish_zw",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://www.youtube.com/embed/establish_zw",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-internships-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/cfo-may1920x360",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/cfo-may1920x360",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/Smart_Recruiters",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/Smart_Recruiters",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/content/deloitte/au-home-page-AVS.mpd",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/dash+xml",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/content/deloitte/au-home-page-AVS.mpd",
+        "pages": 1,
+        "examples": [
+          "au-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/content/deloitte/au-home-page-AVS.m3u8",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/vnd.apple.mpegurl",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/content/deloitte/au-home-page-AVS.m3u8",
+        "pages": 1,
+        "examples": [
+          "au-en-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_s",
+          "_slc",
+          "_u",
+          "_v",
+          "a",
+          "cd19",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "gcd",
+          "gjid",
+          "gtm",
+          "jid",
+          "sr",
+          "t",
+          "tag_exp",
+          "tid",
+          "ul",
+          "v",
+          "vp",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://www.google-analytics.com/j/collect",
+        "pages": 1,
+        "examples": [
+          "au-en-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "stats.g.doubleclick.net",
+        "path": "/j/collect",
+        "query": [
+          "_gid",
+          "_r",
+          "_u",
+          "_v",
+          "aip",
+          "cid",
+          "gjid",
+          "jid",
+          "t",
+          "tid",
+          "v",
+          "z"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://stats.g.doubleclick.net/j/collect",
+        "pages": 1,
+        "examples": [
+          "au-en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.deloitte.com",
+        "path": "/libs/cq/i18n/dict.en-global.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.deloitte.com/libs/cq/i18n/dict.en-global.json",
+        "pages": 1,
+        "examples": [
+          "global-en-insights-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202610.1.0/assets/otFloatingRoundedCorner.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202610.1.0/assets/otFloatingRoundedCorner.json",
+        "pages": 1,
+        "examples": [
+          "global-en-insights-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+        "pages": 1,
+        "examples": [
+          "global-en-insights-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+        "pages": 1,
+        "examples": [
+          "global-en-insights-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/cpa-licensure-program-banner-1920-360-2",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/cpa-licensure-program-banner-1920-360-2",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-join-deloitte-stride-cpa-licensure-program-html-223c"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/talent-network-header",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/talent-network-header",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-talent-network-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "media.deloitte.com",
+        "path": "/is/image/deloitte/deloitte-palantir-1",
+        "query": [
+          "req"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/javascript",
+        "sameSite": true,
+        "example": "https://media.deloitte.com/is/image/deloitte/deloitte-palantir-1",
+        "pages": 1,
+        "examples": [
+          "us-en-dbriefs-webcasts-ai-enabled-sustainment-and-maintenance-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "rum.hlx.page",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "s.go-mpulse.net",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 68,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "api.company-target.com",
+        "pages": 68,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "script.hotjar.com",
+        "pages": 63,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "cdns.gigya.com",
+        "pages": 63,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "static.hotjar.com",
+        "pages": 63,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "host": "zn0gukjd7tjtqjzrh-dtts.siteintercept.qualtrics.com",
+        "pages": 50,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-events-html"
+        ]
+      },
+      {
+        "host": "siteintercept.qualtrics.com",
+        "pages": 50,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-events-html"
+        ]
+      },
+      {
+        "host": "snap.licdn.com",
+        "pages": 9,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 9,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "analytics.o11.tech",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "js.adsrvr.org",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "www.knotch-cdn.com",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "cdn-akamai.mookie1.com",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "bat.bing.com",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "ml314.com",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "www.everestjs.net",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "acdn.adnxs.com",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "www.redditstatic.com",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "img.en25.com",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "tag.demandbase.com",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "www.clarity.ms",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "pages": 8,
+        "examples": [
+          "us-en-alliances-html",
+          "us-en-about-html",
+          "us-en-offices-html"
+        ]
+      },
+      {
+        "host": "www.youtube.com",
+        "pages": 2,
+        "examples": [
+          "us-en-careers-internships-html",
+          "au-en-html"
+        ]
+      },
+      {
+        "host": "cdn.jifo.co",
+        "pages": 2,
+        "examples": [
+          "us-en-careers-internships-html",
+          "us-en-careers-experienced-professionals-html"
+        ]
+      },
+      {
+        "host": "e.infogram.com",
+        "pages": 2,
+        "examples": [
+          "us-en-careers-internships-html",
+          "us-en-careers-experienced-professionals-html"
+        ]
+      },
+      {
+        "host": "static.doubleclick.net",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-internships-html"
+        ]
+      },
+      {
+        "host": "www.google.com",
+        "pages": 1,
+        "examples": [
+          "us-en-careers-internships-html"
+        ]
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "pages": 1,
+        "examples": [
+          "au-en-html"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 1,
+        "examples": [
+          "au-en-html"
+        ]
+      },
+      {
+        "host": "www.google-analytics.com",
+        "pages": 1,
+        "examples": [
+          "au-en-html"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "angular",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      },
+      {
+        "hint": "aem-sites",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 69,
+        "examples": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html"
+        ]
+      }
+    ],
+    "formTargets": []
+  },
+  "runs": [
+    {
+      "at": "2026-12-18T20:47:59.323Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 70,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html",
+            "slug": "us-en-dbriefs-webcasts-finance-dealmakers-divestitures-and-carve-outs-getting-to-success-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-18T20:43:43.620Z"
+          }
+        ],
+        "degraded": [],
+        "redirects": [
+          {
+            "url": "https://www.deloitte.com/us/en/careers/experienced-hires.html",
+            "kind": "http",
+            "status": 301,
+            "chain": [
+              {
+                "url": "https://www.deloitte.com/us/en/careers/experienced-hires.html",
+                "status": 301
+              },
+              {
+                "url": "https://www.deloitte.com/us/en/careers/experienced-professionals.html",
+                "status": 200
+              }
+            ],
+            "target": "https://www.deloitte.com/us/en/careers/experienced-professionals.html"
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/careers/join-deloitte-stride-cpa-licensure-program.html",
+            "kind": "http",
+            "status": 301,
+            "chain": [
+              {
+                "url": "https://www.deloitte.com/us/en/careers/join-deloitte-stride-cpa-licensure-program.html",
+                "status": 301
+              },
+              {
+                "url": "https://www.deloitte.com/us/en/careers/join-deloitte/stride-cpa-licensure-program.html",
+                "status": 200
+              }
+            ],
+            "target": "https://www.deloitte.com/us/en/careers/join-deloitte/stride-cpa-licensure-program.html"
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/careers/join-deloitte-talent-networks.html",
+            "kind": "http",
+            "status": 301,
+            "chain": [
+              {
+                "url": "https://www.deloitte.com/us/en/careers/join-deloitte-talent-networks.html",
+                "status": 301
+              },
+              {
+                "url": "https://www.deloitte.com/us/en/careers/talent-network.html",
+                "status": 200
+              }
+            ],
+            "target": "https://www.deloitte.com/us/en/careers/talent-network.html"
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-depot-maintenance-reducing-operational-friction.html",
+            "kind": "http",
+            "status": 301,
+            "chain": [
+              {
+                "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-depot-maintenance-reducing-operational-friction.html",
+                "status": 301
+              },
+              {
+                "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-sustainment-and-maintenance.html",
+                "status": 200
+              }
+            ],
+            "target": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-sustainment-and-maintenance.html"
+          }
+        ],
+        "notFound": {
+          "url": "https://www.deloitte.com/stardust-404-7dc7aed5",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 90000
+      }
+    },
+    {
+      "at": "2026-12-18T20:48:20.198Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 1,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 1
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html",
+            "slug": "us-en-dbriefs-webcasts-finance-dealmakers-divestitures-and-carve-outs-getting-to-success-html",
+            "errorClass": "HTTPError",
+            "message": "HTTP 404",
+            "status": 404,
+            "at": "2026-12-18T20:48:20.121Z"
+          }
+        ],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.deloitte.com/stardust-404-e5c87a16",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 90000,
+        "outcome": "NoLivePages",
+        "noLivePages": {
+          "pages": [
+            {
+              "requested": "https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html",
+              "chain": [],
+              "finalUrl": "https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html",
+              "finalStatus": 404,
+              "class": "http-404"
+            }
+          ],
+          "detail": "NoLivePages: none of the 1 listed page(s) is live: https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html (http-404 404)"
+        }
+      }
+    },
+    {
+      "at": "2026-12-18T21:09:15.426Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 8,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 1
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://www.deloitte.com/stardust-404-0a8f0c2b",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 120000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "au-en-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "global-en-insights-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-about-html",
+      "verdict": "recaptured",
+      "notes": "first capture: locale/geo modal over hero; recaptured at --wait slow: modal gone. Screenshot is 2120px wide because the off-canvas 'Select your location' drawer overflows horizontally (not open)"
+    },
+    {
+      "slug": "us-en-about-sponsorships-html",
+      "verdict": "ok",
+      "notes": "'The ultimate roster' carousel area renders empty"
+    },
+    {
+      "slug": "us-en-alliances-html",
+      "verdict": "recaptured",
+      "notes": "off-canvas 'Select your location' drawer visible right of 1440 viewport (horizontal overflow); content and H1 match"
+    },
+    {
+      "slug": "us-en-careers-career-pathways-html",
+      "verdict": "ok",
+      "notes": "video embed shows cookie-consent placeholder ('Let's make this work') — consent-gated embed"
+    },
+    {
+      "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-careers-executive-jobs-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-careers-experienced-professionals-html",
+      "verdict": "ok",
+      "notes": "video embed shows cookie-consent placeholder ('Let's make this work') — consent-gated embed"
+    },
+    {
+      "slug": "us-en-careers-internships-html",
+      "verdict": "recaptured",
+      "notes": "off-canvas location drawer visible due to horizontal overflow; video shows consent placeholder; H1 matches"
+    },
+    {
+      "slug": "us-en-careers-join-deloitte-stride-cpa-licensure-program-html-223c",
+      "verdict": "ok",
+      "notes": "video embed shows cookie-consent placeholder ('Let's make this work') — consent-gated embed"
+    },
+    {
+      "slug": "us-en-careers-talent-network-html",
+      "verdict": "ok",
+      "notes": "video embed shows cookie-consent placeholder ('Let's make this work') — consent-gated embed"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-ai-enabled-sustainment-and-maintenance-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+      "verdict": "recaptured",
+      "notes": "first capture had OneTrust cookie banner over hero; recapture clean"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+      "verdict": "ok",
+      "notes": "Dbriefs template: date captured as first heading before title; oversized star 'Recent On-demand' tile and empty card before footer are source layout"
+    },
+    {
+      "slug": "us-en-events-html",
+      "verdict": "ok",
+      "notes": "only 2 event cards; one grey placeholder image"
+    },
+    {
+      "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-industries-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-insights-industry-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-insights-multimedia-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-insights-research-centers-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-insights-topics-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-issues-generative-ai-html",
+      "verdict": "suspect",
+      "notes": "screenshot stays viewport-only after --wait slow (page layout overflow); record content captured, below-fold pixels unverified"
+    },
+    {
+      "slug": "us-en-legal-accessibility-statement-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-legal-deloitte-ethics-contacts-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-legal-global-report-legal-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-legal-predictrisk-privacy-notice-html",
+      "verdict": "suspect",
+      "notes": "visible H1 'Data Analytics Privacy Notice' is dropped by the capture visibility filter (h1.cmp-title__text present in rendered HTML); headings[] holds only footer headings"
+    },
+    {
+      "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-offices-html",
+      "verdict": "suspect",
+      "notes": "screenshot stays viewport-only after --wait slow (layout overflow); 469 office promos in record, below-fold pixels unverified"
+    },
+    {
+      "slug": "us-en-our-thinking-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-products-converge-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-products-mobility-advantage-html",
+      "verdict": "recaptured",
+      "notes": "first capture had OneTrust cookie banner over hero; recapture clean"
+    },
+    {
+      "slug": "us-en-services-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    },
+    {
+      "slug": "us-en-what-we-do-case-studies-collection-html",
+      "verdict": "ok",
+      "notes": "rendered content matches record"
+    }
+  ],
+  "siblingCandidates": [
+    {
+      "origin": "https://www.deloittedigital.com",
+      "confidence": "high",
+      "evidence": "footer/nav link on 63/69 pages",
+      "decision": "excluded — not captured: the user named a 70-page scope (--pages); hands-off auto-include would add off-scope captures"
+    },
+    {
+      "origin": "https://my.deloitte.com",
+      "confidence": "low",
+      "evidence": "sign-in link on 67/69 pages (an account app, not a brand site)",
+      "decision": "excluded — application, not brand surface"
+    },
+    {
+      "origin": "https://apply.deloitte.com",
+      "confidence": "low",
+      "evidence": "careers link on 63/69 pages (job application app)",
+      "decision": "excluded — application, not brand surface"
+    },
+    {
+      "origin": "https://www2.deloitte.com",
+      "confidence": "medium",
+      "evidence": "links on 18/69 pages (legacy deloitte.com host)",
+      "decision": "excluded — not captured: the user named a 70-page scope (--pages); hands-off auto-include would add off-scope captures"
+    }
+  ]
+}

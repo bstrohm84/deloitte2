@@ -1,0 +1,65 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "video-hero",
+  "title": "Video hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "player",
+      "selector": ".video-hero-player",
+      "description": "autoplay muted loop video"
+    },
+    {
+      "part": "title",
+      "selector": ".video-hero-title",
+      "description": "statement heading"
+    },
+    {
+      "part": "lede",
+      "selector": ".video-hero-lede",
+      "description": "statement text"
+    },
+    {
+      "part": "cta",
+      "selector": ".video-hero-cta",
+      "description": "outlined buttons row"
+    }
+  ],
+  "properties": [
+    {
+      "name": "video",
+      "type": "link",
+      "required": true,
+      "part": "player",
+      "description": "root-relative /media/… mp4 path"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "lede",
+      "type": "richtext",
+      "part": "lede"
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "cta",
+      "description": "italic links = outlined buttons",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

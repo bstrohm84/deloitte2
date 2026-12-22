@@ -1,0 +1,190 @@
+/* promo-cards — lifted from the gated prototype (us-en-proposed.css), mobile first */
+.promo-cards .promo-cards-body {
+  box-sizing: border-box;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.promo-cards .promo-cards-title {
+  margin-bottom: 32px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+  text-align: center;
+}
+
+.promo-cards .promo-cards-title :is(h2, h3, h4) {
+  color: inherit;
+  font: inherit;
+}
+
+.promo-cards .promo-cards-subtitle {
+  margin-bottom: 32px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+}
+
+.promo-cards .promo-cards-subtitle :is(h2, h3, h4, h5, h6) {
+  color: inherit;
+  font: inherit;
+}
+
+.promo-cards .promo-cards-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding-bottom: 73px;
+}
+
+.promo-cards .promo-card {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 24px 16px 16px;
+  border-radius: 8px;
+  background: var(--c-white);
+  box-shadow: 0 3px 6px rgb(0 0 0 / 16%);
+}
+
+.promo-cards .promo-card > a {
+  display: block;
+  color: var(--c-link);
+}
+
+.promo-cards .promo-card-brand {
+  display: block;
+  height: 32px;
+  margin: 8px 0 16px;
+  line-height: 0;
+}
+
+.promo-cards .promo-card-brand img {
+  width: auto;
+  height: 32px;
+}
+
+.promo-cards .promo-card-title {
+  display: -webkit-box;
+  margin-bottom: 16px;
+  overflow: hidden;
+  color: var(--c-black);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.promo-cards .promo-card-title :is(h2, h3, h4) {
+  display: inline;
+  color: inherit;
+  font: inherit;
+}
+
+.promo-cards .promo-card-desc {
+  display: -webkit-box;
+  margin-bottom: 24px;
+  overflow: hidden;
+  color: var(--c-grey-2);
+  font-size: 14px;
+  line-height: 20px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.promo-cards .promo-card-desc p {
+  display: inline;
+}
+
+.promo-cards .promo-card-meta {
+  display: flex;
+  align-items: center;
+  height: 19px;
+  color: var(--c-grey-2);
+  font-size: 14px;
+  line-height: normal;
+}
+
+.promo-cards .promo-card-type {
+  color: var(--c-black);
+  font-weight: 600;
+}
+
+.promo-cards .promo-card-divider {
+  width: 1px;
+  height: 12px;
+  margin: 0 8px;
+  background: var(--c-grey-2);
+}
+
+.promo-cards .promo-card-image {
+  position: relative;
+  margin-top: 16px;
+  overflow: hidden;
+  border-radius: 8px;
+  line-height: 0;
+}
+
+.promo-cards .promo-card-tag img {
+  width: 16px;
+  height: 16px;
+}
+
+.promo-cards .promo-card-picture img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s linear;
+}
+
+.promo-cards .promo-card:hover .promo-card-picture img {
+  transform: scale(1.1);
+}
+
+.promo-cards .promo-card-tag {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border: 1px solid var(--c-line);
+  border-radius: 4px;
+  background: var(--c-white);
+  color: var(--c-black);
+  font-size: 12px;
+  line-height: 17px;
+}
+
+@media (width >= 768px) {
+  .promo-cards .promo-cards-title {
+    margin-bottom: 64px;
+    font-size: 40px;
+  }
+
+  .promo-cards .promo-cards-title:has(+ .promo-cards-subtitle) {
+    margin-bottom: 32px;
+  }
+
+  .promo-cards .promo-cards-subtitle {
+    margin-bottom: 64px;
+  }
+
+  .promo-cards .promo-cards-list {
+    flex-direction: row;
+    padding-bottom: 80px;
+  }
+
+  /* variant `spaced`: a headless set keeps the live empty header's 64px (sponsorships) */
+  .promo-cards.spaced .promo-cards-body {
+    padding-top: 64px;
+  }
+
+  .promo-cards .promo-card {
+    width: calc(25% - 12px);
+  }
+}

@@ -1,0 +1,344 @@
+/* event pages carry no trailing tracking-pixel line box under the footer (live scrollHeight
+   ends at the footer bottom at 1440 and 360) */
+body:has(.ev-resources)::after {
+  content: none;
+}
+
+/* resources band: spacers for the (empty) accordion + promo slots, then the icon link list */
+.ev-resources {
+  display: flow-root;
+  box-sizing: border-box;
+  max-width: 1012px;
+  margin: 40px auto 80px;
+  padding: 0 24px;
+}
+
+.ev-resources .ev-resources-accordion {
+  height: 40px;
+}
+
+.ev-resources .ev-resources-promo {
+  height: 32px;
+}
+
+/* variant banded — the live empty grey CTA band (theme2-13) above the resources band */
+.ev-resources.banded {
+  margin-top: 0;
+}
+
+.ev-resources.banded::before {
+  content: '';
+  display: block;
+  height: 80px;
+  margin: 0 calc(50% - 50vw) 40px;
+  background: #f5f6f6;
+}
+
+/* speaker text (live "Host: / Panelists:" text-v2 above the link list) */
+.ev-resources .ev-resources-text {
+  margin-bottom: 24px;
+}
+
+.ev-resources .ev-resources-text :is(h2, h3, h4) {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+.ev-resources .ev-resources-text p {
+  margin-bottom: 16px;
+  line-height: 24px;
+}
+
+.ev-resources .ev-resources-text a {
+  color: var(--c-link);
+}
+
+/* "Get in touch" profile slider (live promocontainer v2 of profile promos) */
+.ev-resources .ev-resources-promo.ev-resources-people {
+  height: auto;
+  margin-bottom: 32px;
+}
+
+.ev-resources .ev-resources-people-head :is(h2, h3, h4) {
+  padding-bottom: 24px;
+  font-size: 17.5px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+}
+
+.ev-resources .ev-resources-people-viewport {
+  overflow: hidden;
+}
+
+.ev-resources .ev-resources-people-track {
+  display: flex;
+  transition: transform 0.3s ease;
+}
+
+.ev-resources .ev-resources-person {
+  display: flex;
+  flex: 0 0 100%;
+  flex-direction: column;
+  gap: 32px;
+  box-sizing: border-box;
+}
+
+.ev-resources .ev-resources-person-image {
+  flex: 0 0 94px;
+  width: 94px;
+  height: 94px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.ev-resources .ev-resources-person-image img {
+  display: block;
+  width: 94px;
+  height: 94px;
+  object-fit: cover;
+}
+
+.ev-resources .ev-resources-person-image a {
+  display: block;
+}
+
+.ev-resources .ev-resources-person-name :is(h2, h3, h4) {
+  margin-bottom: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.ev-resources .ev-resources-person-name a {
+  color: #007cb0;
+}
+
+.ev-resources .ev-resources-person-title {
+  margin-bottom: 16px;
+  color: #53565a;
+  font-size: 14px;
+  line-height: 19px;
+}
+
+.ev-resources .ev-resources-person-bio {
+  display: -webkit-box;
+  margin-bottom: 16px;
+  padding-top: 4px;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 28px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.ev-resources .ev-resources-people-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.ev-resources .ev-resources-people-nav[hidden] {
+  display: none;
+}
+
+.ev-resources .ev-resources-people-bar {
+  flex: 1 1 auto;
+  height: 4px;
+  margin: 20px 0;
+  border-radius: 10px;
+  background: #f0f0f0;
+}
+
+.ev-resources .ev-resources-people-thumb {
+  height: 4px;
+  border-radius: 10px;
+  background: #009a44;
+  transition: margin-left 0.3s ease;
+}
+
+.ev-resources .ev-resources-people-pager {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.ev-resources .ev-resources-people-pager button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-black);
+  cursor: pointer;
+}
+
+.ev-resources .ev-resources-people-pager button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.ev-resources .ev-resources-people-fraction {
+  line-height: 32px;
+}
+
+.ev-resources .ev-resources-title :is(h2, h3, h4, h5, h6) {
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 300;
+  text-align: center;
+}
+
+.ev-resources .ev-resources-icons {
+  margin-bottom: 40px;
+  padding: 0 14px;
+}
+
+.ev-resources .ev-resources-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.ev-resources .ev-resources-list {
+  padding: 32px 0;
+  border-top: 1px solid #d9d9d9;
+  border-bottom: 1px solid #d9d9d9;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.ev-resources .ev-resources-item {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-bottom: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+
+
+.ev-resources .ev-resources-item > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 18px;
+  border-radius: 100%;
+  color: var(--c-link);
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.ev-resources .ev-resources-item > a img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.ev-resources .ev-resources-item > a .ev-resources-label {
+  margin: 0 8px;
+}
+
+/* live quirk kept: the unlinked item's icon renders at its intrinsic 700px and overflows the
+   column on narrow screens, clipped by the page (root overflow-x clipping, styles/styles.css) */
+.ev-resources .ev-resources-item-static .ev-resources-icon img {
+  display: block;
+  max-width: none;
+}
+
+.ev-resources .ev-resources-label p {
+  color: var(--c-black);
+  font-weight: 600;
+}
+
+.ev-resources .ev-resources-item-static .ev-resources-label p {
+  margin-bottom: 16px;
+}
+
+.ev-resources .ev-resources-text p:last-child {
+  margin-bottom: 0;
+}
+
+.ev-resources .ev-resources-icons.ev-resources-icons-empty {
+  margin-bottom: 0;
+}
+
+@media (width >= 768px) {
+  .ev-resources {
+    margin: 120px auto;
+    padding: 0 56px;
+  }
+
+  .ev-resources .ev-resources-accordion {
+    height: 64px;
+  }
+
+  .ev-resources .ev-resources-icons {
+    margin-bottom: 80px;
+  }
+
+  .ev-resources .ev-resources-item {
+    display: inline-flex;
+    margin-bottom: 8px;
+  }
+
+  .ev-resources .ev-resources-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .ev-resources .ev-resources-people-head :is(h2, h3, h4) {
+    padding-bottom: 0;
+    font-size: 24px;
+    line-height: 33px;
+  }
+
+  .ev-resources .ev-resources-people-viewport {
+    margin-top: 38px;
+  }
+
+  .ev-resources .ev-resources-person {
+    flex: 0 0 442px;
+    flex-direction: row;
+    margin-right: 16px;
+    padding-right: 64px;
+  }
+
+  .ev-resources .ev-resources-person-body {
+    min-width: 0;
+  }
+
+  .ev-resources .ev-resources-person-bio {
+    padding-top: 8px;
+    -webkit-line-clamp: 6;
+  }
+
+  .ev-resources .ev-resources-people-nav {
+    margin-top: 24px;
+  }
+
+  .ev-resources.banded {
+    margin-top: 0;
+  }
+
+  .ev-resources.banded::before {
+    height: 160px;
+    margin-bottom: 64px;
+  }
+
+  .ev-resources .ev-resources-icons.ev-resources-icons-empty {
+    margin-bottom: 0;
+  }
+}
+
+/* `three-up` (live data-desktop-slides="3"): three 289px profile cards per view above 1200px */
+@media (width > 1200px) {
+  .ev-resources.three-up .ev-resources-person {
+    flex: 0 0 289px;
+  }
+}

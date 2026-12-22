@@ -1,0 +1,6248 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:11:01.978Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/us-en-services-html-360/live-snapshot.json",
+   "capturedAt": "2026-12-18T22:28:39.647Z",
+   "contentHash": "sha256:428190c8c8310ab5c9f8c5aef68c439a4a4b268dc24f43516bb332042d8fb91b"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/services.html",
+  "at": "2026-12-18T22:28:39.647Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 10803,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-oe-search-bar > div#cmp-advanced-search > button#search-button",
+    "x": 220,
+    "y": 14,
+    "w": 20,
+    "h": 20,
+    "n": 1119,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__user-login > a",
+    "x": 268,
+    "y": 13,
+    "w": 20,
+    "h": 22,
+    "n": 1136,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-ef91cf0b > h1.cmp-title__text",
+    "x": 27,
+    "y": 463,
+    "w": 306,
+    "h": 42,
+    "n": 1221,
+    "level": 1,
+    "text": "our services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-ef91cf0b > h1.cmp-title__text > span",
+    "x": 27,
+    "y": 463,
+    "w": 167,
+    "h": 41,
+    "n": 1222,
+    "text": "Our services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > p > b",
+    "x": 27,
+    "y": 522,
+    "w": 281,
+    "h": 46,
+    "n": 1227,
+    "text": "Vast services. Rich experience. Real results."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-70217979 > div.cmp-text > p",
+    "x": 27,
+    "y": 585,
+    "w": 306,
+    "h": 192,
+    "n": 1228,
+    "text": "At Deloitte, we see every challenge as an opportunity for growth. Our people com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-de3eb22f > h3.cmp-title__text",
+    "x": 48,
+    "y": 897,
+    "w": 264,
+    "h": 86,
+    "n": 1243,
+    "level": 3,
+    "text": "explore our services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-de3eb22f > h3.cmp-title__text > span",
+    "x": 96,
+    "y": 897,
+    "w": 167,
+    "h": 86,
+    "n": 1244,
+    "text": "Explore our services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-b1d2b2d7 > div.cmp-text > p",
+    "x": 48,
+    "y": 897,
+    "w": 264,
+    "h": 264,
+    "n": 1248,
+    "text": "Whether you’re starting up or in the Fortune Global 500, tap into our broad rang"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-533eb5b6",
+    "x": 72,
+    "y": 1225,
+    "w": 232,
+    "h": 296,
+    "n": 1262,
+    "text": "ai & engineering leverage engineering-led design, deep industry knowledge, and a",
+    "href": "/us/en/services/consulting/services/engineering-ai-data.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-533eb5b6 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 1225,
+    "w": 232,
+    "h": 58,
+    "n": 1265,
+    "level": 3,
+    "text": "ai & engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-c4f409d7",
+    "x": 72,
+    "y": 1601,
+    "w": 232,
+    "h": 296,
+    "n": 1275,
+    "text": "assurance deloitte provides financial and non-financial assurance and related ad",
+    "href": "/us/en/services/audit-assurance/services/assurance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-c4f409d7 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 1601,
+    "w": 232,
+    "h": 58,
+    "n": 1278,
+    "level": 3,
+    "text": "assurance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-ff8c2839",
+    "x": 72,
+    "y": 1977,
+    "w": 232,
+    "h": 320,
+    "n": 1288,
+    "text": "audit we bring together the diverse skills and industry experience of our people",
+    "href": "/us/en/services/audit-assurance/services/audit.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-ff8c2839 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 1977,
+    "w": 232,
+    "h": 58,
+    "n": 1291,
+    "level": 3,
+    "text": "audit"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-30a3f537",
+    "x": 72,
+    "y": 2377,
+    "w": 232,
+    "h": 336,
+    "n": 1301,
+    "text": "business process solutions customized solutions in operational finance, hr & pay",
+    "href": "/us/en/services/tax/services/business-process-solutions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-30a3f537 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 2377,
+    "w": 232,
+    "h": 58,
+    "n": 1304,
+    "level": 3,
+    "text": "business process solutions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-8fbfb349",
+    "x": 72,
+    "y": 2793,
+    "w": 232,
+    "h": 344,
+    "n": 1317,
+    "text": "customer we combine the discipline of deloitte with the power of creativity to c",
+    "href": "/us/en.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-8fbfb349 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 2793,
+    "w": 232,
+    "h": 58,
+    "n": 1320,
+    "level": 3,
+    "text": "customer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-ce5cfe45",
+    "x": 72,
+    "y": 3217,
+    "w": 232,
+    "h": 408,
+    "n": 1330,
+    "text": "cyber deloitte uniquely understands your business and cybersecurity challenges a",
+    "href": "/us/en/services/consulting/services/cyber.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-ce5cfe45 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 3217,
+    "w": 232,
+    "h": 58,
+    "n": 1333,
+    "level": 3,
+    "text": "cyber"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-efe56531",
+    "x": 72,
+    "y": 3705,
+    "w": 232,
+    "h": 440,
+    "n": 1348,
+    "text": "deloitte private deloitte private connects leaders of privately held businesses,",
+    "href": "/us/en/services/deloitte-private.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-efe56531 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 3705,
+    "w": 232,
+    "h": 58,
+    "n": 1351,
+    "level": 3,
+    "text": "deloitte private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-2e44f204",
+    "x": 72,
+    "y": 4225,
+    "w": 232,
+    "h": 296,
+    "n": 1360,
+    "text": "direct tax enhance your strategic decision-making with deloitte’s deep knowledge",
+    "href": "/us/en/services/tax/services/direct-tax.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-2e44f204 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 4225,
+    "w": 232,
+    "h": 58,
+    "n": 1363,
+    "level": 3,
+    "text": "direct tax"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-1dbdcf79",
+    "x": 72,
+    "y": 4601,
+    "w": 232,
+    "h": 296,
+    "n": 1375,
+    "text": "enterprise performance unlock outstanding value from your enterprise technology ",
+    "href": "/us/en/services/consulting/services/enterprise-technology-performance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-1dbdcf79 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 4601,
+    "w": 232,
+    "h": 58,
+    "n": 1378,
+    "level": 3,
+    "text": "enterprise performance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-c90a0ebd",
+    "x": 72,
+    "y": 4977,
+    "w": 232,
+    "h": 296,
+    "n": 1387,
+    "text": "finance transformation tackle the cfo’s expanding mandate with deloitte’s world-",
+    "href": "/us/en/services/consulting/services/finance-transformation.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-c90a0ebd > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 4977,
+    "w": 232,
+    "h": 58,
+    "n": 1390,
+    "level": 3,
+    "text": "finance transformation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-6dc3b59e",
+    "x": 72,
+    "y": 5353,
+    "w": 232,
+    "h": 296,
+    "n": 1400,
+    "text": "global employer services our innovative, multidisciplinary approach to reward, c",
+    "href": "/us/en/services/tax/services/global-employer-services.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-6dc3b59e > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 5353,
+    "w": 232,
+    "h": 58,
+    "n": 1403,
+    "level": 3,
+    "text": "global employer services"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-20b2fcac",
+    "x": 72,
+    "y": 5729,
+    "w": 232,
+    "h": 296,
+    "n": 1413,
+    "text": "human capital unlocking human potential creates productive, adaptable organizati",
+    "href": "/us/en/services/consulting/services/human-capital.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-20b2fcac > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 5729,
+    "w": 232,
+    "h": 58,
+    "n": 1416,
+    "level": 3,
+    "text": "human capital"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-36ca338a",
+    "x": 72,
+    "y": 6105,
+    "w": 232,
+    "h": 296,
+    "n": 1427,
+    "text": "indirect tax strategic and efficient indirect tax compliance and advisory servic",
+    "href": "/us/en/services/tax/services/indirect-tax.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-36ca338a > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 6105,
+    "w": 232,
+    "h": 58,
+    "n": 1430,
+    "level": 3,
+    "text": "indirect tax"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-c238152d",
+    "x": 72,
+    "y": 6481,
+    "w": 232,
+    "h": 296,
+    "n": 1441,
+    "text": "legal business services combining business experience and legal excellence, we d",
+    "href": "/us/en/services/legal.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-c238152d > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 6481,
+    "w": 232,
+    "h": 58,
+    "n": 1444,
+    "level": 3,
+    "text": "legal business services"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-031ec9f0",
+    "x": 72,
+    "y": 6857,
+    "w": 232,
+    "h": 416,
+    "n": 1453,
+    "text": "operate us design, build and manage your core business services—with support whe",
+    "href": "/us/en/services/consulting/services/managed-services.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-031ec9f0 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 6857,
+    "w": 232,
+    "h": 58,
+    "n": 1456,
+    "level": 3,
+    "text": "operate us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-f7ab077f",
+    "x": 72,
+    "y": 7353,
+    "w": 232,
+    "h": 296,
+    "n": 1465,
+    "text": "regulatory, risk & forensic from guarding against financial crime to overseeing ",
+    "href": "/us/en/services/consulting/services/deloitte-forensic.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-f7ab077f > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 7353,
+    "w": 232,
+    "h": 58,
+    "n": 1468,
+    "level": 3,
+    "text": "regulatory, risk & forensic"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-779368aa",
+    "x": 72,
+    "y": 7729,
+    "w": 232,
+    "h": 344,
+    "n": 1478,
+    "text": "strategy & transactions whether your growth plans are organic or inorganic, or w",
+    "href": "/us/en/services/consulting/services/strategy-transactions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-779368aa > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 7729,
+    "w": 232,
+    "h": 58,
+    "n": 1481,
+    "level": 3,
+    "text": "strategy & transactions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-d9f4e691",
+    "x": 72,
+    "y": 8153,
+    "w": 232,
+    "h": 368,
+    "n": 1490,
+    "text": "tax transformation consulting as global influences fundamentally shift how the t",
+    "href": "/us/en/services/tax/services/tax-technology-consulting.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-d9f4e691 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 8153,
+    "w": 232,
+    "h": 58,
+    "n": 1493,
+    "level": 3,
+    "text": "tax transformation consulting"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-565b98ac > h3.cmp-title__text",
+    "x": 24,
+    "y": 8681,
+    "w": 312,
+    "h": 43,
+    "n": 1746,
+    "level": 3,
+    "text": "how else we can help"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-565b98ac > h3.cmp-title__text > span",
+    "x": 25,
+    "y": 8681,
+    "w": 310,
+    "h": 43,
+    "n": 1747,
+    "text": "How else we can help"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo > a#promo-v3-9465b3bf",
+    "x": 48,
+    "y": 8764,
+    "w": 264,
+    "h": 48,
+    "n": 1760,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-9465b3bf > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 48,
+    "y": 8764,
+    "w": 264,
+    "h": 48,
+    "n": 1763,
+    "level": 3,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo > a#promo-v3-cb18d461",
+    "x": 48,
+    "y": 8876,
+    "w": 264,
+    "h": 48,
+    "n": 1768,
+    "text": "alliances",
+    "href": "/us/en/alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-cb18d461 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 48,
+    "y": 8876,
+    "w": 264,
+    "h": 48,
+    "n": 1771,
+    "level": 3,
+    "text": "alliances"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.cmp-title.font-size-h3 > h3",
+    "x": 24,
+    "y": 9084,
+    "w": 312,
+    "h": 43,
+    "n": 1785,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9160,
+    "w": 143,
+    "h": 30,
+    "n": 1791,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9209,
+    "w": 105,
+    "h": 30,
+    "n": 1793,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9258,
+    "w": 113,
+    "h": 30,
+    "n": 1795,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9307,
+    "w": 108,
+    "h": 30,
+    "n": 1797,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9356,
+    "w": 140,
+    "h": 30,
+    "n": 1799,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 9428,
+    "w": 96,
+    "h": 24,
+    "n": 1802,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 9471,
+    "w": 79,
+    "h": 19,
+    "n": 1805,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 9511,
+    "w": 51,
+    "h": 19,
+    "n": 1807,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 9551,
+    "w": 62,
+    "h": 19,
+    "n": 1809,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 9591,
+    "w": 54,
+    "h": 19,
+    "n": 1811,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 9652,
+    "w": 101,
+    "h": 24,
+    "n": 1814,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 9695,
+    "w": 58,
+    "h": 19,
+    "n": 1817,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 9735,
+    "w": 101,
+    "h": 19,
+    "n": 1819,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 9775,
+    "w": 45,
+    "h": 19,
+    "n": 1821,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 9836,
+    "w": 89,
+    "h": 24,
+    "n": 1824,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 9879,
+    "w": 89,
+    "h": 19,
+    "n": 1827,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 9919,
+    "w": 84,
+    "h": 19,
+    "n": 1829,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 9959,
+    "w": 44,
+    "h": 19,
+    "n": 1833,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title-v2.font-weight__regular > div.cmp-title > h5.cmp-title__text",
+    "x": 24,
+    "y": 10076,
+    "w": 184,
+    "h": 19,
+    "n": 1842,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 24,
+    "y": 10106,
+    "w": 24,
+    "h": 22,
+    "n": 1845,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 64,
+    "y": 10106,
+    "w": 24,
+    "h": 22,
+    "n": 1848,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 104,
+    "y": 10106,
+    "w": 24,
+    "h": 22,
+    "n": 1851,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 144,
+    "y": 10106,
+    "w": 24,
+    "h": 22,
+    "n": 1854,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 184,
+    "y": 10106,
+    "w": 24,
+    "h": 22,
+    "n": 1857,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10219,
+    "w": 76,
+    "h": 17,
+    "n": 1866,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 10219,
+    "w": 42,
+    "h": 17,
+    "n": 1868,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10253,
+    "w": 141,
+    "h": 17,
+    "n": 1870,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 10253,
+    "w": 95,
+    "h": 17,
+    "n": 1872,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 10287,
+    "w": 89,
+    "h": 17,
+    "n": 1876,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10321,
+    "w": 193,
+    "h": 17,
+    "n": 1878,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10355,
+    "w": 167,
+    "h": 17,
+    "n": 1880,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10389,
+    "w": 263,
+    "h": 17,
+    "n": 1882,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 10431,
+    "w": 312,
+    "h": 18,
+    "n": 1890,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 94,
+    "y": 10431,
+    "w": 73,
+    "h": 17,
+    "n": 1891,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 10461,
+    "w": 312,
+    "h": 252,
+    "n": 1894,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 153,
+    "y": 10677,
+    "w": 138,
+    "h": 17,
+    "n": 1895,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 20,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 2,
+    "textNodes": 99,
+    "controls": 54,
+    "total": 20
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 20,
+     "clipper": "span.dot-ellipsis.dot-lines-2",
+     "path": "a#promo-v3-533eb5b6 > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary > span.dot-ellipsis.dot-lines-2",
+     "text": "ai & engineering",
+     "cutMin": 3,
+     "cutMax": 4
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/services",
+  "at": "2026-12-19T17:11:01.871Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 10770,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-left > a.site-header-logo",
+    "x": 24,
+    "y": 8,
+    "w": 85,
+    "h": 32,
+    "text": "deloitte",
+    "href": "/us/en"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-search > button",
+    "x": 220,
+    "y": 10,
+    "w": 28,
+    "h": 28,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-login > a.site-header-icon-link",
+    "x": 268,
+    "y": 12,
+    "w": 20,
+    "h": 24,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-image-sm > picture > img",
+    "x": 0,
+    "y": 48,
+    "w": 360,
+    "h": 809,
+    "text": "",
+    "file": "media_1360a5afb86804a14c9bc7339a6b7eb83c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-col > div.svc-hero-title > h1#our-services",
+    "x": 27,
+    "y": 463,
+    "w": 306,
+    "h": 42,
+    "level": 1,
+    "text": "our services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-para > p > strong",
+    "x": 27,
+    "y": 522,
+    "w": 281,
+    "h": 46,
+    "text": "Vast services. Rich experience. Real results."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-text > div.svc-hero-para > p",
+    "x": 27,
+    "y": 585,
+    "w": 306,
+    "h": 192,
+    "text": "At Deloitte, we see every challenge as an opportunity for growth. Our people com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-list-inner > div.svc-list-head > h3#explore-our-services",
+    "x": 48,
+    "y": 897,
+    "w": 264,
+    "h": 86,
+    "level": 3,
+    "text": "explore our services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-list-inner > div.svc-list-intro > p",
+    "x": 48,
+    "y": 999,
+    "w": 264,
+    "h": 162,
+    "text": "Whether you’re starting up or in the Fortune Global 500, tap into our broad rang"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 1225,
+    "w": 232,
+    "h": 296,
+    "text": "ai & engineering leverage engineering-led design, deep industry knowledge, and a",
+    "href": "/us/en/services/consulting/services/engineering-ai-data.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#ai--engineering",
+    "x": 72,
+    "y": 1225,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "ai & engineering"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 1601,
+    "w": 232,
+    "h": 296,
+    "text": "assurance deloitte provides financial and non-financial assurance and related ad",
+    "href": "/us/en/services/audit-assurance/services/assurance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#assurance",
+    "x": 72,
+    "y": 1601,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "assurance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 1977,
+    "w": 232,
+    "h": 320,
+    "text": "audit we bring together the diverse skills and industry experience of our people",
+    "href": "/us/en/services/audit-assurance/services/audit.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#audit",
+    "x": 72,
+    "y": 1977,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "audit"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 2377,
+    "w": 232,
+    "h": 320,
+    "text": "business process solutions customized solutions in operational finance, hr & pay",
+    "href": "/us/en/services/tax/services/business-process-solutions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#business-process-solutions",
+    "x": 72,
+    "y": 2377,
+    "w": 232,
+    "h": 58,
+    "level": 3,
+    "text": "business process solutions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 2777,
+    "w": 232,
+    "h": 344,
+    "text": "customer we combine the discipline of deloitte with the power of creativity to c",
+    "href": "/us/en.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#customer",
+    "x": 72,
+    "y": 2777,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "customer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 3201,
+    "w": 232,
+    "h": 392,
+    "text": "cyber deloitte uniquely understands your business and cybersecurity challenges a",
+    "href": "/us/en/services/consulting/services/cyber.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#cyber",
+    "x": 72,
+    "y": 3201,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "cyber"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 3673,
+    "w": 232,
+    "h": 440,
+    "text": "deloitte private deloitte private connects leaders of privately held businesses,",
+    "href": "/us/en/services/deloitte-private.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#deloitte-private",
+    "x": 72,
+    "y": 3673,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "deloitte private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 4193,
+    "w": 232,
+    "h": 296,
+    "text": "direct tax enhance your strategic decision-making with deloitte’s deep knowledge",
+    "href": "/us/en/services/tax/services/direct-tax.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#direct-tax",
+    "x": 72,
+    "y": 4193,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "direct tax"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 4569,
+    "w": 232,
+    "h": 296,
+    "text": "enterprise performance unlock outstanding value from your enterprise technology ",
+    "href": "/us/en/services/consulting/services/enterprise-technology-performance.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#enterprise-performance",
+    "x": 72,
+    "y": 4569,
+    "w": 232,
+    "h": 58,
+    "level": 3,
+    "text": "enterprise performance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 4945,
+    "w": 232,
+    "h": 296,
+    "text": "finance transformation tackle the cfo’s expanding mandate with deloitte’s world-",
+    "href": "/us/en/services/consulting/services/finance-transformation.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#finance-transformation",
+    "x": 72,
+    "y": 4945,
+    "w": 232,
+    "h": 58,
+    "level": 3,
+    "text": "finance transformation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 5321,
+    "w": 232,
+    "h": 296,
+    "text": "global employer services our innovative, multidisciplinary approach to reward, c",
+    "href": "/us/en/services/tax/services/global-employer-services.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#global-employer-services",
+    "x": 72,
+    "y": 5321,
+    "w": 232,
+    "h": 58,
+    "level": 3,
+    "text": "global employer services"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 5697,
+    "w": 232,
+    "h": 296,
+    "text": "human capital unlocking human potential creates productive, adaptable organizati",
+    "href": "/us/en/services/consulting/services/human-capital.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#human-capital",
+    "x": 72,
+    "y": 5697,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "human capital"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 6073,
+    "w": 232,
+    "h": 296,
+    "text": "indirect tax strategic and efficient indirect tax compliance and advisory servic",
+    "href": "/us/en/services/tax/services/indirect-tax.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#indirect-tax",
+    "x": 72,
+    "y": 6073,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "indirect tax"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 6449,
+    "w": 232,
+    "h": 296,
+    "text": "legal business services combining business experience and legal excellence, we d",
+    "href": "/us/en/services/legal.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#legal-business-services",
+    "x": 72,
+    "y": 6449,
+    "w": 232,
+    "h": 58,
+    "level": 3,
+    "text": "legal business services"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card > a.svc-card-link",
+    "x": 72,
+    "y": 6825,
+    "w": 232,
+    "h": 416,
+    "text": "operate us design, build and manage your core business services—with support whe",
+    "href": "/us/en/services/consulting/services/managed-services.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#operate-us",
+    "x": 72,
+    "y": 6825,
+    "w": 232,
+    "h": 29,
+    "level": 3,
+    "text": "operate us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 7321,
+    "w": 232,
+    "h": 296,
+    "text": "regulatory, risk & forensic from guarding against financial crime to overseeing ",
+    "href": "/us/en/services/consulting/services/deloitte-forensic.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#regulatory-risk--forensic",
+    "x": 72,
+    "y": 7321,
+    "w": 232,
+    "h": 58,
+    "level": 3,
+    "text": "regulatory, risk & forensic"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 7697,
+    "w": 232,
+    "h": 344,
+    "text": "strategy & transactions whether your growth plans are organic or inorganic, or w",
+    "href": "/us/en/services/consulting/services/strategy-transactions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#strategy--transactions",
+    "x": 72,
+    "y": 7697,
+    "w": 232,
+    "h": 58,
+    "level": 3,
+    "text": "strategy & transactions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-list-grid > li.svc-card.svc-card-green > a.svc-card-link",
+    "x": 72,
+    "y": 8121,
+    "w": 232,
+    "h": 368,
+    "text": "tax transformation consulting as global influences fundamentally shift how the t",
+    "href": "/us/en/services/tax/services/tax-technology-consulting.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-card-link > div.svc-card-title > h3#tax-transformation-consulting",
+    "x": 72,
+    "y": 8121,
+    "w": 232,
+    "h": 58,
+    "level": 3,
+    "text": "tax transformation consulting"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-help-inner > div.svc-help-title > h3#how-else-we-can-help",
+    "x": 24,
+    "y": 8649,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "how else we can help"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-help-cards > li.svc-help-card > a",
+    "x": 48,
+    "y": 8732,
+    "w": 264,
+    "h": 48,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.svc-help-card-title > h3#industries",
+    "x": 48,
+    "y": 8744,
+    "w": 93,
+    "h": 24,
+    "level": 3,
+    "text": "industries"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-help-cards > li.svc-help-card > a",
+    "x": 48,
+    "y": 8844,
+    "w": 264,
+    "h": 48,
+    "text": "alliances",
+    "href": "/us/en/alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.svc-help-card-title > h3#alliances",
+    "x": 48,
+    "y": 8856,
+    "w": 82,
+    "h": 24,
+    "level": 3,
+    "text": "alliances"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-inner > h3#lets-connect",
+    "x": 24,
+    "y": 9052,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 9128,
+    "w": 143,
+    "h": 30,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 9177,
+    "w": 105,
+    "h": 30,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 9226,
+    "w": 113,
+    "h": 30,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 9275,
+    "w": 108,
+    "h": 30,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 9324,
+    "w": 140,
+    "h": 30,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#what-we-do",
+    "x": 24,
+    "y": 9396,
+    "w": 96,
+    "h": 24,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9438,
+    "w": 79,
+    "h": 19,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9478,
+    "w": 51,
+    "h": 19,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9518,
+    "w": 62,
+    "h": 19,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9558,
+    "w": 54,
+    "h": 19,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#our-thinking",
+    "x": 24,
+    "y": 9620,
+    "w": 101,
+    "h": 24,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9662,
+    "w": 58,
+    "h": 19,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9702,
+    "w": 101,
+    "h": 19,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9742,
+    "w": 45,
+    "h": 19,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#careers",
+    "x": 24,
+    "y": 9804,
+    "w": 89,
+    "h": 24,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9846,
+    "w": 89,
+    "h": 19,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > em > a",
+    "x": 24,
+    "y": 9886,
+    "w": 85,
+    "h": 19,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 9926,
+    "w": 44,
+    "h": 19,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social > div.site-footer-social-box > h5#follow-us",
+    "x": 24,
+    "y": 10044,
+    "w": 184,
+    "h": 19,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10074,
+    "w": 24,
+    "h": 24,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 64,
+    "y": 10074,
+    "w": 24,
+    "h": 24,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 104,
+    "y": 10074,
+    "w": 24,
+    "h": 24,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 144,
+    "y": 10074,
+    "w": 24,
+    "h": 24,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 184,
+    "y": 10074,
+    "w": 24,
+    "h": 24,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10186,
+    "w": 76,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 10186,
+    "w": 42,
+    "h": 17,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10220,
+    "w": 141,
+    "h": 17,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 10220,
+    "w": 96,
+    "h": 17,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 10254,
+    "w": 89,
+    "h": 17,
+    "text": "cookie settings",
+    "href": "/us/en/services"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10288,
+    "w": 193,
+    "h": 17,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10322,
+    "w": 167,
+    "h": 17,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 10356,
+    "w": 263,
+    "h": 17,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 10398,
+    "w": 312,
+    "h": 18,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 94,
+    "y": 10398,
+    "w": 73,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 10428,
+    "w": 312,
+    "h": 252,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 153,
+    "y": 10644,
+    "w": 138,
+    "h": 17,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 97,
+    "controls": 54,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "our services",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "explore our services",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "ai & engineering",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "assurance",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "audit",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "business process solutions",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "customer",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "cyber",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "deloitte private",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "direct tax",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "enterprise performance",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "finance transformation",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "global employer services",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "human capital",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "indirect tax",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "legal business services",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "operate us",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "regulatory, risk & forensic",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 19,
+   "heading": "strategy & transactions",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 20,
+   "heading": "tax transformation consulting",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 21,
+   "heading": "how else we can help",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 22,
+   "heading": "industries",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MOVED LINK"
+   ]
+  },
+  {
+   "index": 23,
+   "heading": "alliances",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MOVED LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"industries\" short in band \"industries\" but visible elsewhere on the served page",
+   "band": 22,
+   "n": 1,
+   "text": "industries"
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "\"alliances\" short in band \"alliances\" but visible elsewhere on the served page",
+   "band": 23,
+   "n": 1,
+   "text": "alliances"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 2,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 2,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 27,
+    "y": 463,
+    "w": 167,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 522,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 546,
+    "w": 63,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 586,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 610,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 634,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 658,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 682,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 706,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 730,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 754,
+    "w": 54,
+    "h": 22
+   },
+   {
+    "x": 96,
+    "y": 897,
+    "w": 167,
+    "h": 43
+   },
+   {
+    "x": 123,
+    "y": 940,
+    "w": 115,
+    "h": 43
+   },
+   {
+    "x": 57,
+    "y": 1000,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 55,
+    "y": 1027,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 82,
+    "y": 1054,
+    "w": 196,
+    "h": 24
+   },
+   {
+    "x": 56,
+    "y": 1081,
+    "w": 248,
+    "h": 24
+   },
+   {
+    "x": 73,
+    "y": 1108,
+    "w": 179,
+    "h": 24
+   },
+   {
+    "x": 252,
+    "y": 1108,
+    "w": 36,
+    "h": 24
+   },
+   {
+    "x": 52,
+    "y": 1135,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 72,
+    "y": 1222,
+    "w": 185,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 1308,
+    "w": 187,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1332,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1356,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1380,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1404,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1428,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1499,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1598,
+    "w": 115,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 1684,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1708,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1732,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1756,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1780,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1804,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1828,
+    "w": 80,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1875,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1974,
+    "w": 59,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 2060,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2084,
+    "w": 220,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2108,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2132,
+    "w": 200,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2156,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2180,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2204,
+    "w": 164,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2228,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2275,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2374,
+    "w": 191,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 2403,
+    "w": 104,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 2460,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2484,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2508,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2532,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2556,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2580,
+    "w": 208,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2604,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2628,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2691,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2790,
+    "w": 110,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 2876,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2900,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2924,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2948,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2972,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2996,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3020,
+    "w": 223,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3044,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3068,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3115,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3214,
+    "w": 65,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 3300,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3324,
+    "w": 136,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3348,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3372,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3396,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3420,
+    "w": 196,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3444,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3468,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3492,
+    "w": 187,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3516,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3540,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3603,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3702,
+    "w": 172,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 3788,
+    "w": 186,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3812,
+    "w": 179,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3836,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3860,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3884,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3908,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3932,
+    "w": 205,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3956,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3980,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4004,
+    "w": 156,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4028,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4052,
+    "w": 208,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4076,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4123,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4222,
+    "w": 110,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 4308,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4332,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4356,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4380,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4499,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4598,
+    "w": 115,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 4627,
+    "w": 145,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 4684,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4708,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4732,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4756,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4780,
+    "w": 186,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4875,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4974,
+    "w": 86,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5003,
+    "w": 173,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5060,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5084,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5108,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5132,
+    "w": 157,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5251,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5350,
+    "w": 184,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5379,
+    "w": 91,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5436,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5460,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5484,
+    "w": 171,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5508,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5532,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5556,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5580,
+    "w": 51,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5627,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5726,
+    "w": 166,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5812,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5836,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5860,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5884,
+    "w": 210,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5908,
+    "w": 162,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6003,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6102,
+    "w": 128,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6188,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6212,
+    "w": 212,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6236,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6260,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6284,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6308,
+    "w": 147,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6379,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6478,
+    "w": 164,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6507,
+    "w": 91,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6564,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6588,
+    "w": 153,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6612,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6636,
+    "w": 187,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6660,
+    "w": 179,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6684,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6708,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6755,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6854,
+    "w": 128,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6932,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6956,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6980,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7004,
+    "w": 198,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7028,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7052,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7076,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7100,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7124,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7148,
+    "w": 171,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7172,
+    "w": 184,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7196,
+    "w": 171,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7251,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7350,
+    "w": 200,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 7379,
+    "w": 93,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 7436,
+    "w": 167,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7460,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7484,
+    "w": 225,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7508,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7532,
+    "w": 144,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7556,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7627,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7726,
+    "w": 115,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 7755,
+    "w": 141,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 7812,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7836,
+    "w": 173,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7860,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7884,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7908,
+    "w": 212,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7932,
+    "w": 220,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7956,
+    "w": 220,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7980,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8004,
+    "w": 173,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8051,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8150,
+    "w": 216,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 8179,
+    "w": 119,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 8236,
+    "w": 147,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8260,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8284,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8308,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8332,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8356,
+    "w": 162,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8380,
+    "w": 196,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8404,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8428,
+    "w": 197,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8452,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8499,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 8681,
+    "w": 310,
+    "h": 43
+   },
+   {
+    "x": 48,
+    "y": 8774,
+    "w": 93,
+    "h": 27
+   },
+   {
+    "x": 48,
+    "y": 8886,
+    "w": 82,
+    "h": 27
+   },
+   {
+    "x": 24,
+    "y": 9084,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 9160,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9209,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9258,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9307,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9356,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9428,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9471,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9511,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9551,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9591,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9652,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9695,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9735,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9775,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9836,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9879,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9919,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9959,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 10076,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 10219,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 10219,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10253,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 10253,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10287,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10321,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10355,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10389,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10431,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 10431,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 10431,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10461,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10479,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10497,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10515,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10533,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10551,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10569,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10587,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10605,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10623,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10641,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10659,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10677,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 10677,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 10677,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10695,
+    "w": 307,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 27,
+    "y": 463,
+    "w": 167,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 522,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 546,
+    "w": 59,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 586,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 610,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 634,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 658,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 682,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 706,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 730,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 754,
+    "w": 54,
+    "h": 22
+   },
+   {
+    "x": 96,
+    "y": 897,
+    "w": 167,
+    "h": 43
+   },
+   {
+    "x": 123,
+    "y": 940,
+    "w": 115,
+    "h": 43
+   },
+   {
+    "x": 57,
+    "y": 1000,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 55,
+    "y": 1027,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 82,
+    "y": 1054,
+    "w": 196,
+    "h": 24
+   },
+   {
+    "x": 56,
+    "y": 1081,
+    "w": 248,
+    "h": 24
+   },
+   {
+    "x": 73,
+    "y": 1108,
+    "w": 179,
+    "h": 24
+   },
+   {
+    "x": 252,
+    "y": 1108,
+    "w": 36,
+    "h": 24
+   },
+   {
+    "x": 52,
+    "y": 1135,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 72,
+    "y": 1222,
+    "w": 185,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 1308,
+    "w": 187,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1332,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1356,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1380,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1404,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1428,
+    "w": 200,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1499,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1598,
+    "w": 115,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 1684,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1708,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1732,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1756,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1780,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1804,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1828,
+    "w": 80,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1875,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 1974,
+    "w": 59,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 2060,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2084,
+    "w": 220,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2108,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2132,
+    "w": 200,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2156,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2180,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2204,
+    "w": 164,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2228,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2275,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2374,
+    "w": 191,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 2403,
+    "w": 104,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 2460,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2484,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2508,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2532,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2556,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2580,
+    "w": 208,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2604,
+    "w": 180,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2628,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2675,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2774,
+    "w": 110,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 2860,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2884,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2908,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2932,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2956,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 2980,
+    "w": 178,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3004,
+    "w": 223,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3028,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3052,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3099,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3198,
+    "w": 65,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 3284,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3308,
+    "w": 136,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3332,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3356,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3380,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3404,
+    "w": 196,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3428,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3452,
+    "w": 206,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3476,
+    "w": 187,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3500,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3524,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3571,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3670,
+    "w": 172,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 3756,
+    "w": 186,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3780,
+    "w": 179,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3804,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3828,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3852,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3876,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3900,
+    "w": 205,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3924,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3948,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3972,
+    "w": 156,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3996,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4020,
+    "w": 208,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4044,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4091,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4190,
+    "w": 110,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 4276,
+    "w": 170,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4300,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4324,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4348,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4467,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4566,
+    "w": 115,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 4595,
+    "w": 145,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 4652,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4676,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4700,
+    "w": 204,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4724,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4748,
+    "w": 186,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4843,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 4942,
+    "w": 86,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 4971,
+    "w": 173,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5028,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5052,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5076,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5100,
+    "w": 157,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5219,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5318,
+    "w": 184,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5347,
+    "w": 91,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5404,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5428,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5452,
+    "w": 171,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5476,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5500,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5524,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5548,
+    "w": 51,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5595,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5694,
+    "w": 166,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 5780,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5804,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5828,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5852,
+    "w": 210,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5876,
+    "w": 162,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 5971,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6070,
+    "w": 128,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6156,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6180,
+    "w": 212,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6204,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6228,
+    "w": 183,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6252,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6276,
+    "w": 147,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6347,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6446,
+    "w": 164,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6475,
+    "w": 91,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6532,
+    "w": 150,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6556,
+    "w": 153,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6580,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6604,
+    "w": 187,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6628,
+    "w": 179,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6652,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6676,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6723,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6822,
+    "w": 128,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6900,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6924,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6948,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6972,
+    "w": 198,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6996,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7020,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7044,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7068,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7092,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7116,
+    "w": 171,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7140,
+    "w": 184,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7164,
+    "w": 171,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7219,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7318,
+    "w": 200,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 7347,
+    "w": 93,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 7404,
+    "w": 167,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7428,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7452,
+    "w": 225,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7476,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7500,
+    "w": 144,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7524,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7595,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7694,
+    "w": 115,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 7723,
+    "w": 141,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 7780,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7804,
+    "w": 173,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7828,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7852,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7876,
+    "w": 212,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7900,
+    "w": 220,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7924,
+    "w": 220,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7948,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 7972,
+    "w": 169,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8019,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8118,
+    "w": 216,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 8147,
+    "w": 119,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 8204,
+    "w": 147,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8228,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8252,
+    "w": 190,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8276,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8300,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8324,
+    "w": 162,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8348,
+    "w": 196,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8372,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8396,
+    "w": 197,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8420,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 8467,
+    "w": 109,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 8649,
+    "w": 310,
+    "h": 43
+   },
+   {
+    "x": 48,
+    "y": 8742,
+    "w": 93,
+    "h": 27
+   },
+   {
+    "x": 48,
+    "y": 8854,
+    "w": 82,
+    "h": 27
+   },
+   {
+    "x": 24,
+    "y": 9052,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 9128,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9177,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9226,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9275,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9324,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 9396,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9438,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9478,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9518,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9558,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9620,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9662,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9702,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9742,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9804,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9846,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9886,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 9926,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 10044,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 10186,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 10186,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10220,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 10220,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10254,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10288,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10322,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10356,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10398,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 10398,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 10398,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10428,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10446,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10464,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10482,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10500,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10518,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10536,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10554,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10572,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10590,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10608,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10626,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10644,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 10644,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 10644,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 10662,
+    "w": 307,
+    "h": 17
+   }
+  ]
+ }
+}

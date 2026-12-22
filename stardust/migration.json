@@ -1,0 +1,4256 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-18T21:10:07.799Z",
+    "stardustVersion": "1.1.1",
+    "handsOff": true,
+    "notes": [
+      "modules[] are candidates from AEM component wrappers present on >= 2 captured pages; confirm/name in the replica preserve-direction phase",
+      "single-page components not promoted: link-list (global-en-insights-html), photo-collage (us-en-about-html), expanding-image (us-en-about-html), card-reveal-promo (us-en-about-html), profilepromo (us-en-about-html), cta-basic (us-en-alliances-html), statistics (us-en-careers-executive-jobs-html), responsive-table (us-en-dbriefs-webcasts-dbriefs-cpe-information-html), region-numbers (us-en-offices-html), office-details-promo (us-en-offices-html)"
+    ]
+  },
+  "pageTypes": [
+    {
+      "type": "article",
+      "label": "Dbriefs webcast / event detail",
+      "template": "event-details-header-banner + co-branding + presenters + accordion",
+      "rep_url": "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+      "rep_slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "url_count": 33,
+      "urls": [
+        "https://www.deloitte.com/us/en/events/legals-role-in-the-race-to-embrace-genai.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html"
+      ],
+      "status": "candidate"
+    },
+    {
+      "type": "program",
+      "label": "careers / product / issue detail",
+      "template": "in-page-navigation + title/text/video/mosaic-grid + feedback banner",
+      "rep_url": "https://www.deloitte.com/us/en/careers/executive-jobs.html",
+      "rep_slug": "us-en-careers-executive-jobs-html",
+      "url_count": 7,
+      "urls": [
+        "https://www.deloitte.com/us/en/careers/executive-jobs.html",
+        "https://www.deloitte.com/us/en/issues/generative-ai.html",
+        "https://www.deloitte.com/us/en/careers/career-pathways.html",
+        "https://www.deloitte.com/us/en/products/converge.html",
+        "https://www.deloitte.com/us/en/products/mobility-advantage.html",
+        "https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html",
+        "https://www.deloitte.com/us/en/careers/internships.html"
+      ],
+      "status": "candidate",
+      "repNote": "re-picked: previous rep (talent-network 301 target) is out of the page plan"
+    },
+    {
+      "type": "static",
+      "label": "legal + Dbriefs info text pages",
+      "template": "title + article-info + text (+ accordion, authors)",
+      "rep_url": "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+      "rep_slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "url_count": 9,
+      "urls": [
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/webcast-help.html",
+        "https://www.deloitte.com/us/en/legal/deloitte-ethics-contacts.html",
+        "https://www.deloitte.com/us/en/legal/accessibility-statement.html",
+        "https://www.deloitte.com/us/en/legal/global-report-legal.html",
+        "https://www.deloitte.com/us/en/legal/predictrisk-privacy-notice.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html",
+        "https://www.deloitte.com/us/en/legal/sustainability-fusion-framework-terms-of-use.html"
+      ],
+      "status": "candidate"
+    },
+    {
+      "type": "landing",
+      "label": "home / corporate landing",
+      "template": "dcom hero + dual-animation-slider + promo containers",
+      "rep_url": "https://www.deloitte.com/us/en.html",
+      "rep_slug": "us-en-html",
+      "url_count": 5,
+      "urls": [
+        "https://www.deloitte.com/us/en.html",
+        "https://www.deloitte.com/us/en/alliances.html",
+        "https://www.deloitte.com/us/en/about.html",
+        "https://www.deloitte.com/us/en/about/sponsorships.html",
+        "https://www.deloitte.com/au/en.html"
+      ],
+      "status": "candidate"
+    },
+    {
+      "type": "listing",
+      "label": "hub / index of cards",
+      "template": "title + localnavigation/promocontainer card grid",
+      "rep_url": "https://www.deloitte.com/us/en/services.html",
+      "rep_slug": "us-en-services-html",
+      "url_count": 5,
+      "urls": [
+        "https://www.deloitte.com/us/en/industries.html",
+        "https://www.deloitte.com/us/en/services.html",
+        "https://www.deloitte.com/us/en/events.html",
+        "https://www.deloitte.com/us/en/our-thinking.html",
+        "https://www.deloitte.com/us/en/what-we-do/case-studies-collection.html"
+      ],
+      "status": "candidate"
+    },
+    {
+      "type": "insights",
+      "label": "Deloitte Insights template (own DI header)",
+      "template": "cmp-di-header + promocontainer + sectional-divider",
+      "rep_url": "https://www.deloitte.com/us/en/insights/research-centers.html",
+      "rep_slug": "us-en-insights-research-centers-html",
+      "url_count": 5,
+      "urls": [
+        "https://www.deloitte.com/us/en/insights/multimedia.html",
+        "https://www.deloitte.com/us/en/insights/industry.html",
+        "https://www.deloitte.com/us/en/insights/research-centers.html",
+        "https://www.deloitte.com/us/en/insights/topics.html",
+        "https://www.deloitte.com/global/en/insights.html"
+      ],
+      "status": "candidate"
+    },
+    {
+      "type": "unique",
+      "label": "office locator",
+      "template": "region-numbers + office-details-promo swiper",
+      "rep_url": "https://www.deloitte.com/us/en/offices.html",
+      "rep_slug": "us-en-offices-html",
+      "url_count": 1,
+      "urls": [
+        "https://www.deloitte.com/us/en/offices.html"
+      ],
+      "status": "candidate"
+    }
+  ],
+  "modules": [
+    {
+      "id": "candidate-22855b",
+      "title": "title-v2",
+      "sourceComponent": "title-v2",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "title-v2",
+          "instances": 112
+        },
+        {
+          "class": "cmp-title--gradient-green",
+          "instances": 1
+        }
+      ],
+      "pageCount": 60,
+      "instanceCount": 60,
+      "pageTypes": [
+        "article",
+        "landing",
+        "listing",
+        "program",
+        "static",
+        "unique"
+      ],
+      "instances": [
+        {
+          "slug": "au-en-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-sponsorships-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-alliances-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-industries-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-issues-generative-ai-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-accessibility-statement-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-deloitte-ethics-contacts-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-global-report-legal-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-predictrisk-privacy-notice-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-offices-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-our-thinking-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-converge-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-services-html",
+          "selector": ".title-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-what-we-do-case-studies-collection-html",
+          "selector": ".title-v2.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-c9fefa",
+      "title": "text-v2",
+      "sourceComponent": "text-v2",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "text-v2",
+          "instances": 188
+        },
+        {
+          "class": "cmp-text--animate-multiline",
+          "instances": 135
+        },
+        {
+          "class": "cmp-text--animate-underline",
+          "instances": 4
+        }
+      ],
+      "pageCount": 56,
+      "instanceCount": 56,
+      "pageTypes": [
+        "article",
+        "landing",
+        "listing",
+        "program",
+        "static",
+        "unique"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-about-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-alliances-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-industries-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-issues-generative-ai-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-accessibility-statement-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-deloitte-ethics-contacts-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-global-report-legal-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-predictrisk-privacy-notice-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-offices-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-our-thinking-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-services-html",
+          "selector": ".text-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-what-we-do-case-studies-collection-html",
+          "selector": ".text-v2.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-d6dc6b",
+      "title": "breadcrumb",
+      "sourceComponent": "breadcrumb",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "trail",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 52,
+      "instanceCount": 52,
+      "pageTypes": [
+        "article",
+        "landing",
+        "listing",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-about-sponsorships-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-alliances-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-industries-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-accessibility-statement-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-deloitte-ethics-contacts-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-global-report-legal-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-predictrisk-privacy-notice-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-services-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-what-we-do-case-studies-collection-html",
+          "selector": ".breadcrumb.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-073f50",
+      "title": "promocontainerv2",
+      "sourceComponent": "promocontainerv2",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "view-all-link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-promo-container--single-row-multi-columns",
+          "instances": 41
+        },
+        {
+          "class": "cmp-carousel-scrollbar--no-padding",
+          "instances": 8
+        },
+        {
+          "class": "cmp-promo-container--single-row-multiple-profile-people",
+          "instances": 1
+        },
+        {
+          "class": "cmp-carousel-scrollbar--slide-padding",
+          "instances": 1
+        },
+        {
+          "class": "cmp-promo-container--multi-layout-prefilter",
+          "instances": 1
+        },
+        {
+          "class": "cmp-offices-details-promo--variant",
+          "instances": 1
+        }
+      ],
+      "pageCount": 51,
+      "instanceCount": 51,
+      "pageTypes": [
+        "article",
+        "landing",
+        "listing",
+        "program",
+        "static",
+        "unique"
+      ],
+      "instances": [
+        {
+          "slug": "au-en-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-sponsorships-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-alliances-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-industries-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-issues-generative-ai-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-offices-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-our-thinking-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-converge-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-services-html",
+          "selector": ".promocontainerv2.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-c3e2d7",
+      "title": "button",
+      "sourceComponent": "button",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-btn--clone",
+          "instances": 5
+        },
+        {
+          "class": "cmp-btn--fixed--bottom--mobile",
+          "instances": 5
+        },
+        {
+          "class": "cmp-btn--clone--full-width",
+          "instances": 4
+        },
+        {
+          "class": "cmp-btn--clone--short-width",
+          "instances": 1
+        }
+      ],
+      "pageCount": 47,
+      "instanceCount": 47,
+      "pageTypes": [
+        "article",
+        "landing",
+        "listing",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "au-en-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-alliances-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-accessibility-statement-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-deloitte-ethics-contacts-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-global-report-legal-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-predictrisk-privacy-notice-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+          "selector": ".button.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".button.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-6105d6",
+      "title": "image",
+      "sourceComponent": "image",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "caption",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-curated-nav--sibling",
+          "instances": 42
+        }
+      ],
+      "pageCount": 45,
+      "instanceCount": 45,
+      "pageTypes": [
+        "article",
+        "insights",
+        "landing",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "global-en-insights-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-issues-generative-ai-html",
+          "selector": ".image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".image.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-061ab7",
+      "title": "cta",
+      "sourceComponent": "cta",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "primary-link",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "secondary-link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cta-v4",
+          "instances": 22
+        },
+        {
+          "class": "cmp-cta--stackable-links",
+          "instances": 9
+        },
+        {
+          "class": "cta-v3",
+          "instances": 2
+        },
+        {
+          "class": "cmp-cta--stack-btn-down",
+          "instances": 2
+        }
+      ],
+      "pageCount": 45,
+      "instanceCount": 45,
+      "pageTypes": [
+        "article",
+        "landing",
+        "listing",
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "au-en-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-alliances-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-our-thinking-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-converge-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".cta.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-what-we-do-case-studies-collection-html",
+          "selector": ".cta.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-6dfc54",
+      "title": "in-page-navigation",
+      "sourceComponent": "in-page-navigation",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "anchors",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 43,
+      "instanceCount": 43,
+      "pageTypes": [
+        "article",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-converge-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".in-page-navigation.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-431805",
+      "title": "socialshare",
+      "sourceComponent": "socialshare",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "networks",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-share-bar--hide-share--mobile",
+          "instances": 38
+        },
+        {
+          "class": "cmp-share-bar--download--show--tablet",
+          "instances": 1
+        }
+      ],
+      "pageCount": 40,
+      "instanceCount": 40,
+      "pageTypes": [
+        "article",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".socialshare.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".socialshare.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-e5f9f5",
+      "title": "link-list-component",
+      "sourceComponent": "link-list-component",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "links",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "linklist-v3",
+          "instances": 72
+        },
+        {
+          "class": "cmp-link-list-v3--quicklinks",
+          "instances": 3
+        },
+        {
+          "class": "cmp-link-list-v3--quicklinks--sticky-bar",
+          "instances": 2
+        },
+        {
+          "class": "cmp-link-list-v3--minimal",
+          "instances": 2
+        },
+        {
+          "class": "cmp-curated-nav--sibling",
+          "instances": 1
+        }
+      ],
+      "pageCount": 39,
+      "instanceCount": 39,
+      "pageTypes": [
+        "article",
+        "listing",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-issues-generative-ai-html",
+          "selector": ".link-list-component.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-36f647",
+      "title": "container-page-info",
+      "sourceComponent": "container-page-info",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "meta",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 38,
+      "instanceCount": 38,
+      "pageTypes": [
+        "article",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".container-page-info.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-32c982",
+      "title": "co-branding",
+      "sourceComponent": "co-branding",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "logo",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "label",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-co-branding--no-margin",
+          "instances": 34
+        }
+      ],
+      "pageCount": 33,
+      "instanceCount": 33,
+      "pageTypes": [
+        "article"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".co-branding.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".co-branding.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-48603d",
+      "title": "event-details-header-banner",
+      "sourceComponent": "event-details-header-banner",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "background",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "event-type",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "time",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-curated-nav--sibling",
+          "instances": 33
+        }
+      ],
+      "pageCount": 33,
+      "instanceCount": 33,
+      "pageTypes": [
+        "article"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "selector": ".event-details-header-banner.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-fc8b85",
+      "title": "accordionv3",
+      "sourceComponent": "accordionv3",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-accordion-v3--standard",
+          "instances": 25
+        },
+        {
+          "class": "cmp-accordion-v3--standard--has-icon",
+          "instances": 20
+        },
+        {
+          "class": "cmp-accordion-v3--standard--has-circle",
+          "instances": 20
+        },
+        {
+          "class": "cmp-accordion-v3--event-details",
+          "instances": 19
+        }
+      ],
+      "pageCount": 21,
+      "instanceCount": 21,
+      "pageTypes": [
+        "article",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-deloitte-ethics-contacts-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-predictrisk-privacy-notice-html",
+          "selector": ".accordionv3.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-bcef11",
+      "title": "promo",
+      "sourceComponent": "promo",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-promo--featured-primary",
+          "instances": 48
+        },
+        {
+          "class": "cmp-di-promo--featured-detailed-opt2",
+          "instances": 18
+        },
+        {
+          "class": "cmp-di-promo--featured-standard",
+          "instances": 15
+        },
+        {
+          "class": "cmp-di-promo--align-height",
+          "instances": 12
+        },
+        {
+          "class": "cmp-promo--card",
+          "instances": 12
+        },
+        {
+          "class": "cmp-promo--landing-card",
+          "instances": 10
+        },
+        {
+          "class": "cmp-promo--landing-card-with-box",
+          "instances": 10
+        },
+        {
+          "class": "cmp-di-promo--featured-no-desc",
+          "instances": 5
+        }
+      ],
+      "pageCount": 17,
+      "instanceCount": 17,
+      "pageTypes": [
+        "insights",
+        "landing",
+        "listing",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "au-en-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "global-en-insights-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-sponsorships-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-alliances-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-industries-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-multimedia-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-research-centers-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-topics-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-issues-generative-ai-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-our-thinking-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-converge-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".promo.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-services-html",
+          "selector": ".promo.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-b7c41a",
+      "title": "subtitle-v2",
+      "sourceComponent": "subtitle-v2",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "subheading",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "subtitle-v2",
+          "instances": 17
+        }
+      ],
+      "pageCount": 11,
+      "instanceCount": 11,
+      "pageTypes": [
+        "landing",
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-about-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-sponsorships-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-accessibility-statement-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-deloitte-ethics-contacts-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-predictrisk-privacy-notice-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+          "selector": ".subtitle-v2.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-0cab1c",
+      "title": "video",
+      "sourceComponent": "video",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "video",
+          "type": "link",
+          "required": true
+        },
+        {
+          "name": "poster",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "caption",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 8,
+      "instanceCount": 8,
+      "pageTypes": [
+        "landing",
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "au-en-html",
+          "selector": ".video.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-about-html",
+          "selector": ".video.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".video.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".video.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-html",
+          "selector": ".video.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-issues-generative-ai-html",
+          "selector": ".video.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-converge-html",
+          "selector": ".video.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".video.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-4a6ed8",
+      "title": "article-info",
+      "sourceComponent": "article-info",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "date",
+          "type": "date",
+          "required": false
+        },
+        {
+          "name": "read-time",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 9,
+      "instanceCount": 9,
+      "pageTypes": [
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".article-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".article-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".article-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".article-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-accessibility-statement-html",
+          "selector": ".article-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-deloitte-ethics-contacts-html",
+          "selector": ".article-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-global-report-legal-html",
+          "selector": ".article-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-predictrisk-privacy-notice-html",
+          "selector": ".article-info.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+          "selector": ".article-info.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-7348fd",
+      "title": "feedbackbanner",
+      "sourceComponent": "feedbackbanner",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "prompt",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 6,
+      "instanceCount": 6,
+      "pageTypes": [
+        "program",
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+          "selector": ".feedbackbanner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".feedbackbanner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".feedbackbanner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".feedbackbanner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".feedbackbanner.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".feedbackbanner.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-e415d3",
+      "title": "dual-animation-slider",
+      "sourceComponent": "dual-animation-slider",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "slides",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-dual-slider--controls--mb-0",
+          "instances": 1
+        }
+      ],
+      "pageCount": 6,
+      "instanceCount": 7,
+      "pageTypes": [
+        "landing",
+        "listing",
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "au-en-html",
+          "selector": ".dual-animation-slider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-alliances-html",
+          "selector": ".dual-animation-slider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-html",
+          "selector": ".dual-animation-slider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-issues-generative-ai-html",
+          "selector": ".dual-animation-slider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-converge-html",
+          "selector": ".dual-animation-slider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-services-html",
+          "selector": ".dual-animation-slider.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-32966a",
+      "title": "sectional-divider",
+      "sourceComponent": "sectional-divider",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 6,
+      "instanceCount": 11,
+      "pageTypes": [
+        "insights",
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "global-en-insights-html",
+          "selector": ".sectional-divider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-industry-html",
+          "selector": ".sectional-divider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-multimedia-html",
+          "selector": ".sectional-divider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-research-centers-html",
+          "selector": ".sectional-divider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-topics-html",
+          "selector": ".sectional-divider.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".sectional-divider.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-d0764f",
+      "title": "promocontainer",
+      "sourceComponent": "promocontainer",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cards",
+          "type": "list",
+          "required": true
+        },
+        {
+          "name": "view-all-link",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-di-promo-container--row-1-col-3-title-subtitle",
+          "instances": 5
+        },
+        {
+          "class": "cmp-di-promo-container--row-4-col-2-title",
+          "instances": 4
+        },
+        {
+          "class": "cmp-di-promo-container--row-1-col-3-title",
+          "instances": 2
+        },
+        {
+          "class": "cmp-di-promo-container--row-2-col-1",
+          "instances": 1
+        },
+        {
+          "class": "cmp-di-promo-container--row-1-col-2",
+          "instances": 1
+        },
+        {
+          "class": "cmp-di-promo-container--row-2-col-1-title",
+          "instances": 1
+        },
+        {
+          "class": "cmp-di-promo-container--row-3-col-1-title-top-divider",
+          "instances": 1
+        },
+        {
+          "class": "cmp-di-promo-container--row-1-col-2-left-divider",
+          "instances": 1
+        }
+      ],
+      "pageCount": 5,
+      "instanceCount": 17,
+      "pageTypes": [
+        "insights"
+      ],
+      "instances": [
+        {
+          "slug": "global-en-insights-html",
+          "selector": ".promocontainer.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-industry-html",
+          "selector": ".promocontainer.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-multimedia-html",
+          "selector": ".promocontainer.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-research-centers-html",
+          "selector": ".promocontainer.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-topics-html",
+          "selector": ".promocontainer.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-a02c38",
+      "title": "subtitle",
+      "sourceComponent": "subtitle",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "subheading",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-di-subtitle--light-black",
+          "instances": 5
+        }
+      ],
+      "pageCount": 5,
+      "instanceCount": 10,
+      "pageTypes": [
+        "insights"
+      ],
+      "instances": [
+        {
+          "slug": "global-en-insights-html",
+          "selector": ".subtitle.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-industry-html",
+          "selector": ".subtitle.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-multimedia-html",
+          "selector": ".subtitle.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-research-centers-html",
+          "selector": ".subtitle.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-topics-html",
+          "selector": ".subtitle.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-982d9e",
+      "title": "text",
+      "sourceComponent": "text",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-di-text--medium",
+          "instances": 5
+        }
+      ],
+      "pageCount": 5,
+      "instanceCount": 22,
+      "pageTypes": [
+        "insights"
+      ],
+      "instances": [
+        {
+          "slug": "global-en-insights-html",
+          "selector": ".text.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-industry-html",
+          "selector": ".text.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-multimedia-html",
+          "selector": ".text.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-research-centers-html",
+          "selector": ".text.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-topics-html",
+          "selector": ".text.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-aaf232",
+      "title": "title",
+      "sourceComponent": "title",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 5,
+      "instanceCount": 22,
+      "pageTypes": [
+        "insights"
+      ],
+      "instances": [
+        {
+          "slug": "global-en-insights-html",
+          "selector": ".title.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-industry-html",
+          "selector": ".title.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-multimedia-html",
+          "selector": ".title.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-research-centers-html",
+          "selector": ".title.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-topics-html",
+          "selector": ".title.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-840942",
+      "title": "authors",
+      "sourceComponent": "authors",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "people",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 4,
+      "instanceCount": 4,
+      "pageTypes": [
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".authors.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".authors.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".authors.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".authors.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-43d90c",
+      "title": "mosaic-grid",
+      "sourceComponent": "mosaic-grid",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "tiles",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 3,
+      "instanceCount": 3,
+      "pageTypes": [
+        "landing",
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-about-sponsorships-html",
+          "selector": ".mosaic-grid.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-career-pathways-html",
+          "selector": ".mosaic-grid.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-careers-executive-jobs-html",
+          "selector": ".mosaic-grid.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-3eb317",
+      "title": "progress-bar",
+      "sourceComponent": "progress-bar",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 4,
+      "instanceCount": 4,
+      "pageTypes": [
+        "static"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "selector": ".progress-bar.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "selector": ".progress-bar.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+          "selector": ".progress-bar.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+          "selector": ".progress-bar.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-59c736",
+      "title": "list-image",
+      "sourceComponent": "list-image",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "high",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 3,
+      "instanceCount": 3,
+      "pageTypes": [
+        "listing",
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".list-image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-our-thinking-html",
+          "selector": ".list-image.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".list-image.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-9b1103",
+      "title": "infogram",
+      "sourceComponent": "infogram",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "medium",
+      "slots": [
+        {
+          "name": "embed",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 1,
+      "instanceCount": 1,
+      "pageTypes": [
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-careers-internships-html",
+          "selector": ".infogram.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-3a9b33",
+      "title": "localnavigation",
+      "sourceComponent": "localnavigation",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "medium",
+      "slots": [
+        {
+          "name": "links",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-curated-nav--sibling",
+          "instances": 2
+        }
+      ],
+      "pageCount": 2,
+      "instanceCount": 2,
+      "pageTypes": [
+        "listing"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-industries-html",
+          "selector": ".localnavigation.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-services-html",
+          "selector": ".localnavigation.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-82de65",
+      "title": "pull-quote",
+      "sourceComponent": "pull-quote",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "medium",
+      "slots": [
+        {
+          "name": "quote",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "attribution",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "cmp-pull-quote--full-bleed--restricted-900",
+          "instances": 1
+        },
+        {
+          "class": "cmp-pull-quote--profile-image",
+          "instances": 1
+        },
+        {
+          "class": "cmp-pull-quote--quote-with-logo-link",
+          "instances": 1
+        }
+      ],
+      "pageCount": 1,
+      "instanceCount": 1,
+      "pageTypes": [
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".pull-quote.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-d8b2fb",
+      "title": "subscription-dropdown",
+      "sourceComponent": "subscription-dropdown",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "medium",
+      "slots": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "options",
+          "type": "list",
+          "required": false
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [],
+      "pageCount": 2,
+      "instanceCount": 2,
+      "pageTypes": [
+        "insights"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-insights-industry-html",
+          "selector": ".subscription-dropdown.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-insights-research-centers-html",
+          "selector": ".subscription-dropdown.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-0c5191",
+      "title": "tabs-v2",
+      "sourceComponent": "tabs-v2",
+      "signal": "aem-component-class (rendered DOM: first class token of an aem-GridColumn wrapper between header and footer experience fragments)",
+      "confidence": "medium",
+      "slots": [
+        {
+          "name": "tabs",
+          "type": "list",
+          "required": true
+        }
+      ],
+      "slotsInferred": false,
+      "variants": [
+        {
+          "class": "tabs-v2",
+          "instances": 2
+        },
+        {
+          "class": "cmp-tabs-v2--promo-v3-centre",
+          "instances": 1
+        }
+      ],
+      "pageCount": 2,
+      "instanceCount": 2,
+      "pageTypes": [
+        "program"
+      ],
+      "instances": [
+        {
+          "slug": "us-en-products-converge-html",
+          "selector": ".tabs-v2.aem-GridColumn"
+        },
+        {
+          "slug": "us-en-products-mobility-advantage-html",
+          "selector": ".tabs-v2.aem-GridColumn"
+        }
+      ],
+      "status": "candidate"
+    }
+  ]
+}

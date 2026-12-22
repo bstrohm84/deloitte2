@@ -1,0 +1,60 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-title",
+  "title": "Static title",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "legal"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".static-title-head",
+      "description": "tag, title and intro"
+    },
+    {
+      "part": "tag",
+      "selector": ".static-title-tag",
+      "description": "content type tag"
+    },
+    {
+      "part": "heading",
+      "selector": ".static-title-heading",
+      "description": "page title"
+    },
+    {
+      "part": "intro",
+      "selector": ".static-title-intro",
+      "description": "optional intro copy"
+    },
+    {
+      "part": "share",
+      "selector": ".static-title-share",
+      "description": "print + social share bar"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tag",
+      "type": "text",
+      "required": false,
+      "part": "tag"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "heading"
+    },
+    {
+      "name": "intro",
+      "type": "richtext",
+      "required": false,
+      "part": "intro"
+    }
+  ]
+}

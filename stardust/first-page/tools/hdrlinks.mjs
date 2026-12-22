@@ -1,0 +1,10 @@
+import * as cheerio from 'cheerio';
+import fs from 'node:fs';
+const $ = cheerio.load(fs.readFileSync(process.argv[2], 'utf8'));
+const t = (s) => s.replace(/\s+/g, ' ').trim();
+const grab = (sel) => $(sel).find('a').map((_, a) => t($(a).text()) + ' → ' + ($(a).attr('href') || '')).get();
+const d = grab('.cmp-header__primary-nav--desktop'), m = grab('.cmp-header__primary-nav--devices');
+const ds = new Set(d), ms = new Set(m);
+console.log('desktop', d.length, ds.size, 'devices', m.length, ms.size);
+console.log('in devices not desktop', [...ms].filter((x) => !ds.has(x)).length, 'in desktop not devices', [...ds].filter((x) => !ms.has(x)).length);
+console.log([...ms].filter((x) => !ds.has(x)).slice(0, 12).join('\n'));

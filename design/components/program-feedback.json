@@ -1,0 +1,34 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-feedback",
+  "title": "Program feedback",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "banner",
+      "selector": ".program-feedback-banner",
+      "description": "hidden feedback banner (hidden on live)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "question",
+      "type": "richtext",
+      "part": "banner"
+    },
+    {
+      "name": "thanks",
+      "type": "text",
+      "part": "banner"
+    },
+    {
+      "name": "cookie",
+      "type": "richtext",
+      "part": "banner"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.deloitte.com/us/en/insights/research-centers.html (live side from the live snapshot stardust/replica/gates/us-en-insights-research-centers-html-1440/live-snapshot.json, frozen 2026-12-18T23:52:36.883Z — no live navigation)
+  build: http://localhost:8791/us-en-insights-research-centers-html-proposed.html
+
+■ header: ✓ parity — 4 paired of 4/4 texts, 1/1 icons
+  region live:  header#DI Header[role=banner] — [role=banner] landmark, box 16,0 1408×60; selector #DI\ Header
+  region build: header#di-header.di-header__bar[role=banner] — [role=banner] landmark, box 16,0 1408×60; selector #di-header
+
+■ footer: ✓ parity — 29 paired of 29/29 texts, 1/1 icons
+  region live:  footer[role=contentinfo] — [role=contentinfo] landmark, box 0,2556 1440×879; selector #footerexperiencefragment-382ea21e65 > div > div > div > div > div > div > footer
+  region build: footer.di-footer[role=contentinfo] — [role=contentinfo] landmark, box 0,2556 1440×879; selector body > div:nth-of-type(2) > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

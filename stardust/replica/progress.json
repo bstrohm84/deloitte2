@@ -1,0 +1,817 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:replica (Track A first-page, hands-off)",
+    "writtenAt": "2026-12-18T22:10:58.942Z"
+  },
+  "types": {
+    "home": {
+      "pageType": "home",
+      "archetype": "us-en",
+      "url": "https://www.deloitte.com/us/en.html",
+      "prototype": "stardust/prototypes/us-en-proposed.html",
+      "stage": "approved-prototype",
+      "status": "passed: iter4 --full at 1440 (pixel 0.53%, aligned 0.38%, Δh 1) and 360 (aligned 0.12%, Δh 0); content-diff 0🔴/0🟡 (iter4b after restoring a hidden promo card), chrome-parity quiet, Clipped 0, header contract CAPPED (2 owner-classed search-typeahead errors), cap-probe PASS, prototype table PASS both widths",
+      "breakpoints": {
+        "360": {
+          "iterations": 4,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.98,
+            "alignedPct": 0.12,
+            "heightDelta": 0,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "blocking": null,
+          "evidence": "stardust/replica/gates/us-en-360/verdict-iter4.json",
+          "captureState": [
+            {
+              "what": "loop video frame (as 1440)",
+              "where": "rows 948–1848 (--mask 948:900)",
+              "restoreAtDelivery": "autoplay muted loop"
+            }
+          ],
+          "residuals": [],
+          "decision": "extend after iter3 (header contract not yet compared), accept-residual after iter4 (nothing-lost fixed, content-diff-iter4b.txt 0/0)"
+        },
+        "1440": {
+          "iterations": 4,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.53,
+            "alignedPct": 0.38,
+            "heightDelta": 1,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "blocking": null,
+          "evidence": "stardust/replica/gates/us-en-1440/verdict-iter4.json",
+          "captureState": [
+            {
+              "what": "loop video frame: live MSE/DASH stream holds a post-fade frame after the t=0 freeze, the build mp4 seeks to its white fade-in frame",
+              "where": "video-hero rows 948–1848 (--mask 948:900)",
+              "restoreAtDelivery": "autoplay muted loop (video.js-style explicit play()), Scene7 homepage-loop-AVS 1280 rendition"
+            }
+          ],
+          "residuals": [],
+          "decision": "extend after iter3 (header contract not yet compared), accept-residual after iter4 (nothing-lost fixed, content-diff-iter4b.txt 0/0)"
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 9 rows failed (stardust/replica/gates/us-en-2560/cap-iter.json)",
+      "motion": {
+        "observed": "stardust/replica/motion/us-en.json — hero entrance + non-visible on scroll, AOS slide-up (video text/CTA), video autoplay loop, slider next (prev/active/next, fraction, scrollbar), header mega menu (menuOpen/active/show-content), promo-card image hover scale 1.1 .3s",
+        "implemented": "shared/motion.js + shared/motion.css (all of the above); build observation stardust/replica/motion/us-en-build.json; motion-compare: 7 parity, 0 extra, remaining MISSING are Swiper/video.js init classes and 0 s colour/width transitions",
+        "dead": [
+          "button hover (no measured diff)",
+          "nav-link hover (no measured diff)",
+          "header scroll-morph (static)"
+        ]
+      },
+      "headerContract": {
+        "verdict": "CAPPED",
+        "rounds": 3,
+        "errors": 2,
+        "classes": {
+          "owner": 2
+        },
+        "evidence": "stardust/chrome/header-parity.json",
+        "decisions": "stardust/chrome/header-decisions.json"
+      },
+      "prototypeTable": {
+        "360": "PASS aligned 0.12% (stardust/first-page/gates/prototypes-360)",
+        "1440": "PASS aligned 0.38% (stardust/first-page/gates/prototypes-1440)"
+      },
+      "approvedBy": "hands-off",
+      "approvedAt": "2026-12-18T22:10:58.942Z"
+    },
+    "listing": {
+      "pageType": "listing",
+      "archetype": "us-en-services-html",
+      "url": "https://www.deloitte.com/us/en/services.html",
+      "prototype": "stardust/prototypes/us-en-services-html-proposed.html",
+      "stage": "gated-prototype",
+      "status": "passed: iter3 --full confirmation at 1440 (pixel 0.36%, aligned 0.20%, Δh 1) and 360 (pixel 0.41%, aligned 0.13%, Δh 1); content-diff 0🔴/0🟡 both widths, Clipped 0, chrome-parity quiet, cap-probe PASS at 2560, source-spec compare exit 0 both widths",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "countedRounds": 1,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "pixelPct": 0.41,
+            "alignedPct": 0.13,
+            "heightDelta": 1,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true,
+            "visualFlags": "none"
+          },
+          "evidence": "stardust/replica/gates/us-en-services-html-360/verdict-iter3.json",
+          "chromeCrops": {
+            "header": "1.37% PASS",
+            "footer": "2.09% FAIL (bar 2%) — single 1px step at y=9473; split at the step the footer crops 0.00% / 0.40%"
+          },
+          "captureState": [],
+          "residuals": [
+            "shared canon footer: link columns sit 1px high (live h4-bottom→first link 19px, build 18px, at 360 and 1440; live footer geometry identical to the home page footer) — Δh 1 and the 360 footer crop at 2.09%; fix belongs in shared/canon.css (not editable by this archetype)"
+          ],
+          "decision": "pass (iter1 first pass; iter2/iter3 confirm)"
+        },
+        "1440": {
+          "iterations": 3,
+          "countedRounds": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "pixelPct": 0.36,
+            "alignedPct": 0.2,
+            "heightDelta": 1,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true,
+            "visualFlags": "1 advisory, justified: CONTENT GAP content-boxes 8 vs 4 — the live grid nests five same-width aem-Grid wrappers (1328px) around one card grid; headings 31/31 and main height 3064/3064 match"
+          },
+          "evidence": "stardust/replica/gates/us-en-services-html-1440/verdict-iter3.json",
+          "chromeCrops": {
+            "header": "0.40% PASS",
+            "footer": "1.15% PASS"
+          },
+          "captureState": [],
+          "residuals": [
+            "−1px step at y=3704 inside the shared canon footer (Δh 1) — see 360 residual"
+          ],
+          "decision": "pass (iter1 first: 16🔴 hidden case-study sliders + aria-labels missing; iter2 fix pass; iter3 confirm)"
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 5 rows failed (stardust/replica/gates/us-en-services-html-2560/cap-iter.json)",
+      "motion": {
+        "observed": "stardust/replica/motion/us-en-services-html.json — card left-bar border-left-width transition fired (4 events); hover probes on service cards and help cards measured no property change; header static",
+        "implemented": "page CSS: .svc-card/.help-card ::before border 8px→20px on hover (.25s ease-in-out, source rule); build observation stardust/replica/motion/us-en-services-html-build.json; motion-compare: 1 parity, 0 missing, 0 extra",
+        "dead": [
+          "header scroll-morph (static on live)",
+          "card hover title/link underline (source :hover rules, not measured by the hover probe — not implemented)"
+        ]
+      },
+      "hiddenContent": "two case-study dual sliders the live page ships inside cmp-layout-container--hide replicated as hidden markup (headings, body, CTAs; images as the captured 1×1 GIF placeholders, no hotlinked renditions)",
+      "assets": "stardust/prototypes/assets/us-en-services-html/ (hero banner 1920x624 + wid=375 renditions)"
+    },
+    "program": {
+      "pageType": "program",
+      "archetype": "us-en-careers-executive-jobs-html",
+      "url": "https://www.deloitte.com/us/en/careers/executive-jobs.html",
+      "prototype": "stardust/prototypes/us-en-careers-executive-jobs-html-proposed.html",
+      "stage": "approved-prototype",
+      "status": "passed: 1440 iter2 (fix) + iter3 --full confirmation (pixel 0.20%, aligned 0.07%, Δh 1); 360 iter1 + iter3 --full confirmation (pixel 0.65%, aligned 0.25%, Δh 1); content-diff 0🔴/0🟡 both widths, Clipped 0, chrome-parity quiet, no overflow, cap-probe PASS at 2560; source-spec compare exit 0 both widths",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "countedRounds": 1,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.65,
+            "alignedPct": 0.25,
+            "heightDelta": 1,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "blocking": null,
+          "evidence": "stardust/replica/gates/us-en-careers-executive-jobs-html-360/verdict-iter3.json",
+          "chromeCrop": {
+            "header": "98.63% (y0+48)",
+            "footer": "97.91% as one band (y6024+1776) — the whole delta is a 1 px step at y6493 inside the shared canon footer (What we do link rows 1 px higher than live); per-side aligned split 100.00% (y6024+469) / 99.61% (y6494|6493+1306)"
+          },
+          "captureState": [],
+          "residuals": [
+            "shared canon footer at 360: link rows of the first column sit 1 px above live (step at y6493; footer 1776 vs 1777) — canon-owned, not page-fixable"
+          ],
+          "decision": "pass on first round; iter2/iter3 confirmations"
+        },
+        "1440": {
+          "iterations": 3,
+          "countedRounds": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.2,
+            "alignedPct": 0.07,
+            "heightDelta": 1,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "blocking": null,
+          "evidence": "stardust/replica/gates/us-en-careers-executive-jobs-html-1440/verdict-iter3.json",
+          "chromeCrop": {
+            "header": "99.60% (y0+48)",
+            "footer": "98.85% (y4528+887)"
+          },
+          "captureState": [],
+          "residuals": [],
+          "decision": "iter1 fail (content-diff: sticky share-bar clone, native-share links, in-page-nav landmarks, cookie-fallback feedback copy missing; +21 px tracking tail), fixed in iter2; iter3 confirmation after the interaction pass"
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 9 rows failed (stardust/replica/gates/us-en-careers-executive-jobs-html-2560/cap-iter.json); advisory: live 8 vs build 7 top-level sections",
+      "motion": {
+        "observed": "stardust/replica/motion/us-en-careers-executive-jobs-html.json — in-page-nav scroll-spy (li.active on links + dots, colour .3s), sticky share bar (.is-sticky, transform .5s ease .1s), back-to-top (--active past the first screen, opacity/transform .5s), accordion collapse (panel --hidden opacity .35s, head background .1s), mosaic tile click (tile-open: panel top .4s, body opacity .4s) + story modal (fade/translate .4s, backdrop)",
+        "implemented": "stardust/prototypes/shared/us-en-careers-executive-jobs-html-program.js + page CSS (is-active/is-sticky/is-hidden/is-open are the clean-name equivalents of the live classes; story modals as <dialog>); build observation stardust/replica/motion/us-en-careers-executive-jobs-html-build.json; motion-compare (stardust/replica/motion/us-en-careers-executive-jobs-html-compare.json): 8 parity, 0 extra; remaining MISSING are the class-name mappings above and init-only classes",
+        "dead": [
+          "all hovers probed (mosaic cell, share buttons, CTA link, breadcrumb, dots, print) — no measured diff",
+          "in-page-nav device toggle classes (forced display:none by section--buttons[hidden] + sibling rule)",
+          "is-full-width / with-animation (init markers, no visual)",
+          "header scroll-morph (static)"
+        ]
+      },
+      "notes": [
+        "stats description boxes: live script equalises them per row at load (232/168 px at 1440) — frozen as min-height",
+        "feedback banner hidden on live (and its thanks / cookie-fallback states) — replicated hidden",
+        "AEM float grid reproduced (hero/mosaic/CTA floated, text columns clear with a table ::before) so source-spec sections match"
+      ]
+    },
+    "article": {
+      "pageType": "article",
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+      "prototype": "stardust/prototypes/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-proposed.html",
+      "stage": "gated-prototype",
+      "status": "passed: 1440 iter3 --full (aligned 0.09%, unaligned 0.25%, Δh 1) + iter4 confirm; 360 iter3 --full (0.13%, Δh 0) + iter4 confirm; content-diff 0🔴/0🟡 both widths, Clipped 0, chrome-parity quiet, chrome crops header/footer ≤2% both widths, cap-probe PASS at 2560",
+      "breakpoints": {
+        "360": {
+          "iterations": 4,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.13,
+            "alignedPct": 0.13,
+            "heightDelta": 0,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-360/verdict-iter3.json",
+          "chromeCrops": "header 1.37%, footer 0.29% (iter3 captures, after the page-level footer +1px compensation)",
+          "captureState": [],
+          "residuals": []
+        },
+        "1440": {
+          "iterations": 4,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.25,
+            "alignedPct": 0.09,
+            "heightDelta": 1,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-1440/verdict-iter3.json",
+          "chromeCrops": "header 0.40%, footer 1.15% (iter3 captures)",
+          "captureState": [],
+          "residuals": [
+            "footer −1px at y=3957 (canon footer: top block 338 vs live 337, legal block 270 vs 272) — inside the 8px bound, footer crop 1.15%"
+          ]
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 9 rows failed (stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-2560/cap-iter.json)",
+      "motion": {
+        "observed": "stardust/replica/motion/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html.json (1440: sticky event bar is-sticky slide-in .5s ease .1s on scroll-down past its offset top, out on scroll-up; back-to-top--active fade/slide .5s; share-link hover opacity .7 .3s linear; CTA hover bg #0d5e86) + us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-360.json (Learn-more dropdown toggle: menu --opened, chevron down/up; sticky threshold 250px)",
+        "implemented": "shared/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-motion.js + page CSS (sticky-bar state machine lifted from sticky-bar.js, back-to-top from scroll-to-top.js, dropdown, the two measured hovers); build observations us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-build.json / us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-360-build.json; motion-compare 1440: 7 parity, 360: 6 parity, 0 extra; remaining MISSING are render-less class toggles listed in dead[]",
+        "dead": [
+          "in-page-nav device-toggle --active/--hidden toggles (element display:none!important on live: no rendered effect)",
+          "promocontainerv2-filter-id-* init classes (empty containers, no rendered effect)",
+          "learn-more link / body link / icon-list link / print link hovers (no measured diff)",
+          "header scroll-morph (static)"
+        ]
+      },
+      "notes": [
+        "page-level chrome compensation to back-port into shared/canon.css: html{overflow-x:hidden} body{overflow-x:clip} (live root clipping); 360 footer .site-footer__col:first-of-type ul{margin-top:1px}; Open Sans 700 @font-face (assets/<slug>/OpenSans-Bold.woff2); icon glyphs print-o, facebook, pinterest, email, plus, share-alt-o, chevron-up; back-to-top button (live chrome before the footer)",
+        "live quirks mirrored as captured: empty accordion/promo/related containers, 700x700 unlinked 'Recent On-demand Dbriefs' icon, background-image:url('') on the banner column, hidden in-page nav, sticky bar parked off-screen at rest"
+      ]
+    },
+    "static": {
+      "pageType": "static",
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+      "prototype": "stardust/prototypes/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-proposed.html",
+      "stage": "gated-prototype",
+      "status": "passed: 1440 iter2 --full (aligned 0.09%, unaligned 0.25%, Δh 1; iter1 failed on hidden feedback-fragment content) + iter3 confirm — 2 counted rounds; 360 iter1 --full pass (Δh 8 at the bound, link-list margin) then iter2/iter3 confirms at 0.32%, Δh 0 — 1 counted round; content-diff 0🔴/0🟡 both widths, Clipped 0, chrome-parity quiet, chrome crops ≤1.37%, cap-probe PASS at 2560",
+      "breakpoints": {
+        "360": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "advisory only: IMAGERY GAP 17 vs 8 — hidden chrome/third-party images (print logo, empty mega-menu imgs, OneTrust logos, tracking pixels), all 0x0 on live",
+            "pixelPct": 0.32,
+            "alignedPct": 0.32,
+            "heightDelta": 0,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/verdict-iter3.json",
+          "chromeCrops": "header 1.37%, footer 0.29% (iter3 captures)",
+          "captureState": [],
+          "residuals": []
+        },
+        "1440": {
+          "iterations": 3,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.25,
+            "alignedPct": 0.09,
+            "heightDelta": 1,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-1440/verdict-iter3.json",
+          "chromeCrops": "header 0.40%, footer 1.15% (iter3 captures)",
+          "captureState": [],
+          "residuals": [
+            "footer −1px at y=3859 (canon footer, same as the article archetype) — inside the 8px bound"
+          ]
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 7 rows failed (stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-2560/cap-iter.json)",
+      "motion": {
+        "observed": "stardust/replica/motion/us-en-dbriefs-webcasts-dbriefs-cpe-information-html.json (1440: sticky bar is-sticky .5s, back-to-top--active .5s, page-progress bar width .1s, in-page-nav quick-link hover expand .3s) + us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360.json (device-toggle --active/--hidden on scroll .3s, toggle click: buttons section scale/opacity .3s, backdrop fade .3s)",
+        "implemented": "is-sticky + back-to-top via the article layer shared/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-motion.js (reused, unedited); page progress + in-page-nav toggle/expand in shared/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-static.js; quick-link hover expand in page CSS. Build observations us-en-dbriefs-webcasts-dbriefs-cpe-information-html-build.json / us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360-build.json; motion-compare 1440: 9 parity, 360: 7 parity, 0 extra, 0 out of tolerance; device-toggle classes map to pi-fab__toggle--active/--hidden, hover/leave classes to CSS :hover (same padding/max-width/margin transitions in parity)",
+        "dead": [
+          "promocontainerv2-filter-id-* init classes (empty containers, no rendered effect)",
+          "text-link background-size transition / link-list / share-link hovers (no measured hover diff)",
+          "header scroll-morph (static)"
+        ]
+      },
+      "notes": [
+        "reuses the gated article page CSS (us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-proposed.css) for share bar, hero, sticky bar, back-to-top, icon glyphs, Open Sans 700 and root clipping — back-port candidates into shared/canon.css (the share-bar/back-to-top/sticky layers now serve two archetypes)",
+        "live quirks mirrored as captured: column items are floats stacking under the floated hero (wrapper starts at the hero top), empty thead row adds one 8px border-spacing step, hidden feedback fragment (query, thank-you, cookie-consent states), hidden caption text, hidden link-list overflow dropdown, Contact Us / Submit RFP floating quick links (visible ≥1201px)",
+        "cap-probe noted stardust/replica/sizing.json containerMaxWidth 1512 vs this page content cap 812 (informational; sizing.json not rewritten)"
+      ]
+    },
+    "insights": {
+      "pageType": "insights",
+      "archetype": "us-en-insights-research-centers-html",
+      "url": "https://www.deloitte.com/us/en/insights/research-centers.html",
+      "prototype": "stardust/prototypes/us-en-insights-research-centers-html-proposed.html",
+      "stage": "gated-prototype",
+      "status": "passed: 1440 iter2 --full (0.67%, Δh 0) + iter3/iter4 --full confirms (0.66%); 360 iter2 --full (aligned 1.93%, Δh 0) + iter3/iter4 confirms (aligned 1.90%); content-diff 0🔴/0🟡 both widths, Clipped 0, chrome-parity quiet, cap-probe PASS at 2560. DI (Deloitte Insights) chrome: own header + footer, not the dcom canon chrome",
+      "breakpoints": {
+        "360": {
+          "iterations": 4,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 2.74,
+            "alignedPct": 1.9,
+            "heightDelta": 0,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/us-en-insights-research-centers-html-360/verdict-iter4.json",
+          "chromeCrops": "header 0.11%; footer 2.06% thin-edge (12% thick) — justified residual: chrome-parity quiet, glyph antialias plus the ±1px sub-pixel offset steps (+1 @3908, −1 @6302)",
+          "captureState": [],
+          "residuals": [
+            "footer crop 2.06% (>2% crop bar) thin-edge glyph texture with chrome-parity quiet — gate doc § Pass bar item 5 justified residual",
+            "4 offset steps of 1px (sub-pixel rounding of the 4.3px inline-image gap, 4px total, bound 8px)"
+          ],
+          "decision": "iter1 first PASS pixel / content-diff 🔴 → iter2 fix PASS → iter3/iter4 free confirmations"
+        },
+        "1440": {
+          "iterations": 4,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.66,
+            "alignedPct": 0.66,
+            "heightDelta": 0,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/us-en-insights-research-centers-html-1440/verdict-iter4.json",
+          "chromeCrops": "header 0.03%, footer 0.06% (iter4 captures)",
+          "captureState": [],
+          "residuals": [],
+          "decision": "iter1 first (pixel 0.67% PASS, content-diff 72🔴/15🟡: hidden DI header panels + page furniture not mirrored) → iter2 fix PASS → iter3/iter4 free confirmations"
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 5 rows failed (stardust/replica/gates/us-en-insights-research-centers-html-2560/cap-iter.json); note: sizing.json containerMaxWidth 1512 vs the DI content cap 1574 (DI template family, not re-written)",
+      "motion": {
+        "observed": "stardust/replica/motion/us-en-insights-research-centers-html.json — header static (no scroll morph); SPOTLIGHT/TOPICS/MORE dropdowns (li.active), For You dropdown (li.active), burger drawer (icon-remove swap), My Deloitte subscription banner .show on scroll (> innerHeight/2 and footer not in view; lifted from the DI site script); no hover diffs",
+        "implemented": "shared/us-en-insights-research-centers-html-di-chrome.js (disclosures with aria-expanded + li.active, burger accordions, mobile For You dialog, banner show/active state machine); build observation stardust/replica/motion/us-en-insights-research-centers-html-proto.json; motion-compare: 3 parity (active, icon-remove, show), MISSING only html/body marker classes (cmp-di-header--for-you-dropdown-open, show-hamburger) and a 0s chevron transform transition",
+        "dead": [
+          "promo-card hover (no measured diff)",
+          "primary-nav link hover (no measured diff)",
+          "footer link hover (no measured diff)",
+          "header scroll-morph (static)"
+        ]
+      },
+      "files": [
+        "stardust/prototypes/us-en-insights-research-centers-html-proposed.html",
+        "stardust/prototypes/us-en-insights-research-centers-html-proposed.css",
+        "stardust/prototypes/shared/us-en-insights-research-centers-html-di-chrome.css",
+        "stardust/prototypes/shared/us-en-insights-research-centers-html-di-chrome.js",
+        "stardust/prototypes/assets/us-en-insights-research-centers-html/"
+      ],
+      "notes": [
+        "Proprietary DI faces self-hosted as captured (Adelle Sans, Adelle Sans Condensed, Sabon LT Pro, Dcom-EDE Apr2026) — licensing alert like R-01; register entry R-01 should be extended to cover them (coordinator)"
+      ]
+    },
+    "unique": {
+      "pageType": "unique",
+      "archetype": "us-en-offices-html",
+      "url": "https://www.deloitte.com/us/en/offices.html",
+      "prototype": "stardust/prototypes/us-en-offices-html-proposed.html",
+      "stage": "gated-prototype",
+      "status": "passed: 1440 iter2 --full (pixel 0.01%, Δh 1); 360 iter2 --full (pixel 1.14%, Δh 2); content-diff 0🔴/0🟡 both widths, Clipped 0, chrome-parity quiet, overflow ok, cap-probe PASS at 2560",
+      "breakpoints": {
+        "360": {
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "IMAGERY GAP advisory (justified)",
+            "pixelPct": 1.14,
+            "alignedPct": 1.14,
+            "heightDelta": 2,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/us-en-offices-html-360/verdict-iter2.json",
+          "captureState": [],
+          "residuals": [
+            "IMAGERY GAP 14 vs 6: the 8 source-only <img> all render 0x0 (print logo, 3 empty-src, hidden header/footer logos, 2 tracking pixels carried by martech) — nothing visible lost",
+            "436 authored-volatile rows masked by the frozen reference"
+          ],
+          "decision": "iter1 first (4.42%, Δh -14, 2🟡 slide aria-labels) → fix (primary-offices title 14px <768, swiper slide role=group aria-label '1 / 2','2 / 2') → iter2 PASS; reference re-frozen (GATE_SNAPSHOT=0, long probe deadlines: 266k px page)"
+        },
+        "1440": {
+          "iterations": 2,
+          "result": {
+            "structuralRed": 0,
+            "nothingLost": 0,
+            "visualFlags": "none",
+            "pixelPct": 0.01,
+            "alignedPct": 0.01,
+            "heightDelta": 1,
+            "clipped": 0,
+            "chromeParity": "quiet",
+            "overflow": "ok",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/us-en-offices-html-1440/verdict-iter2.json",
+          "captureState": [],
+          "residuals": [],
+          "decision": "iter1 first (0.88%, aligned 0.04%) → iter2 fix PASS"
+        }
+      },
+      "capProbe": "PASS at 2560 — 0 of 3 rows failed (stardust/replica/gates/us-en-offices-html-2560/cap-iter.json)",
+      "motion": {
+        "observed": "stardust/replica/motion/us-en-offices-html.json (1440), us-en-offices-html-360.json — filter tabs active, region filter dropdown (<1024), sticky filter bar, back-to-top, transitions bg/color/opacity/transform",
+        "implemented": "shared/us-en-offices-html-locator.js (tab filter + .active, dropdown toggle aria-expanded/.is-open, sticky bar, back-to-top); build observations us-en-offices-html-build.json, -360-build.json; motion-compare 1440: 8 parity, missing only mb-2 utility class + 0ms width transition; 360: 3 parity, dropdown expand implemented under is-open/aria-expanded instead of source BEM modifier classes (transform transition parity)",
+        "dead": [
+          "office-card title hover (no measured diff)",
+          "office links hover (no measured diff)",
+          "header scroll-morph (static)",
+          "dropdown button frame change at 360 (no sampled change)"
+        ]
+      },
+      "files": [
+        "stardust/prototypes/us-en-offices-html-proposed.html",
+        "stardust/prototypes/us-en-offices-html-proposed.css",
+        "stardust/prototypes/shared/us-en-offices-html-locator.js",
+        "stardust/prototypes/assets/us-en-offices-html/"
+      ],
+      "approvedBy": "hands-off"
+    }
+  },
+  "siblings": {
+    "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html": {
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "variants": [
+        "static-text-spaced",
+        "static-band-promos"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html"
+    },
+    "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html": {
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html"
+    },
+    "us-en-dbriefs-webcasts-webcast-help-html": {
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/webcast-help.html"
+    },
+    "us-en-legal-accessibility-statement-html": {
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "variants": [
+        "static-title-legal static-text-legal static-text-legal-subtitle"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/legal/accessibility-statement.html"
+    },
+    "us-en-legal-deloitte-ethics-contacts-html": {
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "variants": [
+        "static-title-legal static-text-legal static-text-legal-subtitle"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/legal/deloitte-ethics-contacts.html"
+    },
+    "us-en-legal-global-report-legal-html": {
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "variants": [
+        "static-title-legal static-text-legal"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/legal/global-report-legal.html"
+    },
+    "us-en-legal-predictrisk-privacy-notice-html": {
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "variants": [
+        "static-title-legal static-text-legal"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/legal/predictrisk-privacy-notice.html"
+    },
+    "us-en-legal-sustainability-fusion-framework-terms-of-use-html": {
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "variants": [
+        "static-title-legal static-text-legal static-text-legal-subtitle"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/legal/sustainability-fusion-framework-terms-of-use.html"
+    },
+    "us-en-events-html": {
+      "archetype": "us-en-services-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/events.html"
+    },
+    "us-en-industries-html": {
+      "archetype": "us-en-services-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/industries.html"
+    },
+    "us-en-our-thinking-html": {
+      "archetype": "us-en-services-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/our-thinking.html"
+    },
+    "us-en-what-we-do-case-studies-collection-html": {
+      "archetype": "us-en-services-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 0 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity",
+        "delivery-lint"
+      ],
+      "migrated": "stardust/migrated/us/en/what-we-do/case-studies-collection.html"
+    },
+    "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html": {
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html"
+    },
+    "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html": {
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html"
+    },
+    "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html": {
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "variants": [
+        "ev-resources ev-resources-has-people",
+        "ev-learn (no title)"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html"
+    },
+    "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html": {
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html"
+    },
+    "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html": {
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html"
+    },
+    "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html": {
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "variants": [],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html"
+    },
+    "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html": {
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "variants": [
+        "ev-hero (smart-crop renditions)"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html"
+    },
+    "us-en-events-legals-role-in-the-race-to-embrace-genai-html": {
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "variants": [
+        "ev-banner teal",
+        "ev-body aside",
+        "ev-resources (speaker text)",
+        "ev-related ev-related-titled"
+      ],
+      "pixel": {},
+      "contentDiff": null,
+      "deliveryLint": "0 P0 · 1 P1 · 1 P2",
+      "media": null,
+      "gatesPassed": [
+        "content-count",
+        "content-fidelity"
+      ],
+      "migrated": "stardust/migrated/us/en/events/legals-role-in-the-race-to-embrace-genai.html"
+    }
+  }
+}

@@ -1,0 +1,4986 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:52:47.583Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/us-en-our-thinking-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T12:01:51.595Z",
+   "contentHash": "sha256:43fc621cd3b1c0ac499d7e5bf5cc73e3bb11df8e79abdedeb18a1a56fa3da06e"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/our-thinking.html",
+  "at": "2026-12-19T12:01:51.595Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 8668,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-oe-search-bar > div#cmp-advanced-search > button#search-button",
+    "x": 220,
+    "y": 14,
+    "w": 20,
+    "h": 20,
+    "n": 1119,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__user-login > a",
+    "x": 268,
+    "y": 13,
+    "w": 20,
+    "h": 22,
+    "n": 1136,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-bb4f117e > h1.cmp-title__text",
+    "x": 27,
+    "y": 463,
+    "w": 306,
+    "h": 42,
+    "n": 1210,
+    "level": 1,
+    "text": "our thinking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-bb4f117e > h1.cmp-title__text > span",
+    "x": 27,
+    "y": 463,
+    "w": 167,
+    "h": 41,
+    "n": 1211,
+    "text": "Our thinking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-70a8258f > div.cmp-text > p",
+    "x": 27,
+    "y": 521,
+    "w": 306,
+    "h": 96,
+    "n": 1215,
+    "text": "The latest research, analyses and strategies to help future-focused organization"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-838b6f8b > h3.cmp-title__text",
+    "x": 24,
+    "y": 737,
+    "w": 312,
+    "h": 43,
+    "n": 1220,
+    "level": 3,
+    "text": "editor’s choice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-838b6f8b > h3.cmp-title__text > span",
+    "x": 77,
+    "y": 737,
+    "w": 207,
+    "h": 43,
+    "n": 1221,
+    "text": "Editor’s choice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-997c4f24",
+    "x": 40,
+    "y": 844,
+    "w": 280,
+    "h": 446,
+    "n": 1230,
+    "text": "top 10 most-read business insights explore top thought leadership insights our r",
+    "href": "/us/en/insights/top-10-business-insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-promo__image.img-custom > div.cmp-co-branding.cmp-co-branding__merge > img.cmp-co-branding-img",
+    "x": 40,
+    "y": 844,
+    "w": 70,
+    "h": 32,
+    "n": 1235,
+    "text": "deloitte insights",
+    "file": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-997c4f24 > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 892,
+    "w": 280,
+    "h": 56,
+    "n": 1237,
+    "level": 3,
+    "text": "top 10 most-read business insights"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-997c4f24 > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 1103,
+    "w": 280,
+    "h": 187,
+    "n": 1245,
+    "text": "",
+    "file": "US188430_Banner-1920x880:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-0d7e2f1b",
+    "x": 40,
+    "y": 1354,
+    "w": 280,
+    "h": 474,
+    "n": 1249,
+    "text": "2026 digital media trends: capturing always-on fandom between releases and seaso",
+    "href": "/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-promo__image.img-custom > div.cmp-co-branding.cmp-co-branding__merge > img.cmp-co-branding-img",
+    "x": 40,
+    "y": 1354,
+    "w": 70,
+    "h": 32,
+    "n": 1254,
+    "text": "deloitte insights",
+    "file": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-0d7e2f1b > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 1402,
+    "w": 280,
+    "h": 84,
+    "n": 1256,
+    "level": 3,
+    "text": "2026 digital media trends: capturing always-on fandom between releases and seasons"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-0d7e2f1b > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 1641,
+    "w": 280,
+    "h": 187,
+    "n": 1264,
+    "text": "",
+    "file": "AMER188918_Banner-1920x880:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-208807a7",
+    "x": 40,
+    "y": 1891,
+    "w": 280,
+    "h": 446,
+    "n": 1269,
+    "text": "2026 global human capital trends technology scales. humans differentiate. explor",
+    "href": "/us/en/insights/topics/talent/human-capital-trends.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-promo__image.img-custom > div.cmp-co-branding.cmp-co-branding__merge > img.cmp-co-branding-img",
+    "x": 40,
+    "y": 1891,
+    "w": 70,
+    "h": 32,
+    "n": 1274,
+    "text": "deloitte insights",
+    "file": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-208807a7 > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 1939,
+    "w": 280,
+    "h": 56,
+    "n": 1276,
+    "level": 3,
+    "text": "2026 global human capital trends"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-208807a7 > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 2150,
+    "w": 280,
+    "h": 187,
+    "n": 1284,
+    "text": "",
+    "file": "US188555_Banner-1920x880:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-3f4599c6",
+    "x": 40,
+    "y": 2401,
+    "w": 280,
+    "h": 418,
+    "n": 1288,
+    "text": "tech trends 2026 as technology innovation and adoption accelerate, five trends r",
+    "href": "/us/en/insights/topics/technology-management/tech-trends.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-promo__image.img-custom > div.cmp-co-branding.cmp-co-branding__merge > img.cmp-co-branding-img",
+    "x": 40,
+    "y": 2401,
+    "w": 70,
+    "h": 32,
+    "n": 1293,
+    "text": "deloitte insights",
+    "file": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-3f4599c6 > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 2449,
+    "w": 280,
+    "h": 28,
+    "n": 1295,
+    "level": 3,
+    "text": "tech trends 2026"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-3f4599c6 > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 2632,
+    "w": 280,
+    "h": 187,
+    "n": 1303,
+    "text": "",
+    "file": "US188546_Banner-1920x880-5:720-x-480"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_102985566 > div.s7responsiveContainer > img#dynamicmedia_102985566_resp",
+    "x": 48,
+    "y": 2931,
+    "w": 264,
+    "h": 198,
+    "n": 1323,
+    "text": "",
+    "file": "di-deloitte-insights-magazine-33-promo-1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.cmp-title > div.cmp-title.font-size-h3 > h3.cmp-title__text",
+    "x": 48,
+    "y": 3161,
+    "w": 264,
+    "h": 76,
+    "n": 1328,
+    "level": 3,
+    "text": "deloitte insights magazine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > p > b",
+    "x": 56,
+    "y": 3278,
+    "w": 248,
+    "h": 46,
+    "n": 1333,
+    "text": "Advancing the AI conversation: Issue 33"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-80c21940 > div.cmp-text > p",
+    "x": 48,
+    "y": 3341,
+    "w": 264,
+    "h": 432,
+    "n": 1334,
+    "text": "In this issue, we’re featuring some of Deloitte’s latest proprietary research an"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-btn.cmp-btn__outlined > div#btn--25315eef > a",
+    "x": 49,
+    "y": 3814,
+    "w": 262,
+    "h": 40,
+    "n": 1340,
+    "text": "read the latest magazine",
+    "href": "/us/en/insights/deloitte-insights-magazine.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-e344d418 > h3.cmp-title__text",
+    "x": 24,
+    "y": 3951,
+    "w": 312,
+    "h": 43,
+    "n": 1346,
+    "level": 3,
+    "text": "explore more"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-e344d418 > h3.cmp-title__text > span",
+    "x": 83,
+    "y": 3951,
+    "w": 194,
+    "h": 43,
+    "n": 1347,
+    "text": "Explore more"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-b2071ca3",
+    "x": 40,
+    "y": 4058,
+    "w": 280,
+    "h": 446,
+    "n": 1356,
+    "text": "us growth outlook brightens but risks are mounting ai investment supports us gro",
+    "href": "/us/en/insights/topics/economy/us-economic-forecast/united-states-outlook-analysis.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-promo__image.img-custom > div.cmp-co-branding.cmp-co-branding__merge > img.cmp-co-branding-img",
+    "x": 40,
+    "y": 4058,
+    "w": 70,
+    "h": 32,
+    "n": 1361,
+    "text": "deloitte insights",
+    "file": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-b2071ca3 > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 4106,
+    "w": 280,
+    "h": 56,
+    "n": 1363,
+    "level": 3,
+    "text": "us growth outlook brightens but risks are mounting"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-b2071ca3 > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 4317,
+    "w": 280,
+    "h": 187,
+    "n": 1371,
+    "text": "",
+    "file": "US189190_Banner-1920x880:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-bd95f467",
+    "x": 40,
+    "y": 4567,
+    "w": 280,
+    "h": 474,
+    "n": 1376,
+    "text": "facing uncertainty on several fronts, north american finance leaders zero in on ",
+    "href": "/us/en/insights/topics/business-strategy-growth/1q-2026-cfo-signals-survey.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-promo__image.img-custom > div.cmp-co-branding.cmp-co-branding__merge > img.cmp-co-branding-img",
+    "x": 40,
+    "y": 4567,
+    "w": 70,
+    "h": 32,
+    "n": 1381,
+    "text": "deloitte insights",
+    "file": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-bd95f467 > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 4615,
+    "w": 280,
+    "h": 84,
+    "n": 1383,
+    "level": 3,
+    "text": "facing uncertainty on several fronts, north american finance leaders zero in on cost management"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-bd95f467 > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 4854,
+    "w": 280,
+    "h": 187,
+    "n": 1391,
+    "text": "",
+    "file": "AMER188996_Banner-1920x880:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-b4444c0e",
+    "x": 40,
+    "y": 5105,
+    "w": 280,
+    "h": 474,
+    "n": 1397,
+    "text": "rethinking skills-based talent models: 4 paths to business value most skills-bas",
+    "href": "/us/en/insights/topics/talent/creating-value-with-skills.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-promo__image.img-custom > div.cmp-co-branding.cmp-co-branding__merge > img.cmp-co-branding-img",
+    "x": 40,
+    "y": 5105,
+    "w": 70,
+    "h": 32,
+    "n": 1402,
+    "text": "deloitte insights",
+    "file": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-b4444c0e > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 5153,
+    "w": 280,
+    "h": 84,
+    "n": 1404,
+    "level": 3,
+    "text": "rethinking skills-based talent models: 4 paths to business value"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-b4444c0e > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 5392,
+    "w": 280,
+    "h": 187,
+    "n": 1412,
+    "text": "",
+    "file": "AMER188998_Banner-1920x880:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-d142faed",
+    "x": 40,
+    "y": 5643,
+    "w": 280,
+    "h": 474,
+    "n": 1416,
+    "text": "business and it leaders report ai agents are scaling faster than their guardrail",
+    "href": "/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-promo__image.img-custom > div.cmp-co-branding.cmp-co-branding__merge > img.cmp-co-branding-img",
+    "x": 40,
+    "y": 5643,
+    "w": 70,
+    "h": 32,
+    "n": 1421,
+    "text": "deloitte insights",
+    "file": "insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-d142faed > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 5691,
+    "w": 280,
+    "h": 84,
+    "n": 1423,
+    "level": 3,
+    "text": "business and it leaders report ai agents are scaling faster than their guardrails"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-d142faed > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 5930,
+    "w": 280,
+    "h": 187,
+    "n": 1431,
+    "text": "",
+    "file": "GLOB189008_Banner-1920x880:720-x-480"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-c3d5a106 > h3.cmp-title__text",
+    "x": 48,
+    "y": 6204,
+    "w": 264,
+    "h": 86,
+    "n": 1437,
+    "level": 3,
+    "text": "our industry experience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-c3d5a106 > h3.cmp-title__text > span",
+    "x": 90,
+    "y": 6204,
+    "w": 181,
+    "h": 86,
+    "n": 1438,
+    "text": "Our industry experience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-edd1ffc7 > div.cmp-text > p",
+    "x": 48,
+    "y": 6204,
+    "w": 264,
+    "h": 156,
+    "n": 1442,
+    "text": "Insights brought to you by our industry research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--default--12 > div.aem-GridColumn.aem-GridColumn--default--3 > a",
+    "x": 24,
+    "y": 6392,
+    "w": 312,
+    "h": 229,
+    "n": 1452,
+    "text": "industry thinking",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_91975492 > div.s7responsiveContainer > img#dynamicmedia_91975492_resp",
+    "x": 24,
+    "y": 6392,
+    "w": 312,
+    "h": 208,
+    "n": 1457,
+    "text": "",
+    "file": "industry-experience-technology-list-720-"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.font-size__xs > div.cmp-title.font-size-h3 > h5.cmp-title__text.font-weight__semi-bold",
+    "x": 24,
+    "y": 6621,
+    "w": 312,
+    "h": 22,
+    "n": 1462,
+    "level": 5,
+    "text": "industry thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-title.font-size-h3 > h5.cmp-title__text.font-weight__semi-bold > a",
+    "x": 24,
+    "y": 6621,
+    "w": 312,
+    "h": 22,
+    "n": 1463,
+    "text": "industry thinking",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.text-v2 > div.cmp-text > p",
+    "x": 24,
+    "y": 6659,
+    "w": 312,
+    "h": 216,
+    "n": 1466,
+    "text": "Explore the latest thinking, insights, analyses and perspectives from our specia"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.cmp-title.font-size-h3 > h3",
+    "x": 24,
+    "y": 6971,
+    "w": 312,
+    "h": 43,
+    "n": 1480,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7047,
+    "w": 143,
+    "h": 30,
+    "n": 1486,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7096,
+    "w": 105,
+    "h": 30,
+    "n": 1488,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7145,
+    "w": 113,
+    "h": 30,
+    "n": 1490,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7194,
+    "w": 108,
+    "h": 30,
+    "n": 1492,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7243,
+    "w": 140,
+    "h": 30,
+    "n": 1494,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 7315,
+    "w": 96,
+    "h": 24,
+    "n": 1497,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 7358,
+    "w": 79,
+    "h": 19,
+    "n": 1500,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 7398,
+    "w": 51,
+    "h": 19,
+    "n": 1502,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 7438,
+    "w": 62,
+    "h": 19,
+    "n": 1504,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 7478,
+    "w": 54,
+    "h": 19,
+    "n": 1506,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 7539,
+    "w": 101,
+    "h": 24,
+    "n": 1509,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7582,
+    "w": 58,
+    "h": 19,
+    "n": 1512,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7622,
+    "w": 101,
+    "h": 19,
+    "n": 1514,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7662,
+    "w": 45,
+    "h": 19,
+    "n": 1516,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 7723,
+    "w": 89,
+    "h": 24,
+    "n": 1519,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7766,
+    "w": 89,
+    "h": 19,
+    "n": 1522,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7806,
+    "w": 84,
+    "h": 19,
+    "n": 1524,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7846,
+    "w": 44,
+    "h": 19,
+    "n": 1528,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title-v2.font-weight__regular > div.cmp-title > h5.cmp-title__text",
+    "x": 24,
+    "y": 7963,
+    "w": 184,
+    "h": 19,
+    "n": 1537,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 24,
+    "y": 7993,
+    "w": 24,
+    "h": 22,
+    "n": 1540,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 64,
+    "y": 7993,
+    "w": 24,
+    "h": 22,
+    "n": 1543,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 104,
+    "y": 7993,
+    "w": 24,
+    "h": 22,
+    "n": 1546,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 144,
+    "y": 7993,
+    "w": 24,
+    "h": 22,
+    "n": 1549,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 184,
+    "y": 7993,
+    "w": 24,
+    "h": 22,
+    "n": 1552,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8106,
+    "w": 76,
+    "h": 17,
+    "n": 1561,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 8106,
+    "w": 42,
+    "h": 17,
+    "n": 1563,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8140,
+    "w": 141,
+    "h": 17,
+    "n": 1565,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 8140,
+    "w": 95,
+    "h": 17,
+    "n": 1567,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 8174,
+    "w": 89,
+    "h": 17,
+    "n": 1571,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8208,
+    "w": 193,
+    "h": 17,
+    "n": 1573,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8242,
+    "w": 167,
+    "h": 17,
+    "n": 1575,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8276,
+    "w": 263,
+    "h": 17,
+    "n": 1577,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 8318,
+    "w": 312,
+    "h": 18,
+    "n": 1585,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 94,
+    "y": 8318,
+    "w": 73,
+    "h": 17,
+    "n": 1586,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 8348,
+    "w": 312,
+    "h": 252,
+    "n": 1589,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 153,
+    "y": 8564,
+    "w": 138,
+    "h": 17,
+    "n": 1590,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 3,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 2,
+    "textNodes": 72,
+    "controls": 45,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 2,
+     "clipper": "span.dot-ellipsis.dot-lines-3",
+     "path": "a#promo-v3-0d7e2f1b > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary > span.dot-ellipsis.dot-lines-3",
+     "text": "2026 digital media trends: capturing always-on fandom betwee",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-promo__content__desc.dot-ellipsis",
+     "path": "div.promo.cmp-promo--featured-primary > a#promo-v3-997c4f24 > div.cmp-promo__content.img-position-bottom__content > div.cmp-promo__content__desc.dot-ellipsis",
+     "text": "explore top thought leadership insights our readers find mos",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking",
+  "at": "2026-12-19T17:52:47.514Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8630,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-left > a.site-header-logo",
+    "x": 24,
+    "y": 8,
+    "w": 85,
+    "h": 32,
+    "text": "deloitte",
+    "href": "/us/en"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-search > button",
+    "x": 220,
+    "y": 10,
+    "w": 28,
+    "h": 28,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-login > a.site-header-icon-link",
+    "x": 268,
+    "y": 12,
+    "w": 20,
+    "h": 24,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-image-sm > picture > img",
+    "x": 0,
+    "y": 48,
+    "w": 360,
+    "h": 649,
+    "text": "",
+    "file": "media_1f663df9f200eca07731d056ad1d29c43d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-col > div.svc-hero-title > h1#our-thinking",
+    "x": 27,
+    "y": 463,
+    "w": 306,
+    "h": 42,
+    "level": 1,
+    "text": "our thinking"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-text > div.svc-hero-para > p",
+    "x": 27,
+    "y": 521,
+    "w": 306,
+    "h": 96,
+    "text": "The latest research, analyses and strategies to help future-focused organization"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-cards-body > div.promo-cards-title > h3#editors-choice",
+    "x": 24,
+    "y": 737,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "editor’s choice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 844,
+    "w": 280,
+    "h": 446,
+    "text": "top 10 most-read business insights explore top thought leadership insights our r",
+    "href": "/us/en/insights/top-10-business-insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 844,
+    "w": 70,
+    "h": 32,
+    "text": "deloitte insights",
+    "file": "media_1837dd61f72e38bef5644efdf43d878761"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#top-10-most-read-business-insights",
+    "x": 40,
+    "y": 892,
+    "w": 250,
+    "h": 55,
+    "level": 3,
+    "text": "top 10 most-read business insights"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 1103,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1765f03aad6f64be6fa9a8ea3f9fe9922d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 1354,
+    "w": 280,
+    "h": 474,
+    "text": "2026 digital media trends: capturing always-on fandom between releases and seaso",
+    "href": "/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 1354,
+    "w": 70,
+    "h": 32,
+    "text": "deloitte insights",
+    "file": "media_1837dd61f72e38bef5644efdf43d878761"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#digital-media-trends-capturing-always-on-fandom-between-releases-and-seasons",
+    "x": 40,
+    "y": 1402,
+    "w": 269,
+    "h": 111,
+    "level": 3,
+    "text": "2026 digital media trends: capturing always-on fandom between releases and seasons"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 1641,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1a41bbf3a51fe5484869ed46095fc69989"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 1891,
+    "w": 280,
+    "h": 446,
+    "text": "2026 global human capital trends technology scales. humans differentiate. explor",
+    "href": "/us/en/insights/topics/talent/human-capital-trends.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 1891,
+    "w": 70,
+    "h": 32,
+    "text": "deloitte insights",
+    "file": "media_1837dd61f72e38bef5644efdf43d878761"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#global-human-capital-trends",
+    "x": 40,
+    "y": 1939,
+    "w": 255,
+    "h": 55,
+    "level": 3,
+    "text": "2026 global human capital trends"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 2150,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1987391fcfeb15d23a3fdca8e5a6571315"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 2401,
+    "w": 280,
+    "h": 418,
+    "text": "tech trends 2026 as technology innovation and adoption accelerate, five trends r",
+    "href": "/us/en/insights/topics/technology-management/tech-trends.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 2401,
+    "w": 70,
+    "h": 32,
+    "text": "deloitte insights",
+    "file": "media_1837dd61f72e38bef5644efdf43d878761"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#tech-trends-2026",
+    "x": 40,
+    "y": 2449,
+    "w": 162,
+    "h": 27,
+    "level": 3,
+    "text": "tech trends 2026"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 2632,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1cc6020f4d8b1c0fdfd0950a4d67ca4eee"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-image > picture > img",
+    "x": 48,
+    "y": 2932,
+    "w": 264,
+    "h": 198,
+    "text": "",
+    "file": "media_1e32b48beab8133123371bef879c8180b5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-text > div.svc-media-title > h3#deloitte-insights-magazine",
+    "x": 48,
+    "y": 3162,
+    "w": 264,
+    "h": 76,
+    "level": 3,
+    "text": "deloitte insights magazine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-body > p > strong",
+    "x": 48,
+    "y": 3271,
+    "w": 248,
+    "h": 46,
+    "text": "Advancing the AI conversation: Issue 33"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-text > div.svc-media-body > p",
+    "x": 48,
+    "y": 3318,
+    "w": 264,
+    "h": 432,
+    "text": "In this issue, we’re featuring some of Deloitte’s latest proprietary research an"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-actions > p > a.svc-media-button",
+    "x": 48,
+    "y": 3790,
+    "w": 264,
+    "h": 66,
+    "text": "read the latest magazine",
+    "href": "/us/en/insights/deloitte-insights-magazine.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-cards-body > div.promo-cards-title > h3#explore-more",
+    "x": 24,
+    "y": 3880,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "explore more"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 3987,
+    "w": 280,
+    "h": 446,
+    "text": "us growth outlook brightens but risks are mounting ai investment supports us gro",
+    "href": "/us/en/insights/topics/economy/us-economic-forecast/united-states-outlook-analysis.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 3987,
+    "w": 70,
+    "h": 32,
+    "text": "deloitte insights",
+    "file": "media_1837dd61f72e38bef5644efdf43d878761"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#us-growth-outlook-brightens-but-risks-are-mounting",
+    "x": 40,
+    "y": 4035,
+    "w": 266,
+    "h": 55,
+    "level": 3,
+    "text": "us growth outlook brightens but risks are mounting"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 4246,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_17937713c42266acbc48c1336a52576407"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 4496,
+    "w": 280,
+    "h": 474,
+    "text": "facing uncertainty on several fronts, north american finance leaders zero in on ",
+    "href": "/us/en/insights/topics/business-strategy-growth/1q-2026-cfo-signals-survey.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 4496,
+    "w": 70,
+    "h": 32,
+    "text": "deloitte insights",
+    "file": "media_1837dd61f72e38bef5644efdf43d878761"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#facing-uncertainty-on-several-fronts-north-american-finance-leaders-zero-in-on-cost-management",
+    "x": 40,
+    "y": 4544,
+    "w": 271,
+    "h": 111,
+    "level": 3,
+    "text": "facing uncertainty on several fronts, north american finance leaders zero in on cost management"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 4783,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1ffc2d6fa534e0d4867ea41a5024f90bb2"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 5034,
+    "w": 280,
+    "h": 474,
+    "text": "rethinking skills-based talent models: 4 paths to business value most skills-bas",
+    "href": "/us/en/insights/topics/talent/creating-value-with-skills.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 5034,
+    "w": 70,
+    "h": 32,
+    "text": "deloitte insights",
+    "file": "media_1837dd61f72e38bef5644efdf43d878761"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#rethinking-skills-based-talent-models-4-paths-to-business-value",
+    "x": 40,
+    "y": 5082,
+    "w": 271,
+    "h": 83,
+    "level": 3,
+    "text": "rethinking skills-based talent models: 4 paths to business value"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 5321,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_166a6a05153956d0c57781f9a341ce6649"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.promo-cards-list > li.promo-card > a",
+    "x": 40,
+    "y": 5572,
+    "w": 280,
+    "h": 474,
+    "text": "business and it leaders report ai agents are scaling faster than their guardrail",
+    "href": "/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 5572,
+    "w": 70,
+    "h": 32,
+    "text": "deloitte insights",
+    "file": "media_1837dd61f72e38bef5644efdf43d878761"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > div.promo-card-title > h3#business-and-it-leaders-report-ai-agents-are-scaling-faster-than-their-guardrails",
+    "x": 40,
+    "y": 5620,
+    "w": 253,
+    "h": 83,
+    "level": 3,
+    "text": "business and it leaders report ai agents are scaling faster than their guardrails"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.promo-card-picture > picture > img",
+    "x": 40,
+    "y": 5859,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1ac98996ce9d8db650822f797afc879375"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-head > div.svc-media-heading > h3#our-industry-experience",
+    "x": 48,
+    "y": 6134,
+    "w": 264,
+    "h": 86,
+    "level": 3,
+    "text": "our industry experience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-head > div.svc-media-intro > p",
+    "x": 48,
+    "y": 6228,
+    "w": 264,
+    "h": 54,
+    "text": "Insights brought to you by our industry research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.svc-media-item > div.svc-media-image > a.svc-media-image-link",
+    "x": 24,
+    "y": 6306,
+    "w": 312,
+    "h": 208,
+    "text": "industry thinking",
+    "href": "/us/en/industries"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.svc-media-image-link > picture > img",
+    "x": 24,
+    "y": 6306,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_1087fd1ea426330e024271ba6887068818"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-text > div.svc-media-title > h5#industry-thinking",
+    "x": 24,
+    "y": 6538,
+    "w": 312,
+    "h": 22,
+    "level": 5,
+    "text": "industry thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-title > h5#industry-thinking > a",
+    "x": 24,
+    "y": 6538,
+    "w": 135,
+    "h": 22,
+    "text": "industry thinking",
+    "href": "/us/en/industries"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-media-text > div.svc-media-body > p",
+    "x": 24,
+    "y": 6576,
+    "w": 312,
+    "h": 216,
+    "text": "Explore the latest thinking, insights, analyses and perspectives from our specia"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-inner > h3#lets-connect",
+    "x": 24,
+    "y": 6912,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6988,
+    "w": 143,
+    "h": 30,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 7037,
+    "w": 105,
+    "h": 30,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 7086,
+    "w": 113,
+    "h": 30,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 7135,
+    "w": 108,
+    "h": 30,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 7184,
+    "w": 140,
+    "h": 30,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#what-we-do",
+    "x": 24,
+    "y": 7256,
+    "w": 96,
+    "h": 24,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7298,
+    "w": 79,
+    "h": 19,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7338,
+    "w": 51,
+    "h": 19,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7378,
+    "w": 62,
+    "h": 19,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7418,
+    "w": 54,
+    "h": 19,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#our-thinking",
+    "x": 24,
+    "y": 7480,
+    "w": 101,
+    "h": 24,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7522,
+    "w": 58,
+    "h": 19,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7562,
+    "w": 101,
+    "h": 19,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7602,
+    "w": 45,
+    "h": 19,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#careers",
+    "x": 24,
+    "y": 7664,
+    "w": 89,
+    "h": 24,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7706,
+    "w": 89,
+    "h": 19,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > em > a",
+    "x": 24,
+    "y": 7746,
+    "w": 85,
+    "h": 19,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7786,
+    "w": 44,
+    "h": 19,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social > div.site-footer-social-box > h5#follow-us",
+    "x": 24,
+    "y": 7904,
+    "w": 184,
+    "h": 19,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7934,
+    "w": 24,
+    "h": 24,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 64,
+    "y": 7934,
+    "w": 24,
+    "h": 24,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 104,
+    "y": 7934,
+    "w": 24,
+    "h": 24,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 144,
+    "y": 7934,
+    "w": 24,
+    "h": 24,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 184,
+    "y": 7934,
+    "w": 24,
+    "h": 24,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8046,
+    "w": 76,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 8046,
+    "w": 42,
+    "h": 17,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8080,
+    "w": 141,
+    "h": 17,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 8080,
+    "w": 96,
+    "h": 17,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 8114,
+    "w": 89,
+    "h": 17,
+    "text": "cookie settings",
+    "href": "/us/en/our-thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8148,
+    "w": 193,
+    "h": 17,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8182,
+    "w": 167,
+    "h": 17,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8216,
+    "w": 263,
+    "h": 17,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 8258,
+    "w": 312,
+    "h": 18,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 94,
+    "y": 8258,
+    "w": 73,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 8288,
+    "w": 312,
+    "h": 252,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 153,
+    "y": 8504,
+    "w": 138,
+    "h": 17,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 3,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 70,
+    "controls": 45,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promo-card-desc",
+     "path": "li.promo-card > a > div.promo-card-desc > p",
+     "text": "explore top thought leadership insights our readers find mos",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promo-card-title",
+     "path": "li.promo-card > a > div.promo-card-title > h3#digital-media-trends-capturing-always-on-fandom-between-releases-and-seasons",
+     "text": "2026 digital media trends: capturing always-on fandom betwee",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promo-card-title",
+     "path": "li.promo-card > a > div.promo-card-title > h3#facing-uncertainty-on-several-fronts-north-american-finance-leaders-zero-in-on-cost-management",
+     "text": "facing uncertainty on several fronts, north american finance",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "li.promo-card > a > div.promo-card-desc > p",
+     "text": "explore top thought leadership insights our readers find mos",
+     "clipper": "div.promo-card-desc",
+     "rect": {
+      "l": 40,
+      "t": 964,
+      "r": 296,
+      "b": 983,
+      "w": 256,
+      "h": 19
+     },
+     "clip": {
+      "l": 40,
+      "t": 964,
+      "r": 320,
+      "b": 1044,
+      "w": 280,
+      "h": 80
+     },
+     "lines": 5
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "li.promo-card > a > div.promo-card-title > h3#digital-media-trends-capturing-always-on-fandom-between-releases-and-seasons",
+     "text": "2026 digital media trends: capturing always-on fandom betwee",
+     "clipper": "div.promo-card-title",
+     "rect": {
+      "l": 40,
+      "t": 1402,
+      "r": 286,
+      "b": 1429,
+      "w": 246,
+      "h": 27
+     },
+     "clip": {
+      "l": 40,
+      "t": 1402,
+      "r": 320,
+      "b": 1486,
+      "w": 280,
+      "h": 84
+     },
+     "lines": 4
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 1,
+     "path": "li.promo-card > a > div.promo-card-title > h3#facing-uncertainty-on-several-fronts-north-american-finance-leaders-zero-in-on-cost-management",
+     "text": "facing uncertainty on several fronts, north american finance",
+     "clipper": "div.promo-card-title",
+     "rect": {
+      "l": 40,
+      "t": 4544,
+      "r": 311,
+      "b": 4571,
+      "w": 271,
+      "h": 27
+     },
+     "clip": {
+      "l": 40,
+      "t": 4544,
+      "r": 320,
+      "b": 4628,
+      "w": 280,
+      "h": 84
+     },
+     "lines": 4
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "our thinking",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "editor’s choice",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "top 10 most-read business insights",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "2026 digital media trends: capturing always-on fandom between releases and seasons",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "2026 global human capital trends",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "tech trends 2026",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "deloitte insights magazine",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "explore more",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "us growth outlook brightens but risks are mounting",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "facing uncertainty on several fronts, north american finance leaders zero in on cost management",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "rethinking skills-based talent models: 4 paths to business value",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "business and it leaders report ai agents are scaling faster than their guardrails",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "our industry experience",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 27,
+    "y": 463,
+    "w": 167,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 522,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 546,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 570,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 594,
+    "w": 118,
+    "h": 22
+   },
+   {
+    "x": 77,
+    "y": 737,
+    "w": 207,
+    "h": 43
+   },
+   {
+    "x": 40,
+    "y": 892,
+    "w": 250,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 920,
+    "w": 72,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 964,
+    "w": 256,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 984,
+    "w": 239,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1004,
+    "w": 219,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1024,
+    "w": 222,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1068,
+    "w": 73,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1402,
+    "w": 246,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1430,
+    "w": 269,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1458,
+    "w": 204,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1502,
+    "w": 252,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1522,
+    "w": 269,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1542,
+    "w": 253,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1562,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1606,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1939,
+    "w": 255,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1967,
+    "w": 63,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2011,
+    "w": 267,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2031,
+    "w": 247,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2051,
+    "w": 235,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2071,
+    "w": 232,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2115,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2449,
+    "w": 162,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2493,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2513,
+    "w": 216,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2533,
+    "w": 270,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2553,
+    "w": 174,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2597,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 79,
+    "y": 3161,
+    "w": 202,
+    "h": 38
+   },
+   {
+    "x": 120,
+    "y": 3199,
+    "w": 120,
+    "h": 38
+   },
+   {
+    "x": 56,
+    "y": 3278,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 148,
+    "y": 3302,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 3342,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 70,
+    "y": 3366,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3390,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 75,
+    "y": 3414,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 64,
+    "y": 3438,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 92,
+    "y": 3462,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 3486,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 3510,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 55,
+    "y": 3534,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 71,
+    "y": 3558,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 53,
+    "y": 3582,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 3606,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 3630,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 3654,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 57,
+    "y": 3678,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 3702,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 63,
+    "y": 3726,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 92,
+    "y": 3750,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 83,
+    "y": 3823,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 83,
+    "y": 3951,
+    "w": 194,
+    "h": 43
+   },
+   {
+    "x": 40,
+    "y": 4106,
+    "w": 266,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4134,
+    "w": 211,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4178,
+    "w": 251,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4198,
+    "w": 270,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4218,
+    "w": 279,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4238,
+    "w": 60,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4282,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4615,
+    "w": 271,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4643,
+    "w": 214,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4671,
+    "w": 240,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4715,
+    "w": 244,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4735,
+    "w": 228,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4755,
+    "w": 257,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4775,
+    "w": 270,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4819,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5153,
+    "w": 271,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5181,
+    "w": 259,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5209,
+    "w": 50,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5253,
+    "w": 256,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5273,
+    "w": 196,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5293,
+    "w": 253,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5313,
+    "w": 252,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5357,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5691,
+    "w": 219,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5719,
+    "w": 253,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5747,
+    "w": 249,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5791,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5811,
+    "w": 275,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5831,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5851,
+    "w": 195,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5895,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 90,
+    "y": 6204,
+    "w": 181,
+    "h": 43
+   },
+   {
+    "x": 101,
+    "y": 6247,
+    "w": 159,
+    "h": 43
+   },
+   {
+    "x": 54,
+    "y": 6307,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 71,
+    "y": 6334,
+    "w": 218,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6621,
+    "w": 135,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6660,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6684,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6708,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6732,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6756,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6780,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6804,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6828,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6852,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6971,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 7047,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7096,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7145,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7194,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7243,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7315,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7358,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7398,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7438,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7478,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7539,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7582,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7622,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7662,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7723,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7766,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7806,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7846,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7963,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 8106,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 8106,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8140,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 8140,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8174,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8208,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8242,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8276,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8318,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 8318,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 8318,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8348,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8366,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8384,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8402,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8420,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8438,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8456,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8474,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8492,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8510,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8528,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8546,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8564,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 8564,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 8564,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8582,
+    "w": 307,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 27,
+    "y": 463,
+    "w": 167,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 522,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 546,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 570,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 594,
+    "w": 118,
+    "h": 22
+   },
+   {
+    "x": 77,
+    "y": 737,
+    "w": 207,
+    "h": 43
+   },
+   {
+    "x": 40,
+    "y": 892,
+    "w": 250,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 920,
+    "w": 72,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 964,
+    "w": 256,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 984,
+    "w": 239,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1004,
+    "w": 219,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1024,
+    "w": 222,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1068,
+    "w": 73,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1402,
+    "w": 246,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1430,
+    "w": 269,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1458,
+    "w": 204,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1502,
+    "w": 252,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1522,
+    "w": 269,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1542,
+    "w": 253,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1562,
+    "w": 156,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1606,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1939,
+    "w": 255,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1967,
+    "w": 63,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2011,
+    "w": 267,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2031,
+    "w": 247,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2051,
+    "w": 235,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2071,
+    "w": 232,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2115,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2449,
+    "w": 162,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 2493,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2513,
+    "w": 216,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2533,
+    "w": 270,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2553,
+    "w": 174,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 2597,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 48,
+    "y": 3162,
+    "w": 202,
+    "h": 38
+   },
+   {
+    "x": 48,
+    "y": 3200,
+    "w": 120,
+    "h": 38
+   },
+   {
+    "x": 48,
+    "y": 3271,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3295,
+    "w": 64,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3319,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3343,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3367,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3391,
+    "w": 211,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3415,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3439,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3463,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3487,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3511,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3535,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3559,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3583,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3607,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3631,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3655,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3679,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3703,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 3727,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 122,
+    "y": 3800,
+    "w": 116,
+    "h": 22
+   },
+   {
+    "x": 143,
+    "y": 3824,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 83,
+    "y": 3880,
+    "w": 194,
+    "h": 43
+   },
+   {
+    "x": 40,
+    "y": 4035,
+    "w": 266,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4063,
+    "w": 211,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4107,
+    "w": 251,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4127,
+    "w": 270,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4147,
+    "w": 279,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4167,
+    "w": 60,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4211,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4544,
+    "w": 271,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4572,
+    "w": 214,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4600,
+    "w": 240,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4644,
+    "w": 244,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4664,
+    "w": 228,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4684,
+    "w": 257,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4704,
+    "w": 270,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4748,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5082,
+    "w": 271,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5110,
+    "w": 259,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5138,
+    "w": 50,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5182,
+    "w": 256,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5202,
+    "w": 196,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5222,
+    "w": 253,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5242,
+    "w": 252,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5286,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5620,
+    "w": 219,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5648,
+    "w": 253,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5676,
+    "w": 249,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 5720,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5740,
+    "w": 275,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5760,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5780,
+    "w": 195,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 5824,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 90,
+    "y": 6134,
+    "w": 181,
+    "h": 43
+   },
+   {
+    "x": 101,
+    "y": 6177,
+    "w": 159,
+    "h": 43
+   },
+   {
+    "x": 54,
+    "y": 6229,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 74,
+    "y": 6256,
+    "w": 213,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6538,
+    "w": 135,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6577,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6601,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6625,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6649,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6673,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6697,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6721,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6745,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6769,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6912,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 6988,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7037,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7086,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7135,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7184,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7256,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7298,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7338,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7378,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7418,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7480,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7522,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7562,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7602,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7664,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7706,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7746,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7786,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7904,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 8046,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 8046,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8080,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 8080,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8114,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8148,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8182,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8216,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8258,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 8258,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 8258,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8288,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8306,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8324,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8342,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8360,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8378,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8396,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8414,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8432,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8450,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8468,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8486,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8504,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 8504,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 8504,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8522,
+    "w": 307,
+    "h": 17
+   }
+  ]
+ }
+}

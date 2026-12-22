@@ -1,0 +1,49 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "landing-stats",
+  "title": "Landing stats",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "background",
+      "selector": ".landing-stats-bg",
+      "description": "full-width picture"
+    },
+    {
+      "part": "item",
+      "selector": ".landing-stats-item",
+      "description": "translucent statistic card",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "background"
+    },
+    {
+      "name": "stats",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "of": [
+        {
+          "name": "figure",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "caption",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

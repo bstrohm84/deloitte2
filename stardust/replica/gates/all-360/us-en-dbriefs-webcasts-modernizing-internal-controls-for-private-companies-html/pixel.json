@@ -1,0 +1,306 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4866,
+    "mode": "overlap"
+  },
+  "heightDelta": -1,
+  "differingPixels": 58577,
+  "pct": 3.34,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 11.64,
+  "textBoxes": 128,
+  "textPixels": 430736,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 3.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.6
+    },
+    {
+      "y0": 4500,
+      "y1": 4866,
+      "pct": 6.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.34,
+    "differingPixels": 6037,
+    "compared": {
+      "width": 360,
+      "height": 4868,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 914,
+        "shift": 2,
+        "cumulative": 2
+      },
+      {
+        "y": 3558,
+        "shift": -1,
+        "cumulative": 1
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 3,
+    "insertedRows": 2,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 6.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.4,
+        "unaligned": 1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.9,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 4500,
+        "y1": 4866,
+        "pct": 0,
+        "unaligned": 6.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 49,
+    "totalShift": 3,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "caaf79a926bb9187",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "a69e8ca27101b9bb",
+      "instruments": "5014c7b0f991df80",
+      "page content": "59ea90dd02335423",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 2,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 0,
+          "textNodes": 77,
+          "controls": 63,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.ev-resources-person-bio",
+            "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+            "text": "heather gates has more than 35 years of experience working i",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-person-image",
+            "path": "div.ev-resources-people-track > div.ev-resources-person > div.ev-resources-person-image > a",
+            "text": "",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-people-viewport",
+            "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#stuart-rubin > a",
+            "text": "stuart rubin",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-people-viewport",
+            "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#stuart-rubin > a",
+            "text": "stuart rubin",
+            "cutMin": 73,
+            "cutMax": 73
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-people-viewport",
+            "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-title > p",
+            "text": "deloitte - global",
+            "cutMin": 81,
+            "cutMax": 81
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 2,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 6,
+          "offPage": 5,
+          "textNodes": 79,
+          "controls": 62,
+          "total": 1
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:42:27.106Z"
+  }
+}

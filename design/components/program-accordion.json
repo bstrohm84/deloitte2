@@ -1,0 +1,47 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-accordion",
+  "title": "Program accordion",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".program-accordion-item",
+      "description": "one panel"
+    },
+    {
+      "part": "button",
+      "selector": ".program-accordion-button",
+      "description": "head toggling the panel"
+    },
+    {
+      "part": "panel",
+      "selector": ".program-accordion-panel",
+      "description": "collapsible content"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "of": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "content",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

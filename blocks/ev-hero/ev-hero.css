@@ -1,0 +1,46 @@
+/* hero image (live image--hero): full-bleed, 200px cover; 376px from 768 */
+.ev-hero .ev-hero-image img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.ev-hero .ev-hero-image-extra,
+.ev-hero .ev-hero-image-desktop,
+.ev-hero .ev-hero-image-tablet {
+  display: none;
+}
+
+.ev-hero .ev-hero-image-mobile {
+  display: block;
+}
+
+@media (width >= 768px) {
+  .ev-hero .ev-hero-image img {
+    height: 376px;
+  }
+
+  .ev-hero .ev-hero-image-mobile {
+    display: none;
+  }
+
+  .ev-hero .ev-hero-image-desktop,
+  .ev-hero .ev-hero-image-tablet {
+    display: block;
+  }
+
+  .ev-hero .ev-hero-image-desktop:has(+ .ev-hero-image-tablet) {
+    display: none;
+  }
+}
+
+@media (width >= 1024px) {
+  .ev-hero .ev-hero-image-desktop:has(+ .ev-hero-image-tablet) {
+    display: block;
+  }
+
+  .ev-hero .ev-hero-image-tablet {
+    display: none;
+  }
+}

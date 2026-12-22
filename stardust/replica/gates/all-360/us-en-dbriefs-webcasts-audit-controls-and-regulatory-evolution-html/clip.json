@@ -1,0 +1,97 @@
+{
+ "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution",
+ "at": "2026-12-19T17:41:00.488Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 2,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 5,
+  "offPage": 0,
+  "textNodes": 71,
+  "controls": 60,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT CLAMPED",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.ev-resources-person-bio",
+   "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+   "text": "scott is a managing director in deloitte’s audit & assurance",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": null,
+   "path": "div.ev-body.block > div.ev-body-text > ul > li",
+   "text": "practical approaches to internal control over financial repo",
+   "cutMin": 9,
+   "cutMax": 9
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ev-resources-person-image",
+   "path": "div.ev-resources-people-track > div.ev-resources-person > div.ev-resources-person-image > a",
+   "text": "",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ev-resources-people-viewport",
+   "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#erdi-themelko > a",
+   "text": "erdi themelko",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ev-resources-people-viewport",
+   "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#erdi-themelko > a",
+   "text": "erdi themelko",
+   "cutMin": 87,
+   "cutMax": 87
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ev-resources-people-viewport",
+   "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-title > p",
+   "text": "deloitte - united states",
+   "cutMin": 126,
+   "cutMax": 126
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 2,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 5,
+   "textNodes": 73,
+   "controls": 59,
+   "total": 1
+  }
+ }
+}

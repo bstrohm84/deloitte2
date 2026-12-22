@@ -1,0 +1,32 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-breadcrumb",
+  "title": "Program breadcrumb",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "trail",
+      "selector": ".program-breadcrumb-nav",
+      "description": "breadcrumb nav holding the authored list"
+    }
+  ],
+  "properties": [
+    {
+      "name": "links",
+      "type": "list",
+      "required": true,
+      "part": "trail",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

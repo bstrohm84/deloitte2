@@ -1,20 +1,221 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* footer — deloitte.com footer. Lifted from the gated prototype (canon.css), mobile first. */
+/* stylelint-disable no-descending-specificity */
+.footer .site-footer {
+  background: var(--c-black);
+  color: var(--c-grey-1);
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+.footer .site-footer-inner {
+  box-sizing: border-box;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
 }
 
-footer .footer p {
-  margin: 0;
+.footer .site-footer-top {
+  padding: 80px 0 64px;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+.footer .site-footer-title {
+  margin-bottom: 32px;
+  color: var(--c-grey-bg);
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.footer .site-footer-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 56px 0;
+}
+
+.footer .site-footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 40px 80px;
+  font-weight: 300;
+}
+
+.footer .site-footer-primary li {
+  margin-bottom: 16px;
+  font-size: 22px;
+  line-height: 33px;
+}
+
+.footer .site-footer-primary li:last-child {
+  margin-bottom: 0;
+}
+
+.footer .site-footer-col {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-start;
+  width: auto;
+}
+
+.footer .site-footer-col h4 {
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.footer .site-footer-col li {
+  margin-bottom: 16px;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.footer .site-footer-col li a {
+  line-height: 21px;
+}
+
+.footer .site-footer-col li:last-child {
+  margin-bottom: 0;
+}
+
+.footer .site-footer-col .icon-external-link {
+  margin-left: 4px;
+  font-size: 14px;
+}
+
+.footer .site-footer-social {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 40px;
+}
+
+.footer .site-footer-social-box {
+  width: 184px;
+}
+
+.footer .site-footer-social h5 {
+  margin-bottom: 11px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.footer .site-footer-social ul {
+  display: flex;
+  gap: 16px;
+  line-height: 24px;
+}
+
+.footer .site-footer-social a {
+  display: block;
+  width: 24px;
+  height: 24px;
+  overflow: hidden;
+  font-size: 0;
+}
+
+.footer .site-footer-social i {
+  font-size: 24px;
+  line-height: 24px;
+}
+
+.footer .site-footer-bottom {
+  padding: 24px 0;
+  background: var(--c-white);
+  color: var(--c-black);
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.footer .site-footer-bottom .site-footer-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.footer .site-footer-legal {
+  max-width: none;
+  padding-bottom: 32px;
+}
+
+.footer .site-footer-sponsor {
+  display: flex;
+  justify-content: flex-end;
+  width: auto;
+}
+
+.footer .site-footer-legal ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin: 0 0 24px;
+  font-weight: 600;
+}
+
+.footer .site-footer-legal li {
+  line-height: 18px;
+}
+
+.footer .site-footer-legal .icon-external-link {
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+.footer .site-footer-legal p {
+  margin-bottom: 12px;
+}
+
+.footer .site-footer-legal p a {
+  color: var(--c-link);
+}
+
+@media (width >= 768px) {
+  .footer .site-footer-title {
+    font-size: 40px;
   }
+
+  .footer .site-footer-wrap {
+    gap: 40px 0;
+  }
+
+  .footer .site-footer-links {
+    flex-direction: row;
+  }
+
+  .footer .site-footer-primary li {
+    font-size: 24px;
+    line-height: 36px;
+  }
+
+  .footer .site-footer-col {
+    align-self: auto;
+    width: 144px;
+  }
+
+  .footer .site-footer-col h4 {
+    font-size: 24px;
+  }
+
+  .footer .site-footer-social {
+    justify-content: flex-end;
+    margin-top: 0;
+  }
+
+  .footer .site-footer-bottom .site-footer-inner {
+    flex-direction: row;
+  }
+
+  .footer .site-footer-legal {
+    max-width: 664px;
+    padding-bottom: 0;
+  }
+
+  .footer .site-footer-legal ul {
+    margin-bottom: 16px;
+  }
+
+  .footer .site-footer-sponsor {
+    width: 664px;
+  }
+}
+
+.footer .site-footer em {
+  font-style: normal;
 }

@@ -1,0 +1,718 @@
+{
+  "generatedAt": "2026-12-19T20:26:36.445Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.deloitte.com/us/en.html",
+    "liveHost": "main--9ca42fe4--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 65,
+    "prototyped": 65,
+    "deployed": 65,
+    "optimised": 65
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 65
+  },
+  "pages": [
+    {
+      "slug": "au-en-html",
+      "path": "/au/en",
+      "stage": "optimised",
+      "templateId": "landing",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "global-en-insights-html",
+      "path": "/global/en/insights",
+      "stage": "optimised",
+      "templateId": "insights",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-html",
+      "path": "/us/en",
+      "stage": "optimised",
+      "templateId": "us-en-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-about-html",
+      "path": "/us/en/about",
+      "stage": "optimised",
+      "templateId": "landing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-about-sponsorships-html",
+      "path": "/us/en/about/sponsorships",
+      "stage": "optimised",
+      "templateId": "landing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-alliances-html",
+      "path": "/us/en/alliances",
+      "stage": "optimised",
+      "templateId": "landing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-careers-career-pathways-html",
+      "path": "/us/en/careers/career-pathways",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+      "path": "/us/en/careers/deloitte-open-talent-faqs",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-careers-executive-jobs-html",
+      "path": "/us/en/careers/executive-jobs",
+      "stage": "optimised",
+      "templateId": "us-en-careers-executive-jobs-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-careers-internships-html",
+      "path": "/us/en/careers/internships",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+      "path": "/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+      "path": "/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+      "path": "/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+      "path": "/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+      "path": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+      "path": "/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+      "path": "/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+      "path": "/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "path": "/us/en/dbriefs-webcasts/dbriefs-cpe-information",
+      "stage": "optimised",
+      "templateId": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "path": "/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+      "path": "/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+      "path": "/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+      "path": "/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+      "path": "/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+      "path": "/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+      "path": "/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+      "path": "/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+      "path": "/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+      "path": "/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+      "path": "/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+      "path": "/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+      "path": "/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+      "path": "/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+      "path": "/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+      "path": "/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+      "path": "/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+      "path": "/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "path": "/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know",
+      "stage": "optimised",
+      "templateId": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+      "path": "/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+      "path": "/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+      "path": "/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+      "path": "/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+      "path": "/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+      "path": "/us/en/dbriefs-webcasts/webcast-help",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+      "path": "/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+      "path": "/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-events-html",
+      "path": "/us/en/events",
+      "stage": "optimised",
+      "templateId": "listing",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+      "path": "/us/en/events/legals-role-in-the-race-to-embrace-genai",
+      "stage": "optimised",
+      "templateId": "article",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-industries-html",
+      "path": "/us/en/industries",
+      "stage": "optimised",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-insights-industry-html",
+      "path": "/us/en/insights/industry",
+      "stage": "optimised",
+      "templateId": "insights",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-insights-multimedia-html",
+      "path": "/us/en/insights/multimedia",
+      "stage": "optimised",
+      "templateId": "insights",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-insights-research-centers-html",
+      "path": "/us/en/insights/research-centers",
+      "stage": "optimised",
+      "templateId": "us-en-insights-research-centers-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-insights-topics-html",
+      "path": "/us/en/insights/topics",
+      "stage": "optimised",
+      "templateId": "insights",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-issues-generative-ai-html",
+      "path": "/us/en/issues/generative-ai",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-legal-accessibility-statement-html",
+      "path": "/us/en/legal/accessibility-statement",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-legal-deloitte-ethics-contacts-html",
+      "path": "/us/en/legal/deloitte-ethics-contacts",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-legal-global-report-legal-html",
+      "path": "/us/en/legal/global-report-legal",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-legal-predictrisk-privacy-notice-html",
+      "path": "/us/en/legal/predictrisk-privacy-notice",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+      "path": "/us/en/legal/sustainability-fusion-framework-terms-of-use",
+      "stage": "optimised",
+      "templateId": "static",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-offices-html",
+      "path": "/us/en/offices",
+      "stage": "optimised",
+      "templateId": "us-en-offices-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-our-thinking-html",
+      "path": "/us/en/our-thinking",
+      "stage": "optimised",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-products-converge-html",
+      "path": "/us/en/products/converge",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-products-mobility-advantage-html",
+      "path": "/us/en/products/mobility-advantage",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-services-html",
+      "path": "/us/en/services",
+      "stage": "optimised",
+      "templateId": "us-en-services-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "us-en-what-we-do-case-studies-collection-html",
+      "path": "/us/en/what-we-do/case-studies-collection",
+      "stage": "optimised",
+      "templateId": "listing",
+      "isTemplate": false,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "article",
+      "archetype": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+      "pageCount": 32,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 32
+      }
+    },
+    {
+      "id": "insights",
+      "archetype": "global-en-insights-html",
+      "pageCount": 4,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 4
+      }
+    },
+    {
+      "id": "landing",
+      "archetype": "au-en-html",
+      "pageCount": 4,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 4
+      }
+    },
+    {
+      "id": "listing",
+      "archetype": "us-en-events-html",
+      "pageCount": 4,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 4
+      }
+    },
+    {
+      "id": "program",
+      "archetype": "us-en-careers-career-pathways-html",
+      "pageCount": 6,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 6
+      }
+    },
+    {
+      "id": "static",
+      "archetype": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "pageCount": 8,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 8
+      }
+    },
+    {
+      "id": "us-en-careers-executive-jobs-html",
+      "archetype": "us-en-careers-executive-jobs-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "archetype": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "archetype": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "us-en-html",
+      "archetype": "us-en-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "us-en-insights-research-centers-html",
+      "archetype": "us-en-insights-research-centers-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "us-en-offices-html",
+      "archetype": "us-en-offices-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "us-en-services-html",
+      "archetype": "us-en-services-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 31,
+    "converted": 31
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": null
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      42,
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 39
+    },
+    "byAutofix": {}
+  }
+}

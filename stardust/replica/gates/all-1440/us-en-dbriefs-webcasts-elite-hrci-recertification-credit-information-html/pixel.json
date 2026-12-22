@@ -1,0 +1,258 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4026,
+    "mode": "overlap"
+  },
+  "heightDelta": 71,
+  "differingPixels": 301594,
+  "pct": 5.2,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 10.52,
+  "textBoxes": 112,
+  "textPixels": 752418,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.8
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 14.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 15.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4026,
+      "pct": 3.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.8,
+    "differingPixels": 165986,
+    "compared": {
+      "width": 1440,
+      "height": 4112,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1059,
+        "shift": -10,
+        "cumulative": -10
+      },
+      {
+        "y": 1142,
+        "shift": -40,
+        "cumulative": -50
+      },
+      {
+        "y": 1489,
+        "shift": -35,
+        "cumulative": -85
+      },
+      {
+        "y": 3065,
+        "shift": 15,
+        "cumulative": -70
+      },
+      {
+        "y": 3801,
+        "shift": -1,
+        "cumulative": -71
+      }
+    ],
+    "maxOffset": 85,
+    "totalShift": 101,
+    "insertedRows": 15,
+    "deletedRows": 86,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 12.2,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.9,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1.3,
+        "unaligned": 2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 3,
+        "unaligned": 14.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.6,
+        "unaligned": 15.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4097,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 41,
+    "totalShift": 101,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 101px total — −10px at y=1059, −40px at y=1142, −35px at y=1489, +15px at y=3065, −1px at y=3801 (bound 41px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "26d9e3ab2a3aadbe",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "9e197b4b0e88d072",
+      "instruments": "5014c7b0f991df80",
+      "page content": "716cf73592c98764",
+      "shared code": "75d6b134435910fb",
+      "block static-band": "6ee749e6389519fa",
+      "block static-fab": "2977187482e8f935",
+      "block static-feedback": "e1d090d6424b043d",
+      "block static-hero": "58d09bb0652fdedb",
+      "block static-sticky": "b4168c2ff37b1b65",
+      "block static-text": "e9cbbdd2a9223fc2",
+      "block static-title": "cee08417aee04e1a"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 84,
+          "controls": 57,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 1,
+          "textNodes": 85,
+          "controls": 56,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:24:20.722Z"
+  }
+}

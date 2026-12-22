@@ -1,0 +1,460 @@
+/* program-columns — live container rows (text beside media, icon features, people), mobile first */
+/* stylelint-disable no-descending-specificity -- variants are scoped by the block class, order is by variant */
+.program-columns {
+  box-sizing: border-box;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 24px 0;
+}
+
+.program-columns-row {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.program-columns-col {
+  min-width: 0;
+}
+
+.program-columns-media {
+  line-height: 0;
+}
+
+.program-columns-media img {
+  width: 100%;
+  height: auto;
+}
+
+.program-columns-text h2 {
+  margin: 0 0 24px;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+
+.program-columns-text a.button:any-link:has(strong),
+.program-columns-text strong > a.button:any-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: #007cb0;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+  text-align: left;
+}
+
+/* media-right / poster: text column, media column (the media leads below 1024 px) */
+.program-columns.media-right:not(.loose) .program-columns-media {
+  order: -1;
+}
+
+.program-columns-text p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.program-columns.poster .program-columns-text h4 {
+  margin: 0 0 24px;
+  font-size: 22.864px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.program-columns.poster .program-columns-text p {
+  margin-bottom: 16px;
+}
+
+/* panel: background image band, white panel of icon items on the right */
+.program-columns.panel {
+  position: relative;
+  max-width: none;
+  padding: 0;
+}
+
+.program-columns.panel .program-columns-media {
+  position: absolute;
+  inset: 0;
+}
+
+.program-columns.panel .program-columns-media img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.program-columns.panel .program-columns-text {
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 24px;
+  align-content: start;
+  position: relative;
+  margin: 300px 24px 0;
+  padding: 24px;
+  background: #fff;
+}
+
+.program-columns.panel .program-columns-text :not(p:has(img) ~ *, p:has(img)) {
+  grid-column: 1 / -1;
+}
+
+.program-columns.panel .program-columns-text p:has(img) {
+  margin: 0 0 16px;
+  line-height: 0;
+}
+
+.program-columns.panel .program-columns-text p:has(img) img {
+  width: 126px;
+  height: auto;
+}
+
+.program-columns.panel h5 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* image-left: picture first, text beside it */
+.program-columns.image-left {
+  padding: 0 20px;
+}
+
+.program-columns.image-left .program-columns-text p {
+  margin-bottom: 16px;
+}
+
+/* locations: picture left, a small title and a button further down on the right */
+.program-columns.locations {
+  padding-bottom: 80px;
+}
+
+.program-columns-wrapper:has(.program-columns.locations) {
+  padding-bottom: 145px;
+}
+
+.program-columns.locations h4 {
+  margin: 0 0 24px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+}
+
+/* labelled: a narrow label column, then the content columns */
+.program-columns.labelled {
+  padding: 80px 20px 0;
+}
+
+.program-columns.labelled .program-columns-first h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.program-columns.labelled .program-columns-first img {
+  width: 209px;
+  height: auto;
+}
+
+.program-columns.labelled .program-columns-text p {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.program-columns.labelled.icons .program-columns-text p,
+.program-columns.labelled.people .program-columns-text p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.program-columns.icons .program-columns-text p:has(img) {
+  margin-bottom: 16px;
+  line-height: 0;
+}
+
+.program-columns.icons .program-columns-text img {
+  width: 48px;
+  height: 48px;
+}
+
+.program-columns.icons h5 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-columns.people .program-columns-text {
+  display: grid;
+  grid-template-columns: 102px 1fr;
+  column-gap: 16px;
+  align-content: start;
+}
+
+.program-columns.people .program-columns-text :not(p:has(img)) {
+  grid-column: 2;
+}
+
+.program-columns.people .program-columns-text p:has(img) {
+  grid-row: span 4;
+  margin: 0;
+  line-height: 0;
+}
+
+.program-columns.people .program-columns-text img {
+  width: 102px;
+  height: 102px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.program-columns.people h4 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22.5px;
+}
+
+.program-columns.people .program-columns-text p {
+  margin: 0 0 4px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+@media (width >= 768px) {
+  .program-columns {
+    padding: 64px 56px 0;
+  }
+
+  .program-columns-text h2 {
+    font-size: 40px;
+  }
+
+  .program-columns-text p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .program-columns.media-right .program-columns-text h2 {
+    margin-bottom: 48px;
+  }
+
+  .program-columns.panel {
+    min-height: 1556px;
+  }
+
+  /* the live band is a fixed (parallax) background: the picture stays put, the band clips it */
+  .program-columns.panel .program-columns-text p:has(img) {
+    grid-row: span 2;
+  }
+
+  .program-columns.panel .program-columns-text p:has(img) img {
+    width: 100%;
+  }
+
+  .program-columns.panel .program-columns-media {
+    display: block;
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0);
+  }
+
+  .program-columns.panel .program-columns-media img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+  }
+
+  .program-columns.panel .program-columns-row {
+    display: block;
+  }
+
+  .program-columns.panel .program-columns-text {
+    position: absolute;
+    right: 56px;
+    box-sizing: border-box;
+    margin: 0;
+    width: 598px;
+    top: 130px;
+    padding: 30px 54px 40px 26px;
+    grid-template-columns: 126px 1fr;
+  }
+}
+
+@media (width >= 1024px) {
+  .program-columns-row {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .program-columns.media-right .program-columns-text {
+    flex: 0 0 553px;
+  }
+
+  .program-columns.media-right .program-columns-text p {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .program-columns.media-right .program-columns-media {
+    flex: 0 1 664px;
+  }
+
+  .program-columns.media-right:not(.loose) .program-columns-media {
+    order: 0;
+  }
+
+  .program-columns.media-right.loose .program-columns-media {
+    flex: 0 1 553px;
+  }
+
+  .program-columns.poster .program-columns-row {
+    align-items: center;
+  }
+
+  .program-columns.poster .program-columns-text {
+    flex: 0 0 489px;
+  }
+
+  .program-columns.poster .program-columns-media {
+    flex: 0 1 775px;
+  }
+
+  .program-columns.image-left .program-columns-row {
+    gap: 64px;
+    justify-content: flex-start;
+  }
+
+  .program-columns.image-left .program-columns-media {
+    flex: 0 0 700px;
+  }
+
+  .program-columns.image-left .program-columns-text {
+    flex: 0 1 595px;
+  }
+
+  .program-columns.locations {
+    padding: 80px 56px;
+  }
+
+  .program-columns.locations .program-columns-row {
+    gap: 136px;
+  }
+
+  .program-columns.locations .program-columns-media {
+    flex: 0 0 596px;
+  }
+
+  .program-columns.locations .program-columns-text {
+    flex: 0 1 525px;
+    padding-top: 98px;
+  }
+
+  .program-columns.labelled .program-columns-row {
+    justify-content: flex-start;
+  }
+
+  .program-columns.labelled .program-columns-first {
+    flex: 0 0 209px;
+  }
+
+  .program-columns.labelled .program-columns-text {
+    flex: 0 1 545px;
+  }
+
+  .program-columns.labelled .program-columns-second {
+    flex: 0 1 437px;
+    margin-right: 115px;
+  }
+
+  .program-columns.labelled.icons .program-columns-col {
+    flex: 0 1 342px;
+    margin: 0 0 0 28px;
+  }
+
+  .program-columns.labelled.icons .program-columns-first {
+    flex: 0 0 209px;
+    margin: 0;
+  }
+
+  .program-columns.labelled.people .program-columns-col {
+    flex: 0 1 520px;
+    margin: 0 0 0 16px;
+  }
+
+  .program-columns.labelled.people .program-columns-first {
+    flex: 0 0 209px;
+    margin: 0 40px 0 0;
+  }
+}
+
+@media (width >= 1024px) {
+  .program-columns.image-left {
+    min-height: 600px;
+  }
+}
+
+/* poster band — the video poster on a pale green band (live cmp-video, theme green) */
+.program-columns-wrapper:has(.program-columns.poster) {
+  margin-top: 56px;
+  background: #f2ffef;
+}
+
+.program-columns.poster {
+  padding-bottom: 40px;
+}
+
+@media (width >= 768px) {
+  .program-columns.poster {
+    padding: 120px 56px 64px;
+  }
+
+  .program-columns.media-right.loose {
+    padding-top: 80px;
+  }
+}
+
+/* social connections (live profile-promo icons): a 24px icon link, the authored label kept in
+   a screen-reader span (the live sr-only text) */
+.program-columns.people .program-columns-social {
+  display: inline-block;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #000;
+  vertical-align: middle;
+}
+
+.program-columns.people .program-columns-social::before {
+  content: 'in';
+  position: absolute;
+  inset: 0;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+}
+
+.program-columns.people .program-columns-social[href*="twitter.com"]::before {
+  content: 'X';
+}
+
+.program-columns.people .program-columns-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

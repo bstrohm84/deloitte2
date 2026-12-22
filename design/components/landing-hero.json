@@ -1,0 +1,71 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "landing-hero",
+  "title": "Landing hero",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "gradient",
+      "class": "gradient"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".landing-hero-media",
+      "description": "background picture(s) and looping video"
+    },
+    {
+      "part": "overlay",
+      "selector": ".landing-hero-overlay",
+      "description": "gradient over the media"
+    },
+    {
+      "part": "text",
+      "selector": ".landing-hero-text",
+      "description": "title, subtitle, lede, CTAs"
+    },
+    {
+      "part": "actions",
+      "selector": ".landing-hero-actions",
+      "description": "CTA row"
+    }
+  ],
+  "properties": [
+    {
+      "name": "video",
+      "type": "link",
+      "part": "media",
+      "description": "paragraph with a link to an .mp4 (muted autoplay loop)"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "media",
+      "description": "background picture; a second is the narrow crop"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "text"
+    },
+    {
+      "name": "subtitle",
+      "type": "text",
+      "part": "text"
+    },
+    {
+      "name": "lede",
+      "type": "richtext",
+      "part": "text"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "actions"
+    }
+  ]
+}

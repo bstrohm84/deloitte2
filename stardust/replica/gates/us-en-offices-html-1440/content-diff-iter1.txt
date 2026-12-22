@@ -1,0 +1,3 @@
+[live-session] waiting to pace live navigations to www.deloitte.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 936 ms
+run-capped: content-diff us-en-offices-html@1440 exceeded 2400s — killed (exit 124). Instrument deadline, not a measurement: re-run; pass a longer --timeout only for a legitimately huge page.
+content-diff error: page.evaluate: Target page, context or browser has been closed

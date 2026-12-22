@@ -1,0 +1,19 @@
+/* program-feedback — live feedback slot: hidden banner, 0 px tall, keeps its bottom margin */
+.program-feedback-wrapper {
+  box-sizing: border-box;
+  max-width: 1012px;
+  height: 0;
+  margin: 0 auto 40px;
+  padding: 0 24px;
+}
+
+.program-feedback-banner[hidden] {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .program-feedback-wrapper {
+    margin-bottom: 80px;
+    padding: 0 56px;
+  }
+}

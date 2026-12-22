@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "finding": "state-missing@1440 search [type]",
+      "class": "owner",
+      "reason": "Typeahead suggestions on the source come from the ds-oe-search web component's first-party search backend (stardust/first-page/dynamics/dynamic-features.generated-plan.md row 3: 'Search (ds-oe-search web component) — embed-passthrough → search page link; owner decision on the search backend'). The prototype's search panel opens, takes focus and submits GET to /us/en/search-results.html?qr={q} as on the source, but static suggestions would be invented content. Only the site owner can choose and connect a suggestion backend."
+    },
+    {
+      "finding": "state-missing@390 search [type]",
+      "class": "owner",
+      "reason": "Same as state-missing@1440 search [type]: the 5 suggestions the source shows for 'what' come from the ds-oe-search backend (dynamics plan row 3, an owner decision on the search backend). The build's search panel opens, takes focus and submits to /us/en/search-results.html?qr={q}; it has no suggestion source, and suggestions cannot be authored verbatim."
+    }
+  ]
+}

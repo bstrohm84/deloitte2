@@ -1,0 +1,474 @@
+/* Deloitte Insights (DI) footer + "My Deloitte" subscribe banner. Mobile-first; scoped under
+   footer .footer. Values lifted from the gated prototype (shared/…-di-chrome.css). */
+
+footer .footer > .di-footer-wrap {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  background: var(--di-ink);
+}
+
+footer .footer :is(.di-footer-wrap, .di-subscribe) *,
+footer .footer :is(.di-footer-wrap, .di-subscribe) *::before,
+footer .footer :is(.di-footer-wrap, .di-subscribe) *::after {
+  box-sizing: border-box;
+}
+
+footer .footer :is(.di-footer-wrap, .di-subscribe) :is(h1, h2, h3, h4, h5, h6, p, ul, li) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+footer .footer :is(.di-footer-wrap, .di-subscribe) a {
+  text-decoration: none;
+}
+
+footer .footer :is(.di-footer-wrap, .di-subscribe) button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+footer .footer :is(.di-footer-wrap, .di-subscribe) img {
+  display: inline;
+  max-width: none;
+}
+
+footer .footer .di-icon {
+  font-family: 'DI Dcom-EDE', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  text-transform: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+footer .footer .di-icon::before {
+  display: inline-block;
+}
+
+footer .footer .di-icon-arrow-right::before { content: '\e899'; }
+footer .footer .di-icon-facebook::before { content: '\f09a'; }
+footer .footer .di-icon-linkedin::before { content: '\f0e1'; }
+footer .footer .di-icon-twitter::before { content: '\f099'; }
+footer .footer .di-icon-youtube::before { content: '\e948'; }
+footer .footer .di-icon-instagram::before { content: '\f16d'; }
+
+footer .footer .di-audible {
+  position: absolute;
+  left: -999em;
+}
+
+/* ---------- footer ---------- */
+footer .footer .di-footer {
+  color: #fff;
+  font-family: var(--di-cond);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+footer .footer .di-footer-top {
+  padding: 32px 0 0;
+}
+
+footer .footer .di-footer-cols {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1292px;
+  margin: 0 auto;
+  padding: 0 16px;
+  font-weight: 300;
+}
+
+footer .footer .di-footer-col {
+  position: relative;
+  width: 100%;
+  margin: 32px 0 0;
+  padding: 0;
+}
+
+footer .footer .di-footer-col::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  border-top: 1px solid var(--di-grey);
+}
+
+footer .footer .di-footer-col-about {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0;
+}
+
+footer .footer .di-footer-col-about::before,
+footer .footer .di-footer-col-about::after {
+  display: none;
+}
+
+footer .footer .di-footer p {
+  margin: 0 0 32px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 22.5px;
+}
+
+footer .footer .di-footer p a {
+  color: #fff;
+}
+
+footer .footer .di-footer :is(h2, h3, h4, h5, h6) {
+  margin: 10px 0 20px;
+  color: #fff;
+  font-family: var(--di-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  text-transform: uppercase;
+}
+
+footer .footer .di-footer-col li {
+  margin-bottom: 20px;
+}
+
+footer .footer .di-footer-col li:last-child {
+  margin-bottom: 0;
+}
+
+footer .footer .di-footer-col li a {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.2em;
+}
+
+footer .footer .di-footer .di-footer-social {
+  display: flex;
+  gap: 16px;
+}
+
+footer .footer .di-footer .di-footer-social li {
+  width: 25px;
+  height: 25px;
+  margin: 0;
+  border-radius: 50%;
+  background: #fff;
+  line-height: 25px;
+  text-align: center;
+}
+
+footer .footer .di-footer .di-footer-social a {
+  display: block;
+  color: var(--di-ink);
+  font-size: 16px;
+}
+
+footer .footer .di-footer-social .di-icon {
+  line-height: 25px;
+}
+
+footer .footer .di-footer-logo {
+  display: flex;
+  align-items: center;
+  height: 21px;
+  margin: 10px 0 33px;
+}
+
+footer .footer .di-footer .di-footer-logo a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 2px;
+}
+
+footer .footer .di-footer-logo img {
+  width: auto;
+  height: 13px;
+}
+
+footer .footer .di-footer-logo .di-icon {
+  display: inline-block;
+  padding-left: 8px;
+  color: #fff;
+  font-size: 10px;
+}
+
+footer .footer .di-footer-bottom {
+  position: relative;
+  padding: 32px 12px;
+}
+
+footer .footer .di-footer-bottom::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  width: calc(100% - 40px);
+  border-top: 1px solid var(--di-grey);
+}
+
+footer .footer .di-footer .di-footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  max-width: var(--di-max);
+  margin: 2px 0 0;
+  padding: 0 16px;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+footer .footer .di-footer .di-footer-legal li {
+  position: relative;
+  padding: 0 16px 16px 0;
+}
+
+footer .footer .di-footer-legal li:not(:last-of-type)::after {
+  content: '';
+  display: inline-block;
+  width: 1px;
+  height: 100%;
+  margin-left: calc(16px + 0.2em);
+  background: var(--di-line);
+  vertical-align: middle;
+}
+
+footer .footer .di-footer .di-footer-legal a {
+  color: var(--di-line);
+}
+
+/* ---------- "My Deloitte" subscribe banner (fixed bottom bar) ---------- */
+footer .footer .di-subscribe {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  z-index: 999;
+  display: none;
+  width: 100%;
+  padding: 16px 0;
+  background: #e6ffff;
+  color: var(--di-ink);
+  font-family: var(--di-cond);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+footer .footer .di-subscribe.show {
+  display: block;
+}
+
+footer .footer .di-subscribe-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-width: var(--di-max);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+footer .footer .di-subscribe-col {
+  flex: none;
+  padding: 0;
+}
+
+footer .footer .di-subscribe-more {
+  display: none;
+  flex-direction: column;
+}
+
+footer .footer .di-subscribe.is-active .di-subscribe-more {
+  display: flex;
+}
+
+footer .footer .di-subscribe-col-band {
+  margin-top: 24px;
+  border-right: 0;
+}
+
+footer .footer .di-subscribe-toggle {
+  position: absolute;
+  right: 16px;
+}
+
+footer .footer .di-subscribe-toggle button {
+  color: var(--di-ink);
+  font-size: 16px;
+}
+
+footer .footer .di-subscribe .di-icon-arrow-down::before {
+  content: '\f053';
+  color: var(--di-ink);
+  font-size: 1.5em;
+  transform: rotate(90deg);
+}
+
+footer .footer .di-subscribe.is-active .di-icon-arrow-down::before {
+  transform: rotate(-90deg);
+}
+
+footer .footer .di-subscribe .di-subscribe-title {
+  margin: 0;
+  color: var(--di-ink);
+  font-family: var(--di-cond);
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 38px;
+  letter-spacing: 0.5px;
+}
+
+footer .footer .di-subscribe-title span {
+  font-size: 36px;
+}
+
+footer .footer .di-subscribe p {
+  margin: 0;
+  color: var(--di-ink);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.22em;
+}
+
+footer .footer .di-subscribe .di-subscribe-subtitle {
+  margin-top: 4px;
+}
+
+footer .footer .di-subscribe .di-subscribe-text {
+  min-height: 0;
+  margin-bottom: 8px;
+  font-family: var(--di-serif);
+}
+
+footer .footer .di-subscribe .di-subscribe-link a {
+  color: var(--di-ink);
+  text-decoration: underline;
+}
+
+/* ---------- wider viewports ---------- */
+@media (width >= 769px) {
+  footer .footer .di-footer-top {
+    padding: 40px 0 0;
+  }
+
+  footer .footer .di-footer-cols {
+    flex-wrap: nowrap;
+    padding: 0 56px;
+  }
+
+  footer .footer .di-footer-col {
+    width: 25%;
+    margin: 0;
+    padding: 0 9px 0 13px;
+  }
+
+  footer .footer .di-footer-col::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background: var(--di-line);
+  }
+
+  footer .footer .di-footer-col::after {
+    left: 13px;
+    width: calc(100% - 22px);
+    height: 1px;
+    border-top: 0;
+    background: var(--di-line);
+  }
+
+  footer .footer .di-footer-col-about {
+    padding: 0 9px 0 0;
+  }
+
+  footer .footer .di-footer p {
+    margin-bottom: 18px;
+  }
+
+  footer .footer .di-footer .di-footer-col-about p {
+    margin: 0;
+  }
+
+  footer .footer .di-footer :is(h2, h3, h4, h5, h6) {
+    margin-bottom: 17.5px;
+  }
+
+  footer .footer .di-footer-logo {
+    margin-bottom: 20px;
+  }
+
+  footer .footer .di-footer-bottom {
+    position: static;
+    padding: 40px 0;
+  }
+
+  footer .footer .di-footer-bottom::before {
+    display: none;
+  }
+
+  footer .footer .di-footer .di-footer-legal {
+    justify-content: center;
+    margin: 2px auto;
+    padding: 0;
+  }
+
+  footer .footer .di-footer .di-footer-legal li {
+    padding-bottom: 0;
+  }
+
+  footer .footer .di-subscribe-inner,
+  footer .footer .di-subscribe-more {
+    flex-direction: row;
+  }
+
+  footer .footer .di-subscribe-col {
+    flex: 0 0 calc(100% / 3);
+    padding-left: 16px;
+  }
+
+  footer .footer .di-subscribe-col-intro {
+    padding: 0 20px 0 16px;
+  }
+
+  footer .footer .di-subscribe-more {
+    flex: 0 0 calc(200% / 3);
+  }
+
+  footer .footer .di-subscribe-more .di-subscribe-col {
+    flex: 0 0 50%;
+  }
+
+  footer .footer .di-subscribe-col-band {
+    margin-top: 0;
+    border-right: 1px solid var(--di-line);
+  }
+
+  footer .footer .di-subscribe .di-subscribe-title {
+    font-size: 22px;
+  }
+
+  footer .footer .di-subscribe .di-subscribe-text {
+    min-height: 43px;
+    margin-bottom: 30px;
+  }
+}
+
+/* the DI content width steps up (live: .cmp-di-footer .content-width-di @min-width 1441px) */
+@media (width >= 1441px) {
+  footer .footer > .di-footer-wrap,
+  footer .footer .di-subscribe {
+    --di-max: 1574px;
+  }
+
+  footer .footer .di-footer-cols {
+    max-width: 1686px;
+  }
+}

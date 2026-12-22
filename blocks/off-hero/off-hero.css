@@ -1,0 +1,214 @@
+/* off-hero — lifted from the gated prototype (.ol-hero / .ol-stats / .ol-primary), mobile first */
+.off-hero {
+  background-image: var(--off-bg-sm);
+  background-position: bottom right;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.off-hero .off-hero-media {
+  display: none;
+}
+
+.off-hero .off-hero-inner {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1512px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.off-hero .off-hero-row {
+  display: flow-root;
+}
+
+.off-hero .off-hero-col {
+  float: left;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0 14px;
+}
+
+.off-hero .off-hero-col-intro {
+  margin-top: 64px;
+}
+
+.off-hero .off-hero-intro h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.off-hero .off-hero-intro p {
+  margin: 0 0 24px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.off-hero .off-hero-col-numbers {
+  margin: 64px 0 0 16.6667%;
+  padding: 0 28px;
+}
+
+.off-hero .off-hero-stats {
+  display: flex;
+  flex-direction: column;
+  float: right;
+}
+
+.off-hero .off-hero-stat {
+  position: relative;
+  padding: 8px 0;
+  border-bottom: 1px solid #bbbcbc;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.off-hero .off-hero-stat:last-child {
+  border: 0;
+}
+
+.off-hero .off-hero-stat-num,
+.off-hero .off-hero-stat-label {
+  font-weight: 600;
+  text-align: right;
+}
+
+.off-hero .off-hero-stat p {
+  margin: 0;
+}
+
+.off-hero .off-hero-stat-num {
+  font-size: 70px;
+  line-height: 70px;
+}
+
+.off-hero .off-hero-stat-label {
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.off-hero .off-hero-col-promo {
+  margin-bottom: 144px;
+}
+
+.off-hero .off-hero-primary {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  margin: 0 0 144px;
+  padding: 32px;
+  border-radius: 16px;
+  background: #f7f7f7;
+}
+
+.off-hero .off-hero-primary-title {
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: normal;
+  text-align: center;
+}
+
+.off-hero .off-hero-primary-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  font: inherit;
+}
+
+.off-hero .off-hero-slide > * {
+  display: flow-root;
+}
+
+.off-hero .off-hero-slide address {
+  font-style: normal;
+}
+
+.off-hero .off-hero-slide p {
+  margin: 0 0 16px;
+}
+
+@media (width >= 768px) {
+  .off-hero {
+    background-image: var(--off-bg-md);
+    background-position: bottom center;
+    background-size: 120%;
+  }
+
+  .off-hero .off-hero-inner {
+    padding: 0 56px;
+  }
+
+  .off-hero .off-hero-col-intro {
+    width: 58.3333%;
+    margin-top: 96px;
+  }
+
+  .off-hero .off-hero-intro h1 {
+    font-size: 40px;
+  }
+
+  .off-hero .off-hero-col-numbers {
+    width: 25%;
+    margin-top: 96px;
+  }
+
+  .off-hero .off-hero-col-promo {
+    width: 58.3333%;
+    margin-bottom: 176px;
+  }
+
+  .off-hero .off-hero-primary {
+    display: none;
+  }
+
+  .off-hero .off-hero-primary-title {
+    font-size: 20px;
+  }
+}
+
+@media (width >= 1024px) {
+  .off-hero {
+    background-image: var(--off-bg-lg);
+    background-position: bottom right;
+    background-size: cover;
+  }
+
+  .off-hero .off-hero-stats {
+    flex-direction: row;
+  }
+
+  .off-hero .off-hero-stat {
+    padding: 0 38px;
+    border: 0;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .off-hero .off-hero-stat::before {
+    content: '';
+    position: absolute;
+    top: 10%;
+    right: 0;
+    width: 1px;
+    height: 80%;
+    border-right: 1px solid #bbbcbc;
+  }
+
+  .off-hero .off-hero-stat:last-child::before {
+    display: none;
+  }
+
+  .off-hero .off-hero-stat-num,
+  .off-hero .off-hero-stat-label {
+    text-align: center;
+  }
+
+  .off-hero .off-hero-stat:first-child .off-hero-stat-label {
+    text-align: right;
+  }
+
+  .off-hero .off-hero-stat:last-child .off-hero-stat-label {
+    text-align: left;
+  }
+}

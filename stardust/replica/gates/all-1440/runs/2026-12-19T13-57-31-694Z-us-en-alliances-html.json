@@ -1,0 +1,204 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-19T13:57:31.694Z",
+    "stage": "published",
+    "breakpoint": 1440,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.deloitte.com",
+    "eds": "https://main--9ca42fe4--aemcoder.aem.page",
+    "edsHostOverride": "https://main--9ca42fe4--aemcoder.aem.page",
+    "only": [
+      "us-en-alliances-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "us-en-alliances-html",
+      "path": "/us/en/alliances",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 27.47,
+      "textPct": 25.38,
+      "heightDelta": -255,
+      "originH": 6112,
+      "edsH": 6367,
+      "alignedPct": 11.14,
+      "alignedUsed": true,
+      "totalShift": 261,
+      "steps": [
+        {
+          "y": 970,
+          "shift": 2,
+          "cumulative": 2
+        },
+        {
+          "y": 1010,
+          "shift": 4,
+          "cumulative": 6
+        },
+        {
+          "y": 1050,
+          "shift": 4,
+          "cumulative": 10
+        },
+        {
+          "y": 1092,
+          "shift": 2,
+          "cumulative": 12
+        },
+        {
+          "y": 1472,
+          "shift": 52,
+          "cumulative": 64
+        },
+        {
+          "y": 2708,
+          "shift": -2,
+          "cumulative": 62
+        },
+        {
+          "y": 3374,
+          "shift": 56,
+          "cumulative": 118
+        },
+        {
+          "y": 3633,
+          "shift": 18,
+          "cumulative": 136
+        },
+        {
+          "y": 3988,
+          "shift": 66,
+          "cumulative": 202
+        },
+        {
+          "y": 4703,
+          "shift": 16,
+          "cumulative": 218
+        },
+        {
+          "y": 4855,
+          "shift": 30,
+          "cumulative": 248
+        },
+        {
+          "y": 5136,
+          "shift": 8,
+          "cumulative": 256
+        }
+      ],
+      "offsetBound": 61,
+      "offsetTolerance": 305,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 11.14% (unaligned 27.47%) > 10%",
+        "content MISSING 6 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 6,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 7,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-1440/us-en-alliances-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:57.7%",
+        "500-1000:20.8%",
+        "2500-3000:17.1%",
+        "3000-3500:31.4%",
+        "4000-4500:46.3%",
+        "4500-5000:40.3%",
+        "5000-5500:51.6%",
+        "5500-6000:44.6%",
+        "6000-6112:24.2%"
+      ],
+      "error": null
+    }
+  ]
+}

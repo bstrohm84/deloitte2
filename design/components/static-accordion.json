@@ -1,0 +1,54 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-accordion",
+  "title": "Static accordion",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".static-accordion-item",
+      "description": "one collapsible item"
+    },
+    {
+      "part": "head",
+      "selector": ".static-accordion-head",
+      "description": "grey rounded head (231/233/232, 16 radius, 24 padding), plus icon"
+    },
+    {
+      "part": "title",
+      "selector": ".static-accordion-title",
+      "description": "item heading, 20/600"
+    },
+    {
+      "part": "panel",
+      "selector": ".static-accordion-panel",
+      "description": "collapsed rich-text panel"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "of": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true,
+          "part": "title"
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false,
+          "part": "panel"
+        }
+      ]
+    }
+  ]
+}

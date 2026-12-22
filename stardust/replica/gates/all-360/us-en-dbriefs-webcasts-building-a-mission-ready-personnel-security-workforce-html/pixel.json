@@ -1,0 +1,260 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4723,
+    "mode": "overlap"
+  },
+  "heightDelta": 23,
+  "differingPixels": 88364,
+  "pct": 5.2,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.56,
+  "textBoxes": 113,
+  "textPixels": 423913,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 2.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 10.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 1.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 10.8
+    },
+    {
+      "y0": 4500,
+      "y1": 4723,
+      "pct": 12.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.13,
+    "differingPixels": 19270,
+    "compared": {
+      "width": 360,
+      "height": 4748,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 914,
+        "shift": 2,
+        "cumulative": 2
+      },
+      {
+        "y": 1390,
+        "shift": -24,
+        "cumulative": -22
+      },
+      {
+        "y": 3438,
+        "shift": -1,
+        "cumulative": -23
+      }
+    ],
+    "maxOffset": 23,
+    "totalShift": 27,
+    "insertedRows": 2,
+    "deletedRows": 25,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.8,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 7.5,
+        "unaligned": 8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 10.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.9,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 4500,
+        "y1": 4746,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 27,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "5c56c49afb79af88",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "1b4bcc4785b0860a",
+      "instruments": "5014c7b0f991df80",
+      "page content": "f25c64f54cc325e7",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 1,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 64,
+          "controls": 55,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 5,
+          "textNodes": 66,
+          "controls": 54,
+          "total": 1
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:41:21.804Z"
+  }
+}

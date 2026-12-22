@@ -1,0 +1,99 @@
+/* legal accordion (live cmp-accordion, color-surface) in the 900 content column */
+.static-accordion {
+  display: flow-root;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1012px;
+  margin: 0 auto 64px;
+  padding: 0 24px;
+}
+
+.static-accordion .static-accordion-item {
+  margin-bottom: 8px;
+}
+
+.static-accordion .static-accordion-head {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 24px;
+  border-radius: 16px;
+  background: rgb(231 233 232);
+  cursor: pointer;
+}
+
+.static-accordion .static-accordion-title {
+  flex: 1 1 auto;
+  padding-right: 56px;
+}
+
+.static-accordion .static-accordion-title :is(h2, h3, h4, h5, h6, p) {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+/* plus icon (two 24px bars) — the bar across turns the plus into a minus when open */
+.static-accordion .static-accordion-icon {
+  position: absolute;
+  top: 50%;
+  right: 30px;
+  width: 24px;
+  height: 24px;
+  transform: translateY(-50%);
+}
+
+.static-accordion .static-accordion-icon::before,
+.static-accordion .static-accordion-icon::after {
+  content: '';
+  position: absolute;
+  top: 11px;
+  left: 1px;
+  width: 22px;
+  height: 2px;
+  background: var(--c-black);
+}
+
+.static-accordion .static-accordion-icon::after {
+  transform: rotate(90deg);
+}
+
+.static-accordion .static-accordion-open .static-accordion-icon::after {
+  display: none;
+}
+
+.static-accordion .static-accordion-panel {
+  margin-top: 8px;
+  padding: 0 24px 24px;
+  font-size: 18px;
+}
+
+.static-accordion .static-accordion-panel[hidden] {
+  display: none;
+}
+
+.static-accordion .static-accordion-panel p {
+  line-height: 1.5em;
+}
+
+.static-accordion .static-accordion-panel p + * {
+  margin-top: 18px;
+}
+
+.static-accordion .static-accordion-panel a {
+  color: var(--c-link);
+}
+
+@media (width >= 768px) {
+  .static-accordion {
+    padding: 0 56px;
+  }
+
+  .static-accordion .static-accordion-panel {
+    font-size: 20px;
+  }
+
+  .static-accordion .static-accordion-panel p + * {
+    margin-top: 20px;
+  }
+}

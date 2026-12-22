@@ -1,0 +1,9091 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:52:22.496Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/us-en-legal-predictrisk-privacy-notice-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T11:15:15.018Z",
+   "contentHash": "sha256:fd6de1fd423c4aa8194d38f973ff1403573a5c15ab55caa6425484c3804a1e86"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/legal/predictrisk-privacy-notice.html",
+  "at": "2026-12-19T11:15:15.018Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 14365,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-oe-search-bar > div#cmp-advanced-search > button#search-button",
+    "x": 220,
+    "y": 14,
+    "w": 20,
+    "h": 20,
+    "n": 1119,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__user-login > a",
+    "x": 268,
+    "y": 13,
+    "w": 20,
+    "h": 22,
+    "n": 1136,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-580d9017 > h1.cmp-title__text",
+    "x": 24,
+    "y": 96,
+    "w": 312,
+    "h": 86,
+    "n": 1212,
+    "level": 1,
+    "text": "data analytics privacy notice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-580d9017 > h1.cmp-title__text > span",
+    "x": 24,
+    "y": 96,
+    "w": 309,
+    "h": 86,
+    "n": 1213,
+    "text": "Data Analytics Privacy Notice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-page-info > div.cmp-last-updated-title > p",
+    "x": 24,
+    "y": 190,
+    "w": 312,
+    "h": 24,
+    "n": 1217,
+    "text": "Last updated: 20 May 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-button__modal > div#button-f511ba86 > a",
+    "x": 75,
+    "y": 231,
+    "w": 210,
+    "h": 40,
+    "n": 1225,
+    "text": "download the pdf",
+    "href": "/content/dam/assets-zone3/us/en/docs/about/2026/data-analytics-privacy-notice-revised-5-20-2026.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 353,
+    "w": 104,
+    "h": 24,
+    "n": 1235,
+    "text": "introduction",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 398,
+    "w": 185,
+    "h": 24,
+    "n": 1237,
+    "text": "information collection",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 443,
+    "w": 134,
+    "h": 24,
+    "n": 1239,
+    "text": "information use",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 488,
+    "w": 180,
+    "h": 24,
+    "n": 1241,
+    "text": "selling of information",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 533,
+    "w": 182,
+    "h": 24,
+    "n": 1243,
+    "text": "information retention",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 578,
+    "w": 235,
+    "h": 51,
+    "n": 1245,
+    "text": "disclosure of information to third parties",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 650,
+    "w": 221,
+    "h": 51,
+    "n": 1247,
+    "text": "your personal information rights",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 722,
+    "w": 194,
+    "h": 51,
+    "n": 1249,
+    "text": "verification of personal information requests",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 794,
+    "w": 170,
+    "h": 24,
+    "n": 1251,
+    "text": "third party requests",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 839,
+    "w": 230,
+    "h": 51,
+    "n": 1253,
+    "text": "special notices to california residents",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 911,
+    "w": 239,
+    "h": 51,
+    "n": 1255,
+    "text": "washington state consumer health data privacy policy",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 983,
+    "w": 250,
+    "h": 24,
+    "n": 1257,
+    "text": "texas data broker registration",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 1028,
+    "w": 170,
+    "h": 24,
+    "n": 1259,
+    "text": "information security",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 1073,
+    "w": 238,
+    "h": 24,
+    "n": 1261,
+    "text": "children's privacy protection",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 1118,
+    "w": 251,
+    "h": 24,
+    "n": 1263,
+    "text": "changes to our privacy notice",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 1163,
+    "w": 169,
+    "h": 24,
+    "n": 1265,
+    "text": "contact information",
+    "href": "/us/en/legal/predictrisk-privacy-notice.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#introduction > p > b",
+    "x": 24,
+    "y": 1264,
+    "w": 113,
+    "h": 24,
+    "n": 1270,
+    "text": "Introduction"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-d14784df > div#introduction > p",
+    "x": 24,
+    "y": 1308,
+    "w": 312,
+    "h": 1377,
+    "n": 1271,
+    "text": "This Privacy Notice describes how Deloitte ¹ (also referred to below as “we”, “u"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#introduction > p > a",
+    "x": 24,
+    "y": 2281,
+    "w": 230,
+    "h": 24,
+    "n": 1272,
+    "text": "deloitte.com privacy notice",
+    "href": "/us/en/legal/privacy.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#introduction > p > span.small-body-copy",
+    "x": 24,
+    "y": 2709,
+    "w": 289,
+    "h": 76,
+    "n": 1275,
+    "text": "¹ In this notice, “Deloitte” refers to: Deloitte Consulting LLP and Deloitte Fin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > p > b",
+    "x": 24,
+    "y": 2847,
+    "w": 201,
+    "h": 24,
+    "n": 1280,
+    "text": "Information collection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-44342c28 > div#information-collection > p",
+    "x": 24,
+    "y": 2891,
+    "w": 312,
+    "h": 135,
+    "n": 1281,
+    "text": "We may collect the following personal information about you from our current or "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3044,
+    "w": 260,
+    "h": 27,
+    "n": 1283,
+    "text": "Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3089,
+    "w": 260,
+    "h": 27,
+    "n": 1284,
+    "text": "Home address"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3134,
+    "w": 260,
+    "h": 27,
+    "n": 1285,
+    "text": "Email address"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3179,
+    "w": 260,
+    "h": 27,
+    "n": 1286,
+    "text": "Phone number"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3224,
+    "w": 260,
+    "h": 27,
+    "n": 1287,
+    "text": "Age or birth year"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3269,
+    "w": 260,
+    "h": 27,
+    "n": 1288,
+    "text": "Gender"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3314,
+    "w": 260,
+    "h": 27,
+    "n": 1289,
+    "text": "Number of children"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3359,
+    "w": 260,
+    "h": 108,
+    "n": 1290,
+    "text": "Demographic information, such as household composition and marital status"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3485,
+    "w": 260,
+    "h": 162,
+    "n": 1291,
+    "text": "Financial information, such as ownership of credit or debit cards, investment ty"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3665,
+    "w": 260,
+    "h": 54,
+    "n": 1292,
+    "text": "Charitable donation information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3737,
+    "w": 260,
+    "h": 135,
+    "n": 1293,
+    "text": "Academic information, such as institutions attended, standardized test scores, h"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3890,
+    "w": 260,
+    "h": 54,
+    "n": 1294,
+    "text": "Staffing agency status for potential candidates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 3962,
+    "w": 260,
+    "h": 108,
+    "n": 1295,
+    "text": "Due diligence information, related to fraud investigations, business affiliation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 4088,
+    "w": 260,
+    "h": 324,
+    "n": 1296,
+    "text": "Sensitive personal information, such as data relating to racial or ethnic origin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-collection > ul > li",
+    "x": 76,
+    "y": 4430,
+    "w": 260,
+    "h": 189,
+    "n": 1297,
+    "text": "Other information from data brokers, including your hobbies and interests, such "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-use > p > b",
+    "x": 24,
+    "y": 4694,
+    "w": 145,
+    "h": 24,
+    "n": 1302,
+    "text": "Information use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-96927327 > div#information-use > p",
+    "x": 24,
+    "y": 4738,
+    "w": 312,
+    "h": 162,
+    "n": 1303,
+    "text": "We may collect and use your personal information as part of our Services to iden"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-96927327 > div#information-use > p",
+    "x": 24,
+    "y": 4918,
+    "w": 312,
+    "h": 216,
+    "n": 1304,
+    "text": "To the extent that we possess any personal information about you that has been d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#selling-of-information > p > b",
+    "x": 24,
+    "y": 5191,
+    "w": 195,
+    "h": 24,
+    "n": 1309,
+    "text": "Selling of information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-8961b1c5 > div#selling-of-information > p",
+    "x": 24,
+    "y": 5235,
+    "w": 312,
+    "h": 297,
+    "n": 1310,
+    "text": "NOTICE: As part of our Services, we may sell your sensitive and other personal i"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#selling-of-information > p > a",
+    "x": 24,
+    "y": 5425,
+    "w": 310,
+    "h": 78,
+    "n": 1311,
+    "text": "how to request that we limit the sale or use of your personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-retention > p > b",
+    "x": 24,
+    "y": 5589,
+    "w": 199,
+    "h": 24,
+    "n": 1316,
+    "text": "Information retention"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-fb0351f0 > div#information-retention > p",
+    "x": 24,
+    "y": 5633,
+    "w": 312,
+    "h": 216,
+    "n": 1317,
+    "text": "We retain your personal information for as long as the information is reasonably"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#disclosure > p > b",
+    "x": 24,
+    "y": 5906,
+    "w": 301,
+    "h": 51,
+    "n": 1322,
+    "text": "Disclosure of information to third parties"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-b53aa071 > div#disclosure > p",
+    "x": 24,
+    "y": 5977,
+    "w": 312,
+    "h": 216,
+    "n": 1323,
+    "text": "We may provide your personal information to our clients to assist them in their "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-b53aa071 > div#disclosure > p",
+    "x": 24,
+    "y": 6211,
+    "w": 312,
+    "h": 162,
+    "n": 1324,
+    "text": "We may provide your personal information to third parties, such as data brokers,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-b53aa071 > div#disclosure > p",
+    "x": 24,
+    "y": 6391,
+    "w": 312,
+    "h": 54,
+    "n": 1325,
+    "text": "All categories of your personal information may also be disclosed:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#disclosure > ul > li",
+    "x": 76,
+    "y": 6463,
+    "w": 260,
+    "h": 270,
+    "n": 1327,
+    "text": "To members of the Deloitte Network and other third parties: in order to respond "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#disclosure > ul > li",
+    "x": 76,
+    "y": 6751,
+    "w": 260,
+    "h": 189,
+    "n": 1328,
+    "text": "To law enforcement, regulatory or other government agencies, or to other third p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-b53aa071 > div#disclosure > p",
+    "x": 24,
+    "y": 6958,
+    "w": 312,
+    "h": 135,
+    "n": 1329,
+    "text": "All of these disclosures may involve the transfer of personal information to cou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > p > b",
+    "x": 24,
+    "y": 7150,
+    "w": 295,
+    "h": 24,
+    "n": 1334,
+    "text": "Your personal information rights"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-21b9b6ca > div#personal-information-rights > p",
+    "x": 24,
+    "y": 7194,
+    "w": 312,
+    "h": 81,
+    "n": 1335,
+    "text": "You may have choices about how your personal information is collected, used and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-21b9b6ca > div#personal-information-rights > p",
+    "x": 24,
+    "y": 7293,
+    "w": 312,
+    "h": 297,
+    "n": 1336,
+    "text": "Depending on the jurisdiction in which you are located, you may have the right t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > ul > li",
+    "x": 76,
+    "y": 7608,
+    "w": 260,
+    "h": 81,
+    "n": 1338,
+    "text": "The categories and/or specific pieces of personal information we collected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > ul > li",
+    "x": 76,
+    "y": 7707,
+    "w": 260,
+    "h": 81,
+    "n": 1339,
+    "text": "The categories of sources from which personal information is collected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > ul > li",
+    "x": 76,
+    "y": 7806,
+    "w": 260,
+    "h": 81,
+    "n": 1340,
+    "text": "The business or commercial purpose for collecting or selling personal informatio"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > ul > li",
+    "x": 76,
+    "y": 7905,
+    "w": 260,
+    "h": 81,
+    "n": 1341,
+    "text": "The categories of third parties with whom we shared personal information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > ul > li",
+    "x": 76,
+    "y": 8004,
+    "w": 260,
+    "h": 135,
+    "n": 1342,
+    "text": "The categories of personal information we sold about you and the third parties t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-21b9b6ca > div#personal-information-rights > p",
+    "x": 24,
+    "y": 8157,
+    "w": 312,
+    "h": 378,
+    "n": 1343,
+    "text": "To exercise any of your rights under applicable law described above regarding yo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > p > a.anchor-new-window",
+    "x": 24,
+    "y": 8239,
+    "w": 249,
+    "h": 51,
+    "n": 1344,
+    "text": "personal information request form",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > p > a.anchor-new-window",
+    "x": 24,
+    "y": 8482,
+    "w": 283,
+    "h": 51,
+    "n": 1345,
+    "text": "personal information request appeal form",
+    "href": "/appeal-form"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-21b9b6ca > div#personal-information-rights > p",
+    "x": 24,
+    "y": 8553,
+    "w": 312,
+    "h": 108,
+    "n": 1346,
+    "text": "Applicable laws may also give you the right to lodge a complaint with a local su"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-21b9b6ca > div#personal-information-rights > p",
+    "x": 24,
+    "y": 8679,
+    "w": 312,
+    "h": 108,
+    "n": 1347,
+    "text": "We will not discriminate against you for exercising any of your rights with resp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-21b9b6ca > div#personal-information-rights > p",
+    "x": 24,
+    "y": 8805,
+    "w": 312,
+    "h": 81,
+    "n": 1348,
+    "text": "Please see for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#personal-information-rights > p > a.anchor-new-window",
+    "x": 24,
+    "y": 8806,
+    "w": 310,
+    "h": 51,
+    "n": 1349,
+    "text": "deloitte’s annual personal information request metrics",
+    "href": "/content/dam/assets-zone3/us/en/docs/about/2024/us-about-consumer-personal-information-request-metrics.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#verification > p > b",
+    "x": 24,
+    "y": 8943,
+    "w": 210,
+    "h": 51,
+    "n": 1354,
+    "text": "Verification of personal information requests"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-2c6ed80d > div#verification > p",
+    "x": 24,
+    "y": 9014,
+    "w": 312,
+    "h": 378,
+    "n": 1355,
+    "text": "For certain personal information requests, we must first verify your identity be"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#third-party > p > b",
+    "x": 24,
+    "y": 9449,
+    "w": 183,
+    "h": 24,
+    "n": 1360,
+    "text": "Third party requests"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-32ec83b1 > div#third-party > p",
+    "x": 24,
+    "y": 9493,
+    "w": 312,
+    "h": 297,
+    "n": 1361,
+    "text": "If you are submitting a personal information request on behalf of someone other "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#third-party > p > a.anchor-new-window",
+    "x": 24,
+    "y": 9575,
+    "w": 295,
+    "h": 51,
+    "n": 1362,
+    "text": "personal information request form",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#special-notices > p > b",
+    "x": 24,
+    "y": 9847,
+    "w": 249,
+    "h": 51,
+    "n": 1367,
+    "text": "Special notices to California residents"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-8905705e > div#special-notices > p",
+    "x": 24,
+    "y": 9918,
+    "w": 312,
+    "h": 405,
+    "n": 1368,
+    "text": "If you are a California resident, you are entitled to request information concer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#washington-state > p > b",
+    "x": 24,
+    "y": 10380,
+    "w": 255,
+    "h": 51,
+    "n": 1373,
+    "text": "Washington State Consumer Health Data Privacy Policy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-9bf834bd > div#washington-state > p",
+    "x": 24,
+    "y": 10451,
+    "w": 312,
+    "h": 162,
+    "n": 1374,
+    "text": "For information about how we use consumer health data that is subject to the Was"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#washington-state > p > a",
+    "x": 24,
+    "y": 10533,
+    "w": 303,
+    "h": 78,
+    "n": 1375,
+    "text": "washington state consumer health data privacy policy",
+    "href": "/us/en/legal/privacy/wa-consumer-health-data-privacy-policy.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#texas-data > p > b",
+    "x": 24,
+    "y": 10670,
+    "w": 270,
+    "h": 24,
+    "n": 1380,
+    "text": "Texas data broker registration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-720951f7 > div#texas-data > p",
+    "x": 24,
+    "y": 10714,
+    "w": 312,
+    "h": 270,
+    "n": 1381,
+    "text": "The entity maintaining the websites and/or mobile applications linked to this pr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#information-security > p > b",
+    "x": 24,
+    "y": 11041,
+    "w": 186,
+    "h": 24,
+    "n": 1386,
+    "text": "Information security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-2c45de18 > div#information-security > p",
+    "x": 24,
+    "y": 11085,
+    "w": 312,
+    "h": 162,
+    "n": 1387,
+    "text": "We have in place reasonable commercial standards of technology and operational s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#childrens-privacy-protection > p > b",
+    "x": 24,
+    "y": 11304,
+    "w": 258,
+    "h": 24,
+    "n": 1392,
+    "text": "Children's privacy protection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-e73ee460 > div#childrens-privacy-protection > p",
+    "x": 24,
+    "y": 11348,
+    "w": 312,
+    "h": 297,
+    "n": 1393,
+    "text": "We understand the importance of protecting children's online privacy. Our Servic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#changes > p > b",
+    "x": 24,
+    "y": 11702,
+    "w": 269,
+    "h": 24,
+    "n": 1398,
+    "text": "Changes to our Privacy Notice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-277e2e69 > div#changes > p",
+    "x": 24,
+    "y": 11746,
+    "w": 312,
+    "h": 459,
+    "n": 1399,
+    "text": "In addition to describing our current privacy practices, this Privacy Notice als"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#contact-information > p > b",
+    "x": 24,
+    "y": 12262,
+    "w": 183,
+    "h": 24,
+    "n": 1404,
+    "text": "Contact information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-8d5b999f > div#contact-information > p",
+    "x": 24,
+    "y": 12306,
+    "w": 312,
+    "h": 162,
+    "n": 1405,
+    "text": "If you have any questions or concerns regarding your privacy in relation to the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#contact-information > p > a",
+    "x": 24,
+    "y": 12415,
+    "w": 289,
+    "h": 24,
+    "n": 1406,
+    "text": "usprivacyquestions@deloitte.com",
+    "href": "USPrivacyQuestions@deloitte.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.cmp-title.font-size-h3 > h3",
+    "x": 24,
+    "y": 12668,
+    "w": 312,
+    "h": 43,
+    "n": 1422,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 12744,
+    "w": 143,
+    "h": 30,
+    "n": 1428,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 12793,
+    "w": 105,
+    "h": 30,
+    "n": 1430,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 12842,
+    "w": 113,
+    "h": 30,
+    "n": 1432,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 12891,
+    "w": 108,
+    "h": 30,
+    "n": 1434,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 12940,
+    "w": 140,
+    "h": 30,
+    "n": 1436,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 13012,
+    "w": 96,
+    "h": 24,
+    "n": 1439,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 13055,
+    "w": 79,
+    "h": 19,
+    "n": 1442,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 13095,
+    "w": 51,
+    "h": 19,
+    "n": 1444,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 13135,
+    "w": 62,
+    "h": 19,
+    "n": 1446,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 13175,
+    "w": 54,
+    "h": 19,
+    "n": 1448,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 13236,
+    "w": 101,
+    "h": 24,
+    "n": 1451,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 13279,
+    "w": 58,
+    "h": 19,
+    "n": 1454,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 13319,
+    "w": 101,
+    "h": 19,
+    "n": 1456,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 13359,
+    "w": 45,
+    "h": 19,
+    "n": 1458,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 13420,
+    "w": 89,
+    "h": 24,
+    "n": 1461,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 13463,
+    "w": 89,
+    "h": 19,
+    "n": 1464,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 13503,
+    "w": 84,
+    "h": 19,
+    "n": 1466,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 13543,
+    "w": 44,
+    "h": 19,
+    "n": 1470,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title-v2.font-weight__regular > div.cmp-title > h5.cmp-title__text",
+    "x": 24,
+    "y": 13660,
+    "w": 184,
+    "h": 19,
+    "n": 1479,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 24,
+    "y": 13690,
+    "w": 24,
+    "h": 22,
+    "n": 1482,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 64,
+    "y": 13690,
+    "w": 24,
+    "h": 22,
+    "n": 1485,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 104,
+    "y": 13690,
+    "w": 24,
+    "h": 22,
+    "n": 1488,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 144,
+    "y": 13690,
+    "w": 24,
+    "h": 22,
+    "n": 1491,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 184,
+    "y": 13690,
+    "w": 24,
+    "h": 22,
+    "n": 1494,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13803,
+    "w": 76,
+    "h": 17,
+    "n": 1503,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 13803,
+    "w": 42,
+    "h": 17,
+    "n": 1505,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13837,
+    "w": 141,
+    "h": 17,
+    "n": 1507,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 13837,
+    "w": 95,
+    "h": 17,
+    "n": 1509,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 13871,
+    "w": 89,
+    "h": 17,
+    "n": 1513,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13905,
+    "w": 193,
+    "h": 17,
+    "n": 1515,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13939,
+    "w": 167,
+    "h": 17,
+    "n": 1517,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13973,
+    "w": 263,
+    "h": 17,
+    "n": 1519,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 14015,
+    "w": 312,
+    "h": 18,
+    "n": 1527,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 94,
+    "y": 14015,
+    "w": 73,
+    "h": 17,
+    "n": 1528,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 14045,
+    "w": 312,
+    "h": 252,
+    "n": 1531,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 153,
+    "y": 14261,
+    "w": 138,
+    "h": 17,
+    "n": 1532,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 2,
+    "textNodes": 136,
+    "controls": 59,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/predictrisk-privacy-notice",
+  "at": "2026-12-19T17:52:22.421Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 14270,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-left > a.site-header-logo",
+    "x": 24,
+    "y": 8,
+    "w": 85,
+    "h": 32,
+    "text": "deloitte",
+    "href": "/us/en"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-search > button",
+    "x": 220,
+    "y": 10,
+    "w": 28,
+    "h": 28,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-login > a.site-header-icon-link",
+    "x": 268,
+    "y": 12,
+    "w": 20,
+    "h": 24,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-title-main > div.static-title-heading > h1#data-analytics-privacy-notice",
+    "x": 24,
+    "y": 96,
+    "w": 312,
+    "h": 86,
+    "level": 1,
+    "text": "data analytics privacy notice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-title-main > div.static-title-updated > p",
+    "x": 24,
+    "y": 190,
+    "w": 312,
+    "h": 24,
+    "text": "Last updated: 20 May 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-title-pill > p > a",
+    "x": 85,
+    "y": 231,
+    "w": 190,
+    "h": 40,
+    "text": "download the pdf",
+    "href": "/content/dam/assets-zone3/us/en/docs/about/2026/data-analytics-privacy-notice-revised-5-20-2026.pdf"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 329,
+    "w": 104,
+    "h": 24,
+    "text": "introduction",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 374,
+    "w": 185,
+    "h": 24,
+    "text": "information collection",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 419,
+    "w": 134,
+    "h": 24,
+    "text": "information use",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 464,
+    "w": 180,
+    "h": 24,
+    "text": "selling of information",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 509,
+    "w": 182,
+    "h": 24,
+    "text": "information retention",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 554,
+    "w": 235,
+    "h": 51,
+    "text": "disclosure of information to third parties",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 626,
+    "w": 221,
+    "h": 51,
+    "text": "your personal information rights",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 698,
+    "w": 194,
+    "h": 51,
+    "text": "verification of personal information requests",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 770,
+    "w": 170,
+    "h": 24,
+    "text": "third party requests",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 815,
+    "w": 230,
+    "h": 51,
+    "text": "special notices to california residents",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 887,
+    "w": 239,
+    "h": 51,
+    "text": "washington state consumer health data privacy policy",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 959,
+    "w": 250,
+    "h": 24,
+    "text": "texas data broker registration",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 1004,
+    "w": 170,
+    "h": 24,
+    "text": "information security",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 1049,
+    "w": 238,
+    "h": 24,
+    "text": "children's privacy protection",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 1094,
+    "w": 251,
+    "h": 24,
+    "text": "changes to our privacy notice",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 76,
+    "y": 1139,
+    "w": 169,
+    "h": 24,
+    "text": "contact information",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 1240,
+    "w": 113,
+    "h": 24,
+    "text": "Introduction"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 1284,
+    "w": 312,
+    "h": 1377,
+    "text": "This Privacy Notice describes how Deloitte ¹ (also referred to below as “we”, “u"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > a",
+    "x": 24,
+    "y": 2257,
+    "w": 230,
+    "h": 24,
+    "text": "deloitte.com privacy notice",
+    "href": "/us/en/legal/privacy.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 2679,
+    "w": 312,
+    "h": 81,
+    "text": "¹ In this notice, “Deloitte” refers to: Deloitte Consulting LLP and Deloitte Fin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 2817,
+    "w": 201,
+    "h": 24,
+    "text": "Information collection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 2861,
+    "w": 312,
+    "h": 135,
+    "text": "We may collect the following personal information about you from our current or "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3014,
+    "w": 260,
+    "h": 27,
+    "text": "Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3059,
+    "w": 260,
+    "h": 27,
+    "text": "Home address"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3104,
+    "w": 260,
+    "h": 27,
+    "text": "Email address"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3149,
+    "w": 260,
+    "h": 27,
+    "text": "Phone number"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3194,
+    "w": 260,
+    "h": 27,
+    "text": "Age or birth year"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3239,
+    "w": 260,
+    "h": 27,
+    "text": "Gender"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3284,
+    "w": 260,
+    "h": 27,
+    "text": "Number of children"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3329,
+    "w": 260,
+    "h": 108,
+    "text": "Demographic information, such as household composition and marital status"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3455,
+    "w": 260,
+    "h": 162,
+    "text": "Financial information, such as ownership of credit or debit cards, investment ty"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3635,
+    "w": 260,
+    "h": 54,
+    "text": "Charitable donation information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3707,
+    "w": 260,
+    "h": 135,
+    "text": "Academic information, such as institutions attended, standardized test scores, h"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3860,
+    "w": 260,
+    "h": 54,
+    "text": "Staffing agency status for potential candidates"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 3932,
+    "w": 260,
+    "h": 108,
+    "text": "Due diligence information, related to fraud investigations, business affiliation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 4058,
+    "w": 260,
+    "h": 324,
+    "text": "Sensitive personal information, such as data relating to racial or ethnic origin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 4400,
+    "w": 260,
+    "h": 189,
+    "text": "Other information from data brokers, including your hobbies and interests, such "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 4664,
+    "w": 145,
+    "h": 24,
+    "text": "Information use"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 4708,
+    "w": 312,
+    "h": 162,
+    "text": "We may collect and use your personal information as part of our Services to iden"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 4888,
+    "w": 312,
+    "h": 216,
+    "text": "To the extent that we possess any personal information about you that has been d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 5161,
+    "w": 195,
+    "h": 24,
+    "text": "Selling of information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 5205,
+    "w": 312,
+    "h": 297,
+    "text": "NOTICE: As part of our Services, we may sell your sensitive and other personal i"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > a",
+    "x": 24,
+    "y": 5395,
+    "w": 310,
+    "h": 78,
+    "text": "how to request that we limit the sale or use of your personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 5559,
+    "w": 199,
+    "h": 24,
+    "text": "Information retention"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 5603,
+    "w": 312,
+    "h": 216,
+    "text": "We retain your personal information for as long as the information is reasonably"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 5876,
+    "w": 301,
+    "h": 51,
+    "text": "Disclosure of information to third parties"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 5947,
+    "w": 312,
+    "h": 216,
+    "text": "We may provide your personal information to our clients to assist them in their "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 6181,
+    "w": 312,
+    "h": 162,
+    "text": "We may provide your personal information to third parties, such as data brokers,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 6361,
+    "w": 312,
+    "h": 54,
+    "text": "All categories of your personal information may also be disclosed:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 6433,
+    "w": 260,
+    "h": 270,
+    "text": "To members of the Deloitte Network and other third parties: in order to respond "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 6721,
+    "w": 260,
+    "h": 189,
+    "text": "To law enforcement, regulatory or other government agencies, or to other third p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 6928,
+    "w": 312,
+    "h": 135,
+    "text": "All of these disclosures may involve the transfer of personal information to cou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 7120,
+    "w": 295,
+    "h": 24,
+    "text": "Your personal information rights"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 7164,
+    "w": 312,
+    "h": 81,
+    "text": "You may have choices about how your personal information is collected, used and "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 7263,
+    "w": 312,
+    "h": 297,
+    "text": "Depending on the jurisdiction in which you are located, you may have the right t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 7578,
+    "w": 260,
+    "h": 81,
+    "text": "The categories and/or specific pieces of personal information we collected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 7677,
+    "w": 260,
+    "h": 81,
+    "text": "The categories of sources from which personal information is collected"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 7776,
+    "w": 260,
+    "h": 81,
+    "text": "The business or commercial purpose for collecting or selling personal informatio"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 7875,
+    "w": 260,
+    "h": 81,
+    "text": "The categories of third parties with whom we shared personal information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > ul > li",
+    "x": 76,
+    "y": 7974,
+    "w": 260,
+    "h": 135,
+    "text": "The categories of personal information we sold about you and the third parties t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 8127,
+    "w": 312,
+    "h": 378,
+    "text": "To exercise any of your rights under applicable law described above regarding yo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > a",
+    "x": 24,
+    "y": 8209,
+    "w": 249,
+    "h": 51,
+    "text": "personal information request form",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > a",
+    "x": 24,
+    "y": 8452,
+    "w": 283,
+    "h": 51,
+    "text": "personal information request appeal form",
+    "href": "/appeal-form"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 8523,
+    "w": 312,
+    "h": 108,
+    "text": "Applicable laws may also give you the right to lodge a complaint with a local su"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 8649,
+    "w": 312,
+    "h": 108,
+    "text": "We will not discriminate against you for exercising any of your rights with resp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 8775,
+    "w": 312,
+    "h": 81,
+    "text": "Please see for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > a",
+    "x": 24,
+    "y": 8776,
+    "w": 310,
+    "h": 51,
+    "text": "deloitte’s annual personal information request metrics",
+    "href": "/content/dam/assets-zone3/us/en/docs/about/2024/us-about-consumer-personal-information-request-metrics.pdf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 8913,
+    "w": 210,
+    "h": 51,
+    "text": "Verification of personal information requests"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 8984,
+    "w": 312,
+    "h": 378,
+    "text": "For certain personal information requests, we must first verify your identity be"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 9419,
+    "w": 183,
+    "h": 24,
+    "text": "Third party requests"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 9463,
+    "w": 312,
+    "h": 297,
+    "text": "If you are submitting a personal information request on behalf of someone other "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > a",
+    "x": 24,
+    "y": 9545,
+    "w": 295,
+    "h": 51,
+    "text": "personal information request form",
+    "href": "/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 9817,
+    "w": 249,
+    "h": 51,
+    "text": "Special notices to California residents"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 9888,
+    "w": 312,
+    "h": 405,
+    "text": "If you are a California resident, you are entitled to request information concer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 10350,
+    "w": 255,
+    "h": 51,
+    "text": "Washington State Consumer Health Data Privacy Policy"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 10421,
+    "w": 312,
+    "h": 162,
+    "text": "For information about how we use consumer health data that is subject to the Was"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > a",
+    "x": 24,
+    "y": 10503,
+    "w": 303,
+    "h": 78,
+    "text": "washington state consumer health data privacy policy",
+    "href": "/us/en/legal/privacy/wa-consumer-health-data-privacy-policy.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 10640,
+    "w": 270,
+    "h": 24,
+    "text": "Texas data broker registration"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 10684,
+    "w": 312,
+    "h": 270,
+    "text": "The entity maintaining the websites and/or mobile applications linked to this pr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 11011,
+    "w": 186,
+    "h": 24,
+    "text": "Information security"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 11055,
+    "w": 312,
+    "h": 162,
+    "text": "We have in place reasonable commercial standards of technology and operational s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 11274,
+    "w": 258,
+    "h": 24,
+    "text": "Children's privacy protection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 11318,
+    "w": 312,
+    "h": 297,
+    "text": "We understand the importance of protecting children's online privacy. Our Servic"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 11672,
+    "w": 269,
+    "h": 24,
+    "text": "Changes to our Privacy Notice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 11716,
+    "w": 312,
+    "h": 459,
+    "text": "In addition to describing our current privacy practices, this Privacy Notice als"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > strong",
+    "x": 24,
+    "y": 12232,
+    "w": 183,
+    "h": 24,
+    "text": "Contact information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text.legal > div.static-text-body > p",
+    "x": 24,
+    "y": 12276,
+    "w": 312,
+    "h": 162,
+    "text": "If you have any questions or concerns regarding your privacy in relation to the "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.static-text-body > p > a",
+    "x": 24,
+    "y": 12385,
+    "w": 289,
+    "h": 24,
+    "text": "usprivacyquestions@deloitte.com",
+    "href": "USPrivacyQuestions@deloitte.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-inner > h3#lets-connect",
+    "x": 24,
+    "y": 12574,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 12650,
+    "w": 143,
+    "h": 30,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 12699,
+    "w": 105,
+    "h": 30,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 12748,
+    "w": 113,
+    "h": 30,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 12797,
+    "w": 108,
+    "h": 30,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 12846,
+    "w": 140,
+    "h": 30,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#what-we-do",
+    "x": 24,
+    "y": 12918,
+    "w": 96,
+    "h": 24,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 12960,
+    "w": 79,
+    "h": 19,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13000,
+    "w": 51,
+    "h": 19,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13040,
+    "w": 62,
+    "h": 19,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13080,
+    "w": 54,
+    "h": 19,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#our-thinking",
+    "x": 24,
+    "y": 13142,
+    "w": 101,
+    "h": 24,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13184,
+    "w": 58,
+    "h": 19,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13224,
+    "w": 101,
+    "h": 19,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13264,
+    "w": 45,
+    "h": 19,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#careers",
+    "x": 24,
+    "y": 13326,
+    "w": 89,
+    "h": 24,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13368,
+    "w": 89,
+    "h": 19,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > em > a",
+    "x": 24,
+    "y": 13408,
+    "w": 85,
+    "h": 19,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13448,
+    "w": 44,
+    "h": 19,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social > div.site-footer-social-box > h5#follow-us",
+    "x": 24,
+    "y": 13566,
+    "w": 184,
+    "h": 19,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13596,
+    "w": 24,
+    "h": 24,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 64,
+    "y": 13596,
+    "w": 24,
+    "h": 24,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 104,
+    "y": 13596,
+    "w": 24,
+    "h": 24,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 144,
+    "y": 13596,
+    "w": 24,
+    "h": 24,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 184,
+    "y": 13596,
+    "w": 24,
+    "h": 24,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13708,
+    "w": 76,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 13708,
+    "w": 42,
+    "h": 17,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13742,
+    "w": 141,
+    "h": 17,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 13742,
+    "w": 96,
+    "h": 17,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 13776,
+    "w": 89,
+    "h": 17,
+    "text": "cookie settings",
+    "href": "/us/en/legal/predictrisk-privacy-notice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13810,
+    "w": 193,
+    "h": 17,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13844,
+    "w": 167,
+    "h": 17,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 13878,
+    "w": 263,
+    "h": 17,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 13920,
+    "w": 312,
+    "h": 18,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 94,
+    "y": 13920,
+    "w": 73,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 13950,
+    "w": 312,
+    "h": 252,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 153,
+    "y": 14166,
+    "w": 138,
+    "h": 17,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 134,
+    "controls": 59,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "data analytics privacy notice",
+   "variable": false,
+   "origin": {
+    "link": 25,
+    "button": 0,
+    "text": 66,
+    "image": 0
+   },
+   "eds": {
+    "link": 25,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 65,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 24,
+    "y": 96,
+    "w": 309,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 139,
+    "w": 93,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 191,
+    "w": 205,
+    "h": 22
+   },
+   {
+    "x": 99,
+    "y": 240,
+    "w": 146,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 353,
+    "w": 104,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 398,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 443,
+    "w": 134,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 488,
+    "w": 180,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 533,
+    "w": 182,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 578,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 605,
+    "w": 103,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 650,
+    "w": 221,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 677,
+    "w": 48,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 722,
+    "w": 194,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 749,
+    "w": 177,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 794,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 839,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 866,
+    "w": 77,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 911,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 938,
+    "w": 217,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 983,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 1028,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 1073,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 1118,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 1163,
+    "w": 169,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1264,
+    "w": 113,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1309,
+    "w": 282,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1336,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1363,
+    "w": 293,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1390,
+    "w": 267,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1417,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1444,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1471,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1498,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1525,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1552,
+    "w": 285,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1579,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1606,
+    "w": 309,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1633,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1660,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1687,
+    "w": 227,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1714,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1741,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1768,
+    "w": 194,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1795,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1822,
+    "w": 310,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1849,
+    "w": 271,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1876,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1903,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1930,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1957,
+    "w": 288,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1984,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2011,
+    "w": 242,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2038,
+    "w": 282,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2065,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2092,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2119,
+    "w": 311,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2146,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2173,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2200,
+    "w": 300,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2227,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2254,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2281,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 254,
+    "y": 2281,
+    "w": 70,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2308,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2335,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2362,
+    "w": 252,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2389,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2416,
+    "w": 213,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2443,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2470,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2497,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2524,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2551,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2578,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2605,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2632,
+    "w": 287,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2659,
+    "w": 215,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2709,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2738,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2767,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2847,
+    "w": 201,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2892,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2919,
+    "w": 267,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2946,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2973,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3000,
+    "w": 245,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3045,
+    "w": 50,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3090,
+    "w": 122,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3135,
+    "w": 117,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3180,
+    "w": 126,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3225,
+    "w": 140,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3270,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3315,
+    "w": 164,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3360,
+    "w": 221,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3387,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3414,
+    "w": 205,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3441,
+    "w": 51,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3486,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3513,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3540,
+    "w": 202,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3567,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3594,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3621,
+    "w": 62,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3666,
+    "w": 167,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3693,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3738,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3765,
+    "w": 179,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3792,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3819,
+    "w": 240,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3846,
+    "w": 49,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3891,
+    "w": 212,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3918,
+    "w": 171,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3963,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3990,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4017,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4044,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4089,
+    "w": 152,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4116,
+    "w": 213,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4143,
+    "w": 214,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4170,
+    "w": 184,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4197,
+    "w": 219,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4224,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4251,
+    "w": 225,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4278,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4305,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4332,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4359,
+    "w": 200,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4386,
+    "w": 93,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4431,
+    "w": 241,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4458,
+    "w": 192,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4485,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4512,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4539,
+    "w": 177,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4566,
+    "w": 214,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4593,
+    "w": 133,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4694,
+    "w": 145,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4739,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4766,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4793,
+    "w": 309,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4820,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4847,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4874,
+    "w": 196,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4919,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4946,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4973,
+    "w": 300,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5000,
+    "w": 221,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5027,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5054,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5081,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5108,
+    "w": 234,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5191,
+    "w": 195,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5236,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5263,
+    "w": 276,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5290,
+    "w": 297,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5317,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5344,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5371,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5398,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5425,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 275,
+    "y": 5425,
+    "w": 60,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5452,
+    "w": 278,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5479,
+    "w": 279,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5506,
+    "w": 86,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5589,
+    "w": 199,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5634,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5661,
+    "w": 266,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5688,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5715,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5742,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5769,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5796,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5823,
+    "w": 307,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5906,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5933,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5978,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6005,
+    "w": 287,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6032,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6059,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6086,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6113,
+    "w": 293,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6140,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6167,
+    "w": 43,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6212,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6239,
+    "w": 300,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6266,
+    "w": 307,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6293,
+    "w": 242,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6320,
+    "w": 307,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6347,
+    "w": 72,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6392,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6419,
+    "w": 292,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6464,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6491,
+    "w": 204,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6518,
+    "w": 252,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6545,
+    "w": 244,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6572,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6599,
+    "w": 223,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6626,
+    "w": 215,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6653,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6680,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6707,
+    "w": 87,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6752,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6779,
+    "w": 160,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6806,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6833,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6860,
+    "w": 218,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6887,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6914,
+    "w": 193,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6959,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6986,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7013,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7040,
+    "w": 288,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7067,
+    "w": 265,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7150,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7195,
+    "w": 278,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7222,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7249,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7294,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7321,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7348,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7375,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7402,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7429,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7456,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7483,
+    "w": 274,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7510,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7537,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7564,
+    "w": 161,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7609,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7636,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7663,
+    "w": 103,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7708,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7735,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7762,
+    "w": 75,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7807,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7834,
+    "w": 206,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7861,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7906,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7933,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7960,
+    "w": 178,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8005,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8032,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8059,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8086,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8113,
+    "w": 35,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8158,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8185,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8212,
+    "w": 310,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8239,
+    "w": 176,
+    "h": 24
+   },
+   {
+    "x": 200,
+    "y": 8239,
+    "w": 73,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8266,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 268,
+    "y": 8266,
+    "w": 55,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8293,
+    "w": 218,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8320,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8347,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8374,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8401,
+    "w": 293,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8428,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8455,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8482,
+    "w": 32,
+    "h": 24
+   },
+   {
+    "x": 56,
+    "y": 8482,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8509,
+    "w": 107,
+    "h": 24
+   },
+   {
+    "x": 153,
+    "y": 8509,
+    "w": 5,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8554,
+    "w": 282,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8581,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8608,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8635,
+    "w": 158,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8680,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8707,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8734,
+    "w": 205,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8761,
+    "w": 104,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8806,
+    "w": 92,
+    "h": 24
+   },
+   {
+    "x": 116,
+    "y": 8806,
+    "w": 218,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8833,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 281,
+    "y": 8833,
+    "w": 29,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8860,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8943,
+    "w": 210,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8970,
+    "w": 191,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9015,
+    "w": 273,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9042,
+    "w": 285,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9069,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9096,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9123,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9150,
+    "w": 312,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9177,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9204,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9231,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9258,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9285,
+    "w": 302,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9312,
+    "w": 216,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9339,
+    "w": 312,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9366,
+    "w": 219,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9449,
+    "w": 183,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9494,
+    "w": 266,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9521,
+    "w": 274,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9548,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9575,
+    "w": 117,
+    "h": 24
+   },
+   {
+    "x": 141,
+    "y": 9575,
+    "w": 178,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9602,
+    "w": 117,
+    "h": 24
+   },
+   {
+    "x": 163,
+    "y": 9602,
+    "w": 153,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9629,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9656,
+    "w": 309,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9683,
+    "w": 293,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9710,
+    "w": 265,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9737,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9764,
+    "w": 75,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9847,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9874,
+    "w": 84,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9919,
+    "w": 292,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9946,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9973,
+    "w": 310,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10000,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10027,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10054,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10081,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10108,
+    "w": 287,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10135,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10162,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10189,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10216,
+    "w": 297,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10243,
+    "w": 278,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10270,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10297,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10380,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10407,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10452,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10479,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10506,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10533,
+    "w": 177,
+    "h": 24
+   },
+   {
+    "x": 201,
+    "y": 10533,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10560,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10587,
+    "w": 48,
+    "h": 24
+   },
+   {
+    "x": 72,
+    "y": 10587,
+    "w": 5,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10670,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10715,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10742,
+    "w": 302,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10769,
+    "w": 286,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10796,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10823,
+    "w": 266,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10850,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10877,
+    "w": 252,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10904,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10931,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10958,
+    "w": 108,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11041,
+    "w": 186,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11086,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11113,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11140,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11167,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11194,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11221,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11304,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11349,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11376,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11403,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11430,
+    "w": 273,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11457,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11484,
+    "w": 260,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11511,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11538,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11565,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11592,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11619,
+    "w": 184,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11702,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11747,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11774,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11801,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11828,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11855,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11882,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11909,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11936,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11963,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11990,
+    "w": 279,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12017,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12044,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12071,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12098,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12125,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12152,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12179,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12262,
+    "w": 183,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12307,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12334,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12361,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12388,
+    "w": 107,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12415,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 313,
+    "y": 12415,
+    "w": 23,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12442,
+    "w": 220,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12668,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 12744,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12793,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12842,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12891,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12940,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 13012,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 13055,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13095,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13135,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13175,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13236,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 13279,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13319,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13359,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13420,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 13463,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13503,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13543,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13660,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13803,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 13803,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13837,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 13837,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13871,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13905,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13939,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13973,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14015,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 14015,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 14015,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14045,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14063,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14081,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14099,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14117,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14135,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14153,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14171,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14189,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14207,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14225,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14243,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14261,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 14261,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 14261,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14279,
+    "w": 307,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 96,
+    "w": 309,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 139,
+    "w": 93,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 191,
+    "w": 205,
+    "h": 22
+   },
+   {
+    "x": 109,
+    "y": 240,
+    "w": 142,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 329,
+    "w": 104,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 374,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 419,
+    "w": 134,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 464,
+    "w": 180,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 509,
+    "w": 182,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 554,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 581,
+    "w": 103,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 626,
+    "w": 221,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 653,
+    "w": 48,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 698,
+    "w": 194,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 725,
+    "w": 177,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 770,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 815,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 842,
+    "w": 77,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 887,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 914,
+    "w": 217,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 959,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 1004,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 1049,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 1094,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 1139,
+    "w": 169,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1240,
+    "w": 113,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1285,
+    "w": 282,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1312,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1339,
+    "w": 293,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1366,
+    "w": 267,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1393,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1420,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1447,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1474,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1501,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1528,
+    "w": 285,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1555,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1582,
+    "w": 309,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1609,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1636,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1663,
+    "w": 227,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1690,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1717,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1744,
+    "w": 194,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1771,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1798,
+    "w": 310,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1825,
+    "w": 271,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1852,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1879,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1906,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1933,
+    "w": 288,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1960,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1987,
+    "w": 242,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2014,
+    "w": 282,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2041,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2068,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2095,
+    "w": 311,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2122,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2149,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2176,
+    "w": 300,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2203,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2230,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2257,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 254,
+    "y": 2257,
+    "w": 70,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2284,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2311,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2338,
+    "w": 252,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2365,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2392,
+    "w": 213,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2419,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2446,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2473,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2500,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2527,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2554,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2581,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2608,
+    "w": 287,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2635,
+    "w": 215,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2680,
+    "w": 287,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2707,
+    "w": 302,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2734,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2817,
+    "w": 201,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2862,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2889,
+    "w": 267,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2916,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2943,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2970,
+    "w": 245,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3015,
+    "w": 50,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3060,
+    "w": 122,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3105,
+    "w": 117,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3150,
+    "w": 126,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3195,
+    "w": 140,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3240,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3285,
+    "w": 164,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3330,
+    "w": 221,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3357,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3384,
+    "w": 205,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3411,
+    "w": 51,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3456,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3483,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3510,
+    "w": 202,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3537,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3564,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3591,
+    "w": 62,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3636,
+    "w": 167,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3663,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3708,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3735,
+    "w": 179,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3762,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3789,
+    "w": 240,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3816,
+    "w": 49,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3861,
+    "w": 212,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3888,
+    "w": 171,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3933,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3960,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 3987,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4014,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4059,
+    "w": 152,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4086,
+    "w": 213,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4113,
+    "w": 214,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4140,
+    "w": 184,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4167,
+    "w": 219,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4194,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4221,
+    "w": 225,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4248,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4275,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4302,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4329,
+    "w": 200,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4356,
+    "w": 93,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4401,
+    "w": 241,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4428,
+    "w": 192,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4455,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4482,
+    "w": 208,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4509,
+    "w": 177,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4536,
+    "w": 214,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 4563,
+    "w": 133,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4664,
+    "w": 145,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4709,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4736,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4763,
+    "w": 309,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4790,
+    "w": 268,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4817,
+    "w": 264,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4844,
+    "w": 196,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4889,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4916,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4943,
+    "w": 300,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4970,
+    "w": 221,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 4997,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5024,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5051,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5078,
+    "w": 234,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5161,
+    "w": 195,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5206,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5233,
+    "w": 276,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5260,
+    "w": 297,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5287,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5314,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5341,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5368,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5395,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 275,
+    "y": 5395,
+    "w": 60,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5422,
+    "w": 278,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5449,
+    "w": 279,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5476,
+    "w": 86,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5559,
+    "w": 199,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5604,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5631,
+    "w": 266,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5658,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5685,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5712,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5739,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5766,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5793,
+    "w": 307,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5876,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5903,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5948,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 5975,
+    "w": 287,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6002,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6029,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6056,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6083,
+    "w": 293,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6110,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6137,
+    "w": 43,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6182,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6209,
+    "w": 300,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6236,
+    "w": 307,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6263,
+    "w": 242,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6290,
+    "w": 307,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6317,
+    "w": 72,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6362,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6389,
+    "w": 292,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6434,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6461,
+    "w": 204,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6488,
+    "w": 252,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6515,
+    "w": 244,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6542,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6569,
+    "w": 223,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6596,
+    "w": 215,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6623,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6650,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6677,
+    "w": 87,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6722,
+    "w": 170,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6749,
+    "w": 160,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6776,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6803,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6830,
+    "w": 218,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6857,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 6884,
+    "w": 193,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6929,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6956,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6983,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7010,
+    "w": 288,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7037,
+    "w": 265,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7120,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7165,
+    "w": 278,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7192,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7219,
+    "w": 229,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7264,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7291,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7318,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7345,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7372,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7399,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7426,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7453,
+    "w": 274,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7480,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7507,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7534,
+    "w": 161,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7579,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7606,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7633,
+    "w": 103,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7678,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7705,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7732,
+    "w": 75,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7777,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7804,
+    "w": 206,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7831,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7876,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7903,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7930,
+    "w": 178,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 7975,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8002,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8029,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8056,
+    "w": 247,
+    "h": 24
+   },
+   {
+    "x": 76,
+    "y": 8083,
+    "w": 35,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8128,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8155,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8182,
+    "w": 310,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8209,
+    "w": 176,
+    "h": 24
+   },
+   {
+    "x": 200,
+    "y": 8209,
+    "w": 73,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8236,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 246,
+    "y": 8236,
+    "w": 80,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8263,
+    "w": 194,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8290,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8317,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8344,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8371,
+    "w": 293,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8398,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8425,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8452,
+    "w": 32,
+    "h": 24
+   },
+   {
+    "x": 56,
+    "y": 8452,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8479,
+    "w": 107,
+    "h": 24
+   },
+   {
+    "x": 131,
+    "y": 8479,
+    "w": 5,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8524,
+    "w": 282,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8551,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8578,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8605,
+    "w": 158,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8650,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8677,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8704,
+    "w": 205,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8731,
+    "w": 104,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8776,
+    "w": 92,
+    "h": 24
+   },
+   {
+    "x": 116,
+    "y": 8776,
+    "w": 218,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8803,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 259,
+    "y": 8803,
+    "w": 29,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8830,
+    "w": 154,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8913,
+    "w": 210,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8940,
+    "w": 191,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 8985,
+    "w": 273,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9012,
+    "w": 285,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9039,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9066,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9093,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9120,
+    "w": 312,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9147,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9174,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9201,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9228,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9255,
+    "w": 302,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9282,
+    "w": 216,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9309,
+    "w": 312,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9336,
+    "w": 219,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9419,
+    "w": 183,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9464,
+    "w": 266,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9491,
+    "w": 274,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9518,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9545,
+    "w": 117,
+    "h": 24
+   },
+   {
+    "x": 141,
+    "y": 9545,
+    "w": 178,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9572,
+    "w": 117,
+    "h": 24
+   },
+   {
+    "x": 141,
+    "y": 9572,
+    "w": 191,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9599,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9626,
+    "w": 309,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9653,
+    "w": 293,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9680,
+    "w": 265,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9707,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9734,
+    "w": 75,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9817,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9844,
+    "w": 84,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9889,
+    "w": 292,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9916,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9943,
+    "w": 310,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9970,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 9997,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10024,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10051,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10078,
+    "w": 287,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10105,
+    "w": 283,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10132,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10159,
+    "w": 261,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10186,
+    "w": 297,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10213,
+    "w": 278,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10240,
+    "w": 306,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10267,
+    "w": 156,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10350,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10377,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10422,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10449,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10476,
+    "w": 291,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10503,
+    "w": 177,
+    "h": 24
+   },
+   {
+    "x": 201,
+    "y": 10503,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10530,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10557,
+    "w": 48,
+    "h": 24
+   },
+   {
+    "x": 72,
+    "y": 10557,
+    "w": 5,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10640,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10685,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10712,
+    "w": 302,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10739,
+    "w": 286,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10766,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10793,
+    "w": 266,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10820,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10847,
+    "w": 252,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10874,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10901,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 10928,
+    "w": 108,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11011,
+    "w": 186,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11056,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11083,
+    "w": 305,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11110,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11137,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11164,
+    "w": 222,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11191,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11274,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11319,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11346,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11373,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11400,
+    "w": 273,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11427,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11454,
+    "w": 260,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11481,
+    "w": 299,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11508,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11535,
+    "w": 258,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11562,
+    "w": 284,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11589,
+    "w": 184,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11672,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11717,
+    "w": 304,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11744,
+    "w": 301,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11771,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11798,
+    "w": 290,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11825,
+    "w": 237,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11852,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11879,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11906,
+    "w": 295,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11933,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11960,
+    "w": 279,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 11987,
+    "w": 296,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12014,
+    "w": 263,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12041,
+    "w": 308,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12068,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12095,
+    "w": 294,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12122,
+    "w": 254,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12149,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12232,
+    "w": 183,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12277,
+    "w": 236,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12304,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12331,
+    "w": 255,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12358,
+    "w": 107,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12385,
+    "w": 289,
+    "h": 24
+   },
+   {
+    "x": 313,
+    "y": 12385,
+    "w": 23,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12412,
+    "w": 220,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12574,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 12650,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12699,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12748,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12797,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12846,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 12918,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 12960,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13000,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13040,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13080,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13142,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 13184,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13224,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13264,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13326,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 13368,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13408,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13448,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13566,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 13708,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 13708,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13742,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 13742,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13776,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13810,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13844,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13878,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13920,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 13920,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 13920,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13950,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13968,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 13986,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14004,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14022,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14040,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14058,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14076,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14094,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14112,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14130,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14148,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14166,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 14166,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 14166,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 14184,
+    "w": 307,
+    "h": 17
+   }
+  ]
+ }
+}

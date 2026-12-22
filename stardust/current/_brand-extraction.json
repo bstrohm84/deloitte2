@@ -1,0 +1,1237 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-18T21:12:22.735Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/*.json (69)",
+      "stardust/current/_crawl-log.json"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "1.1.1",
+    "notes": [
+      "palette capped at 8; dropped: #1076a8(247), #707070(159), #007bb6(53), #00a3e0(43), #3b5998(42), #cc2127(42), #bbbcbc(32), #26890d(22), #0d8390(18), #f2ffef(8), #009a44(6), #2a2b2d(4), #ffffffcc(4), #0000001a(3), #e6ffff(2), #9dd4cf(1), #a0dcff(1)",
+      "radius: element-count mode 100% (icon circles/avatars), area mode 8px — area mode used as primary",
+      "Insights template uses Adelle Sans / Sabon LT Pro and its own header; corporate template uses Open Sans",
+      "home hero is an autoplay muted looping video (signature medium)"
+    ]
+  },
+  "site": {
+    "name": "Deloitte US",
+    "tagline": "Discover industry insights and audit, tax, and consulting services that drive impact from Deloitte’s global network of member firms.",
+    "originUrl": "https://www.deloitte.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.deloitte.com",
+      "role": "primary",
+      "pagesCaptured": 69,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": ".cmp-header__logo img.cmp-image__image",
+    "url": "https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 182,
+    "intrinsicHeight": 34,
+    "synthesized": false,
+    "synthesizedBasis": null,
+    "variantsCaptured": [
+      "svg (header)"
+    ],
+    "variantsNotCaptured": [
+      "print png /content/dam/assets-shared/logos/png/a-d/deloitte-print.png",
+      "Deloitte Insights logo (insights.svg)"
+    ]
+  },
+  "favicon": null,
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 1746,
+      "usedAs": [
+        "background",
+        "text"
+      ],
+      "sourceSelectors": [
+        "div > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > div",
+        "nav > ul > li:nth-of-type(1) > a",
+        "nav > ul > li:nth-of-type(1) > a"
+      ],
+      "sources": [
+        "us-en-issues-generative-ai-html",
+        "us-en-insights-industry-html",
+        "us-en-insights-multimedia-html"
+      ]
+    },
+    {
+      "role": "text-primary",
+      "value": "#000000",
+      "occurrences": 5984,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "#title-v2-c7d0dd3c > h1 > span",
+        "#container-v2-f2cac55f > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div > div > span:nth-of-type(1)",
+        "#introduction > p:nth-of-type(1) > b"
+      ],
+      "sources": [
+        "us-en-offices-html",
+        "us-en-dbriefs-webcasts-webcast-help-html",
+        "us-en-legal-predictrisk-privacy-notice-html"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#0076a8",
+      "occurrences": 7608,
+      "usedAs": [
+        "text",
+        "background"
+      ],
+      "sourceSelectors": [
+        "div > div > div > div:nth-of-type(2) > ul:nth-of-type(1) > li > a > span",
+        "div > div > div > div > div:nth-of-type(2) > ul:nth-of-type(1) > li > a",
+        "#tirana--europe > a"
+      ],
+      "sources": [
+        "us-en-offices-html",
+        "global-en-insights-html"
+      ],
+      "note": "link + primary pill-button blue; #1076a8 (button bg) and #007cb0 (gradient fill) are the same family"
+    },
+    {
+      "role": "accent",
+      "value": "#86bc25",
+      "occurrences": 761,
+      "usedAs": [
+        "border",
+        "background"
+      ],
+      "sourceSelectors": [
+        "#tirana--europe",
+        "div:nth-of-type(2) > div:nth-of-type(6) > div > div:nth-of-type(4) > div > div:nth-of-type(3) > div:nth-of-type(1) > div",
+        "div:nth-of-type(2) > div:nth-of-type(7) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div:nth-of-type(1) > div"
+      ],
+      "sources": [
+        "us-en-offices-html",
+        "us-en-alliances-html",
+        "au-en-html"
+      ],
+      "note": "Deloitte green: borders, hover colour of nav links, accent dots"
+    },
+    {
+      "role": "surface",
+      "value": "#e7e9e8",
+      "occurrences": 70,
+      "usedAs": [
+        "background",
+        "border",
+        "text"
+      ],
+      "sourceSelectors": [
+        "div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > div",
+        "div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > div",
+        "#businessareas-target-1-1 > div > div"
+      ],
+      "sources": [
+        "us-en-legal-deloitte-ethics-contacts-html",
+        "us-en-careers-experienced-professionals-html",
+        "us-en-alliances-html"
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#d0d0ce",
+      "occurrences": 3308,
+      "usedAs": [
+        "text",
+        "border",
+        "background"
+      ],
+      "sourceSelectors": [
+        "nav > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+        "nav > ul:nth-of-type(1) > li:nth-of-type(1) > a",
+        "nav > ul:nth-of-type(1) > li:nth-of-type(1) > a"
+      ],
+      "sources": [
+        "us-en-about-sponsorships-html",
+        "us-en-careers-executive-jobs-html",
+        "us-en-careers-internships-html"
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "value": "#53565a",
+      "occurrences": 358,
+      "usedAs": [
+        "text",
+        "background"
+      ],
+      "sourceSelectors": [
+        "div > div:nth-of-type(1) > df-office-region > div > div > div > div > div:nth-of-type(3)",
+        "#promo-v3-abcc8bde > div:nth-of-type(2) > div:nth-of-type(2)",
+        "div > div > div:nth-of-type(1) > a > div > div:nth-of-type(1) > div > div:nth-of-type(1)"
+      ],
+      "sources": [
+        "us-en-offices-html",
+        "us-en-about-sponsorships-html",
+        "us-en-what-we-do-case-studies-collection-html"
+      ]
+    },
+    {
+      "role": "accent-2",
+      "value": "#1f1f1f",
+      "occurrences": 268,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div > h1 > span",
+        "div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > p",
+        "div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div > h1 > span"
+      ],
+      "sources": [
+        "global-en-insights-html",
+        "us-en-insights-industry-html",
+        "us-en-insights-research-centers-html"
+      ],
+      "note": "Deloitte Insights template heading/text colour"
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Open Sans",
+      "stack": "\"Open Sans\", Arial, sans-serif",
+      "weights": [
+        300,
+        400,
+        600,
+        700,
+        800
+      ],
+      "sizes": [
+        "40px",
+        "40px",
+        "40px",
+        "24px",
+        "25px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5"
+      ],
+      "sizesByLevel": {
+        "h1": {
+          "fontSize": 40,
+          "fontWeight": "300",
+          "count": 62,
+          "score": 236.22
+        },
+        "h2": {
+          "fontSize": 40,
+          "fontWeight": "300",
+          "count": 19,
+          "score": 130.77
+        },
+        "h3": {
+          "fontSize": 40,
+          "fontWeight": "300",
+          "count": 110,
+          "score": 314.64
+        },
+        "h4": {
+          "fontSize": 24,
+          "fontWeight": "300",
+          "count": 206,
+          "score": 258.35
+        },
+        "h5": {
+          "fontSize": 25,
+          "fontWeight": "600",
+          "count": 40,
+          "score": 237.17
+        },
+        "h6": {
+          "fontSize": 16,
+          "fontWeight": "700",
+          "count": 1,
+          "score": 28
+        }
+      }
+    },
+    "bodyFamily": {
+      "name": "Open Sans",
+      "stack": "\"Open Sans\", Arial, sans-serif",
+      "weights": [
+        400,
+        600
+      ],
+      "sizes": [
+        "16px",
+        "14px",
+        "20px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "p",
+        "li",
+        "a"
+      ]
+    },
+    "secondaryFamilies": [
+      {
+        "name": "Adelle Sans Condensed",
+        "count": 104,
+        "headings": 88,
+        "text": 16,
+        "scope": "Deloitte Insights template (global/en/insights, us/en/insights/*)"
+      },
+      {
+        "name": "Sabon LT Pro",
+        "count": 34,
+        "headings": 0,
+        "text": 34,
+        "scope": "Deloitte Insights template (global/en/insights, us/en/insights/*)"
+      },
+      {
+        "name": "Adelle Sans",
+        "count": 31,
+        "headings": 28,
+        "text": 0,
+        "scope": "Deloitte Insights template (global/en/insights, us/en/insights/*)"
+      }
+    ],
+    "monoFamily": null,
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.6,
+        1.042,
+        1.5
+      ],
+      "matchedScale": null,
+      "levelSizes": [
+        "h1 40px/300",
+        "h2 40px/300",
+        "h3 40px/300",
+        "h4 24px/300",
+        "h5 25px/600",
+        "h6 16px/700"
+      ]
+    },
+    "loadStrategy": null,
+    "files": [],
+    "filesNote": "font files not downloaded by this run; families served from deloitte.com @font-face (Open Sans; Adelle Sans / Adelle Sans Condensed / Sabon LT Pro are licensed faces on Insights pages)"
+  },
+  "spacing": {
+    "baseUnit": 8,
+    "scale": [
+      4,
+      8,
+      14,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      56
+    ],
+    "sectionPadding": "48px",
+    "containerMaxWidth": null,
+    "containerNote": "not measured — cap-probe writes stardust/replica/sizing.json (Track A scope)",
+    "gridGap": "24px",
+    "observed": [
+      {
+        "value": "16px",
+        "count": 6655
+      },
+      {
+        "value": "8px",
+        "count": 1191
+      },
+      {
+        "value": "56px",
+        "count": 1120
+      },
+      {
+        "value": "48px",
+        "count": 873
+      },
+      {
+        "value": "14px",
+        "count": 847
+      },
+      {
+        "value": "40px",
+        "count": 801
+      },
+      {
+        "value": "32px",
+        "count": 772
+      },
+      {
+        "value": "50.4px",
+        "count": 754
+      },
+      {
+        "value": "9px",
+        "count": 688
+      },
+      {
+        "value": "24px",
+        "count": 629
+      }
+    ]
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "8px",
+      "secondary": "16px",
+      "pill": "100px",
+      "mode": "100%",
+      "primarySources": [
+        "au-en-html",
+        "us-en-html"
+      ],
+      "occurrences": {
+        "100%": 373,
+        "8px": 166,
+        "100px": 133,
+        "50%": 72,
+        "16px": 52,
+        "0px 0px 4px 4px": 34,
+        "10px": 18,
+        "2.88px": 13
+      }
+    },
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.16) 0px 3px 6px 0px",
+        "uses": "cards",
+        "count": 56
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.12) 0px 4px 12px 0px",
+        "uses": "menus",
+        "count": 34
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.2) 0px 3px 35px 0px",
+        "uses": "overlays",
+        "count": 16
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(rgb(0, 124, 176), rgb(0, 124, 176))",
+        "uses": "blue fill bars (gradient used as solid fill)",
+        "count": 92
+      },
+      {
+        "value": "linear-gradient(90deg, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0))",
+        "uses": "image scrims / fades",
+        "count": 8
+      },
+      {
+        "value": "linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 15%, rgba(0, 0, 0, 0.4) 75%, rgba(0, 0, 0, 0.4) 76%, rgba(0, 0, 0, 0.4))",
+        "uses": "image scrims / fades",
+        "count": 2
+      },
+      {
+        "value": "linear-gradient(90deg, rgba(255, 255, 255, 0.65), rgba(255, 255, 255, 0))",
+        "uses": "image scrims / fades",
+        "count": 1
+      }
+    ],
+    "patterns": [
+      {
+        "name": "hero-with-image",
+        "evidence": "full-bleed photo/video hero with dark scrim (cta cmp-cta__bg-img--hero) on landing/listing pages"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "promocontainerv2 + promo cards on 53 pages"
+      },
+      {
+        "name": "event-banner",
+        "evidence": "event-details-header-banner on 34 Dbriefs webcast pages"
+      },
+      {
+        "name": "nav-mega",
+        "evidence": "header subnav with featured articles (cmp-header__subnav, nav-promo-v3)"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "black footer 'Let's connect' with 4 link columns + social"
+      },
+      {
+        "name": "in-page-nav",
+        "evidence": "in-page-navigation on 47 pages"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#1076a8",
+        "color": "#ffffff",
+        "borderRadius": "87.5px",
+        "padding": "7px 35px",
+        "fontWeight": 600,
+        "shadow": null,
+        "hoverDelta": null,
+        "source": "census buttons (alliances #btn)"
+      },
+      "secondary": {
+        "background": "#ffffff",
+        "color": "#000000",
+        "borderRadius": "100px",
+        "padding": "0px 14px",
+        "fontWeight": 400,
+        "shadow": null,
+        "source": "census buttons (5 instances)"
+      }
+    },
+    "dualCTAPattern": null,
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "0px",
+      "padding": "24px",
+      "shadow": "rgba(0, 0, 0, 0.16) 0px 3px 6px 0px",
+      "border": null
+    },
+    "inputs": {
+      "borderRadius": "5px",
+      "padding": "8px 12px",
+      "border": "1px solid #757575",
+      "focusRing": null
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 64,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Who we are",
+        "What we do",
+        "Our Thinking",
+        "Careers",
+        "Search",
+        "US - EN"
+      ],
+      "domFingerprintHash": "sha256:1a45a2b55382da99",
+      "exampleSlug": "us-en-html",
+      "exampleSelector": ".headerexperiencefragment .cmp-header",
+      "examplePages": [
+        "us-en-html",
+        "us-en-industries-html",
+        "us-en-services-html"
+      ]
+    },
+    {
+      "name": "insights-header",
+      "kind": "header",
+      "occurrences": 5,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "domFingerprintHash": "sha256:a8315c026734bfb5",
+      "exampleSlug": "us-en-insights-multimedia-html",
+      "exampleSelector": ".headerexperiencefragment .cmp-di-header",
+      "examplePages": [
+        "us-en-insights-multimedia-html",
+        "us-en-insights-industry-html",
+        "us-en-insights-research-centers-html"
+      ]
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 64,
+      "headingSequence": [
+        "Let's connect",
+        "What we do",
+        "Our thinking",
+        "Careers",
+        "Follow us"
+      ],
+      "ctaLabels": [
+        "About Deloitte",
+        "Contact us",
+        "Submit RFP",
+        "Newsroom",
+        "View locations"
+      ],
+      "domFingerprintHash": "sha256:dae0a4f5ea54d7be",
+      "exampleSlug": "us-en-html",
+      "exampleSelector": ".footerexperiencefragment .cmp-footer-v2",
+      "examplePages": [
+        "us-en-html",
+        "us-en-industries-html",
+        "us-en-services-html"
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "kind": "breadcrumb",
+      "occurrences": 56,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "domFingerprintHash": "sha256:dffc407e50b4374a",
+      "exampleSlug": "us-en-industries-html",
+      "exampleSelector": ".breadcrumb-language-container",
+      "examplePages": [
+        "us-en-industries-html",
+        "us-en-services-html",
+        "us-en-alliances-html"
+      ]
+    },
+    {
+      "name": "feedback-banner",
+      "kind": "cta-band",
+      "occurrences": 8,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "domFingerprintHash": "sha256:7348fd5e6cbfaf62",
+      "exampleSlug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "exampleSelector": ".feedbackbanner",
+      "examplePages": [
+        "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+        "us-en-dbriefs-webcasts-webcast-help-html",
+        "us-en-careers-join-deloitte-stride-cpa-licensure-program-html-223c"
+      ]
+    }
+  ],
+  "iconFont": {
+    "family": "Dcom-EDE",
+    "otherFamilies": [
+      "swiper-icons"
+    ],
+    "localPath": null,
+    "sourceCss": null,
+    "glyphCount": 40,
+    "glyphs": [
+      {
+        "class": "icon-chevron-down",
+        "codepoint": "U+F078",
+        "name": "chevron-down"
+      },
+      {
+        "class": "icon-chevron-right",
+        "codepoint": "U+F054",
+        "name": "chevron-right"
+      },
+      {
+        "class": "icon-navicon",
+        "codepoint": "U+F0C9",
+        "name": "navicon"
+      },
+      {
+        "class": "icon-remove",
+        "codepoint": "U+F00D",
+        "name": "remove"
+      },
+      {
+        "class": "icon-search",
+        "codepoint": "U+F002",
+        "name": "search"
+      },
+      {
+        "class": "contact-us-outline icon-contact-form",
+        "codepoint": "U+E902",
+        "name": "contact-form"
+      },
+      {
+        "class": "icon-angle-right",
+        "codepoint": "U+F105",
+        "name": "angle-right"
+      },
+      {
+        "class": "icon-chevron-left",
+        "codepoint": "U+F053",
+        "name": "chevron-left"
+      },
+      {
+        "class": "icon-contact-form",
+        "codepoint": "U+E902",
+        "name": "contact-form"
+      },
+      {
+        "class": "icon-external-link",
+        "codepoint": "U+F08E",
+        "name": "external-link"
+      },
+      {
+        "class": "icon-global",
+        "codepoint": "U+E80F",
+        "name": "global"
+      },
+      {
+        "class": "icon-configure",
+        "codepoint": "U+E82F",
+        "name": "configure"
+      },
+      {
+        "class": "icon-dashboard",
+        "codepoint": "U+E88F",
+        "name": "dashboard"
+      },
+      {
+        "class": "icon-profile-outline",
+        "codepoint": "U+E82D",
+        "name": "profile-outline"
+      },
+      {
+        "class": "icon-subscribe",
+        "codepoint": "U+E889",
+        "name": "subscribe"
+      },
+      {
+        "class": "icon-tags-o",
+        "codepoint": "U+E921",
+        "name": "tags-o"
+      },
+      {
+        "class": "icon-plus",
+        "codepoint": "U+F067",
+        "name": "plus"
+      },
+      {
+        "class": "cmp-share-bar__links cmp-share-bar_icons-native-share icon-share-alt-o",
+        "codepoint": "U+E805",
+        "name": "s-native-share icon-share-alt-o"
+      },
+      {
+        "class": "cmp-share-bar__links cmp-share-bar_icons-print icon-print-o",
+        "codepoint": "U+E909",
+        "name": "s-print icon-print-o"
+      },
+      {
+        "class": "cmp-share-bar__links icon-linkedin",
+        "codepoint": "U+F0E1",
+        "name": "linkedin"
+      },
+      {
+        "class": "icon-linkedin",
+        "codepoint": "U+F0E1",
+        "name": "linkedin"
+      },
+      {
+        "class": "icon-twitter",
+        "codepoint": "U+F099",
+        "name": "twitter"
+      },
+      {
+        "class": "icon-youtube",
+        "codepoint": "U+E948",
+        "name": "youtube"
+      },
+      {
+        "class": "icon-arrow-right",
+        "codepoint": "U+E899",
+        "name": "arrow-right"
+      },
+      {
+        "class": "icon-arrow-right cmp-di-header--hamburger-menu__logo-arrow",
+        "codepoint": "U+E899",
+        "name": "arrow-right cmp-di-header--hamburger-menu__logo-arrow"
+      },
+      {
+        "class": "icon-chevron-down cmp-di-header--hamburger-menu__accordion-icon",
+        "codepoint": "U+F078",
+        "name": "chevron-down cmp-di-header--hamburger-menu__accordion-icon"
+      },
+      {
+        "class": "icon-chevron-down cmp-di-header__primary-nav-chevron",
+        "codepoint": "U+F078",
+        "name": "chevron-down cmp-di-header__primary-nav-chevron"
+      },
+      {
+        "class": "icon-facebook",
+        "codepoint": "U+F09A",
+        "name": "facebook"
+      },
+      {
+        "class": "cmp-promo__link-arrow",
+        "codepoint": "U+E899",
+        "name": "cmp-promo__link-arrow"
+      },
+      {
+        "class": "icon-glassdoor",
+        "codepoint": "U+E82A",
+        "name": "glassdoor"
+      },
+      {
+        "class": "icon-submit-rfp-form",
+        "codepoint": "U+E83B",
+        "name": "submit-rfp-form"
+      },
+      {
+        "class": "anchor-new-window",
+        "codepoint": "U+F08E",
+        "name": "anchor-new-window"
+      },
+      {
+        "class": "icon-angle-up",
+        "codepoint": "U+F106",
+        "name": "angle-up"
+      },
+      {
+        "class": "vjs-icon-placeholder",
+        "codepoint": "U+F101",
+        "name": "placeholder"
+      },
+      {
+        "class": "vjs-volume-level",
+        "codepoint": "U+F111",
+        "name": "vjs-volume-level"
+      },
+      {
+        "class": "cmp-promo__content__title element__primary",
+        "codepoint": "U+E899",
+        "name": "cmp-promo__content__title element__primary"
+      },
+      {
+        "class": "cmp-share-bar__links icon-twitter",
+        "codepoint": "U+F099",
+        "name": "twitter"
+      },
+      {
+        "class": "icon-arrow-down",
+        "codepoint": "U+F053",
+        "name": "arrow-down"
+      },
+      {
+        "class": "icon-more-filters",
+        "codepoint": "U+E893",
+        "name": "more-filters"
+      },
+      {
+        "class": "vjs-icon-placeholder",
+        "codepoint": "U+F115",
+        "name": "placeholder"
+      }
+    ]
+  },
+  "voice": {
+    "heroHeadline": "Holding pole position in the race toward 100% circularity",
+    "heroSubcopy": "McLaren Mastercard Formula 1 Team’s moonshot goal inspires a data-driven approach designed to expand circular practices across motorsports.",
+    "heroImage": {
+      "url": "https://media.deloitte.com/is/image/deloitte/mclaren-mastercard-formula-1-team-1:1920-x-880?$Responsive$&fmt=webp&fit=stretch,1",
+      "alt": null,
+      "source": "css-background",
+      "domPath": ".cta.cmp-cta__bg-img--hero",
+      "localPath": null,
+      "rect": null
+    },
+    "heroMedium": {
+      "kind": "video",
+      "mechanism": "video-file",
+      "src": "blob:https://www.deloitte.com/7eb3cad3-4856-44d4-bb17-cf32e56bbd6e",
+      "domPath": ".cta .cmp-video video",
+      "loader": "MSE (blob: URL)",
+      "autoplay": true,
+      "loop": true,
+      "muted": true,
+      "rect": null
+    },
+    "primaryCTALabel": "Read the full story",
+    "ctaSamples": [
+      "Read the full story",
+      "Explore more client stories",
+      "Explore careers",
+      "View On-demand"
+    ],
+    "navItems": [
+      "Who we are",
+      "What we do",
+      "Our Thinking",
+      "Careers",
+      "Search",
+      "US - EN"
+    ],
+    "footerHeadings": [
+      "Let's connect",
+      "What we do",
+      "Our thinking",
+      "Careers",
+      "Follow us"
+    ],
+    "firstParagraph": "McLaren Mastercard Formula 1 Team’s moonshot goal inspires a data-driven approach designed to expand circular practices across motorsports.",
+    "tone": {
+      "guess": "professional-formal",
+      "evidence": "third-person corporate register, thought-leadership titles with colon subtitles, restrained CTA verbs (Read, Explore, View)"
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "Terms of Use",
+        "total": 133,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "pageCount": 67
+      },
+      {
+        "label": "Print",
+        "total": 84,
+        "pages": [
+          "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+          "us-en-dbriefs-webcasts-webcast-help-html",
+          "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+          "us-en-careers-join-deloitte-stride-cpa-licensure-program-html-223c",
+          "us-en-careers-talent-network-html",
+          "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html"
+        ],
+        "pageCount": 42
+      },
+      {
+        "label": "Careers",
+        "total": 70,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "pageCount": 64
+      },
+      {
+        "label": "www.deloitte.com/about",
+        "total": 68,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "pageCount": 67
+      },
+      {
+        "label": "What we do",
+        "total": 68,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "pageCount": 64
+      },
+      {
+        "label": "Privacy",
+        "total": 67,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "pageCount": 67
+      },
+      {
+        "label": "Submit RFP",
+        "total": 67,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "pageCount": 63
+      },
+      {
+        "label": "Data Privacy Framework",
+        "total": 66,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "pageCount": 66
+      }
+    ],
+    "headingFrequency": [
+      {
+        "text": "Our thinking",
+        "total": 67,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "level": 3,
+        "pageCount": 64
+      },
+      {
+        "text": "Careers",
+        "total": 65,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "level": 3,
+        "pageCount": 64
+      },
+      {
+        "text": "Let's connect",
+        "total": 64,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "level": 3,
+        "pageCount": 64
+      },
+      {
+        "text": "Follow us",
+        "total": 64,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "level": 5,
+        "pageCount": 64
+      },
+      {
+        "text": "What we do",
+        "total": 63,
+        "pages": [
+          "us-en-html",
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-events-html",
+          "us-en-alliances-html",
+          "us-en-about-html"
+        ],
+        "level": 4,
+        "pageCount": 63
+      },
+      {
+        "text": "Learn more about",
+        "total": 31,
+        "pages": [
+          "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+          "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+          "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+          "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+          "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+          "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html"
+        ],
+        "level": 4,
+        "pageCount": 31
+      },
+      {
+        "text": "Get in touch",
+        "total": 9,
+        "pages": [
+          "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+          "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+          "us-en-issues-generative-ai-html",
+          "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+          "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+          "us-en-products-mobility-advantage-html"
+        ],
+        "level": 3,
+        "pageCount": 9
+      },
+      {
+        "text": "DELOITTE INSIGHTS",
+        "total": 5,
+        "pages": [
+          "us-en-insights-multimedia-html",
+          "us-en-insights-industry-html",
+          "us-en-insights-research-centers-html",
+          "us-en-insights-topics-html",
+          "global-en-insights-html"
+        ],
+        "level": 4,
+        "pageCount": 5
+      },
+      {
+        "text": "DELOITTE RESEARCH CENTERS",
+        "total": 4,
+        "pages": [
+          "us-en-insights-multimedia-html",
+          "us-en-insights-industry-html",
+          "us-en-insights-research-centers-html",
+          "us-en-insights-topics-html"
+        ],
+        "level": 4,
+        "pageCount": 4
+      },
+      {
+        "text": "Let’s make this work.",
+        "total": 4,
+        "pages": [
+          "us-en-careers-experienced-professionals-html",
+          "us-en-careers-join-deloitte-stride-cpa-licensure-program-html-223c",
+          "us-en-careers-talent-network-html",
+          "us-en-careers-career-pathways-html"
+        ],
+        "level": 2,
+        "pageCount": 4
+      },
+      {
+        "text": "Dbriefs resources",
+        "total": 4,
+        "pages": [
+          "us-en-dbriefs-webcasts-webcast-help-html",
+          "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+          "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html"
+        ],
+        "level": 2,
+        "pageCount": 3
+      },
+      {
+        "text": "Join us",
+        "total": 3,
+        "pages": [
+          "us-en-html",
+          "us-en-careers-talent-network-html",
+          "au-en-html"
+        ],
+        "level": 3,
+        "pageCount": 3
+      },
+      {
+        "text": "Industries",
+        "total": 3,
+        "pages": [
+          "us-en-industries-html",
+          "us-en-services-html",
+          "us-en-alliances-html"
+        ],
+        "level": 1,
+        "pageCount": 3
+      },
+      {
+        "text": "Investing in a more authentic customer experience",
+        "total": 3,
+        "pages": [
+          "us-en-alliances-html",
+          "us-en-what-we-do-case-studies-collection-html",
+          "us-en-issues-generative-ai-html"
+        ],
+        "level": 1,
+        "pageCount": 3
+      }
+    ],
+    "toneMetrics": {
+      "headingsTotal": 2032,
+      "headingsUppercasePercent": 1,
+      "distinctHeadings": 1462,
+      "distinctCtaLabels": 463
+    }
+  },
+  "crossPromo": {
+    "detected": true,
+    "anchorHeading": "Our thinking",
+    "cluster": [
+      {
+        "text": "Our thinking",
+        "total": 67,
+        "pageCount": 64,
+        "overlap": 64
+      },
+      {
+        "text": "Careers",
+        "total": 65,
+        "pageCount": 64,
+        "overlap": 64
+      },
+      {
+        "text": "Let's connect",
+        "total": 64,
+        "pageCount": 64,
+        "overlap": 64
+      },
+      {
+        "text": "Follow us",
+        "total": 64,
+        "pageCount": 64,
+        "overlap": 64
+      },
+      {
+        "text": "What we do",
+        "total": 63,
+        "pageCount": 63,
+        "overlap": 63
+      }
+    ],
+    "pages": [
+      "us-en-html",
+      "us-en-industries-html",
+      "us-en-services-html",
+      "us-en-events-html",
+      "us-en-alliances-html",
+      "us-en-about-html",
+      "us-en-our-thinking-html",
+      "us-en-offices-html",
+      "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "us-en-dbriefs-webcasts-webcast-help-html"
+    ],
+    "pageCount": 64,
+    "totalPages": 69,
+    "note": "cluster is the site footer heading set (Let's connect / What we do / Our thinking / Careers / Follow us) — a system footer, not a mid-page promo"
+  },
+  "embedDominated": [],
+  "register": "brand"
+}

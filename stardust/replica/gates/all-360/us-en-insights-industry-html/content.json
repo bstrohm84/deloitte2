@@ -1,0 +1,3876 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:49:46.876Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/us-en-insights-industry-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T10:30:44.178Z",
+   "contentHash": "sha256:c3c4055bc06c762fb5b8934045dd2093794b82e5a305a5c6820aab5677ac6503"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/insights/industry.html",
+  "at": "2026-12-19T10:30:44.178Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 5708,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__hamburger > button.cmp-di-header__nav-icon",
+    "x": 16,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "n": 35,
+    "text": "open main menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__hamburger > button.cmp-di-header__nav-icon",
+    "x": 16,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "n": 35,
+    "label": "open main menu",
+    "value": "open main menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__insights-title > a",
+    "x": 76,
+    "y": 31,
+    "w": 68,
+    "h": 21,
+    "n": 515,
+    "text": "deloitte insights logo",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__insights-title > a > img",
+    "x": 76,
+    "y": 16,
+    "w": 68,
+    "h": 32,
+    "n": 516,
+    "text": "deloitte insights logo",
+    "file": "del-insights-logowhitergb"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-is-search-bar > div#cmp-advanced-search > button",
+    "x": 324,
+    "y": 20,
+    "w": 20,
+    "h": 20,
+    "n": 581,
+    "text": "search"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div > div.cmp-text > p",
+    "x": 16,
+    "y": 100,
+    "w": 328,
+    "h": 20,
+    "n": 834,
+    "text": "Deloitte Insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title.di-title > div#title--4343037a > h1.cmp-title__text",
+    "x": 16,
+    "y": 128,
+    "w": 328,
+    "h": 32,
+    "n": 839,
+    "level": 1,
+    "text": "industry"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title--4343037a > h1.cmp-title__text > span",
+    "x": 16,
+    "y": 124,
+    "w": 112,
+    "h": 39,
+    "n": 840,
+    "text": "Industry"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.subtitle.title > div#subtitle--25ef524f > h2.cmp-subtitle__text",
+    "x": 16,
+    "y": 168,
+    "w": 328,
+    "h": 48,
+    "n": 845,
+    "level": 2,
+    "text": "explore research and insights for your industry."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#subtitle--25ef524f > h2.cmp-subtitle__text > span",
+    "x": 16,
+    "y": 165,
+    "w": 310,
+    "h": 53,
+    "n": 846,
+    "text": "Explore research and insights for your industry."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-layout-container > div.aem-Grid.aem-Grid--12 > h3.topHeading",
+    "x": 16,
+    "y": 330,
+    "w": 328,
+    "h": 76,
+    "n": 872,
+    "level": 3,
+    "text": "articles and multimedia"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.icon-holder > div.filter-holder > h4.small-head",
+    "x": 16,
+    "y": 486,
+    "w": 52,
+    "h": 21,
+    "n": 879,
+    "level": 4,
+    "text": "filters"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.sort-view.sort-mobile > div.sort-head > h4.small-head",
+    "x": 16,
+    "y": 566,
+    "w": 36,
+    "h": 21,
+    "n": 1141,
+    "level": 4,
+    "text": "sort"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.sort-view.sort-mobile > div.sort-head > div.sort-section",
+    "x": 60,
+    "y": 566,
+    "w": 124,
+    "h": 21,
+    "n": 1142,
+    "text": "newest to oldest"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.sort-head > div.sort-section > div.up-arrow",
+    "x": 60,
+    "y": 569,
+    "w": 10,
+    "h": 15,
+    "n": 1143,
+    "text": ""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.sort-head > div.sort-section > h5",
+    "x": 74,
+    "y": 566,
+    "w": 110,
+    "h": 21,
+    "n": 1145,
+    "level": 5,
+    "text": "newest to oldest"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.sort-view.sort-mobile > div.view-section > h4.small-head",
+    "x": 245,
+    "y": 566,
+    "w": 35,
+    "h": 21,
+    "n": 1147,
+    "level": 4,
+    "text": "view"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.sort-view.sort-mobile > div.view-section > div.icon.icon-grid-view",
+    "x": 288,
+    "y": 564,
+    "w": 24,
+    "h": 24,
+    "n": 1148,
+    "text": "grid view"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.sort-view.sort-mobile > div.view-section > div.icon.icon-list-view",
+    "x": 320,
+    "y": 564,
+    "w": 24,
+    "h": 24,
+    "n": 1149,
+    "text": "list view"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.division-0.col-md-4 > a.cmp-promo-tracking",
+    "x": 16,
+    "y": 598,
+    "w": 328,
+    "h": 476,
+    "n": 1164,
+    "text": "commercial real estate leaders risk costly repercussions from underestimating cy",
+    "href": "/us/en/insights/industry/financial-services/commercial-real-estate-faces-rising-cyber-threats.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a.cmp-promo-tracking > div.element.leftElem > img.element-image",
+    "x": 16,
+    "y": 598,
+    "w": 328,
+    "h": 285,
+    "n": 1166,
+    "text": "commercial real estate leaders risk costly repercussions fro",
+    "file": "US189140_Banner-1920x880:660-x-660"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element.leftElem > div > h3.element-heading",
+    "x": 16,
+    "y": 900,
+    "w": 328,
+    "h": 78,
+    "n": 1168,
+    "level": 3,
+    "text": "commercial real estate leaders risk costly repercussions from underestimating cyber threats"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element.leftElem > div > h5.element-read",
+    "x": 16,
+    "y": 1056,
+    "w": 328,
+    "h": 18,
+    "n": 1170,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.division-1.col-md-4 > a.cmp-promo-tracking",
+    "x": 16,
+    "y": 1090,
+    "w": 328,
+    "h": 519,
+    "n": 1172,
+    "text": "tmt predictions 2027: ai’s growth is introducing new pressures for the industry ",
+    "href": "/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a.cmp-promo-tracking > div.element > img.element-image",
+    "x": 16,
+    "y": 1090,
+    "w": 328,
+    "h": 285,
+    "n": 1174,
+    "text": "tmt predictions 2027: ai’s growth is introducing new pressur",
+    "file": "GLOB189288_Banner-1920x880:660-x-660"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element > div > h3.element-heading",
+    "x": 16,
+    "y": 1392,
+    "w": 328,
+    "h": 78,
+    "n": 1176,
+    "level": 3,
+    "text": "tmt predictions 2027: ai’s growth is introducing new pressures for the industry"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element > div > h5.element-read",
+    "x": 16,
+    "y": 1591,
+    "w": 328,
+    "h": 18,
+    "n": 1178,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.division-2.col-md-4 > a.cmp-promo-tracking",
+    "x": 16,
+    "y": 1625,
+    "w": 328,
+    "h": 519,
+    "n": 1180,
+    "text": "exploring an engagement opportunity for streaming video-on-demand services lesso",
+    "href": "/us/en/insights/industry/technology/streaming-audience-engagement-strategies.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a.cmp-promo-tracking > div.element.rightElem > img.element-image",
+    "x": 16,
+    "y": 1625,
+    "w": 328,
+    "h": 285,
+    "n": 1182,
+    "text": "exploring an engagement opportunity for streaming video-on-d",
+    "file": "US189549_Banner-1920x880:660-x-660"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element.rightElem > div > h3.element-heading",
+    "x": 16,
+    "y": 1927,
+    "w": 328,
+    "h": 78,
+    "n": 1184,
+    "level": 3,
+    "text": "exploring an engagement opportunity for streaming video-on-demand services"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element.rightElem > div > h5.element-read",
+    "x": 16,
+    "y": 2126,
+    "w": 328,
+    "h": 18,
+    "n": 1186,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.division-3.col-md-4 > a.cmp-promo-tracking",
+    "x": 16,
+    "y": 2160,
+    "w": 328,
+    "h": 450,
+    "n": 1188,
+    "text": "high-value grocery stores top shoppers’ lists from private labels to produce sel",
+    "href": "/us/en/insights/industry/retail-distribution/grocery-stores-value-seeking-consumers.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a.cmp-promo-tracking > div.element.leftElem > img.element-image",
+    "x": 16,
+    "y": 2160,
+    "w": 328,
+    "h": 285,
+    "n": 1190,
+    "text": "high-value grocery stores top shoppers’ lists",
+    "file": "AMER189349_Banner-1920x880:660-x-660"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element.leftElem > div > h3.element-heading",
+    "x": 16,
+    "y": 2462,
+    "w": 328,
+    "h": 52,
+    "n": 1192,
+    "level": 3,
+    "text": "high-value grocery stores top shoppers’ lists"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element.leftElem > div > h5.element-read",
+    "x": 16,
+    "y": 2592,
+    "w": 328,
+    "h": 18,
+    "n": 1194,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.division-4.col-md-4 > a.cmp-promo-tracking",
+    "x": 16,
+    "y": 2626,
+    "w": 328,
+    "h": 471,
+    "n": 1196,
+    "text": "how much do bank customers trust gen ai? many banking customers use gen ai tools",
+    "href": "/us/en/insights/industry/financial-services/bank-customers-generative-ai-trust.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a.cmp-promo-tracking > div.element > img.element-image",
+    "x": 16,
+    "y": 2626,
+    "w": 328,
+    "h": 285,
+    "n": 1198,
+    "text": "how much do bank customers trust gen ai?",
+    "file": "US188782_Banner-1920x880:660-x-660"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element > div > h3.element-heading",
+    "x": 16,
+    "y": 2928,
+    "w": 328,
+    "h": 52,
+    "n": 1200,
+    "level": 3,
+    "text": "how much do bank customers trust gen ai?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element > div > h5.element-read",
+    "x": 16,
+    "y": 3079,
+    "w": 328,
+    "h": 18,
+    "n": 1202,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.division-5.col-md-4 > a.cmp-promo-tracking",
+    "x": 16,
+    "y": 3113,
+    "w": 328,
+    "h": 541,
+    "n": 1204,
+    "text": "a poor claims experience can drive customers away. how can insurers use ai to he",
+    "href": "/us/en/insights/industry/financial-services/property-and-casualty-insurance-claims-process-and-ai.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a.cmp-promo-tracking > div.element.rightElem > img.element-image",
+    "x": 16,
+    "y": 3113,
+    "w": 328,
+    "h": 285,
+    "n": 1206,
+    "text": "a poor claims experience can drive customers away. how can i",
+    "file": "US188805_Banner-1920x880:660-x-660"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element.rightElem > div > h3.element-heading",
+    "x": 16,
+    "y": 3415,
+    "w": 328,
+    "h": 78,
+    "n": 1208,
+    "level": 3,
+    "text": "a poor claims experience can drive customers away. how can insurers use ai to help?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.element.rightElem > div > h5.element-read",
+    "x": 16,
+    "y": 3635,
+    "w": 328,
+    "h": 18,
+    "n": 1210,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pagination > div.pages > div.page-number.page-number-1",
+    "x": 64,
+    "y": 3693,
+    "w": 28,
+    "h": 28,
+    "n": 4918,
+    "text": "1"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pagination > div.pages > div.page-number.page-number-2",
+    "x": 100,
+    "y": 3693,
+    "w": 28,
+    "h": 28,
+    "n": 4920,
+    "text": "2"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pagination > div.pages > div.page-number.page-number-3",
+    "x": 136,
+    "y": 3693,
+    "w": 28,
+    "h": 28,
+    "n": 4921,
+    "text": "3"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pagination > div.pages > div.page-number.page-number-4",
+    "x": 172,
+    "y": 3693,
+    "w": 28,
+    "h": 28,
+    "n": 4922,
+    "text": "4"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pagination > div.pages > span.back-dots",
+    "x": 208,
+    "y": 3696,
+    "w": 28,
+    "h": 28,
+    "n": 4993,
+    "text": "..."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.pagination > div.pages > div.page-number.page-number-75",
+    "x": 244,
+    "y": 3693,
+    "w": 28,
+    "h": 28,
+    "n": 4994,
+    "text": "75"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.pagination > button#nextPage",
+    "x": 276,
+    "y": 3693,
+    "w": 24,
+    "h": 24,
+    "n": 4997,
+    "text": "next page"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 16,
+    "y": 3933,
+    "w": 328,
+    "h": 68,
+    "n": 5310,
+    "text": "Deloitte Insights and our research centers deliver proprietary research designed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 23,
+    "y": 4033,
+    "w": 10,
+    "h": 23,
+    "n": 5318,
+    "text": "follow us on facebook-feb14",
+    "href": "/DeloitteUS/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 61,
+    "y": 4033,
+    "w": 18,
+    "h": 23,
+    "n": 5321,
+    "text": "follow us on x",
+    "href": "/company/deloitte-insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 102,
+    "y": 4033,
+    "w": 18,
+    "h": 23,
+    "n": 5324,
+    "text": "follow us on twitter",
+    "href": "/DeloitteInsight"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 143,
+    "y": 4033,
+    "w": 18,
+    "h": 23,
+    "n": 5327,
+    "text": "follow us on youtube",
+    "href": "/@DeloitteInsights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-footer__secondary-footer-links > div.cmp-di-footer__secondary-links > h4",
+    "x": 16,
+    "y": 4100,
+    "w": 328,
+    "h": 21,
+    "n": 5330,
+    "level": 4,
+    "text": "deloitte insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4140,
+    "w": 42,
+    "h": 23,
+    "n": 5333,
+    "text": "home",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4184,
+    "w": 183,
+    "h": 23,
+    "n": 5335,
+    "text": "deloitte insights magazine",
+    "href": "/us/en/insights/deloitte-insights-magazine.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4228,
+    "w": 147,
+    "h": 23,
+    "n": 5337,
+    "text": "top 10 reading guide",
+    "href": "/us/en/insights/top-10-business-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4272,
+    "w": 230,
+    "h": 23,
+    "n": 5339,
+    "text": "weekly global economic outlook",
+    "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4316,
+    "w": 159,
+    "h": 23,
+    "n": 5341,
+    "text": "about deloitte insights",
+    "href": "/us/en/insights/about/about-deloitte-insights.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-footer__secondary-footer-links > div.cmp-di-footer__secondary-links > h4",
+    "x": 16,
+    "y": 4383,
+    "w": 328,
+    "h": 21,
+    "n": 5343,
+    "level": 4,
+    "text": "deloitte research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4423,
+    "w": 102,
+    "h": 23,
+    "n": 5346,
+    "text": "cross-industry",
+    "href": "/us/en/insights/research-centers/center-for-integrated-research.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4467,
+    "w": 76,
+    "h": 23,
+    "n": 5348,
+    "text": "economics",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4511,
+    "w": 72,
+    "h": 23,
+    "n": 5350,
+    "text": "consumer",
+    "href": "/us/en/insights/research-centers/consumer-industry-center.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4555,
+    "w": 139,
+    "h": 23,
+    "n": 5352,
+    "text": "energy & industrials",
+    "href": "/us/en/insights/research-centers/center-energy-industrials.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4599,
+    "w": 125,
+    "h": 23,
+    "n": 5354,
+    "text": "financial services",
+    "href": "/us/en/insights/research-centers/center-for-financial-services.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4643,
+    "w": 209,
+    "h": 23,
+    "n": 5356,
+    "text": "government & public services",
+    "href": "/us/en/insights/research-centers/center-for-government-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4687,
+    "w": 191,
+    "h": 23,
+    "n": 5358,
+    "text": "life sciences & health care",
+    "href": "/us/en/insights/research-centers/center-for-health-solutions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4731,
+    "w": 158,
+    "h": 23,
+    "n": 5360,
+    "text": "tech, media & telecom",
+    "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "span > div.cmp-di-footer__logo > a",
+    "x": 16,
+    "y": 4798,
+    "w": 86,
+    "h": 21,
+    "n": 5364,
+    "text": "deloitte logo",
+    "href": "/us/en.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 16,
+    "y": 4852,
+    "w": 328,
+    "h": 90,
+    "n": 5372,
+    "text": "Learn about Deloitte’s offerings, people, and culture as a global provider of au"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 16,
+    "y": 4974,
+    "w": 328,
+    "h": 23,
+    "n": 5373,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-text > p > a",
+    "x": 99,
+    "y": 4974,
+    "w": 88,
+    "h": 23,
+    "n": 5374,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 16,
+    "y": 5028,
+    "w": 328,
+    "h": 360,
+    "n": 5375,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-text > p > a",
+    "x": 16,
+    "y": 5343,
+    "w": 165,
+    "h": 23,
+    "n": 5376,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 28,
+    "y": 5455,
+    "w": 69,
+    "h": 18,
+    "n": 5384,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 133,
+    "y": 5455,
+    "w": 39,
+    "h": 18,
+    "n": 5386,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 28,
+    "y": 5492,
+    "w": 130,
+    "h": 18,
+    "n": 5388,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 194,
+    "y": 5492,
+    "w": 76,
+    "h": 18,
+    "n": 5390,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 28,
+    "y": 5529,
+    "w": 84,
+    "h": 18,
+    "n": 5392,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 28,
+    "y": 5566,
+    "w": 179,
+    "h": 18,
+    "n": 5394,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 28,
+    "y": 5603,
+    "w": 157,
+    "h": 18,
+    "n": 5396,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 28,
+    "y": 5640,
+    "w": 242,
+    "h": 18,
+    "n": 5398,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 63,
+    "controls": 47,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/industry",
+  "at": "2026-12-19T17:49:46.788Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5728,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-burger > button.di-burger-btn",
+    "x": 16,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "text": "open main menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-burger > button.di-burger-btn",
+    "x": 16,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "label": "open main menu",
+    "value": "open main menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-header-title > a",
+    "x": 76,
+    "y": 11,
+    "w": 68,
+    "h": 42,
+    "text": "deloitte insights logo",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 76,
+    "y": 16,
+    "w": 68,
+    "h": 32,
+    "text": "deloitte insights logo",
+    "file": "media_18c90d7860c43f1df833793ebedc8dda3e"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-search > button.di-search-btn",
+    "x": 324,
+    "y": 20,
+    "w": 20,
+    "h": 20,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-search > button.di-search-btn",
+    "x": 324,
+    "y": 20,
+    "w": 20,
+    "h": 20,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-intro-col > div.ins-intro-title > h1#industry",
+    "x": 16,
+    "y": 128,
+    "w": 328,
+    "h": 32,
+    "level": 1,
+    "text": "industry"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-intro-col > div.ins-intro-subtitle > h2#explore-research-and-insights-for-your-industry",
+    "x": 16,
+    "y": 168,
+    "w": 328,
+    "h": 48,
+    "level": 2,
+    "text": "explore research and insights for your industry."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-inner > div.ins-centers-head > h3#articles-and-multimedia",
+    "x": 16,
+    "y": 330,
+    "w": 328,
+    "h": 76,
+    "level": 3,
+    "text": "articles and multimedia"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 16,
+    "y": 598,
+    "w": 328,
+    "h": 478,
+    "text": "commercial real estate leaders risk costly repercussions from underestimating cy",
+    "href": "/us/en/insights/industry/financial-services/commercial-real-estate-faces-rising-cyber-threats.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 16,
+    "y": 598,
+    "w": 328,
+    "h": 285,
+    "text": "commercial real estate leaders risk costly repercussions fro",
+    "file": "media_1c28db0f7076f577ee0e6ac10841e18559"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#commercial-real-estate-leaders-risk-costly-repercussions-from-underestimating-cyber-threats",
+    "x": 16,
+    "y": 899,
+    "w": 328,
+    "h": 78,
+    "level": 3,
+    "text": "commercial real estate leaders risk costly repercussions from underestimating cyber threats"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-type > h5#article",
+    "x": 16,
+    "y": 1058,
+    "w": 328,
+    "h": 18,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 16,
+    "y": 1092,
+    "w": 328,
+    "h": 521,
+    "text": "tmt predictions 2027: ai’s growth is introducing new pressures for the industry ",
+    "href": "/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 16,
+    "y": 1092,
+    "w": 328,
+    "h": 285,
+    "text": "tmt predictions 2027: ai’s growth is introducing new pressur",
+    "file": "media_176eb5a7fe3d3c74472efa853dd274c5b6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#tmt-predictions-2027-ais-growth-is-introducing-new-pressures-for-the-industry",
+    "x": 16,
+    "y": 1393,
+    "w": 328,
+    "h": 78,
+    "level": 3,
+    "text": "tmt predictions 2027: ai’s growth is introducing new pressures for the industry"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-type > h5#article-1",
+    "x": 16,
+    "y": 1595,
+    "w": 328,
+    "h": 18,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 16,
+    "y": 1629,
+    "w": 328,
+    "h": 521,
+    "text": "exploring an engagement opportunity for streaming video-on-demand services lesso",
+    "href": "/us/en/insights/industry/technology/streaming-audience-engagement-strategies.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 16,
+    "y": 1629,
+    "w": 328,
+    "h": 285,
+    "text": "exploring an engagement opportunity for streaming video-on-d",
+    "file": "media_1d721e1f8b270430682d574df221816d1a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#exploring-an-engagement-opportunity-for-streaming-video-on-demand-services",
+    "x": 16,
+    "y": 1930,
+    "w": 328,
+    "h": 78,
+    "level": 3,
+    "text": "exploring an engagement opportunity for streaming video-on-demand services"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-type > h5#article-2",
+    "x": 16,
+    "y": 2132,
+    "w": 328,
+    "h": 18,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 16,
+    "y": 2166,
+    "w": 328,
+    "h": 452,
+    "text": "high-value grocery stores top shoppers’ lists from private labels to produce sel",
+    "href": "/us/en/insights/industry/retail-distribution/grocery-stores-value-seeking-consumers.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 16,
+    "y": 2166,
+    "w": 328,
+    "h": 285,
+    "text": "high-value grocery stores top shoppers’ lists",
+    "file": "media_154f855e8c266d29d61d795fe20e10958e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#high-value-grocery-stores-top-shoppers-lists",
+    "x": 16,
+    "y": 2467,
+    "w": 328,
+    "h": 52,
+    "level": 3,
+    "text": "high-value grocery stores top shoppers’ lists"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-type > h5#article-3",
+    "x": 16,
+    "y": 2600,
+    "w": 328,
+    "h": 18,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 16,
+    "y": 2634,
+    "w": 328,
+    "h": 474,
+    "text": "how much do bank customers trust gen ai? many banking customers use gen ai tools",
+    "href": "/us/en/insights/industry/financial-services/bank-customers-generative-ai-trust.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 16,
+    "y": 2634,
+    "w": 328,
+    "h": 285,
+    "text": "how much do bank customers trust gen ai?",
+    "file": "media_1598316ba4bfa56479fa92fea6195a385c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#how-much-do-bank-customers-trust-gen-ai",
+    "x": 16,
+    "y": 2935,
+    "w": 328,
+    "h": 52,
+    "level": 3,
+    "text": "how much do bank customers trust gen ai?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-type > h5#article-4",
+    "x": 16,
+    "y": 3090,
+    "w": 328,
+    "h": 18,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 16,
+    "y": 3124,
+    "w": 328,
+    "h": 543,
+    "text": "a poor claims experience can drive customers away. how can insurers use ai to he",
+    "href": "/us/en/insights/industry/financial-services/property-and-casualty-insurance-claims-process-and-ai.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 16,
+    "y": 3124,
+    "w": 328,
+    "h": 285,
+    "text": "a poor claims experience can drive customers away. how can i",
+    "file": "media_1882e99c5729abb32556cadb53059e236d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#a-poor-claims-experience-can-drive-customers-away-how-can-insurers-use-ai-to-help",
+    "x": 16,
+    "y": 3425,
+    "w": 328,
+    "h": 78,
+    "level": 3,
+    "text": "a poor claims experience can drive customers away. how can insurers use ai to help?"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-type > h5#article-5",
+    "x": 16,
+    "y": 3648,
+    "w": 328,
+    "h": 18,
+    "level": 5,
+    "text": "article"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-about > p",
+    "x": 16,
+    "y": 3953,
+    "w": 328,
+    "h": 68,
+    "text": "Deloitte Insights and our research centers deliver proprietary research designed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 16,
+    "y": 4053,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/DeloitteUS/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 57,
+    "y": 4053,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/company/deloitte-insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 98,
+    "y": 4053,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/DeloitteInsight"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 139,
+    "y": 4053,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/@DeloitteInsights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col > h4",
+    "x": 16,
+    "y": 4120,
+    "w": 328,
+    "h": 21,
+    "level": 4,
+    "text": "deloitte insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4160,
+    "w": 42,
+    "h": 23,
+    "text": "home",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4204,
+    "w": 183,
+    "h": 23,
+    "text": "deloitte insights magazine",
+    "href": "/us/en/insights/deloitte-insights-magazine.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4248,
+    "w": 147,
+    "h": 23,
+    "text": "top 10 reading guide",
+    "href": "/us/en/insights/top-10-business-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4292,
+    "w": 230,
+    "h": 23,
+    "text": "weekly global economic outlook",
+    "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4336,
+    "w": 159,
+    "h": 23,
+    "text": "about deloitte insights",
+    "href": "/us/en/insights/about/about-deloitte-insights.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col > h4",
+    "x": 16,
+    "y": 4403,
+    "w": 328,
+    "h": 21,
+    "level": 4,
+    "text": "deloitte research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4443,
+    "w": 102,
+    "h": 23,
+    "text": "cross-industry",
+    "href": "/us/en/insights/research-centers/center-for-integrated-research.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4487,
+    "w": 76,
+    "h": 23,
+    "text": "economics",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4531,
+    "w": 72,
+    "h": 23,
+    "text": "consumer",
+    "href": "/us/en/insights/research-centers/consumer-industry-center.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4575,
+    "w": 139,
+    "h": 23,
+    "text": "energy & industrials",
+    "href": "/us/en/insights/research-centers/center-energy-industrials.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4619,
+    "w": 125,
+    "h": 23,
+    "text": "financial services",
+    "href": "/us/en/insights/research-centers/center-for-financial-services.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4663,
+    "w": 209,
+    "h": 23,
+    "text": "government & public services",
+    "href": "/us/en/insights/research-centers/center-for-government-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4707,
+    "w": 191,
+    "h": 23,
+    "text": "life sciences & health care",
+    "href": "/us/en/insights/research-centers/center-for-health-solutions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 4751,
+    "w": 158,
+    "h": 23,
+    "text": "tech, media & telecom",
+    "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > div.di-footer-logo > a",
+    "x": 16,
+    "y": 4816,
+    "w": 83,
+    "h": 24,
+    "text": "deloitte logo",
+    "href": "/us/en"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 16,
+    "y": 4872,
+    "w": 328,
+    "h": 90,
+    "text": "Learn about Deloitte’s offerings, people, and culture as a global provider of au"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 16,
+    "y": 4994,
+    "w": 328,
+    "h": 23,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > p > a",
+    "x": 99,
+    "y": 4993,
+    "w": 88,
+    "h": 23,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 16,
+    "y": 5048,
+    "w": 328,
+    "h": 360,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > p > a",
+    "x": 16,
+    "y": 5362,
+    "w": 164,
+    "h": 23,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 28,
+    "y": 5475,
+    "w": 69,
+    "h": 18,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 133,
+    "y": 5475,
+    "w": 39,
+    "h": 18,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 28,
+    "y": 5512,
+    "w": 130,
+    "h": 18,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 194,
+    "y": 5512,
+    "w": 76,
+    "h": 18,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a.optanon-show-settings",
+    "x": 28,
+    "y": 5549,
+    "w": 84,
+    "h": 18,
+    "text": "cookie settings",
+    "href": "/us/en/insights/industry"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 28,
+    "y": 5586,
+    "w": 179,
+    "h": 18,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 28,
+    "y": 5623,
+    "w": 157,
+    "h": 18,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 28,
+    "y": 5660,
+    "w": 242,
+    "h": 18,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 5,
+    "textNodes": 57,
+    "controls": 37,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "industry",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "explore research and insights for your industry.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "articles and multimedia",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 4,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 4,
+   "heading": "commercial real estate leaders risk costly repercussions from underestimating cyber threats",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "tmt predictions 2027: ai’s growth is introducing new pressures for the industry",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "exploring an engagement opportunity for streaming video-on-demand services",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "high-value grocery stores top shoppers’ lists",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "how much do bank customers trust gen ai?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "a poor claims experience can drive customers away. how can insurers use ai to help?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 6,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"newest to oldest\" in band \"articles and multimedia\" (origin y 566) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "newest to oldest"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"grid view\" in band \"articles and multimedia\" (origin y 564) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "grid view"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"list view\" in band \"articles and multimedia\" (origin y 564) not on the served page",
+   "band": 3,
+   "n": 1,
+   "text": "list view"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"1\" in band \"a poor claims experience can drive customers away. how can insurers use ai to help?\" (origin y 3693) not on the served page",
+   "band": 9,
+   "n": 1,
+   "text": "1"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"2\" in band \"a poor claims experience can drive customers away. how can insurers use ai to help?\" (origin y 3693) not on the served page",
+   "band": 9,
+   "n": 1,
+   "text": "2"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"3\" in band \"a poor claims experience can drive customers away. how can insurers use ai to help?\" (origin y 3693) not on the served page",
+   "band": 9,
+   "n": 1,
+   "text": "3"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"4\" in band \"a poor claims experience can drive customers away. how can insurers use ai to help?\" (origin y 3693) not on the served page",
+   "band": 9,
+   "n": 1,
+   "text": "4"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"75\" in band \"a poor claims experience can drive customers away. how can insurers use ai to help?\" (origin y 3693) not on the served page",
+   "band": 9,
+   "n": 1,
+   "text": "75"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"next page\" in band \"a poor claims experience can drive customers away. how can insurers use ai to help?\" (origin y 3693) not on the served page",
+   "band": 9,
+   "n": 1,
+   "text": "next page"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 9,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 9,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 16,
+    "y": 99,
+    "w": 129,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 124,
+    "w": 112,
+    "h": 39
+   },
+   {
+    "x": 16,
+    "y": 165,
+    "w": 310,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 189,
+    "w": 71,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 325,
+    "w": 183,
+    "h": 47
+   },
+   {
+    "x": 16,
+    "y": 363,
+    "w": 169,
+    "h": 47
+   },
+   {
+    "x": 16,
+    "y": 487,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 567,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 567,
+    "w": 110,
+    "h": 18
+   },
+   {
+    "x": 245,
+    "y": 567,
+    "w": 35,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 898,
+    "w": 317,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 924,
+    "w": 234,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 950,
+    "w": 275,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 983,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1005,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1026,
+    "w": 180,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1056,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1390,
+    "w": 327,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1416,
+    "w": 302,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1442,
+    "w": 77,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1475,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1496,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1518,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1540,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1561,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1591,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1925,
+    "w": 226,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1951,
+    "w": 321,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1977,
+    "w": 151,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2010,
+    "w": 317,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2031,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2053,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2075,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2096,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2126,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2460,
+    "w": 265,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2486,
+    "w": 130,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2519,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2540,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2562,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2592,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2926,
+    "w": 318,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2952,
+    "w": 67,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2985,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3006,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3028,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3049,
+    "w": 191,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3079,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3413,
+    "w": 309,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 3439,
+    "w": 311,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 3465,
+    "w": 131,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 3498,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3519,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3541,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3563,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3584,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3606,
+    "w": 63,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3635,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 75,
+    "y": 3695,
+    "w": 7,
+    "h": 23
+   },
+   {
+    "x": 110,
+    "y": 3695,
+    "w": 8,
+    "h": 23
+   },
+   {
+    "x": 146,
+    "y": 3695,
+    "w": 9,
+    "h": 23
+   },
+   {
+    "x": 181,
+    "y": 3695,
+    "w": 9,
+    "h": 23
+   },
+   {
+    "x": 216,
+    "y": 3695,
+    "w": 13,
+    "h": 23
+   },
+   {
+    "x": 250,
+    "y": 3695,
+    "w": 17,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3932,
+    "w": 283,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3955,
+    "w": 301,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3977,
+    "w": 316,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4101,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 4140,
+    "w": 42,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4184,
+    "w": 183,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4228,
+    "w": 147,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4272,
+    "w": 230,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4316,
+    "w": 159,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4384,
+    "w": 206,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 4423,
+    "w": 102,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4467,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4511,
+    "w": 72,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4555,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4599,
+    "w": 125,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4643,
+    "w": 209,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4687,
+    "w": 191,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4731,
+    "w": 158,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4851,
+    "w": 295,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4873,
+    "w": 317,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4896,
+    "w": 317,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4918,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4973,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 99,
+    "y": 4973,
+    "w": 88,
+    "h": 23
+   },
+   {
+    "x": 187,
+    "y": 4973,
+    "w": 147,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5027,
+    "w": 325,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5050,
+    "w": 278,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5072,
+    "w": 295,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5095,
+    "w": 310,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5117,
+    "w": 269,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5140,
+    "w": 310,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5162,
+    "w": 327,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5185,
+    "w": 324,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5207,
+    "w": 324,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5230,
+    "w": 306,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5252,
+    "w": 300,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5275,
+    "w": 314,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5297,
+    "w": 320,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5320,
+    "w": 326,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5342,
+    "w": 165,
+    "h": 23
+   },
+   {
+    "x": 181,
+    "y": 5342,
+    "w": 163,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5365,
+    "w": 219,
+    "h": 23
+   },
+   {
+    "x": 28,
+    "y": 5455,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 133,
+    "y": 5455,
+    "w": 39,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5492,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 194,
+    "y": 5492,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5529,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5566,
+    "w": 179,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5603,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5640,
+    "w": 242,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 16,
+    "y": 124,
+    "w": 112,
+    "h": 39
+   },
+   {
+    "x": 16,
+    "y": 165,
+    "w": 310,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 189,
+    "w": 71,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 325,
+    "w": 189,
+    "h": 47
+   },
+   {
+    "x": 16,
+    "y": 363,
+    "w": 174,
+    "h": 47
+   },
+   {
+    "x": 16,
+    "y": 897,
+    "w": 294,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 923,
+    "w": 288,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 949,
+    "w": 289,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 982,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1004,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1025,
+    "w": 180,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1058,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1391,
+    "w": 325,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1417,
+    "w": 303,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1443,
+    "w": 116,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1476,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1498,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1519,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1541,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1562,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1595,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 1928,
+    "w": 237,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1954,
+    "w": 309,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 1980,
+    "w": 189,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2013,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2035,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2056,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2078,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2100,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2132,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2465,
+    "w": 280,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2491,
+    "w": 138,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2524,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2546,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2568,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2600,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 2933,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2959,
+    "w": 122,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 2992,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3014,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3036,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3057,
+    "w": 190,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3090,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3423,
+    "w": 326,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 3449,
+    "w": 327,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 3475,
+    "w": 138,
+    "h": 29
+   },
+   {
+    "x": 16,
+    "y": 3508,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3530,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3551,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3573,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3594,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3616,
+    "w": 63,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3648,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3952,
+    "w": 283,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3975,
+    "w": 301,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 3997,
+    "w": 316,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4121,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 4160,
+    "w": 42,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4204,
+    "w": 183,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4248,
+    "w": 147,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4292,
+    "w": 230,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4336,
+    "w": 159,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4404,
+    "w": 206,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 4443,
+    "w": 102,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4487,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4531,
+    "w": 72,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4575,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4619,
+    "w": 125,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4663,
+    "w": 209,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4707,
+    "w": 191,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4751,
+    "w": 158,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4871,
+    "w": 295,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4893,
+    "w": 317,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4916,
+    "w": 317,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4938,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 4993,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 99,
+    "y": 4993,
+    "w": 88,
+    "h": 23
+   },
+   {
+    "x": 187,
+    "y": 4993,
+    "w": 147,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5047,
+    "w": 325,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5070,
+    "w": 278,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5092,
+    "w": 295,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5115,
+    "w": 310,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5137,
+    "w": 269,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5160,
+    "w": 310,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5182,
+    "w": 327,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5205,
+    "w": 324,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5227,
+    "w": 324,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5250,
+    "w": 306,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5272,
+    "w": 300,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5295,
+    "w": 314,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5317,
+    "w": 320,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5340,
+    "w": 326,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5362,
+    "w": 164,
+    "h": 23
+   },
+   {
+    "x": 180,
+    "y": 5362,
+    "w": 163,
+    "h": 23
+   },
+   {
+    "x": 16,
+    "y": 5385,
+    "w": 219,
+    "h": 23
+   },
+   {
+    "x": 28,
+    "y": 5475,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 133,
+    "y": 5475,
+    "w": 39,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5512,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 194,
+    "y": 5512,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5549,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5586,
+    "w": 179,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5623,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 28,
+    "y": 5660,
+    "w": 242,
+    "h": 18
+   }
+  ]
+ }
+}

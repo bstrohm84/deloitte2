@@ -1,0 +1,74 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-19T17:41:44.312Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html/live-snapshot.json",
+  "capturedAt": "2026-12-19T10:59:57.005Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 2,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 2,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 0,
+   "textNodes": 59,
+   "controls": 60,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "p",
+    "path": "div.static-sticky-info > div.static-sticky-title > div.static-sticky-text > p",
+    "text": "forgot to request cpe for a webcast?",
+    "cutMin": 57,
+    "cutMax": 57
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 5,
+   "textNodes": 61,
+   "controls": 60,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

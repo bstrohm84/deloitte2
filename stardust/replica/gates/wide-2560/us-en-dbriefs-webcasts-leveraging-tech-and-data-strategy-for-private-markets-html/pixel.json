@@ -1,0 +1,260 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3957,
+    "mode": "overlap"
+  },
+  "heightDelta": 51,
+  "differingPixels": 840813,
+  "pct": 8.3,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 19.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.8
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.3
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.5
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 17.2
+    },
+    {
+      "y0": 3500,
+      "y1": 3957,
+      "pct": 19.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.24,
+    "differingPixels": 334930,
+    "compared": {
+      "width": 2560,
+      "height": 4041,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 47,
+        "shift": -42,
+        "cumulative": -42
+      },
+      {
+        "y": 466,
+        "shift": -42,
+        "cumulative": -84
+      },
+      {
+        "y": 4008,
+        "shift": 33,
+        "cumulative": -51
+      }
+    ],
+    "maxOffset": 84,
+    "totalShift": 117,
+    "insertedRows": 33,
+    "deletedRows": 84,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.4,
+        "unaligned": 19.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.3,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 17.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.7,
+        "unaligned": null
+      },
+      {
+        "y0": 4000,
+        "y1": 4008,
+        "pct": 80.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 117,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 117px total — −42px at y=47, −42px at y=466, +33px at y=4008 (bound 40px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "036548aa175b40f8",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "a95f76fc6351c1a4",
+      "instruments": "5014c7b0f991df80",
+      "page content": "b03d6ee8b0cbcfd5",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 0,
+          "textNodes": 87,
+          "controls": 69,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.ev-resources-person-bio",
+            "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+            "text": "kevin is a tax partner based in dallas with more than 20 yea",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-person-image",
+            "path": "div.ev-resources-people-track > div.ev-resources-person > div.ev-resources-person-image > a",
+            "text": "",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-people-viewport",
+            "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#rhys-butler > a",
+            "text": "rhys butler",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-people-viewport",
+            "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#rhys-butler > a",
+            "text": "rhys butler",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ev-resources-people-viewport",
+            "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-title > p",
+            "text": "deloitte - united states",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T18:29:12.727Z"
+  }
+}

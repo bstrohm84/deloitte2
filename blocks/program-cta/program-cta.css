@@ -1,0 +1,194 @@
+/* program-cta — live call-to-action, large image left; stacked and centred below 768 px */
+.program-cta-wrapper {
+  padding-bottom: 40px;
+}
+
+.program-cta {
+  display: grid;
+  grid-template: "image" auto "text" auto "button" auto / 100%;
+  align-items: flex-start;
+  text-align: center;
+}
+
+.program-cta-image {
+  display: flex;
+  grid-area: image;
+  align-self: stretch;
+  line-height: 0;
+}
+
+.program-cta-image > div {
+  width: 100%;
+}
+
+.program-cta-image picture {
+  display: block;
+  width: 100%;
+}
+
+.program-cta-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.program-cta-image-lg {
+  display: none;
+}
+
+.program-cta-single .program-cta-image-lg {
+  display: block;
+}
+
+.program-cta-text {
+  grid-area: text;
+  padding-top: 32px;
+}
+
+.program-cta-text :is(h2, h3) {
+  margin-bottom: 0;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-cta-text p {
+  margin-bottom: 32px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.program-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  grid-area: button;
+  justify-content: center;
+  gap: 16px 24px;
+  padding: 1px 0;
+}
+
+.program-cta-actions a:any-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 0 4px;
+  color: #007cb0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.program-cta-actions a:any-link:hover {
+  text-decoration: underline;
+}
+
+.program-cta-actions i {
+  font-size: 16px;
+}
+
+@media (width >= 768px) {
+  .program-cta-wrapper {
+    padding-bottom: 80px;
+  }
+
+  .program-cta {
+    box-sizing: border-box;
+    grid-template:
+      "image text" auto
+      "image button" 1fr / 57% calc(43% - 56px);
+    column-gap: 56px;
+    padding: 0 14px;
+    text-align: left;
+  }
+
+  .program-cta-image-lg {
+    display: block;
+    height: 100%;
+  }
+
+  .program-cta-image-lg picture {
+    height: 100%;
+  }
+
+  .program-cta-image-sm {
+    display: none;
+  }
+
+  .program-cta-image img {
+    height: 100%;
+  }
+
+  .program-cta-text {
+    padding-top: 0;
+  }
+
+  .program-cta-text :is(h2, h3) {
+    margin-bottom: 16px;
+    font-size: 24px;
+  }
+
+  .program-cta-actions {
+    justify-content: flex-start;
+    column-gap: 56px;
+  }
+}
+
+/* variant banner — dark rounded banner in the 810 px column: small image, light text, button */
+.program-cta-wrapper:has(.program-cta.banner) {
+  max-width: 810px;
+  margin: 0 auto;
+  padding: 80px 0 0;
+}
+
+.program-cta.banner {
+  padding: 32px 24px;
+  background: #000;
+  color: #d0d0ce;
+}
+
+.program-cta.banner .program-cta-text :is(h2, h3) {
+  margin-bottom: 16px;
+  color: inherit;
+  font-size: 32px;
+  font-weight: 300;
+}
+
+.program-cta.banner .program-cta-text p {
+  margin-bottom: 16px;
+}
+
+.program-cta.banner .program-cta-actions a:any-link {
+  padding: 8px 40px;
+  border-radius: 100px;
+  background: #007cb0;
+  color: #fff;
+}
+
+@media (width >= 768px) {
+  .program-cta.banner {
+    grid-template:
+      "image text" auto
+      "image button" 1fr / 301px 289px;
+    align-items: center;
+    column-gap: 64px;
+    padding: 32px 78px;
+  }
+
+  .program-cta.banner .program-cta-image img {
+    height: auto;
+  }
+
+  .program-cta.banner .program-cta-image-lg picture {
+    height: auto;
+  }
+
+  .program-cta.banner .program-cta-text {
+    align-self: start;
+  }
+
+  .program-cta.banner .program-cta-actions {
+    align-self: start;
+  }
+}
