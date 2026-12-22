@@ -1,0 +1,11 @@
+{
+  "variantName": "svc-breadcrumb",
+  "baseBlock": "custom",
+  "canonicalModel": "svc-breadcrumb",
+  "visualCharacteristics": "Breadcrumb trail laid over the top-left of the following hero (desktop only).",
+  "contentPattern": "One cell holding a list, one item per crumb; a crumb may be a link.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Services listing and landing pages",
+  "reuseGuidance": "Reuse svc-breadcrumb for the same pattern on new pages; its design contract is design/components/svc-breadcrumb.json."
+}

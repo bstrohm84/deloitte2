@@ -1,0 +1,24 @@
+{
+  "variantName": "ev-resources",
+  "baseBlock": "cards",
+  "canonicalModel": "cards",
+  "visualCharacteristics": "Event resources band between top and bottom rules: icon link items (\"View future Dbriefs\", \"Recent On-demand Dbriefs\", FAQs), optional speaker text and a paged slider of \"Get in touch\" profile cards.",
+  "contentPattern": "One row per item: an icon image and a label paragraph (a link makes the item clickable). Rows with a heading and text are speaker text; rows with a picture and a heading are profile cards.",
+  "options": [
+    {
+      "class": "flush",
+      "label": "Flush (no spacer above list)"
+    },
+    {
+      "class": "banded",
+      "label": "Banded (grey band on top)"
+    },
+    {
+      "class": "three-up",
+      "label": "Three profile cards per view"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Dbriefs webcast and event detail pages (article template)",
+  "reuseGuidance": "Reuse ev-resources for the same pattern on new pages; its design contract is design/components/ev-resources.json."
+}

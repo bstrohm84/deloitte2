@@ -1,0 +1,16 @@
+{
+  "variantName": "ev-related",
+  "baseBlock": "columns",
+  "canonicalModel": "columns",
+  "visualCharacteristics": "Grey related-content band holding one rounded white card with a text column and a media column; renders as an empty band when no content is authored.",
+  "contentPattern": "Optional content classified by type: pictures go to the media column, headings/paragraphs/links to the text column. Headings alone become the band title.",
+  "options": [
+    {
+      "class": "no-card",
+      "label": "No card"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Dbriefs webcast and event detail pages (article template)",
+  "reuseGuidance": "Reuse ev-related for the same pattern on new pages; its design contract is design/components/ev-related.json."
+}

@@ -1,0 +1,11 @@
+{
+  "variantName": "ev-sticky",
+  "baseBlock": "custom",
+  "canonicalModel": "ev-sticky",
+  "visualCharacteristics": "Sticky event bar with the title and date, a print/share bar and the event CTA; slides in when scrolling down and hides on scroll up. Also provides back-to-top.",
+  "contentPattern": "Paragraphs: the first non-link paragraph is the title, the rest the date line; a paragraph with a link is the CTA. Any cell may be omitted.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Dbriefs webcast and event detail pages (article template)",
+  "reuseGuidance": "Reuse ev-sticky for the same pattern on new pages; its design contract is design/components/ev-sticky.json."
+}

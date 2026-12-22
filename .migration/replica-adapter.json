@@ -1,0 +1,470 @@
+{
+  "producer": "excat-replica-adapter",
+  "source": {
+    "tool": "stardust",
+    "version": "1.1.1",
+    "flow": "replica",
+    "mode": "rollout"
+  },
+  "originUrl": "https://www.deloitte.com",
+  "previewBase": "https://main--9ca42fe4--aemcoder.aem.page/au/en",
+  "convertedAt": "2026-12-22T18:45:26.733Z",
+  "counts": {
+    "pages": 65,
+    "templates": 13,
+    "blockVariants": 31
+  },
+  "templateNames": {
+    "landing": {
+      "name": "landing",
+      "description": "Landing pages: Australia home, About, Sponsorships and Alliances."
+    },
+    "insights": {
+      "name": "insights-hub",
+      "description": "Deloitte Insights hub pages: Insights home, Industry, Multimedia and Topics."
+    },
+    "program": {
+      "name": "program",
+      "description": "Program and offering pages: careers programs, FAQs, Generative AI and product pages."
+    },
+    "us-en-careers-executive-jobs-html": {
+      "name": "careers-executive",
+      "description": "Executive careers page with in-page navigation, hero, mosaic and feedback."
+    },
+    "article": {
+      "name": "webcast-detail",
+      "description": "Dbriefs webcast and event detail pages."
+    },
+    "us-en-dbriefs-webcasts-dbriefs-cpe-information-html": {
+      "name": "cpe-information",
+      "description": "Dbriefs CPE information page."
+    },
+    "static": {
+      "name": "legal-info",
+      "description": "Text-heavy help and legal pages: webcast help, CPE certificates, accessibility, privacy and terms."
+    },
+    "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html": {
+      "name": "webcast-detail-featured",
+      "description": "Dbriefs webcast detail page with an extra in-page navigation and related content."
+    },
+    "listing": {
+      "name": "listing",
+      "description": "Listing hubs: Events, Industries, Our thinking and Case studies."
+    },
+    "us-en-html": {
+      "name": "home",
+      "description": "US home page with video hero and campaign sections."
+    },
+    "us-en-insights-research-centers-html": {
+      "name": "research-centers",
+      "description": "Deloitte Insights research centers page."
+    },
+    "us-en-offices-html": {
+      "name": "office-locator",
+      "description": "Global office locations page with country filter."
+    },
+    "us-en-services-html": {
+      "name": "services-listing",
+      "description": "Our services listing page."
+    }
+  },
+  "screenshots": {
+    "capturedAt": "2026-12-22T18:49:44.278Z",
+    "pages": [
+      {
+        "slug": "www_deloitte_com_au_en_html--db134fe8",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/au/en"
+      },
+      {
+        "slug": "www_deloitte_com_global_en_insights_html--56cc3886",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/global/en/insights"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_about_html--c1d15048",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/about"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_about_sponsorships_html--40c8c944",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/about/sponsorships"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_alliances_html--7fd7d47d",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/alliances"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_careers_career-pathways_html--0810011c",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/careers/career-pathways"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_careers_deloitte-open-talent-faqs_html--f78cbd8c",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/careers/deloitte-open-talent-faqs"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_careers_executive-jobs_html--dd36dc51",
+        "captured": 0,
+        "total": 6,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/careers/executive-jobs"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_careers_internships_html--0525468c",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/careers/internships"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_2026-nascio-deloitte-cybersecurity-study_html--e8dc1c85",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_aerospace-defense-midyear-outlook-and-airshow-insights_html--e29d8042",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_after-the-close-managing-the-hidden-risks-in-divestitures_html--779b4c66",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_ai-tokenomics-infrastructure-managing-enterprise-ai-economics_html--ede24c52",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_audit-controls-and-regulatory-evolution_html--a69d1130",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance_html--819b3a80",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_bridging-market-rails-interoperability-and-fungibility_html--f7ada9cd",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_building-a-mission-ready-personnel-security-workforce_html--896336ea",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_dbriefs-cpe-information_html--0d634fae",
+        "captured": 0,
+        "total": 5,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/dbriefs-cpe-information"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_elite-hrci-recertification-credit-information_html--e43f32ad",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_enhancing-assurance-coverage-through-integrated-risk-management_html--16899adb",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_forgot-to-request-cpe-for-a-webcast_html--f074c0ce",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_frontline-workforce-in-the-ai-era-hiring-scheduling-retention_html--1a676854",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_indirect-tax-legislative-updates-california-colorado_html--98bff457",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_leveraging-tech-and-data-strategy-for-private-markets_html--6584f85e",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_modernizing-internal-controls-for-private-companies_html--2b0529bb",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_navigating-entity-restructuring-and-readiness-and-impacts-to-finance_html--0403253a",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_navigating-private-credit-structures-federal-state-tax-considerations_html--fcdb005c",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_pillar-two-from-first-filing-future-readiness_html--48942827",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_private-companies-tax-update-pillar-two-2026_html--8015a202",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_quarterly-accounting-roundup-q3-2026-update-on-important-developments_html--0404ec7e",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_reinventing-finance-creating-a-modern-multi-entity-reporting-model_html--669871b1",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_retail-cpg-collaboration-growth-value-seeking-era_html--0c02aed4",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_roots-of-energy-resilience-building-durable-energy-systems_html--d607df0c",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_strategic-divestitures-in-2026-what-sellers-must-get-right_html--64e8148c",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy_html--0165e7ac",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_taming-the-beast-what-financial-controllers-need-to-know-about-ai_html--6c630b4a",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_tech-trends-2026-what-cfo-should-know_html--35ba38be",
+        "captured": 4,
+        "total": 7,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era_html--1045f084",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_the-club-turning-cost-transformation-potential-into-value_html--03d435f0",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_the-intelligent-close-navigating-ai-solutions-for-close-optimization_html--3108a588",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_treasurys-digital-asset-blueprint-winning-framework-to-go-live_html--66076d80",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_unleashing-the-potential-humans-x-ai-in-finance_html--859aa370",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_webcast-help_html--49908bc7",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/webcast-help"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_what-does-the-rise-in-agentic-ai-mean-for-global-business-services_html--8624cfdc",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_dbriefs-webcasts_where-mobility-meets-finance-managing-tax-reimbursements_html--57838dcb",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_events_html--b0cee4d4",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/events"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_events_legals-role-in-the-race-to-embrace-genai_html--915c68aa",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/events/legals-role-in-the-race-to-embrace-genai"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_html--3b524958",
+        "captured": 2,
+        "total": 4,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_industries_html--20e2f9de",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/industries"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_insights_industry_html--8f150ae1",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/insights/industry"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_insights_multimedia_html--6438e178",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/insights/multimedia"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_insights_research-centers_html--ce0226de",
+        "captured": 0,
+        "total": 4,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/insights/research-centers"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_insights_topics_html--29981e65",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/insights/topics"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_issues_generative-ai_html--f4e60452",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/issues/generative-ai"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_legal_accessibility-statement_html--80db2cce",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/legal/accessibility-statement"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_legal_deloitte-ethics-contacts_html--026b0f08",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/legal/deloitte-ethics-contacts"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_legal_global-report-legal_html--a2c09b4b",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/legal/global-report-legal"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_legal_predictrisk-privacy-notice_html--2fccf313",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/legal/predictrisk-privacy-notice"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_legal_sustainability-fusion-framework-terms-of-use_html--0772dd35",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/legal/sustainability-fusion-framework-terms-of-use"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_offices_html--94d05d56",
+        "captured": 0,
+        "total": 1,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/offices"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_our-thinking_html--b9c6ddb0",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/our-thinking"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_products_converge_html--c6e240ad",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/products/converge"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_products_mobility-advantage_html--e8d22cb2",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/products/mobility-advantage"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_services_html--27113163",
+        "captured": 1,
+        "total": 4,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/services"
+      },
+      {
+        "slug": "www_deloitte_com_us_en_what-we-do_case-studies-collection_html--ee01961f",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261222--deloitte2--bstrohm84.aem.page/us/en/what-we-do/case-studies-collection"
+      }
+    ],
+    "variants": {
+      "total": 31,
+      "cropped": 7
+    }
+  }
+}
