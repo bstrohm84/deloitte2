@@ -1,0 +1,19 @@
+{
+  "variantName": "cards-news",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Dated news list: each item a row with date and location on the left and headline plus summary on the right, separated by rules. filter-tabs adds an \"All\" tab bar with counts and a \"Show more\" pager.",
+  "contentPattern": "One row per item: cell 1 = date and location, cell 2 = headline (heading, linked) and summary, cell 3 (optional) = comma-separated categories for the filter tabs.",
+  "options": [
+    {
+      "class": "filter-tabs",
+      "label": "Filter Tabs"
+    }
+  ],
+  "memberVariantIds": [
+    "v_bec815c18410",
+    "v_1cf607f06485"
+  ],
+  "usage": "Press releases / newsroom listing pages.",
+  "reuseGuidance": "Reuse for chronological news or press lists; use cards-event for events with images and registration links."
+}

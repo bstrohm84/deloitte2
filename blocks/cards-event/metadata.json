@@ -1,0 +1,19 @@
+{
+  "variantName": "cards-event",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Event cards in a grid: title, event type, date/time line, description, Register / View details links, then an image with a date (or \"Past Event\") badge in the top-right corner. filterable adds a category tab bar with counts.",
+  "contentPattern": "One row per event: cell 1 = image, cell 2 = title heading, type, date line, description and links (last paragraph of links becomes the link row), cell 3 (optional) = badge text, cell 4 (optional) = comma-separated categories for the filterable option.",
+  "options": [
+    {
+      "class": "filterable",
+      "label": "Filterable"
+    }
+  ],
+  "memberVariantIds": [
+    "v_ea93b81088cb",
+    "v_f7c9e2c177cb"
+  ],
+  "usage": "Events and Dbriefs webcast listing pages.",
+  "reuseGuidance": "Reuse for any dated event listing; use cards-news for text-only dated news."
+}

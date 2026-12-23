@@ -1,0 +1,203 @@
+/* cards-video: horizontal playlist strip of 150px video thumbnails (duration badge, title below) */
+
+.cards-video-wrapper {
+  max-width: 782px;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.cards-video {
+  color: var(--c-black);
+  font-family: var(--font-body);
+}
+
+.cards-video > ul {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 24px 0 16px;
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: thin;
+}
+
+.cards-video .cards-video-card {
+  position: relative;
+  display: flex;
+  flex: 0 0 150px;
+  flex-direction: column;
+  width: 150px;
+}
+
+.cards-video .cards-video-card-image {
+  position: relative;
+  height: 115px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.cards-video .cards-video-card-image picture,
+.cards-video .cards-video-card-image img,
+.cards-video .cards-video-card-image iframe,
+.cards-video .cards-video-card-image video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+}
+
+.cards-video .cards-video-duration {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  padding: 2px 5px 3px;
+  background: rgb(26 26 26 / 80%);
+  color: var(--c-white);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.cards-video .cards-video-card-body > * {
+  margin: 0;
+}
+
+.cards-video .cards-video-card-body :is(h2, h3, h4, h5, h6, p) {
+  color: var(--c-black);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 19.6px;
+}
+
+.cards-video .cards-video-card-body a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cards-video .cards-video-card-linked:not(.cards-video-card-playing) a[href]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+/* focus ring on the whole card (source: 1px dashed grey on the playlist item) */
+.cards-video .cards-video-card-body a:focus-visible {
+  outline: none;
+}
+
+.cards-video .cards-video-card:has(a:focus-visible) {
+  outline: 1px dashed var(--c-grey-3);
+  outline-offset: 2px;
+}
+
+.cards-video .cards-video-intro {
+  margin-bottom: 24px;
+}
+
+/* ---------- option intro-left (Insights home "Videos"): serif intro | rule | 2 horizontal cards ---------- */
+.cards-video-wrapper:has(> .cards-video.intro-left) {
+  max-width: var(--di-max, 1180px);
+}
+
+.cards-video.intro-left {
+  font-family: var(--di-cond, var(--font-body));
+}
+
+.cards-video.intro-left .cards-video-intro p {
+  margin: 0;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-serif, serif);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.cards-video.intro-left .cards-video-intro a:any-link {
+  color: rgb(38 137 13);
+  font-family: var(--di-serif, serif);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+  text-decoration: none;
+}
+
+.cards-video.intro-left .cards-video-intro a:any-link:hover {
+  text-decoration: underline;
+}
+
+.cards-video.intro-left .cards-video-intro a:any-link:focus-visible {
+  outline: 2px solid rgb(255 255 255);
+  box-shadow: 0 0 0 3px rgb(1 33 105);
+}
+
+.cards-video.intro-left > ul {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: visible;
+}
+
+.cards-video.intro-left li.cards-video-card {
+  flex: 0 1 auto;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  width: auto;
+}
+
+.cards-video.intro-left .cards-video-card-image {
+  flex: 0 0 min(174px, 47%);
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.cards-video.intro-left .cards-video-card-body {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.cards-video.intro-left .cards-video-card-body :is(h2, h3, h4, h5, h6, p) {
+  margin: 0 0 4px;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, var(--font-body));
+  font-size: 18.4px;
+  font-weight: 700;
+  line-height: 22.08px;
+}
+
+/* focus ring on the whole card (source: the card-wide link gets a 3px navy ring + white outline) */
+.cards-video.intro-left .cards-video-card:has(a:focus-visible) {
+  outline: 2px solid rgb(255 255 255);
+  box-shadow: 0 0 0 3px rgb(1 33 105);
+}
+
+@media (width >= 900px) {
+  .cards-video.intro-left {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+  }
+
+  .cards-video.intro-left .cards-video-intro {
+    margin: 0;
+    padding: 30px 20px 0 16px;
+  }
+
+  /* source: 1px #ccc left divider, 8px container padding, 8px padding on each side of a card */
+  .cards-video.intro-left > ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    padding: 0 8px;
+    border-left: 1px solid var(--di-line, #ccc);
+  }
+
+  .cards-video.intro-left li.cards-video-card {
+    padding: 0 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cards-video > ul {
+    scroll-behavior: auto;
+  }}

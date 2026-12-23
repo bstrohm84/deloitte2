@@ -1,0 +1,28 @@
+{
+  "variantName": "accordion-expand",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Expandable panels: a stack of rounded rows, each a label with a plus/minus toggle that opens a panel of text, lists or links. Default is filled rounded rows; plain is a flat ruled list; cyan opens into an outlined body under a coloured header.",
+  "contentPattern": "One row per item: cell 1 = label (text or heading), cell 2 = panel body (rich text, lists, links). A body that is only a link to a /fragments/ page is loaded as a fragment, so a panel can hold other blocks. Add option open-first to start with the first item open.",
+  "options": [
+    {
+      "class": "plain",
+      "label": "Plain"
+    },
+    {
+      "class": "cyan",
+      "label": "Cyan"
+    },
+    {
+      "class": "open-first",
+      "label": "Open First"
+    }
+  ],
+  "memberVariantIds": [
+    "v_9a425813f79d",
+    "v_0e1ec3392d77",
+    "v_5b97a3c68fe1"
+  ],
+  "usage": "Expandable topic lists and benefit/detail panels on content-landing pages.",
+  "reuseGuidance": "Use for any show/hide list of labelled panels; for tabbed content use tabs-category."
+}

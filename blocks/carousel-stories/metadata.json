@@ -1,0 +1,49 @@
+{
+  "variantName": "carousel-stories",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Story/client-case slider: text column (heading, paragraph, CTA button or link, optional list) beside a large image, with a progress bar, prev/next arrows and an \"n / total\" counter. Options vary framing and colour (framed image, dark, green, alt layouts).",
+  "contentPattern": "One row per slide. Text cell (heading, description, CTA link) and an image cell; the image-only cell is detected automatically so authored order can be either way.",
+  "options": [
+    {
+      "class": "framed-image",
+      "label": "Framed Image"
+    },
+    {
+      "class": "dark",
+      "label": "Dark"
+    },
+    {
+      "class": "framed-image-light",
+      "label": "Framed Image Light"
+    },
+    {
+      "class": "alt-3",
+      "label": "Alt 3"
+    },
+    {
+      "class": "alt-5",
+      "label": "Alt 5"
+    },
+    {
+      "class": "alt-4",
+      "label": "Alt 4"
+    },
+    {
+      "class": "green",
+      "label": "Green"
+    }
+  ],
+  "memberVariantIds": [
+    "v_1f4435dcc15c",
+    "v_dfea52c07fb4",
+    "v_c548716f5cca",
+    "v_56fe1af2c7c4",
+    "v_40367aa1c35e",
+    "v_57d75395bb9c-1",
+    "v_5bcba73b93c4",
+    "v_70b21f9ea9e1"
+  ],
+  "usage": "Home and landing pages: featured client stories and insight slides.",
+  "reuseGuidance": "Reuse carousel-stories for the same pattern on new pages; add a new option class rather than forking when only colour or alignment differs."
+}

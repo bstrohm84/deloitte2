@@ -1,0 +1,19 @@
+{
+  "variantName": "cards-video",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Grid of small video thumbnails with a duration badge in the top-left and a title below. intro-left: an intro text column with a subscribe link beside two horizontal video cards (thumbnail left, title right).",
+  "contentPattern": "One row per video. Cells: picture-only thumbnail cell and a body cell (title linked to the video URL, optional duration paragraph like 23:42). YouTube/Vimeo/MP4 links play inline in the thumbnail on click. With intro-left the first single-cell text row is the intro column.",
+  "options": [
+    {
+      "class": "intro-left",
+      "label": "Intro Left"
+    }
+  ],
+  "memberVariantIds": [
+    "v_c89540d06b52",
+    "v_ec81cd9c0fa0"
+  ],
+  "usage": "Video galleries on event/alliance pages and insights video rails.",
+  "reuseGuidance": "Reuse cards-video for the same pattern on new pages; add an option class (see options) rather than forking. Structural CSS only; visual styling is applied by the design pass."
+}

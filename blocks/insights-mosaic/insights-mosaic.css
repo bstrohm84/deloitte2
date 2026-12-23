@@ -1,0 +1,484 @@
+/* insights-mosaic — values measured on the live global Deloitte Insights homepage
+   (capture: migration-work/design/sites/.../insights-mosaic, 1440 and 375 widths) */
+
+/* panels are block-JS divs (not editable elements), so their structural pseudo-classes are WYSIWYG-safe */
+/* stylelint-disable no-descending-specificity */
+.insights-mosaic {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: var(--di-max, 1180px);
+  margin: 0 auto;
+  color: #000;
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+}
+
+.insights-mosaic *,
+.insights-mosaic *::before,
+.insights-mosaic *::after {
+  box-sizing: border-box;
+}
+
+.insights-mosaic :is(h1, h2, h3, h4, h5, h6, p, ul, ol) {
+  margin: 0;
+  padding: 0;
+}
+
+.insights-mosaic a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* source focus ring: white outline + 3px navy halo */
+.insights-mosaic a:focus-visible,
+.insights-mosaic .insights-mosaic-strip-next:focus-visible {
+  outline: 1px solid #fff;
+  box-shadow: 0 0 0 3px #012169;
+}
+
+/* ---------- main column: stories ---------- */
+.insights-mosaic .insights-mosaic-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+  min-width: 0;
+  padding: 0 16px;
+}
+
+.insights-mosaic .insights-mosaic-story {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.insights-mosaic .insights-mosaic-story-image {
+  margin-bottom: 12px;
+}
+
+.insights-mosaic .insights-mosaic-story-image a,
+.insights-mosaic .insights-mosaic-story-image picture {
+  display: block;
+}
+
+.insights-mosaic .insights-mosaic-story-image img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 343 / 257;
+  object-fit: cover;
+}
+
+.insights-mosaic .insights-mosaic-story-body {
+  min-width: 0;
+}
+
+.insights-mosaic .insights-mosaic-story-body :is(h2, h3, h4) {
+  margin-bottom: 4px;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 22px;
+  letter-spacing: 0.5px;
+}
+
+.insights-mosaic .insights-mosaic-story-body p {
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-serif, 'Sabon LT Pro', calibri, serif);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 21.6px;
+}
+
+/* meta line: "ARTICLE • 6-MIN READ" (small stories carry only the meta paragraph) */
+.insights-mosaic .insights-mosaic-story-body p.insights-mosaic-meta,
+.insights-mosaic .insights-mosaic-story-small .insights-mosaic-story-body p {
+  margin-top: 12px;
+  color: var(--di-grey, #707070);
+  font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.insights-mosaic .insights-mosaic-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+}
+
+.insights-mosaic .insights-mosaic-story-half .insights-mosaic-story-image {
+  margin-bottom: 0;
+}
+
+.insights-mosaic .insights-mosaic-story-half .insights-mosaic-story-body {
+  padding: 24px 0 17px;
+}
+
+.insights-mosaic .insights-mosaic-story-half p.insights-mosaic-meta {
+  margin-top: 15px;
+}
+
+/* strip: small stories scroll sideways; the next control sits on its right edge */
+.insights-mosaic .insights-mosaic-strip {
+  position: relative;
+  min-width: 0;
+  padding-right: 34px;
+}
+
+.insights-mosaic .insights-mosaic-strip-track {
+  display: flex;
+  gap: 16px;
+  padding: 0 0 5px 88px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: 88px;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.insights-mosaic .insights-mosaic-strip-track::-webkit-scrollbar {
+  display: none;
+}
+
+.insights-mosaic .insights-mosaic-story-small {
+  flex: 0 0 151px;
+  scroll-snap-align: start;
+}
+
+.insights-mosaic .insights-mosaic-story-small .insights-mosaic-story-image {
+  margin-bottom: 12px;
+}
+
+.insights-mosaic .insights-mosaic-story-small .insights-mosaic-story-image img {
+  aspect-ratio: 151 / 123;
+}
+
+.insights-mosaic .insights-mosaic-story-small .insights-mosaic-story-body :is(h2, h3, h4) {
+  margin-bottom: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 18px;
+  letter-spacing: normal;
+}
+
+.insights-mosaic .insights-mosaic-strip-next {
+  position: absolute;
+  top: 146px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--di-ink, #1f1f1f);
+  cursor: pointer;
+}
+
+.insights-mosaic .insights-mosaic-strip-next::after {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 0 auto;
+  border-top: 2px solid currentcolor;
+  border-right: 2px solid currentcolor;
+  transform: translateX(-2px) rotate(45deg);
+}
+
+/* ---------- rail: text panels ---------- */
+.insights-mosaic .insights-mosaic-rail {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.insights-mosaic .insights-mosaic-panel {
+  padding: 32px 16px 71px;
+}
+
+.insights-mosaic .insights-mosaic-panel:first-child,
+.insights-mosaic .insights-mosaic-panel:has(ol) {
+  background: #f8f8f8;
+}
+
+.insights-mosaic .insights-mosaic-panel:has(ol) {
+  padding-bottom: 32px;
+}
+
+.insights-mosaic .insights-mosaic-panel:last-child {
+  padding-bottom: 31px;
+}
+
+/* the intro + link-list panel (Future of infrastructure) is desktop-only on the source */
+.insights-mosaic .insights-mosaic-panel:has(p:not(.insights-mosaic-label)):has(ul) {
+  display: none;
+}
+
+.insights-mosaic .insights-mosaic-panel p.insights-mosaic-label {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--di-grey, #707070);
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 31px;
+}
+
+.insights-mosaic .insights-mosaic-panel:is(:has(ol), :has(br)) p.insights-mosaic-label {
+  padding-bottom: 20px;
+  border-bottom-color: var(--di-line, #ccc);
+}
+
+/* every item group starts 16px (mobile) / 20px (desktop) below the label or the previous group */
+.insights-mosaic .insights-mosaic-panel :is(h3, h4, ul, ol) {
+  margin-top: 16px;
+}
+
+.insights-mosaic .insights-mosaic-panel :is(h3, h4) {
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 21.6px;
+}
+
+.insights-mosaic .insights-mosaic-panel p {
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-serif, 'Sabon LT Pro', calibri, serif);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 21.6px;
+}
+
+/* intro + link-list panel: intro paragraph, then the list 18px below it */
+.insights-mosaic .insights-mosaic-panel:has(ul) p:not(.insights-mosaic-label) {
+  margin-top: 20px;
+}
+
+.insights-mosaic .insights-mosaic-panel:has(p:not(.insights-mosaic-label)) ul {
+  margin-top: 18px;
+}
+
+/* Trending insights: each title is followed by its meta line */
+.insights-mosaic .insights-mosaic-panel:nth-child(2) p:not(.insights-mosaic-label) {
+  margin-top: 8px;
+  color: var(--di-grey, #707070);
+  font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
+  font-size: 14px;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.insights-mosaic .insights-mosaic-panel :is(ul, ol) {
+  display: grid;
+  gap: 20px;
+  list-style: none;
+}
+
+.insights-mosaic .insights-mosaic-panel ol {
+  padding-bottom: 20px;
+  counter-reset: insights-mosaic-topic;
+}
+
+.insights-mosaic .insights-mosaic-panel li {
+  color: #000;
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 21.6px;
+}
+
+.insights-mosaic .insights-mosaic-panel ol li {
+  counter-increment: insights-mosaic-topic;
+  line-height: 24.75px;
+}
+
+.insights-mosaic .insights-mosaic-panel ol li::before {
+  content: counter(insights-mosaic-topic);
+  display: inline-block;
+  width: 20px;
+}
+
+.insights-mosaic .insights-mosaic-panel li a:any-link {
+  display: inline-block;
+  padding: 0 2px;
+  color: #000;
+}
+
+/* More from Deloitte Insights: link, line break, serif description */
+.insights-mosaic .insights-mosaic-panel ul:has(br) {
+  gap: 18px;
+}
+
+.insights-mosaic .insights-mosaic-panel li:has(br) {
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-serif, 'Sabon LT Pro', calibri, serif);
+  font-weight: 400;
+}
+
+.insights-mosaic .insights-mosaic-panel li:has(br) a:any-link,
+.insights-mosaic .insights-mosaic-panel li:has(br) > strong {
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-weight: 700;
+  line-height: 24.75px;
+}
+
+/* hover: rail list links and trending titles turn green and underline (source: no transition) */
+.insights-mosaic .insights-mosaic-panel li a:any-link:hover,
+.insights-mosaic .insights-mosaic-panel:nth-child(2) :is(h3, h4) a:any-link:hover {
+  color: #26890d;
+  text-decoration: underline;
+}
+
+/* ---------- tablet ---------- */
+@media (width >= 769px) {
+  .insights-mosaic .insights-mosaic-main {
+    gap: 20px;
+  }
+
+  .insights-mosaic .insights-mosaic-story-body :is(h2, h3, h4) {
+    line-height: 26.4px;
+  }
+
+  /* wide stories: text beside a 480 x 300 image (258 : 480 at 1180) */
+  .insights-mosaic .insights-mosaic-story-wide {
+    display: grid;
+    grid-template-columns: minmax(0, 258fr) minmax(0, 480fr);
+    column-gap: 20px;
+    align-items: start;
+  }
+
+  .insights-mosaic .insights-mosaic-story-wide .insights-mosaic-story-image {
+    grid-column: 2;
+    grid-row: 1;
+    margin-bottom: 0;
+    padding-bottom: 4px;
+  }
+
+  .insights-mosaic .insights-mosaic-story-wide .insights-mosaic-story-body {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .insights-mosaic .insights-mosaic-story-wide .insights-mosaic-story-image img {
+    aspect-ratio: 480 / 300;
+  }
+
+  .insights-mosaic .insights-mosaic-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .insights-mosaic .insights-mosaic-story-half .insights-mosaic-story-image img {
+    aspect-ratio: 371 / 384;
+  }
+
+  .insights-mosaic .insights-mosaic-story-half .insights-mosaic-story-body {
+    padding: 29px 10px 0 0;
+  }
+
+  .insights-mosaic .insights-mosaic-strip-track {
+    padding-left: 72px;
+    scroll-padding-left: 72px;
+  }
+
+  .insights-mosaic .insights-mosaic-story-small {
+    flex-basis: 189px;
+    padding: 0 4px;
+  }
+
+  .insights-mosaic .insights-mosaic-story-small .insights-mosaic-story-image img {
+    aspect-ratio: 180 / 135;
+  }
+
+  .insights-mosaic .insights-mosaic-story-small .insights-mosaic-story-body :is(h2, h3, h4) {
+    line-height: 21.6px;
+  }
+
+  .insights-mosaic .insights-mosaic-strip-next {
+    top: 56px;
+    right: 12px;
+  }
+
+  /* rail: small uppercase labels, panels divided by hairlines */
+  .insights-mosaic .insights-mosaic-rail {
+    padding: 0 16px;
+  }
+
+  .insights-mosaic .insights-mosaic-panel,
+  .insights-mosaic .insights-mosaic-panel:has(ol),
+  .insights-mosaic .insights-mosaic-panel:first-child {
+    padding: 12px 0 40px;
+    border-top: 1px solid var(--di-line, #ccc);
+    background: none;
+  }
+
+  .insights-mosaic .insights-mosaic-panel:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .insights-mosaic .insights-mosaic-panel:last-child {
+    padding-bottom: 25px;
+  }
+
+  .insights-mosaic .insights-mosaic-panel:has(p:not(.insights-mosaic-label)):has(ul) {
+    display: block;
+  }
+
+  .insights-mosaic .insights-mosaic-panel p.insights-mosaic-label,
+  .insights-mosaic .insights-mosaic-panel:is(:has(ol), :has(br)) p.insights-mosaic-label {
+    padding-bottom: 0;
+    border-bottom: 0;
+    font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 18px;
+    text-transform: uppercase;
+  }
+
+  .insights-mosaic .insights-mosaic-panel :is(h3, h4, ul, ol) {
+    margin-top: 20px;
+  }
+
+  .insights-mosaic .insights-mosaic-panel:has(p:not(.insights-mosaic-label)) ul {
+    margin-top: 18px;
+  }
+
+  .insights-mosaic .insights-mosaic-panel ol {
+    padding-bottom: 0;
+  }
+
+  .insights-mosaic .insights-mosaic-panel li:has(br) {
+    line-height: 25.2px;
+  }
+}
+
+/* ---------- desktop: wide main column (787) beside the rail (393), split by a rule ---------- */
+@media (width >= 900px) {
+  .insights-mosaic.has-rail {
+    grid-template-columns: minmax(0, 787fr) minmax(0, 393fr);
+  }
+
+  .insights-mosaic.has-rail .insights-mosaic-main {
+    align-content: start;
+    padding: 0 12px 0 16px;
+    border-right: 1px solid var(--di-line, #ccc);
+  }
+
+  .insights-mosaic.has-rail .insights-mosaic-rail {
+    padding: 0 16px 0 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .insights-mosaic .insights-mosaic-strip-track {
+    scroll-behavior: auto;
+  }
+}

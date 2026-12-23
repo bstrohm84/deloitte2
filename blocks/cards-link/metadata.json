@@ -1,0 +1,14 @@
+{
+  "variantName": "cards-link",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Compact rounded link cards: an icon or image on the left, a title and short description, and either a trailing arrow (one link, whole card clickable) or a stack of links (e.g. Download PDF / View PDF).",
+  "contentPattern": "One row per card: cell 1 (optional) = icon or image, cell 2 = title (link or text), description, extra links.",
+  "options": [],
+  "memberVariantIds": [
+    "v_068e9ffb0fea",
+    "v_7d54b7515579"
+  ],
+  "usage": "Quick links, resource downloads and \"connect with\" links on careers, legal and alumni pages.",
+  "reuseGuidance": "Reuse for any link or download list; use cards-teaser for editorial teasers with large images."
+}

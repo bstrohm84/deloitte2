@@ -1,0 +1,421 @@
+/* list-filter — values measured on the live Deloitte Insights industry listing (#diclWrapper > section) */
+.list-filter-wrapper {
+  max-width: 1148px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.list-filter {
+  --lf-cond: var(--di-cond, 'Adelle Sans Condensed', calibri, 'Liberation Sans Narrow', sans-serif);
+  --lf-sans: var(--di-sans, 'Adelle Sans', calibri, 'Liberation Sans', sans-serif);
+  --lf-serif: var(--di-serif, 'Sabon LT Pro', calibri, 'Liberation Serif', serif);
+  --lf-ink: var(--di-ink, #1f1f1f);
+  --lf-grey: var(--di-grey, #707070);
+  --lf-line: var(--di-line, #ccc);
+  --lf-green: var(--c-accent, #86bc25);
+  --lf-focus: 0 0 0 3px rgb(1 33 105);
+
+  margin: 40px 0;
+  color: rgb(0 0 0);
+  font-family: var(--lf-cond);
+  font-size: 16px;
+  line-height: normal;
+}
+
+/* ---------- title over a rule ---------- */
+.list-filter .list-filter-header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--lf-line);
+}
+
+.list-filter .list-filter-header :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: var(--lf-ink);
+  font-family: var(--lf-cond);
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 38px;
+}
+
+/* ---------- controls: FILTERS + selects, SORT and VIEW ---------- */
+.list-filter .list-filter-fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px 19px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--lf-line);
+}
+
+/* the sliders icon sits 17px above the FILTERS label, outside its box (as on the source) */
+.list-filter .list-filter-fields-title {
+  position: relative;
+  margin: 39px 4px 1px 0;
+}
+
+.list-filter .list-filter-fields-title::before {
+  content: '';
+  position: absolute;
+  bottom: calc(100% + 17px);
+  left: 50%;
+  translate: -50% 0;
+  width: 24px;
+  height: 22px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22' fill='none' stroke='%2386bc25' stroke-width='2.4'%3E%3Cpath d='M1 4h22M1 11h22M1 18h22' stroke-linecap='round'/%3E%3Ccircle cx='9' cy='4' r='2.6' fill='%23fff'/%3E%3Ccircle cx='16' cy='11' r='2.6' fill='%23fff'/%3E%3Ccircle cx='7' cy='18' r='2.6' fill='%23fff'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.list-filter .list-filter-fields-title,
+.list-filter .list-filter-tools-label {
+  color: var(--lf-ink);
+  font-family: var(--lf-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  text-transform: uppercase;
+}
+
+.list-filter .list-filter-field {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+}
+
+.list-filter .list-filter-field-label {
+  margin-bottom: 10px;
+  color: var(--lf-ink);
+  font-family: var(--lf-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+.list-filter .list-filter-select {
+  box-sizing: border-box;
+  width: 200px;
+  height: 37px;
+  margin: 0;
+  padding: 8px 36px 8px 12px;
+  border: 1px solid rgb(117 117 117);
+  border-radius: 5px;
+  background: rgb(255 255 255) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 8' fill='none'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%231f1f1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right 12px center / 14px 8px no-repeat;
+  color: var(--lf-ink);
+  font-family: var(--lf-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.list-filter .list-filter-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 36px;
+}
+
+.list-filter .list-filter-sort-wrap,
+.list-filter .list-filter-view-wrap,
+.list-filter .list-filter-views {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.list-filter .list-filter-sort {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: rgb(0 0 0);
+  font-family: var(--lf-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  filter: brightness(0);
+  cursor: pointer;
+}
+
+.list-filter .list-filter-sort::before {
+  content: '';
+  flex: none;
+  width: 10px;
+  height: 16px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 16' fill='none' stroke='%2386bc25' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 1.4v13M1.2 10.8 5 14.6l3.8-3.8'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.list-filter .list-filter-sort[data-order='oldest']::before {
+  transform: rotate(180deg);
+}
+
+.list-filter .list-filter-sort:hover {
+  color: var(--lf-green);
+  filter: brightness(1);
+}
+
+/* view toggles: grid = 2x2 squares, list = 3 rows; the pressed one is green */
+.list-filter .list-filter-view {
+  box-sizing: border-box;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--lf-line);
+  border-radius: 0;
+  background-color: rgb(255 255 255);
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.list-filter .list-filter-view-grid {
+  background-image:
+    linear-gradient(var(--lf-ink), var(--lf-ink)),
+    linear-gradient(var(--lf-ink), var(--lf-ink)),
+    linear-gradient(var(--lf-ink), var(--lf-ink)),
+    linear-gradient(var(--lf-ink), var(--lf-ink));
+  background-size: 8px 8px;
+  background-position: 2px 2px, 12px 2px, 2px 12px, 12px 12px;
+}
+
+.list-filter .list-filter-view-list {
+  background-image:
+    linear-gradient(var(--lf-ink), var(--lf-ink)),
+    linear-gradient(var(--lf-ink), var(--lf-ink)),
+    linear-gradient(var(--lf-ink), var(--lf-ink)),
+    linear-gradient(var(--lf-ink), var(--lf-ink)),
+    linear-gradient(var(--lf-ink), var(--lf-ink)),
+    linear-gradient(var(--lf-ink), var(--lf-ink));
+  background-size: 4px 4px, 13px 4px, 4px 4px, 13px 4px, 4px 4px, 13px 4px;
+  background-position: 2px 4px, 7px 4px, 2px 9px, 7px 9px, 2px 14px, 7px 14px;
+}
+
+.list-filter .list-filter-view[aria-pressed='true'] {
+  border-color: var(--lf-green);
+  background-color: var(--lf-green);
+}
+
+/* ---------- card grid ---------- */
+.list-filter .list-filter-items {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px 0;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list-filter .list-filter-item {
+  position: relative;
+  min-width: 0;
+}
+
+.list-filter .list-filter-item-image picture,
+.list-filter .list-filter-item-image img {
+  display: block;
+  width: 100%;
+}
+
+.list-filter .list-filter-item-image img {
+  height: 285px;
+  background-color: rgb(217 217 217);
+  object-fit: cover;
+}
+
+.list-filter .list-filter-item-body :is(h1, h2, h3, h4, h5, h6) {
+  margin: 18px 0 0;
+  color: var(--lf-ink);
+  font-family: var(--lf-cond);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 26px;
+}
+
+.list-filter .list-filter-item-body a:any-link {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+
+/* the whole card is the link target, as on the source */
+.list-filter .list-filter-item-body :is(h1, h2, h3, h4, h5, h6) a:any-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.list-filter .list-filter-item-body :is(h1, h2, h3, h4, h5, h6) a:any-link:focus-visible {
+  outline: none;
+}
+
+.list-filter .list-filter-item-body :is(h1, h2, h3, h4, h5, h6) a:any-link:focus-visible::after {
+  outline: 1px auto rgb(16 16 16);
+  box-shadow: var(--lf-focus);
+}
+
+.list-filter .list-filter-item-body p {
+  margin: 0;
+  color: var(--lf-ink);
+  font-family: var(--lf-serif);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 21.6px;
+}
+
+.list-filter .list-filter-item-body p.list-filter-item-type {
+  margin-top: 10px;
+  color: var(--lf-grey);
+  font-family: var(--lf-sans);
+  font-size: 14px;
+  font-style: normal;
+  line-height: 21px;
+  text-transform: uppercase;
+}
+
+.list-filter .list-filter-empty {
+  margin: 20px 0 0;
+  color: var(--lf-ink);
+  font-family: var(--lf-sans);
+  font-size: 14px;
+}
+
+/* list view: image beside the text */
+.list-filter.is-list .list-filter-items {
+  grid-template-columns: 1fr;
+}
+
+.list-filter.is-list .list-filter-item {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) 2fr;
+  gap: 20px;
+  padding: 0;
+}
+
+.list-filter.is-list .list-filter-item-image img {
+  height: auto;
+  aspect-ratio: 373 / 285;
+}
+
+.list-filter.is-list .list-filter-item-body > :first-child {
+  margin-top: 0;
+}
+
+/* ---------- numbered pagination, current page in green ---------- */
+.list-filter .list-filter-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 36px;
+}
+
+.list-filter .list-filter-page,
+.list-filter .list-filter-page-gap {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 28px;
+  height: 28px;
+  margin: 4px 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255);
+  color: var(--lf-ink);
+  font-family: var(--lf-cond);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  cursor: pointer;
+}
+
+.list-filter .list-filter-page-gap {
+  background: none;
+  cursor: default;
+}
+
+.list-filter .list-filter-page[aria-current='page'] {
+  background-color: var(--lf-green);
+}
+
+.list-filter .list-filter-page:is(.list-filter-page-prev, .list-filter-page-next) {
+  min-width: 24px;
+  width: 24px;
+  height: 24px;
+  margin: 4px 0 0;
+  align-self: flex-start;
+  border-radius: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M9 5l7 7-7 7' stroke='%231f1f1f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 24px 24px no-repeat;
+  font-size: 0;
+}
+
+.list-filter .list-filter-page.list-filter-page-prev {
+  transform: scaleX(-1);
+}
+
+.list-filter .list-filter-page:disabled {
+  display: none;
+}
+
+/* ---------- tablet: three columns (source col-md-4) ---------- */
+@media (width >= 768px) {
+  .list-filter .list-filter-items {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 0;
+  }
+
+  .list-filter:not(.is-list) .list-filter-item:nth-child(3n + 1) {
+    padding-right: 10px;
+  }
+
+  .list-filter:not(.is-list) .list-filter-item:nth-child(3n + 2) {
+    padding: 0 10px;
+  }
+
+  .list-filter:not(.is-list) .list-filter-item:nth-child(3n) {
+    padding-left: 10px;
+  }
+}
+
+/* ---------- desktop: filters and tools on one row between rules ---------- */
+@media (width >= 900px) {
+  .list-filter .list-filter-controls {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--lf-line);
+  }
+
+  .list-filter .list-filter-fields {
+    padding: 0;
+    border-bottom: 0;
+  }
+
+  .list-filter .list-filter-tools {
+    margin: 0;
+  }
+
+  .list-filter .list-filter-items {
+    margin-top: 20px;
+  }
+
+  .list-filter .list-filter-pagination {
+    margin-top: 30px;
+  }
+}
+
+/* keyboard focus ring, as measured on the source controls */
+.list-filter .list-filter-select:focus-visible,
+.list-filter .list-filter-sort:focus-visible,
+.list-filter .list-filter-view:focus-visible,
+.list-filter .list-filter-page:focus-visible {
+  outline: 1px auto rgb(16 16 16);
+  box-shadow: var(--lf-focus);
+}

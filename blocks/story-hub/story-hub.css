@@ -1,0 +1,532 @@
+/* story-hub: dark video intro, sticky filter bar, mosaic of overlaid image tiles.
+ * Values from the source capture (client-stories-and-successes). The global reset is
+ * content-box, so the block opts into border-box for its own layout maths. */
+.story-hub,
+.story-hub *,
+.story-hub *::before,
+.story-hub *::after {
+  box-sizing: border-box;
+}
+
+.story-hub {
+  color: var(--c-black);
+  font-family: var(--font-body);
+}
+
+/* ---------- intro: full-bleed, video background ---------- */
+.story-hub .story-hub-intro {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: calc(100svh - var(--nav-height));
+  padding: 48px 22.5px;
+  overflow: hidden;
+  background: rgb(18 35 49);
+  color: var(--c-white);
+  text-align: center;
+}
+
+.story-hub .story-hub-intro-media,
+.story-hub .story-hub-intro-video,
+.story-hub .story-hub-intro-player {
+  position: absolute;
+  inset: 0;
+}
+
+.story-hub .story-hub-intro-media picture,
+.story-hub .story-hub-intro-media img,
+.story-hub .story-hub-intro-video video,
+.story-hub .story-hub-intro-player video,
+.story-hub .story-hub-intro-player iframe {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+}
+
+.story-hub .story-hub-intro-player {
+  z-index: 2;
+}
+
+/* the source renders the ripple video about half as bright; darken for white-text contrast */
+.story-hub .story-hub-intro-video::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgb(0 0 0 / 55%);
+}
+
+.story-hub .story-hub-intro-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 900px;
+}
+
+.story-hub .story-hub-intro h1 {
+  color: var(--c-white);
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 43.52px;
+}
+
+.story-hub .story-hub-intro h2 {
+  margin: 16px;
+  color: var(--c-white);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.story-hub .story-hub-intro p {
+  max-width: 590px;
+  margin: 0 auto;
+  color: var(--c-white);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* play button (YouTube/Vimeo intro links) */
+.story-hub .story-hub-intro-play {
+  position: relative;
+  display: block;
+  width: 40px;
+  height: 40px;
+  margin: 16px auto 0;
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+  color: inherit;
+}
+
+.story-hub .story-hub-intro-play::after {
+  content: '';
+  position: absolute;
+  inset: 50% auto auto 55%;
+  transform: translate(-50%, -50%);
+  border-style: solid;
+  border-width: 7px 0 7px 11px;
+  border-color: transparent transparent transparent currentcolor;
+}
+
+/* "scroll to stories" arrow; the negative bottom margin keeps the text block centred */
+.story-hub .story-hub-intro-jump {
+  position: relative;
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin: 114px auto -142px;
+  border: 2px solid var(--c-white);
+  border-radius: 50%;
+  color: var(--c-white);
+}
+
+.story-hub .story-hub-intro-jump::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  width: 2px;
+  height: 13px;
+  background: currentcolor;
+  transform: translateX(-50%);
+}
+
+.story-hub .story-hub-intro-jump::after {
+  content: '';
+  position: absolute;
+  top: 11px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentcolor;
+  border-bottom: 2px solid currentcolor;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+/* background video play/pause toggle */
+.story-hub .story-hub-intro-toggle {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--c-white);
+  border-radius: 50%;
+  background: rgb(0 0 0 / 40%);
+  color: var(--c-white);
+}
+
+/* pause glyph */
+.story-hub .story-hub-intro-toggle::before,
+.story-hub .story-hub-intro-toggle::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 4px;
+  height: 14px;
+  background: currentcolor;
+  transform: translate(calc(-50% - 4px), -50%);
+}
+
+.story-hub .story-hub-intro-toggle::after {
+  transform: translate(calc(-50% + 4px), -50%);
+}
+
+/* play glyph */
+.story-hub .story-hub-intro-toggle.is-paused::before {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 7px 0 7px 11px;
+  border-color: transparent transparent transparent currentcolor;
+  background: none;
+  transform: translate(-40%, -50%);
+}
+
+.story-hub .story-hub-intro-toggle.is-paused::after {
+  display: none;
+}
+
+.story-hub .story-hub-intro-jump:focus-visible,
+.story-hub .story-hub-intro-play:focus-visible,
+.story-hub .story-hub-intro-toggle:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
+
+/* ---------- sticky filter bar ---------- */
+.story-hub .story-hub-nav {
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 max(18.5px, calc((100% - 1160px) / 2));
+  background: var(--c-white);
+  box-shadow: var(--shadow-l);
+}
+
+.story-hub .story-hub-nav-label {
+  flex: none;
+  color: rgb(86 86 86);
+  font-size: 16px;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+/* 19 categories: one compact row that scrolls horizontally instead of wrapping */
+.story-hub .story-hub-nav-list {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  min-width: 0;
+  margin: 0;
+  padding: 0 32px 0 0;
+  overflow-x: auto;
+  mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+  list-style: none;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+
+.story-hub .story-hub-nav-list li {
+  display: flex;
+  flex: none;
+  align-items: center;
+}
+
+.story-hub .story-hub-nav-list li + li::before {
+  content: '';
+  width: 1px;
+  height: 24px;
+  background: var(--c-black);
+}
+
+.story-hub .story-hub-nav-button {
+  margin: 0;
+  padding: 16px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--c-black);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 22px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.story-hub .story-hub-nav-button:hover {
+  color: var(--color-link);
+}
+
+.story-hub .story-hub-nav-button[aria-pressed='true'] {
+  box-shadow: inset 0 -3px 0 var(--c-green);
+}
+
+.story-hub .story-hub-nav-button:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: -2px;
+}
+
+.story-hub .story-hub-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- tile mosaic ---------- */
+.story-hub .story-hub-tiles {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  width: 100%;
+  margin: 28px 0 0;
+  padding: 0 max(18.5px, calc((100% - 1160px) / 2));
+  list-style: none;
+}
+
+.story-hub .story-hub-tile {
+  position: relative;
+  height: 408px;
+  overflow: hidden;
+  background: rgb(0 0 32);
+}
+
+.story-hub .story-hub-tile[hidden] {
+  display: none;
+}
+
+.story-hub .story-hub-tile-image,
+.story-hub .story-hub-tile-image picture,
+.story-hub .story-hub-tile-image img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+}
+
+.story-hub .story-hub-tile-image img {
+  object-fit: cover;
+}
+
+/* dark gradient overlay; deepens on hover (source: ::after opacity 0.7 -> 0.9, 0.3s ease) */
+.story-hub .story-hub-tile-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(0 0 32 / 0%) 15%, rgb(0 0 32) 60%);
+  opacity: 0.7;
+}
+
+.story-hub .story-hub-tile.has-link:hover .story-hub-tile-image::after,
+.story-hub .story-hub-tile.has-link:focus-within .story-hub-tile-image::after {
+  opacity: 0.9;
+}
+
+.story-hub .story-hub-tile-body {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 16px 16px 56px;
+  color: var(--c-white);
+  font-size: 16px;
+}
+
+.story-hub .story-hub-tile-body h3 {
+  margin: 0;
+  color: var(--c-white);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.story-hub .story-hub-tile-body p {
+  margin: 4px 0 0;
+  color: rgb(204 204 204);
+  font-size: 16px;
+  line-height: 20.592px;
+}
+
+/* category line above the title (source p.category: small uppercase) */
+.story-hub .story-hub-tile-body p:has(+ h3) {
+  margin: 0 0 8px;
+  color: var(--c-white);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.story-hub .story-hub-tile-body a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.story-hub .story-hub-tile.has-link .story-hub-tile-body a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* external-link glyph, bottom right (source: 24px icon, 16px from the edges) */
+.story-hub .story-hub-tile.has-link .story-hub-tile-body::after {
+  content: '\f08e';
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 24px;
+  height: 24px;
+  color: var(--c-white);
+  font-family: var(--font-icon);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+}
+
+.story-hub .story-hub-tile:has(a:focus-visible) {
+  outline: 2px solid var(--c-accent);
+}
+
+.story-hub .story-hub-tile-body a:focus-visible {
+  outline: 2px solid var(--c-accent);
+}
+
+@supports selector(:has(*)) {
+  .story-hub .story-hub-tile-body a:focus-visible {
+    outline: none;
+  }
+}
+
+/* ---------- motion (no-preference only; reduced motion shows the end state) ---------- */
+@keyframes story-hub-fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* source upDown: 3s infinite bounce of the jump arrow */
+@keyframes story-hub-up-down {
+  8%,
+  14%,
+  40%,
+  46%,
+  72%,
+  78%,
+  88%,
+  94% {
+    transform: translateY(0);
+  }
+
+  24%,
+  30%,
+  56%,
+  62% {
+    transform: translateY(12px);
+  }
+}
+
+@keyframes story-hub-tile-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .story-hub .story-hub-intro-content {
+    animation: story-hub-fade-in-up 3s ease;
+  }
+
+  .story-hub .story-hub-tile-image::after {
+    transition: opacity 0.3s ease;
+  }
+
+  /* bounces only while the background video plays, so the pause toggle stops all motion */
+  .story-hub .story-hub-intro.has-video:not(.is-still) .story-hub-intro-jump {
+    animation: story-hub-up-down 3s cubic-bezier(0.58, 0.27, 0.53, 0.82) infinite;
+  }
+
+  .story-hub.has-reveal .story-hub-tile:not(.is-in) {
+    opacity: 0;
+  }
+
+  .story-hub.has-reveal .story-hub-tile.is-in {
+    animation: story-hub-tile-in 0.55s ease-out forwards;
+  }
+}
+
+/* ---------- tablet ---------- */
+@media (width >= 600px) {
+  .story-hub .story-hub-tiles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story-hub .story-hub-tile.is-featured {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ---------- desktop ---------- */
+@media (width >= 900px) {
+  .story-hub .story-hub-intro {
+    min-height: min(884px, calc(100svh - var(--nav-height)));
+  }
+
+  .story-hub .story-hub-intro h1 {
+    font-size: 52px;
+    line-height: 70.72px;
+  }
+
+  .story-hub .story-hub-intro h2 {
+    margin: 16px 0;
+    font-size: 32px;
+  }
+
+  .story-hub .story-hub-intro p {
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .story-hub .story-hub-tiles {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .story-hub .story-hub-tile.is-featured {
+    height: 468px;
+  }
+
+  .story-hub .story-hub-tile.is-featured .story-hub-tile-body {
+    padding: 16px 16px 109px;
+    text-align: center;
+  }
+
+  .story-hub .story-hub-tile.is-featured.has-link .story-hub-tile-body::after {
+    position: static;
+    display: block;
+    margin: 8px auto 0;
+  }
+}

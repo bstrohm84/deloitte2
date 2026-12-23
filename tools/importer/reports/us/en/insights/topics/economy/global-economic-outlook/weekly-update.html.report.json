@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "url": "https://www.deloitte.com/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html",
+  "path": "us/en/insights/topics/economy/global-economic-outlook/weekly-update.html",
+  "timestamp": "2026-12-23T11:49:48.902Z",
+  "error": "page.evaluate: Error: Failed to import page: insightsMetadata is not defined\n    at eval (eval at evaluate (:377:30), <anonymous>:26:15)\n    at async <anonymous>:388:23",
+  "errorStack": "page.evaluate: Error: Failed to import page: insightsMetadata is not defined\n    at eval (eval at evaluate (:377:30), <anonymous>:26:15)\n    at async <anonymous>:388:23\n    at processUrl (/home/node/.excat-marketplaces/excat-marketplace/excat/skills/excat-content-import/scripts/run-bulk-import.js:1183:40)\n    at async main (/home/node/.excat-marketplaces/excat-marketplace/excat/skills/excat-content-import/scripts/run-bulk-import.js:1521:22)",
+  "template": "insights-article",
+  "importScript": "1de511a27ea5"
+}

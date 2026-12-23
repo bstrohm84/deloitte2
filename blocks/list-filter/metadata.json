@@ -1,0 +1,19 @@
+{
+  "variantName": "list-filter",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Listing header (section title over a rule), a controls bar (FILTERS label with dropdown selects such as Topic, Industry, Type; SORT newest/oldest toggle; VIEW grid/list toggle), then a three-column grid of article cards (image, heading, italic dek, uppercase type) with numbered pagination. Without item rows only the controls bar renders. The yellow option is a colour treatment of the same structure.",
+  "contentPattern": "Rows detected by content. Title row: a heading only. Filter row: label | bulleted list of options (one select per row). Item row: picture | linked heading, dek paragraph and a type paragraph (e.g. ARTICLE) | optional comma-separated tags used for filtering (without tags the card text is matched). Sort reverses authored order; 9 items per page.",
+  "options": [
+    {
+      "class": "yellow",
+      "label": "Yellow"
+    }
+  ],
+  "memberVariantIds": [
+    "v_f045bebe079b",
+    "v_19d448188488"
+  ],
+  "usage": "Insights industry and topic hubs (Articles and multimedia listing with filters, sort, view toggle and pagination).",
+  "reuseGuidance": "Use list-filter for any filterable listing of article cards. For a static grid of cards without controls use cards-teaser."
+}

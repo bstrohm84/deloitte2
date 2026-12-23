@@ -1,0 +1,187 @@
+/* hero-promo: mid-page background image promo (source cta-v4 full-bleed medium, bg-gradient--dark) */
+.hero-promo-wrapper {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-promo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 536px;
+  margin: 0 0 40px;
+  overflow: hidden;
+}
+
+/* black ground behind the photo (source dcom-theme0-2 on the inner image box) */
+.hero-promo .hero-promo-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-color: var(--c-black);
+}
+
+/* dark gradient (source .cmp-cta__bg-gradient--dark .cmp-cta__gradient, mobile/tablet) */
+.hero-promo .hero-promo-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #0000, #000 50% 100%);
+}
+
+.hero-promo .hero-promo-media picture,
+.hero-promo .hero-promo-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  /* the import keeps only the desktop crop: bias it to the subject side on narrow screens */
+  object-position: 75% center;
+}
+
+.hero-promo .hero-promo-content {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 415px 27px 56px;
+  color: var(--c-white);
+}
+
+.hero-promo .hero-promo-content > * {
+  max-width: 100%;
+}
+
+.hero-promo h1,
+.hero-promo h2 {
+  margin: 0 0 16px;
+  color: var(--c-white);
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 44px;
+}
+
+.hero-promo p {
+  margin: 0 0 24px;
+  color: var(--c-white);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.hero-promo .hero-promo-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* rounded CTA (source .cmp-btn__rounded__sm dcom-theme4-5: the pill is the button wrapper) */
+.hero-promo p.button-container {
+  display: block;
+  margin: 0;
+  border: 1px solid var(--c-blue);
+  border-radius: 100px;
+  background-color: var(--c-blue);
+  text-align: center;
+}
+
+.hero-promo p.button-container:hover {
+  border-color: var(--c-blue-hover);
+  background-color: var(--c-blue-hover);
+}
+
+main .hero-promo a.button:any-link {
+  display: inline-block;
+  padding: 8px 24px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--c-white);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+}
+
+main .hero-promo a.button:any-link:focus-visible {
+  outline: 1px dashed var(--c-grey-1);
+  outline-offset: 0;
+}
+
+@media (width >= 768px) {
+  .hero-promo {
+    margin-bottom: 80px;
+  }
+
+  .hero-promo .hero-promo-content {
+    padding-top: 294px;
+  }
+
+  .hero-promo .hero-promo-content > * {
+    max-width: 83.3333%;
+  }
+
+  .hero-promo p.button-container {
+    display: inline-block;
+  }
+
+  main .hero-promo a.button:any-link {
+    padding: 8px 40px;
+  }
+}
+
+@media (width >= 1024px) {
+  .hero-promo .hero-promo-media picture,
+  .hero-promo .hero-promo-media img,
+  .hero-promo .hero-promo-media video {
+    object-position: center;
+  }
+
+  .hero-promo {
+    min-height: 624px;
+  }
+
+  .hero-promo .hero-promo-media::after {
+    background: linear-gradient(90deg, #000c, #0000);
+  }
+
+  /* source: 75px 5em on the image box */
+  .hero-promo .hero-promo-content {
+    padding: 75px 80px;
+  }
+
+  .hero-promo h1,
+  .hero-promo h2 {
+    font-size: 40px;
+    line-height: 54px;
+  }
+
+  .hero-promo p {
+    margin-bottom: 32px;
+    font-size: 18px;
+  }
+}
+
+@media (width >= 1201px) {
+  /* source: 75px 12em on the image box + 0 56px on a 1400px content width */
+  .hero-promo .hero-promo-content {
+    max-width: 1896px;
+    padding: 75px 248px;
+  }
+
+  .hero-promo .hero-promo-content > * {
+    max-width: 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-promo *,
+  .hero-promo *::before,
+  .hero-promo *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

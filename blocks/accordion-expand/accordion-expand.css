@@ -1,0 +1,239 @@
+/*
+ * accordion-expand: Deloitte cmp-accordion-v3 (standard, has-icon, has-circle).
+ * Values from the captured source (computed styles + screenshots).
+ * Default look: grey (#e7e9e8) rounded headers, 810px column, flush panel text.
+ * cyan: light-blue headers (rgb 160 220 255), blue (#007cb0) open header, boxed panel.
+ * Mobile first; desktop spacing from 768px (source mb-mob / mb breakpoint).
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+.accordion-expand-wrapper {
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* an imported block with no rows (parser artefact) renders nothing */
+.accordion-expand-wrapper:not(:has(.accordion-expand-item)) {
+  display: none;
+}
+
+.accordion-expand {
+  --ae-head-bg: var(--color-primary);
+  --ae-head-bg-hover: var(--color-primary);
+  --ae-head-ink: var(--c-black);
+  --ae-head-bg-open: var(--color-primary);
+  --ae-head-ink-open: var(--c-black);
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 810px;
+  margin: 0 auto 40px;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+
+.accordion-expand.cyan {
+  --ae-head-bg: rgb(160 220 255);
+  --ae-head-bg-hover: rgb(128 176 204);
+  --ae-head-bg-open: var(--c-link);
+  --ae-head-ink-open: var(--c-white);
+
+  max-width: var(--content-max);
+}
+
+.accordion-expand .accordion-expand-item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* header bar */
+.accordion-expand .accordion-expand-item-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 27px;
+  padding: 24px 80px 24px 24px;
+  border-radius: 12px;
+  background: var(--ae-head-bg);
+  color: var(--ae-head-ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion-expand .accordion-expand-item-label::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-expand .accordion-expand-item-label :is(h1, h2, h3, h4, h5, h6, p) {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: inherit;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: normal;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.accordion-expand .accordion-expand-item[open] .accordion-expand-item-label :is(h1, h2, h3, h4, h5, h6, p) {
+  white-space: normal;
+}
+
+.accordion-expand .accordion-expand-item-label:focus-visible,
+.accordion-expand .accordion-expand-item-body a:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+}
+
+/* plus / minus icon: two 24 x 2px bars, 30px from the right edge */
+.accordion-expand .accordion-expand-item-label::before,
+.accordion-expand .accordion-expand-item-label::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 30px;
+  width: 24px;
+  height: 2px;
+  margin-top: -1px;
+  background: currentcolor;
+}
+
+.accordion-expand .accordion-expand-item-label::after {
+  transform: rotate(90deg);
+}
+
+.accordion-expand .accordion-expand-item[open] .accordion-expand-item-label {
+  background: var(--ae-head-bg-open);
+  color: var(--ae-head-ink-open);
+}
+
+.accordion-expand .accordion-expand-item[open] .accordion-expand-item-label::after {
+  transform: rotate(0deg);
+}
+
+/* panel */
+.accordion-expand .accordion-expand-item-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 8px;
+  padding: 0 0 48px;
+}
+
+.accordion-expand .accordion-expand-item-body p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.accordion-expand .accordion-expand-item-body a:any-link {
+  color: var(--c-link);
+  text-decoration: none;
+}
+
+/* standalone panel links are auto-decorated as buttons: keep them as text links */
+main .accordion-expand .accordion-expand-item-body a.button:any-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--c-link);
+  font-weight: 400;
+  line-height: inherit;
+  text-align: inherit;
+}
+
+/* the import's <strong> around a lone link becomes .button.primary: keep its bold weight */
+main .accordion-expand .accordion-expand-item-body a.button.primary:any-link {
+  font-weight: 700;
+}
+
+/* off-site links carry the source new-window glyph (live .cmp-text a.anchor-new-window:after) */
+.accordion-expand .accordion-expand-item-body a[href^='http']:not([href*='//www.deloitte.com'])::after {
+  content: '\f08e';
+  padding-left: 4px;
+  font-family: var(--font-icon);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* cyan: open header leaves room for its minus icon; panel is a bordered white box */
+.accordion-expand.cyan .accordion-expand-item[open] .accordion-expand-item-label {
+  padding-right: 120px;
+}
+
+.accordion-expand.cyan .accordion-expand-item-body {
+  gap: 18px;
+  padding: 24px 24px 56px;
+  border: 1px solid rgb(232 232 232);
+  border-radius: 12px;
+}
+
+/* recognition rows: linked title 18px (20px desktop), trailing "| Leader" note 13.5px (15px) */
+.accordion-expand.cyan .accordion-expand-item-body p {
+  font-size: 13.5px;
+  line-height: 27px;
+}
+
+.accordion-expand.cyan .accordion-expand-item-body p :is(a, strong, b) {
+  font-size: 18px;
+}
+
+.accordion-expand.cyan .accordion-expand-item-body p :is(strong, b) {
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accordion-expand .accordion-expand-item-label {
+    transition: background-color 0.1s linear;
+  }
+
+  .accordion-expand .accordion-expand-item-label::after {
+    transition: transform 0.2s ease;
+  }
+
+  /* scroll-in fade-up (source data-aos="fade-up", 0.4s ease-out); JS adds the class */
+  .accordion-expand.accordion-expand-reveal {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+  }
+
+  .accordion-expand.accordion-expand-reveal.is-revealed {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (hover: hover) {
+  .accordion-expand .accordion-expand-item:not([open]) .accordion-expand-item-label:hover {
+    background: var(--ae-head-bg-hover);
+  }
+}
+
+@media (width >= 768px) {
+  .accordion-expand {
+    margin-bottom: 80px;
+  }
+
+  .accordion-expand.cyan .accordion-expand-item-body {
+    gap: 20px;
+    padding: 24px 32px 88px;
+  }
+
+  .accordion-expand.cyan .accordion-expand-item-body p {
+    font-size: 15px;
+    line-height: 30px;
+  }
+
+  .accordion-expand.cyan .accordion-expand-item-body p :is(a, strong, b) {
+    font-size: 20px;
+  }
+}

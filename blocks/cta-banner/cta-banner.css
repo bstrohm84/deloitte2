@@ -1,0 +1,147 @@
+/* cta-banner (Insights di-cta standard): title + button, rule, supporting text.
+   Values from the source computed styles (dcom-theme2-16 band, cmp-content-width column). */
+
+.cta-banner {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  margin: 16px 0 0;
+  padding: 0 16px 24px;
+  background-color: #f8f8f8;
+  color: var(--c-black, #000);
+}
+
+/* mobile: title, rule, text, then a full-width button */
+.cta-banner .cta-banner-head {
+  display: contents;
+}
+
+.cta-banner .cta-banner-title {
+  order: 0;
+  padding-top: 40px;
+}
+
+.cta-banner .cta-banner-title h1,
+.cta-banner .cta-banner-title h2,
+.cta-banner .cta-banner-title h3,
+.cta-banner .cta-banner-title h4,
+.cta-banner .cta-banner-title h5,
+.cta-banner .cta-banner-title h6 {
+  margin: 0;
+  padding: 0;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+  text-transform: none;
+}
+
+.cta-banner .cta-banner-body {
+  order: 1;
+  margin-top: 31px;
+  padding-top: 26px;
+  border-top: 2px solid var(--di-grey, #707070);
+}
+
+.cta-banner .cta-banner-body p {
+  max-width: 592px;
+  margin: 0;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-serif, 'Sabon LT Pro', calibri, serif);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.cta-banner .cta-banner-actions {
+  order: 2;
+  margin: 30px 0 40px;
+}
+
+.cta-banner .cta-banner-actions p {
+  margin: 0;
+  background-color: var(--di-ink, #1f1f1f);
+}
+
+main .cta-banner a.button:any-link {
+  display: block;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--c-white, #fff);
+  font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* source: no hover change; keyboard focus adds a 3px navy ring */
+main .cta-banner a.button:any-link:hover {
+  background-color: transparent;
+  color: var(--c-white, #fff);
+}
+
+main .cta-banner a.button:any-link:focus-visible {
+  outline-style: solid;
+  box-shadow: rgb(1 33 105) 0 0 0 3px;
+}
+
+@media (width >= 900px) {
+  /* content column: --di-max centred, 16px tablet gutter (cmp-content-width) */
+  .cta-banner {
+    --cta-banner-gutter: max(16px, calc((100% - var(--di-max, 1180px)) / 2));
+
+    display: block;
+    margin-top: 40px;
+    padding: 0 0 24px;
+  }
+
+  .cta-banner .cta-banner-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 100px;
+    margin: 0 var(--cta-banner-gutter);
+    padding: 40px 11px 0 16px;
+  }
+
+  .cta-banner .cta-banner-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-top: 0;
+  }
+
+  .cta-banner .cta-banner-title h1,
+  .cta-banner .cta-banner-title h2,
+  .cta-banner .cta-banner-title h3,
+  .cta-banner .cta-banner-title h4,
+  .cta-banner .cta-banner-title h5,
+  .cta-banner .cta-banner-title h6 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .cta-banner .cta-banner-actions {
+    flex: 0 0 auto;
+    min-width: 219px;
+    margin: 0;
+  }
+
+  .cta-banner .cta-banner-body {
+    margin: 31px var(--cta-banner-gutter) 0 calc(var(--cta-banner-gutter) + 16px);
+    padding: 26px 0 0 100px;
+  }
+
+  .cta-banner .cta-banner-body p {
+    margin-bottom: 16px;
+    line-height: 30px;
+  }
+}

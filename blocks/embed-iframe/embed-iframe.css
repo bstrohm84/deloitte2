@@ -1,0 +1,67 @@
+/* embed-iframe: full content-width embed (Infogram interactive, chart or page) */
+
+.embed-iframe-wrapper {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.embed-iframe {
+  position: relative;
+  padding-bottom: 40px;
+  background: var(--c-white);
+  color: var(--c-black);
+  font-family: var(--font-body);
+}
+
+.embed-iframe .embed-iframe-header {
+  margin-bottom: 24px;
+}
+
+.embed-iframe .embed-iframe-header > :first-child {
+  margin-top: 0;
+}
+
+.embed-iframe .embed-iframe-frame {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.embed-iframe .embed-iframe-frame iframe {
+  display: block;
+  width: 100%;
+  min-height: 600px;
+  border: 0;
+}
+
+/* Infogram embeds: source frame is inset 24px on mobile, heights as rendered on the source */
+.embed-iframe .embed-iframe-frame iframe[src*='infogram.com'] {
+  box-sizing: border-box;
+  width: calc(100% - 48px);
+  min-height: 0;
+  height: 888px;
+  margin: 0 24px;
+}
+
+.embed-iframe .embed-iframe-frame table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+@media (width >= 900px) {
+  .embed-iframe {
+    padding-bottom: 80px;
+  }
+
+  .embed-iframe .embed-iframe-frame iframe[src*='infogram.com'] {
+    width: 100%;
+    height: 490px;
+    margin: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .embed-iframe .embed-iframe-frame {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,798 @@
+/*
+ * cards-teaser — Deloitte promo cards (cmp-promo--featured-primary in a promo container),
+ * services link tiles, pill CTA pair, centred gradient statement, filterable grid and slider.
+ * Values from the captured source (computed styles + the live promo / promo-container / slider CSS).
+ * Mobile first; tablet (width >= 768px), desktop (width >= 1201px: the source tablet range ends at 1200px).
+ * Variant rules follow the base card rules on purpose (variant overrides), hence the disable below.
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+/* content column: 1328px at 1440 (1440 - 2 x 56px gutter), 327px at 375 */
+.cards-teaser-wrapper {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.cards-teaser {
+  --ct-gap: 16px;
+  --ct-focus: var(--c-grey-3);
+  --ct-track: #f0f0f0;
+
+  position: relative;
+  margin: 0 0 40px;
+  padding: 20px 0;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* stacked mobile grid: the source column ends 40px below its last card */
+.cards-teaser:where(:not(.cards-teaser-is-slider)) {
+  padding-bottom: 60px;
+}
+
+/* card list (built by the block JS) */
+.cards-teaser ul:has(> .cards-teaser-card) {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+  gap: var(--ct-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- promo card (featured-primary, rounded-corners-1, box-shadow, theme1-2) ---------- */
+.cards-teaser .cards-teaser-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px 16px 16px;
+  border-radius: var(--radius-s);
+  background: var(--c-white);
+  box-shadow: var(--shadow-s);
+}
+
+/* the source keeps an empty 8px type row above the title of "Article" promos */
+.cards-teaser .cards-teaser-card[data-category='Article'] {
+  padding-top: 32px;
+}
+
+.cards-teaser .cards-teaser-card-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* no meta line: the source keeps an empty 8px meta row before the image */
+.cards-teaser .cards-teaser-card-body:where(:not(:has(p > strong:first-child))) {
+  padding-bottom: 8px;
+}
+
+.cards-teaser .cards-teaser-card-body h3 {
+  display: -webkit-box;
+  margin: 0 0 16px;
+  overflow: hidden;
+  color: var(--c-black);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.cards-teaser .cards-teaser-card-body h3 a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* description */
+.cards-teaser .cards-teaser-card-body p {
+  display: -webkit-box;
+  margin: 0 0 16px;
+  overflow: hidden;
+  color: var(--c-grey-2);
+  font-size: 14px;
+  line-height: 20px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+/* meta line: <strong>Label</strong> | read time */
+.cards-teaser .cards-teaser-card-body p:has(> strong:first-child) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 4px;
+  margin: 0 0 8px;
+  overflow: visible;
+  color: var(--c-grey-2);
+  font-size: 14px;
+  line-height: normal;
+}
+
+.cards-teaser .cards-teaser-card-body p > strong:first-child {
+  color: var(--c-black);
+  font-weight: 600;
+}
+
+/* image below the text (img-position-bottom) */
+.cards-teaser .cards-teaser-card-image {
+  position: relative;
+  order: 1;
+  margin-top: 16px;
+  overflow: hidden;
+  border-radius: var(--radius-s);
+  line-height: 0;
+}
+
+.cards-teaser .cards-teaser-card-image picture {
+  display: block;
+}
+
+.cards-teaser .cards-teaser-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* whole card is the link (cmp-promo-tracking) */
+.cards-teaser .cards-teaser-card-linked a[href]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* new-window links (off-site URLs and absolute asset links) carry the external-link glyph top right;
+   on-site www.deloitte.com/us/ pages open in the same tab on the source */
+.cards-teaser .cards-teaser-card-body h3:has(a[href^='http']:not([href*='//www.deloitte.com/us/'])) {
+  margin-right: 16px;
+}
+
+.cards-teaser .cards-teaser-card-body h3:has(a[href^='http']:not([href*='//www.deloitte.com/us/']))::before {
+  content: '\f08e';
+  position: absolute;
+  top: 24px;
+  right: 16px;
+  color: var(--c-black);
+  font-family: var(--font-icon);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* hover: title underline, image zoom (transform .3s linear) */
+.cards-teaser .cards-teaser-card-linked:hover h3 a:any-link {
+  text-decoration: underline;
+}
+
+.cards-teaser .cards-teaser-card-linked:hover .cards-teaser-card-image img {
+  transform: scale(1.1);
+}
+
+/* focus: dashed grey outline around the whole card, 4px off */
+.cards-teaser .cards-teaser-card:has(:focus-visible) {
+  outline: 1px dashed var(--ct-focus);
+  outline-offset: 4px;
+}
+
+.cards-teaser .cards-teaser-card a:focus-visible {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cards-teaser .cards-teaser-card-image img {
+    transition: transform 0.3s linear;
+  }
+}
+
+/* ---------- link-tile: services tile with a coloured start border ---------- */
+.cards-teaser.link-tile {
+  padding: 0;
+}
+
+.cards-teaser.link-tile .cards-teaser-card {
+  overflow: hidden;
+  padding: 32px 32px 32px 48px;
+  box-shadow: var(--shadow-m);
+}
+
+.cards-teaser.link-tile .cards-teaser-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-left: 8px solid var(--c-accent);
+  border-top-left-radius: inherit;
+  border-bottom-left-radius: inherit;
+}
+
+.cards-teaser.link-tile .cards-teaser-card:nth-child(3n + 2)::before {
+  border-left-color: var(--c-green);
+}
+
+.cards-teaser.link-tile .cards-teaser-card:nth-child(3n)::before {
+  border-left-color: #0097a9;
+}
+
+.cards-teaser.link-tile .cards-teaser-card:hover::before {
+  border-left-width: 20px;
+}
+
+.cards-teaser.link-tile .cards-teaser-card-body {
+  padding-bottom: 0;
+}
+
+.cards-teaser.link-tile .cards-teaser-card-body h3,
+.cards-teaser.link-tile .cards-teaser-card-body h3:has(a[href^='http']) {
+  display: block;
+  min-height: 58px;
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.cards-teaser.link-tile .cards-teaser-card-body h3:has(a[href^='http'])::before {
+  content: none;
+}
+
+.cards-teaser.link-tile .cards-teaser-card-body p {
+  display: block;
+  margin: 24px 0;
+  color: var(--c-black);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* "Learn more" / "Find out more" arrow link (arrow on ::before: ::after is the card overlay) */
+.cards-teaser.link-tile .cards-teaser-card-body p:has(> a:only-child) {
+  display: flex;
+  margin: 0;
+}
+
+.cards-teaser.link-tile .cards-teaser-card-body p > a:only-child:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--c-link);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cards-teaser.link-tile .cards-teaser-card-body p > a:only-child::before {
+  content: '\e899';
+  order: 1;
+  font-family: var(--font-icon);
+  font-weight: 400;
+}
+
+.cards-teaser.link-tile .cards-teaser-card-linked:hover p > a:only-child {
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cards-teaser.link-tile .cards-teaser-card::before {
+    transition: border 0.25s ease-in-out;
+  }
+}
+
+/* ---------- cyan-light: rounded CTA pair (primary filled, secondary outlined) ---------- */
+.cards-teaser.cyan-light {
+  margin: 16px 0 0;
+  padding: 0;
+}
+
+.cards-teaser.cyan-light ul:has(> .cards-teaser-card) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 24px 16px;
+}
+
+.cards-teaser.cyan-light .cards-teaser-card {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.cards-teaser.cyan-light .cards-teaser-card-body {
+  padding: 0;
+}
+
+.cards-teaser.cyan-light .cards-teaser-card-body p {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  overflow: visible;
+}
+
+.cards-teaser.cyan-light .cards-teaser-card-linked a[href]::after {
+  content: none;
+}
+
+.cards-teaser.cyan-light .cards-teaser-card-body a:any-link {
+  display: block;
+  padding: 7px 23px;
+  border: 1px solid var(--c-blue);
+  border-radius: var(--radius-xl);
+  background: var(--c-blue);
+  color: var(--c-white);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.cards-teaser.cyan-light .cards-teaser-card + .cards-teaser-card a:any-link {
+  background: var(--c-white);
+  color: var(--c-blue);
+}
+
+.cards-teaser.cyan-light .cards-teaser-card-body a[href^='http']::after {
+  content: '\f08e';
+  position: static;
+  display: inline-block;
+  margin-left: 6px;
+  font-family: var(--font-icon);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.cards-teaser.cyan-light .cards-teaser-card-body a:focus-visible {
+  outline: 1px dashed var(--ct-focus);
+  outline-offset: 2px;
+}
+
+.cards-teaser.cyan-light .cards-teaser-card:has(:focus-visible) {
+  outline: none;
+}
+
+/* ---------- yellow: centred gradient statement (title-v2, font-size__md, gradient-green) ---------- */
+.cards-teaser.yellow {
+  max-width: 636px;
+  margin: 0 auto 40px;
+  padding: 0 14px;
+  font-weight: 300;
+  text-align: center;
+}
+
+.cards-teaser.yellow ul:has(> .cards-teaser-card) {
+  display: block;
+}
+
+.cards-teaser.yellow .cards-teaser-card {
+  display: block;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.cards-teaser.yellow .cards-teaser-card-body {
+  display: block;
+  padding: 0;
+}
+
+.cards-teaser.yellow :is(h1, h2, h3) {
+  display: block;
+  margin: 0;
+  background: linear-gradient(to bottom, #268914, #13450a);
+  background-clip: text;
+  color: var(--c-black);
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+  -webkit-text-fill-color: transparent;
+}
+
+/* fade-up entrance (data-aos="fade-up", ease-in-out): armed by JS only, so content stays visible without it */
+@media (prefers-reduced-motion: no-preference) {
+  .cards-teaser.yellow.cards-teaser-reveal .cards-teaser-card {
+    opacity: 0;
+    transform: translate3d(0, 100px, 0);
+    transition: opacity 0.4s ease-in-out, transform 0.4s ease-in-out;
+  }
+
+  .cards-teaser.yellow.cards-teaser-reveal.cards-teaser-revealed .cards-teaser-card {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- filterable: equal-height story cards with an All / category toolbar ---------- */
+.cards-teaser.filterable {
+  margin: 0 0 32px;
+  padding: 0;
+}
+
+.cards-teaser.filterable ul:has(> .cards-teaser-card) {
+  align-items: stretch;
+}
+
+.cards-teaser.filterable .cards-teaser-card-body {
+  flex: 1 1 auto;
+  padding-bottom: 0;
+}
+
+.cards-teaser.filterable .cards-teaser-card-body p {
+  font-size: 16px;
+  line-height: 22px;
+  -webkit-line-clamp: 3;
+}
+
+.cards-teaser.filterable .cards-teaser-card-body p:has(> strong:first-child) {
+  margin: auto 0 0;
+  padding-top: 16px;
+  font-size: 14px;
+  line-height: normal;
+}
+
+.cards-teaser.filterable .cards-teaser-card-image {
+  margin-top: 16px;
+}
+
+.cards-teaser .cards-teaser-filter {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 0 32px;
+  border-bottom: 1px solid #707070;
+}
+
+.cards-teaser .cards-teaser-filter button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 24px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--c-black);
+  font: inherit;
+  font-size: 16px;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.cards-teaser .cards-teaser-filter button[aria-pressed='true'] {
+  background: var(--c-link);
+  color: var(--c-white);
+}
+
+.cards-teaser .cards-teaser-filter-count {
+  padding: 0 4px;
+  border-radius: 2px;
+  background: var(--c-line);
+  color: var(--c-black);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.cards-teaser .cards-teaser-filter button[aria-pressed='true'] .cards-teaser-filter-count {
+  background: var(--c-white);
+  color: var(--c-link);
+}
+
+.cards-teaser .cards-teaser-filter button:focus-visible {
+  outline: 1px dashed var(--ct-focus);
+  outline-offset: -4px;
+}
+
+.cards-teaser .cards-teaser-card[hidden] {
+  display: none;
+}
+
+/* ---------- slider: swiper row, scrollbar + prev / n/total / next ---------- */
+.cards-teaser.cards-teaser-is-slider ul:has(> .cards-teaser-card) {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: -8px;
+  padding-bottom: 8px;
+  overflow-x: auto;
+  scroll-padding-inline: 2px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.cards-teaser.cards-teaser-is-slider ul:has(> .cards-teaser-card)::-webkit-scrollbar {
+  display: none;
+}
+
+.cards-teaser.cards-teaser-is-slider .cards-teaser-card {
+  flex: 0 0 calc(100% - 4px - 32px);
+  margin: 1px 2px;
+  scroll-snap-align: start;
+}
+
+.cards-teaser .cards-teaser-nav {
+  display: flex;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.cards-teaser .cards-teaser-nav[hidden] {
+  display: none;
+}
+
+.cards-teaser .cards-teaser-progress {
+  position: relative;
+  flex: 1 1 100%;
+  height: 4px;
+  margin: 20px 8px 20px 0;
+  overflow: hidden;
+  background: var(--ct-track);
+}
+
+.cards-teaser .cards-teaser-progress span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--c-green-bright);
+  box-shadow: 0 0 0 2px var(--c-white);
+}
+
+.cards-teaser .cards-teaser-counter {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  height: 32px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.cards-teaser .cards-teaser-counter span {
+  display: flex;
+  align-items: center;
+  height: 32px;
+}
+
+.cards-teaser .cards-teaser-prev,
+.cards-teaser .cards-teaser-next {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-black);
+  cursor: pointer;
+}
+
+.cards-teaser .cards-teaser-prev::before,
+.cards-teaser .cards-teaser-next::before {
+  content: '\f054';
+  font-family: var(--font-icon);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.cards-teaser .cards-teaser-prev::before {
+  content: '\f053';
+}
+
+/* hover: grey disc grows from the centre (.2s ease) */
+.cards-teaser .cards-teaser-prev::after,
+.cards-teaser .cards-teaser-next::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 0%;
+  height: 0%;
+  border-radius: var(--radius-xl);
+  background: var(--ct-track);
+}
+
+.cards-teaser .cards-teaser-prev:hover::after,
+.cards-teaser .cards-teaser-next:hover::after {
+  width: 100%;
+  height: 100%;
+}
+
+.cards-teaser .cards-teaser-prev:focus-visible,
+.cards-teaser .cards-teaser-next:focus-visible {
+  outline: 1px dashed var(--ct-focus);
+}
+
+.cards-teaser .cards-teaser-prev:disabled,
+.cards-teaser .cards-teaser-next:disabled {
+  opacity: 0.35;
+  cursor: auto;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cards-teaser .cards-teaser-prev::after,
+  .cards-teaser .cards-teaser-next::after {
+    transition: 0.2s ease;
+  }
+}
+
+/* ---------- intro column (title-left) ---------- */
+.cards-teaser .cards-teaser-intro {
+  margin-bottom: 16px;
+}
+
+/* ---------- dark / image-light-2: image tile with caption band ---------- */
+.cards-teaser.dark .cards-teaser-card,
+.cards-teaser.image-light-2 .cards-teaser-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.cards-teaser.dark .cards-teaser-card-image,
+.cards-teaser.image-light-2 .cards-teaser-card-image {
+  order: 0;
+  margin: 0;
+  border-radius: 0;
+}
+
+.cards-teaser.dark .cards-teaser-card-image img {
+  aspect-ratio: auto;
+}
+
+.cards-teaser.dark .cards-teaser-card {
+  background: var(--c-black);
+  color: var(--c-white);
+}
+
+.cards-teaser.dark .cards-teaser-card-body {
+  padding: 20px 28px;
+}
+
+.cards-teaser.dark .cards-teaser-card-body :is(h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+/* ---------- image-left / image-left-2: thumbnail beside text ---------- */
+.cards-teaser.image-left .cards-teaser-card,
+.cards-teaser.image-left-2 .cards-teaser-card {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.cards-teaser.image-left .cards-teaser-card-image,
+.cards-teaser.image-left-2 .cards-teaser-card-image {
+  flex: 0 0 35%;
+  order: -1;
+  margin: 0;
+}
+
+/* ---------- tablet ---------- */
+@media (width >= 768px) {
+  .cards-teaser {
+    margin-bottom: 80px;
+  }
+
+  .cards-teaser:where(:not(.cards-teaser-is-slider)) {
+    padding-bottom: 20px;
+  }
+
+  .cards-teaser ul:has(> .cards-teaser-card) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cards-teaser ul:has(> .cards-teaser-card:only-child) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cards-teaser.cards-teaser-is-slider .cards-teaser-card {
+    flex-basis: calc((100% - var(--ct-gap)) / 2 - 4px - 32px);
+  }
+
+  .cards-teaser.cyan-light {
+    width: fit-content;
+    margin-bottom: 0;
+  }
+
+  .cards-teaser.cyan-light ul:has(> .cards-teaser-card) {
+    flex-flow: row wrap;
+    align-items: flex-start;
+  }
+
+  .cards-teaser.cyan-light .cards-teaser-card-body a:any-link {
+    display: inline-block;
+    padding: 7px 39px;
+  }
+
+  .cards-teaser.yellow :is(h1, h2, h3) {
+    font-size: 40px;
+  }
+
+  .cards-teaser.link-tile .cards-teaser-card-body p {
+    display: -webkit-box;
+    min-height: 10.5em;
+    margin: 16px 0 32px;
+    -webkit-line-clamp: 7;
+  }
+
+  .cards-teaser.link-tile .cards-teaser-card-body p:has(> a:only-child) {
+    display: flex;
+    min-height: 0;
+    margin: 0;
+  }
+
+  .cards-teaser.filterable ul:has(> .cards-teaser-card) {
+    row-gap: 32px;
+  }
+
+  .cards-teaser.title-left {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 24px;
+  }
+
+  .cards-teaser.title-left .cards-teaser-intro {
+    margin: 0;
+  }
+}
+
+/* ---------- desktop: one row of up to four cards ---------- */
+@media (width >= 1201px) {
+  .cards-teaser ul:has(> .cards-teaser-card) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .cards-teaser ul:has(> .cards-teaser-card:nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cards-teaser ul:has(> .cards-teaser-card:nth-child(2):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cards-teaser.cards-teaser-is-slider .cards-teaser-card {
+    flex-basis: calc((100% - 3 * var(--ct-gap)) / 4 - 4px - 32px);
+  }
+
+  /* services tiles: three per row (aem-GridColumn--default--4) */
+  .cards-teaser.link-tile ul:has(> .cards-teaser-card) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cards-teaser.slider-light-shadow.cards-teaser-is-slider .cards-teaser-card {
+    flex-basis: calc((100% - 2 * var(--ct-gap)) / 3 - 4px - 32px);
+  }
+
+  .cards-teaser.image-left ul:has(> .cards-teaser-card),
+  .cards-teaser.image-left-2 ul:has(> .cards-teaser-card),
+  .cards-teaser.title-left ul:has(> .cards-teaser-card) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* mosaic-2: first and last of every ten tiles span 2x2 */
+  .cards-teaser.mosaic-2 ul:has(> .cards-teaser-card) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-flow: dense;
+  }
+
+  .cards-teaser.mosaic-2 .cards-teaser-card:nth-child(10n + 1),
+  .cards-teaser.mosaic-2 .cards-teaser-card:nth-child(10n) {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+}

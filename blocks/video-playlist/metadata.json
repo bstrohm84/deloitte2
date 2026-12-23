@@ -1,0 +1,13 @@
+{
+  "variantName": "video-playlist",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Two columns on desktop: a large 16:9 main player (poster with round play button) above a horizontally scrolling strip of episode thumbnails with a duration badge and a two-line clamped title; an intro heading and paragraph sit to the right.",
+  "contentPattern": "Row 1: intro (heading and text, no video link). Each further row is one episode: a thumbnail picture | the episode title, an optional duration paragraph (e.g. 2:30) and the video link (mp4/webm, YouTube, Vimeo or another embeddable URL). The first episode loads as the poster; choosing a thumbnail plays that episode in the main player.",
+  "options": [],
+  "memberVariantIds": [
+    "v_aed2384c0000"
+  ],
+  "usage": "Consulting service pages with a video series (main player with selectable episodes).",
+  "reuseGuidance": "Use video-playlist for a series of related videos played in one player. For a single click-to-play video use video-feature."
+}

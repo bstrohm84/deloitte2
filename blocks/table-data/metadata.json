@@ -1,0 +1,13 @@
+{
+  "variantName": "table-data",
+  "baseBlock": "table",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Data table with a header row and spaced, rounded row bands.",
+  "contentPattern": "First row is the header (th); following rows are data rows. Each cell becomes a table cell. Option no-header is not used by the catalog but is honoured if authored.",
+  "options": [],
+  "memberVariantIds": [
+    "v_ef7f6caa0ebc"
+  ],
+  "usage": "Dbriefs CPE information and other reference pages with tabular data.",
+  "reuseGuidance": "Reuse table-data for the same pattern on new pages; add a new option class rather than forking when only colour or alignment differs."
+}
