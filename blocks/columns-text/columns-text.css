@@ -560,10 +560,12 @@ main .columns-text a.button:any-link {
   letter-spacing: 0.5px;
 }
 
+/* content-type line: 14px Adelle Sans on a 19.2px line (source cmp-di-promo__content__type) */
 .columns-text.topic-links p {
   margin: 0;
   color: var(--di-grey);
-  font-size: 16px;
+  font-family: var(--di-sans);
+  font-size: 14px;
   line-height: 19.2px;
   text-transform: uppercase;
 }
@@ -685,8 +687,8 @@ main .columns-text a.button:any-link {
   margin: 0;
   padding-bottom: 19px;
   color: var(--di-grey);
-  font-family: var(--di-cond);
-  font-size: 16px;
+  font-family: var(--di-sans);
+  font-size: 14px;
   line-height: 19.2px;
   text-transform: uppercase;
 }

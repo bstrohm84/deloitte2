@@ -54,9 +54,11 @@ var CustomImportScript = (() => {
   function dateLine(box) {
     if (!box) return "";
     const date = text(box.querySelector(".cmp-date"));
-    const rest = [...box.querySelectorAll(":scope > span")].filter((s) => !s.classList.contains("cmp-date") && !s.classList.contains("cmp-date-separator")).map(text).filter(Boolean).join(" ");
+    const clone = box.cloneNode(true);
+    clone.querySelectorAll(".cmp-date, .cmp-date-separator").forEach((n) => n.remove());
+    const rest = text(clone);
     if (date && rest) return `${date} | ${rest}`;
-    return date || rest || text(box);
+    return date || rest;
   }
   function parse(element, { document }) {
     const cells = [];

@@ -81,7 +81,7 @@
 }
 
 .story-hub .story-hub-intro p {
-  max-width: 590px;
+  max-width: 607.23px;
   margin: 0 auto;
   color: var(--c-white);
   font-size: 16px;
@@ -205,48 +205,63 @@
   z-index: 3;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 16px;
+  min-height: 57px;
   padding: 0 max(18.5px, calc((100% - 1160px) / 2));
   background: var(--c-white);
-  box-shadow: var(--shadow-l);
+  box-shadow: 0 5px 15px -5px #000;
+}
+
+/* condensed intro title (source: 22px light uppercase + 16px grey subtitle), tablet up */
+.story-hub .story-hub-nav-title {
+  display: none;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--c-black);
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 25px;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.story-hub .story-hub-nav-title span {
+  display: none;
+  margin-left: 16px;
+  color: rgb(88 89 91);
+  font-size: 16px;
+  font-weight: 400;
+  text-transform: none;
+}
+
+.story-hub .story-hub-nav-controls {
+  display: flex;
+  flex: none;
+  align-items: center;
+  margin-left: auto;
 }
 
 .story-hub .story-hub-nav-label {
   flex: none;
+  margin-right: 16px;
   color: rgb(86 86 86);
   font-size: 16px;
   line-height: 24px;
   white-space: nowrap;
 }
 
-/* 19 categories: one compact row that scrolls horizontally instead of wrapping */
-.story-hub .story-hub-nav-list {
-  display: flex;
-  flex: 1 1 auto;
-  align-items: center;
-  min-width: 0;
-  margin: 0;
-  padding: 0 32px 0 0;
-  overflow-x: auto;
-  mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
-  list-style: none;
-  scrollbar-width: thin;
-  overscroll-behavior-x: contain;
-}
-
-.story-hub .story-hub-nav-list li {
-  display: flex;
-  flex: none;
-  align-items: center;
-}
-
-.story-hub .story-hub-nav-list li + li::before {
-  content: '';
+.story-hub .story-hub-nav-label.is-sr {
+  position: absolute;
   width: 1px;
-  height: 24px;
-  background: var(--c-black);
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
+.story-hub .story-hub-nav-trigger,
 .story-hub .story-hub-nav-button {
   margin: 0;
   padding: 16px;
@@ -263,7 +278,65 @@
   cursor: pointer;
 }
 
-.story-hub .story-hub-nav-button:hover {
+/* disclosure chevron */
+.story-hub .story-hub-nav-trigger::after {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin: 0 2px 4px 10px;
+  border-right: 2px solid currentcolor;
+  border-bottom: 2px solid currentcolor;
+  transform: rotate(45deg);
+  vertical-align: middle;
+}
+
+.story-hub .story-hub-nav-trigger[aria-expanded='true']::after {
+  margin-bottom: 0;
+  transform: rotate(-135deg);
+}
+
+/* all filter options, wrapped, in a panel under the bar */
+.story-hub .story-hub-nav-panel {
+  position: absolute;
+  top: 100%;
+  right: max(18.5px, calc((100% - 1160px) / 2));
+  left: max(18.5px, calc((100% - 1160px) / 2));
+  max-height: calc(100vh - var(--nav-height) - 57px);
+  padding: 8px 0;
+  overflow-y: auto;
+  background: var(--c-white);
+  box-shadow: 0 5px 15px -5px #000;
+  overscroll-behavior: contain;
+}
+
+.story-hub .story-hub-nav-panel[hidden] {
+  display: none;
+}
+
+.story-hub .story-hub-nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.story-hub .story-hub-nav-list li {
+  display: flex;
+  flex: 0 1 auto;
+  align-items: center;
+  min-width: 0;
+}
+
+/* long labels wrap inside narrow panels instead of overflowing */
+.story-hub .story-hub-nav-list .story-hub-nav-button {
+  white-space: normal;
+  text-align: start;
+}
+
+.story-hub .story-hub-nav-button:hover,
+.story-hub .story-hub-nav-trigger:hover {
   color: var(--color-link);
 }
 
@@ -271,6 +344,7 @@
   box-shadow: inset 0 -3px 0 var(--c-green);
 }
 
+.story-hub .story-hub-nav-trigger:focus-visible,
 .story-hub .story-hub-nav-button:focus-visible {
   outline: 2px solid var(--c-accent);
   outline-offset: -2px;
@@ -344,7 +418,7 @@
 
 .story-hub .story-hub-tile-body h3 {
   margin: 0;
-  color: var(--c-white);
+  color: rgb(248 248 248);
   font-size: 20px;
   font-weight: 700;
   line-height: 24px;
@@ -357,15 +431,50 @@
   line-height: 20.592px;
 }
 
-/* category line above the title (source p.category: small uppercase) */
+/* category line above the title (source p.category: 14px/21px grey uppercase) */
 .story-hub .story-hub-tile-body p:has(+ h3) {
   margin: 0 0 8px;
+  color: rgb(204 204 204);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  text-transform: uppercase;
+}
+
+/* tile badges (source: pill images pinned top-left; text-only here, no flag/icon art) */
+.story-hub .story-hub-badges {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.story-hub .story-hub-badge {
+  margin: 0;
+  padding: 7px 16px;
+  border-radius: 4px;
+  background: rgb(18 18 18 / 85%);
   color: var(--c-white);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.04em;
-  line-height: 16px;
+  line-height: 19px;
   text-transform: uppercase;
+}
+
+.story-hub .story-hub-badges:has(.is-special) {
+  top: 10px;
+  left: 10px;
+}
+
+.story-hub .story-hub-badge.is-special {
+  border: 1px solid rgb(255 255 255 / 40%);
+  background: linear-gradient(102deg, #0076b0 34%, #33f0ff 106%);
+  box-shadow: 0 0 24px rgb(160 220 255 / 90%);
+  padding: 6px 15px;
 }
 
 .story-hub .story-hub-tile-body a {
@@ -408,6 +517,55 @@
   .story-hub .story-hub-tile-body a:focus-visible {
     outline: none;
   }
+}
+
+/* floating back-to-top pill (source #backToTop); hidden until scrolled */
+.story-hub .story-hub-top {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 40px;
+  margin: 0;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--radius-xl);
+  background: var(--c-link);
+  color: var(--c-white);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.story-hub .story-hub-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.story-hub .story-hub-top:hover {
+  background: rgb(0 112 158);
+}
+
+.story-hub .story-hub-top:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
+
+.story-hub .story-hub-top svg {
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* ---------- motion (no-preference only; reduced motion shows the end state) ---------- */
@@ -465,6 +623,14 @@
     transition: opacity 0.3s ease;
   }
 
+  .story-hub .story-hub-top {
+    transition: opacity 0.3s, background 0.2s, visibility 0s 0.3s;
+  }
+
+  .story-hub .story-hub-top.is-visible {
+    transition: opacity 0.3s, background 0.2s, visibility 0s;
+  }
+
   /* bounces only while the background video plays, so the pause toggle stops all motion */
   .story-hub .story-hub-intro.has-video:not(.is-still) .story-hub-intro-jump {
     animation: story-hub-up-down 3s cubic-bezier(0.58, 0.27, 0.53, 0.82) infinite;
@@ -490,10 +656,34 @@
   }
 }
 
+@media (width >= 768px) {
+  .story-hub .story-hub-nav-title {
+    display: block;
+  }
+}
+
+@media (width >= 1024px) {
+  .story-hub .story-hub-nav-title span {
+    display: inline;
+  }
+}
+
 /* ---------- desktop ---------- */
 @media (width >= 900px) {
+  /* source header: 100vh tall + 32px top padding; its text block (lifted 25px) and 33px
+   * arrow row are centred together, so the out-of-flow arrow here lifts the text 17px more */
   .story-hub .story-hub-intro {
-    min-height: min(884px, calc(100svh - var(--nav-height)));
+    min-height: calc(100vh + 32px);
+    padding-top: 32px;
+    padding-bottom: 0;
+  }
+
+  .story-hub .story-hub-intro-content {
+    top: -42px;
+  }
+
+  .story-hub .story-hub-intro-jump {
+    margin: 100px auto -128px;
   }
 
   .story-hub .story-hub-intro h1 {
@@ -517,6 +707,10 @@
 
   .story-hub .story-hub-tile.is-featured {
     height: 468px;
+  }
+
+  .story-hub .story-hub-tile.is-featured .story-hub-badges {
+    top: 30px;
   }
 
   .story-hub .story-hub-tile.is-featured .story-hub-tile-body {

@@ -131,7 +131,7 @@
   padding: 0;
   border: 0;
   background: none;
-  color: rgb(0 0 0);
+  color: var(--lf-ink);
   font-family: var(--lf-sans);
   font-size: 14px;
   font-weight: 700;
@@ -210,6 +210,7 @@
 
 .list-filter .list-filter-item {
   position: relative;
+  align-self: start;
   min-width: 0;
 }
 
@@ -226,7 +227,7 @@
 }
 
 .list-filter .list-filter-item-body :is(h1, h2, h3, h4, h5, h6) {
-  margin: 18px 0 0;
+  margin: 17px 0 0;
   color: var(--lf-ink);
   font-family: var(--lf-cond);
   font-size: 22px;
@@ -266,14 +267,47 @@
   line-height: 21.6px;
 }
 
+/* dek: 4px below the title (source p.element-content margin-top) */
+.list-filter .list-filter-item-body p:not(.list-filter-item-type) {
+  margin-top: 4px;
+}
+
+/* source h5.element-read: 9px below the dek (its margin-bottom), line-height normal */
 .list-filter .list-filter-item-body p.list-filter-item-type {
-  margin-top: 10px;
+  margin-top: 9px;
   color: var(--lf-grey);
   font-family: var(--lf-sans);
   font-size: 14px;
   font-style: normal;
-  line-height: 21px;
+  line-height: normal;
   text-transform: uppercase;
+}
+
+/* result count (source .showing-text h5): visible only while a filter is active */
+.list-filter .list-filter-count {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.list-filter .list-filter-count.is-visible {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 10px 0 0;
+  overflow: visible;
+  clip-path: none;
+  color: var(--lf-ink);
+  font-family: var(--lf-cond);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 26px;
+  white-space: normal;
 }
 
 .list-filter .list-filter-empty {

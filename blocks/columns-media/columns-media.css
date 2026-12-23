@@ -224,6 +224,62 @@
   object-fit: contain;
 }
 
+/* image-left large: home careers CTA (source cmp-cta__standard-img--large), white ground */
+.columns-media.image-left.large {
+  --cm-row-gap: 32px;
+  --cm-p-gap: 56px;
+
+  margin-bottom: 32px;
+  padding: 0;
+}
+
+/* the large image keeps its own proportions (3:2 on AU, 4:3 on US) */
+.columns-media.image-left.large .columns-media-media img {
+  aspect-ratio: auto;
+}
+
+.columns-media.image-left.large h3 {
+  margin-bottom: 56px;
+  font-size: 32px;
+  line-height: normal;
+}
+
+/* full-width pills stacked 24px apart on phones */
+.columns-media.image-left.large .columns-media-text p:has(> a:only-child) {
+  width: auto;
+  margin: 0 0 24px;
+}
+
+.columns-media.image-left.large .columns-media-text p:has(> a:only-child):last-child {
+  margin-bottom: 0;
+}
+
+.columns-media.image-left.large .columns-media-text p:has(> a:only-child) a:any-link {
+  padding: 12px 40px;
+  line-height: normal;
+}
+
+@media (width >= 768px) {
+  .columns-media.image-left.large {
+    --cm-row-gap: 40px;
+    --cm-p-gap: 32px;
+
+    margin-bottom: 64px;
+  }
+
+  .columns-media.image-left.large h3 {
+    margin-bottom: 32px;
+    font-size: 40px;
+  }
+
+  /* pills side by side, 16px apart */
+  .columns-media.image-left.large .columns-media-text p:has(> a:only-child) {
+    display: inline-block;
+    margin: 0 16px 0 0;
+    vertical-align: top;
+  }
+}
+
 /* ---------- image-left-2 (full-bleed image, text link CTA) ---------- */
 .columns-media.image-left-2 {
   --cm-row-pad: 0;
@@ -555,6 +611,35 @@
 
   .columns-media.image-left .columns-media-text p:has(> a:only-child) {
     margin-inline: 0;
+  }
+
+  /* image-left large: 664px image + 56px gap + 608px copy across the 1328px content width */
+  .columns-media.image-left.large {
+    --cm-row-pad: 0;
+    --cm-media: 664fr;
+    --cm-text: 608fr;
+    --cm-gap: 56px;
+    --cm-p-size: 16px;
+    --cm-p-lh: 24px;
+    --cm-p-gap: 32px;
+
+    padding: 0;
+  }
+
+  .columns-media.image-left.large .columns-media-row {
+    align-items: center;
+  }
+
+  .columns-media.image-left.large h3 {
+    line-height: normal;
+  }
+
+  .columns-media.image-left.large .columns-media-text p:has(> a:only-child) {
+    margin: 0 16px 0 0;
+  }
+
+  .columns-media.image-left.large .columns-media-text p:has(> a:only-child) a:any-link {
+    padding: 12px 40px;
   }
 
   /* image-left-2 */

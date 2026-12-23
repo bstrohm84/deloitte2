@@ -25,16 +25,16 @@ function realHref(a) {
   return href;
 }
 
+// "Tuesday, 18 August 2026 | 2:00 p.m. ET": span.cmp-date, a separator span,
+// then the time and zone (spans, or bare text once the cleanup unwraps them).
 function dateLine(box) {
   if (!box) return '';
   const date = text(box.querySelector('.cmp-date'));
-  const rest = [...box.querySelectorAll(':scope > span')]
-    .filter((s) => !s.classList.contains('cmp-date') && !s.classList.contains('cmp-date-separator'))
-    .map(text)
-    .filter(Boolean)
-    .join(' ');
+  const clone = box.cloneNode(true);
+  clone.querySelectorAll('.cmp-date, .cmp-date-separator').forEach((n) => n.remove());
+  const rest = text(clone);
   if (date && rest) return `${date} | ${rest}`;
-  return date || rest || text(box);
+  return date || rest;
 }
 
 export default function parse(element, { document }) {

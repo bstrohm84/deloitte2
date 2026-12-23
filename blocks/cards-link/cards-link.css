@@ -164,7 +164,12 @@ main .cards-link .cards-link-body a.button:any-link {
  * imported at ~140px) shows at 24px centred in a 48px blue circle, vertically centred, 24px
  * before a 19.2px semibold black title (17.6px mobile) and a 16/24 description; a grey arrow
  * sits 20px from the right edge. Cards without an image keep the download look above.
+ * Icon CTA cards stack 24px apart (cmp-cta mb-3).
  */
+.cards-link .cards-link-list:has(.cards-link-single .cards-link-image) {
+  gap: 24px;
+}
+
 .cards-link .cards-link-single:has(.cards-link-image) {
   gap: 24px;
   padding: 20px 84px 20px 28px;

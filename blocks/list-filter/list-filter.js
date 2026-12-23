@@ -7,10 +7,12 @@ import { createOptimizedPicture } from '../../scripts/aem.js';
  *  - filter: label | list of options (e.g. "Topic" | ul of topics) -> a select
  *  - item: picture | heading link, dek and type line | optional tags (comma separated)
  * Controls: filter selects, a sort toggle (newest/oldest = authored order / reversed),
- * a grid/list view toggle and client-side pagination (9 per page).
+ * a grid/list view toggle, client-side pagination (6 per page, as on the source) and a
+ * "Showing 1-6 of 450 results" count: always announced (role=status), shown while a filter
+ * is active (as on the source), visually hidden otherwise.
  */
 
-const PAGE_SIZE = 9;
+const PAGE_SIZE = 6;
 
 function el(tag, className, text) {
   const n = document.createElement(tag);
@@ -126,6 +128,9 @@ export default function decorate(block) {
   controls.append(fields, tools);
 
   const list = el('ul', 'list-filter-items');
+  const count = el('p', 'list-filter-count');
+  count.setAttribute('role', 'status');
+  count.setAttribute('aria-live', 'polite');
   const empty = el('p', 'list-filter-empty', 'No results found.');
   const pager = el('nav', 'list-filter-pagination');
   pager.setAttribute('aria-label', 'Pagination');
@@ -140,6 +145,12 @@ export default function decorate(block) {
     const pages = Math.max(1, Math.ceil(shown.length / PAGE_SIZE));
     page = Math.min(page, pages);
     list.replaceChildren(...shown.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE));
+    const first = shown.length ? (page - 1) * PAGE_SIZE + 1 : 0;
+    const last = Math.min(page * PAGE_SIZE, shown.length);
+    count.textContent = shown.length
+      ? `Showing ${first}-${last} of ${shown.length} results`
+      : 'Showing 0 results';
+    count.classList.toggle('is-visible', active.length > 0);
     empty.hidden = shown.length > 0 || !items.length;
     pager.replaceChildren();
     if (pages > 1) {
@@ -188,6 +199,6 @@ export default function decorate(block) {
   block.replaceChildren();
   if (header.childNodes.length) block.append(header);
   block.append(controls);
-  if (items.length) block.append(list, empty, pager);
+  if (items.length) block.append(count, list, empty, pager);
   render();
 }

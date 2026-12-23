@@ -31,7 +31,8 @@
 
 /* source focus ring: white outline + 3px navy halo */
 .insights-mosaic a:focus-visible,
-.insights-mosaic .insights-mosaic-strip-next:focus-visible {
+.insights-mosaic .insights-mosaic-strip-next:focus-visible,
+.insights-mosaic .insights-mosaic-strip-prev:focus-visible {
   outline: 1px solid #fff;
   box-shadow: 0 0 0 3px #012169;
 }
@@ -101,7 +102,7 @@
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
-  line-height: 16px;
+  line-height: 19.2px;
   text-transform: uppercase;
 }
 
@@ -121,6 +122,7 @@
 
 .insights-mosaic .insights-mosaic-story-half p.insights-mosaic-meta {
   margin-top: 15px;
+  line-height: 16px;
 }
 
 /* strip: small stories scroll sideways; the next control sits on its right edge */
@@ -166,7 +168,7 @@
   letter-spacing: normal;
 }
 
-.insights-mosaic .insights-mosaic-strip-next {
+.insights-mosaic :is(.insights-mosaic-strip-next, .insights-mosaic-strip-prev) {
   position: absolute;
   top: 146px;
   right: 8px;
@@ -180,7 +182,7 @@
   cursor: pointer;
 }
 
-.insights-mosaic .insights-mosaic-strip-next::after {
+.insights-mosaic :is(.insights-mosaic-strip-next, .insights-mosaic-strip-prev)::after {
   content: '';
   display: block;
   width: 8px;
@@ -189,6 +191,21 @@
   border-top: 2px solid currentcolor;
   border-right: 2px solid currentcolor;
   transform: translateX(-2px) rotate(45deg);
+}
+
+/* Previous mirrors Next on the strip's left edge */
+.insights-mosaic .insights-mosaic-strip-prev {
+  right: auto;
+  left: 0;
+}
+
+.insights-mosaic .insights-mosaic-strip-prev::after {
+  transform: translateX(2px) rotate(-135deg);
+}
+
+/* source bookends: the control is not shown at the start (Previous) or end (Next) */
+.insights-mosaic :is(.insights-mosaic-strip-next, .insights-mosaic-strip-prev):disabled {
+  visibility: hidden;
 }
 
 /* ---------- rail: text panels ---------- */
@@ -271,7 +288,7 @@
   color: var(--di-grey, #707070);
   font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
   font-size: 14px;
-  line-height: 16px;
+  line-height: 19.2px;
   text-transform: uppercase;
 }
 
@@ -324,6 +341,7 @@
 
 .insights-mosaic .insights-mosaic-panel li:has(br) a:any-link,
 .insights-mosaic .insights-mosaic-panel li:has(br) > strong {
+  color: #000;
   font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
   font-weight: 700;
   line-height: 24.75px;
@@ -332,6 +350,12 @@
 /* hover: rail list links and trending titles turn green and underline (source: no transition) */
 .insights-mosaic .insights-mosaic-panel li a:any-link:hover,
 .insights-mosaic .insights-mosaic-panel:nth-child(2) :is(h3, h4) a:any-link:hover {
+  color: #26890d;
+  text-decoration: underline;
+}
+
+/* story and rail titles: pointer over the heading turns it green + underline (source h3:hover, 0s) */
+.insights-mosaic :is(.insights-mosaic-story-body, .insights-mosaic-panel) :is(h2, h3, h4):has(a):hover {
   color: #26890d;
   text-decoration: underline;
 }
@@ -406,6 +430,12 @@
     right: 12px;
   }
 
+  /* source Previous: 8 x 16 glyph 3px inside the strip's left edge (chevron centre at x+7) */
+  .insights-mosaic .insights-mosaic-strip-prev {
+    top: 56px;
+    left: -7px;
+  }
+
   /* rail: small uppercase labels, panels divided by hairlines */
   .insights-mosaic .insights-mosaic-rail {
     padding: 0 16px;
@@ -447,6 +477,53 @@
     margin-top: 20px;
   }
 
+  /* source: rail titles keep 4px below them (mb-0-5) before their dek / meta line */
+  .insights-mosaic .insights-mosaic-panel :is(h3, h4) {
+    margin-bottom: 4px;
+  }
+
+  /* Featured / Trending insights labels are condensed titles (14 / 700 / 18.018px) */
+  .insights-mosaic .insights-mosaic-panel:not(:has(ul, ol)) p.insights-mosaic-label {
+    font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+    line-height: 18.018px;
+  }
+
+  /* link-list labels (Trending topics, Future of tech infrastructure, More from):
+     the label carries the 12px / 20px padding and the list starts right below it */
+  .insights-mosaic .insights-mosaic-panel:is(:has(ul), :has(ol)),
+  .insights-mosaic .insights-mosaic-panel:is(:has(ul), :has(ol)):first-child {
+    padding-top: 0;
+  }
+
+  .insights-mosaic .insights-mosaic-panel:is(:has(ul), :has(ol)) p.insights-mosaic-label {
+    padding: 12px 0 20px;
+  }
+
+  .insights-mosaic .insights-mosaic-panel:has(ol) ol,
+  .insights-mosaic .insights-mosaic-panel ul:has(br),
+  .insights-mosaic .insights-mosaic-panel:has(ul) p:not(.insights-mosaic-label) {
+    margin-top: 0;
+  }
+
+  /* Future of tech infrastructure label: 16px line (the other list labels are 'normal', 18px) */
+  .insights-mosaic .insights-mosaic-panel:has(p:not(.insights-mosaic-label)):has(ul) p.insights-mosaic-label {
+    line-height: 16px;
+  }
+
+  /* Trending insights: first title 24px under the label, each meta line 4px under its title */
+  .insights-mosaic .insights-mosaic-panel:nth-child(2) p.insights-mosaic-label {
+    padding-bottom: 4px;
+  }
+
+  .insights-mosaic .insights-mosaic-panel:nth-child(2) p:not(.insights-mosaic-label) {
+    margin-top: 0;
+  }
+
+  /* wide stories: meta line 8px under the dek (source dek mb 8px) */
+  .insights-mosaic .insights-mosaic-story-wide p.insights-mosaic-meta {
+    margin-top: 8px;
+  }
+
   .insights-mosaic .insights-mosaic-panel:has(p:not(.insights-mosaic-label)) ul {
     margin-top: 18px;
   }
@@ -474,6 +551,12 @@
 
   .insights-mosaic.has-rail .insights-mosaic-rail {
     padding: 0 16px 0 12px;
+  }
+
+  /* source ends the strip with 64px after the last card, so each step is exactly one card */
+  .insights-mosaic .insights-mosaic-strip-track::after {
+    content: '';
+    flex: 0 0 37px;
   }
 }
 

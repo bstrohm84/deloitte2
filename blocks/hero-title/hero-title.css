@@ -65,6 +65,19 @@
   outline-offset: 2px;
 }
 
+/* hover (cmp-btn__outlined dcom-theme4-5): the pill fills blue and the label turns white,
+   instantly (no transition); the link keeps full opacity */
+@media (hover: hover) {
+  .hero-title .hero-title-content p.hero-title-cta:has(a):hover {
+    background: var(--c-blue);
+    color: var(--c-white);
+  }
+
+  .hero-title .hero-title-content p.hero-title-cta:has(a):hover a:any-link {
+    color: var(--c-white);
+  }
+}
+
 @media (width >= 768px) {
   .hero-title .hero-title-content {
     display: grid;

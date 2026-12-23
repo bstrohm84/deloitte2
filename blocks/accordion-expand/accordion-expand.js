@@ -15,10 +15,11 @@ async function maybeLoadFragment(body) {
 
 /**
  * Default look only (source data-aos="fade-up"): fade the block up once it scrolls into view.
+ * cyan and endnotes have no reveal on the source.
  * Without IntersectionObserver, with reduced motion, or if this never runs, it stays visible.
  */
 function revealOnScroll(block) {
-  if (block.classList.contains('cyan')) return;
+  if (block.classList.contains('cyan') || block.classList.contains('endnotes')) return;
   if (!('IntersectionObserver' in window)) return;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   block.classList.add('accordion-expand-reveal');

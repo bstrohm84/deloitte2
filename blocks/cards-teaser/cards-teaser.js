@@ -189,6 +189,28 @@ function revealOnScroll(block) {
 }
 
 /**
+ * mosaic-2 (ranked top 10): marks the rank <strong> of the "1 | Read by …" line and wraps the
+ * " | " separator so the CSS can move the rank into the hover overlay and drop the pipe.
+ * Text is only re-wrapped (no content removed), so without JS the authored line stays as is.
+ * @param {HTMLUListElement} ul
+ */
+function markRanks(ul) {
+  ul.querySelectorAll('.cards-teaser-card-meta').forEach((p) => {
+    const rank = p.querySelector(':scope > strong:first-child');
+    const rest = rank && rank.nextSibling;
+    if (!rest || rest.nodeType !== Node.TEXT_NODE) return;
+    const [sep] = rest.textContent.match(/^\s*\|\s*/) || [];
+    if (!sep) return;
+    rank.classList.add('cards-teaser-card-rank');
+    const span = document.createElement('span');
+    span.className = 'cards-teaser-card-sep';
+    span.textContent = sep;
+    rest.textContent = rest.textContent.slice(sep.length);
+    rest.before(span);
+  });
+}
+
+/**
  * cards-teaser: teaser card grid / slider / mosaic with many style options.
  * @param {Element} block
  */
@@ -221,4 +243,5 @@ export default function decorate(block) {
   }
   if (block.classList.contains('filterable')) buildFilter(block, ul);
   if (block.classList.contains('yellow')) revealOnScroll(block);
+  if (block.classList.contains('mosaic-2')) markRanks(ul);
 }

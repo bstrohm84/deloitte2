@@ -380,6 +380,20 @@
   background: var(--c-blue-hover);
 }
 
+/*
+ * home band: when the slider closes its band section (no trailing link row), the source
+ * slider keeps its own bottom spacing (dual-animation-slider margin 32px mobile / 64px tablet+)
+ */
+main .section.band .carousel-stories-wrapper:last-child .carousel-stories {
+  margin-bottom: 32px;
+}
+
+@media (width >= 768px) {
+  main .section.band .carousel-stories-wrapper:last-child .carousel-stories {
+    margin-bottom: 64px;
+  }
+}
+
 /* ---------- motion: only when the user has not asked for reduced motion ---------- */
 @media (prefers-reduced-motion: no-preference) {
   .carousel-stories .carousel-stories-image {

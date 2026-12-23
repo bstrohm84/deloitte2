@@ -339,7 +339,7 @@
   text-decoration: none;
 }
 
-/* dek */
+/* dek: source p.mb-1 (8px) collapses into its desc wrapper's 12px margin */
 .cards-recognition.promo .cards-recognition-card-image + .cards-recognition-card-body p,
 .cards-recognition.promo .cards-recognition-card-body p {
   margin: 0 0 12px;
@@ -351,10 +351,12 @@
   line-height: 21.96px;
 }
 
-/* content-type line: a trailing paragraph after title and dek (Adelle Sans 14px uppercase grey) */
+/* content-type line: a trailing paragraph after title and dek (Adelle Sans 14px uppercase grey);
+ * 3px top: the source inline-flex details box sits 3px down its 19.2px line (dek -> type 15px) */
 .cards-recognition.promo .cards-recognition-card-body > p:last-child:nth-child(n + 3),
 .cards-recognition.promo .cards-recognition-card-body > .prosemirror-editor:last-child:nth-child(n + 3) p {
   margin: 0 0 3px;
+  padding-top: 3px;
   color: var(--di-grey, #707070);
   font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
   font-size: 14px;
@@ -383,8 +385,9 @@
 }
 
 @media (width >= 769px) {
+  /* source container mt-3 / header mb-3: 24px above the cards */
   .cards-recognition.promo {
-    padding-top: 32px;
+    padding-top: 24px;
   }
 
   .cards-recognition.promo > ul {
@@ -393,8 +396,10 @@
     padding-bottom: 32px;
   }
 
-  /* exactly two cards: 2-up, 20px column gap and no per-card right inset (564px images) */
-  .cards-recognition.promo > ul:has(> li:nth-child(2):last-child) {
+  /* featured 1-2-up (multimedia): exactly two cards in a section without its own heading go 2-up,
+   * 20px column gap, no per-card right inset (564px images). Two cards under a section heading
+   * (research centers, cmp-di-promo-container--row-1-col-3) keep the 3-column track. */
+  .section:not(:has(> .default-content-wrapper)) .cards-recognition.promo > ul:has(> li:nth-child(2):last-child) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 20px;
   }
@@ -405,7 +410,329 @@
 }
 
 @media (width >= 1201px) {
-  .cards-recognition.promo > ul:not(:has(> li:nth-child(2):last-child)) :is(.cards-recognition-card-image, .cards-recognition-card-body) {
+  .cards-recognition.promo > ul :is(.cards-recognition-card-image, .cards-recognition-card-body) {
     margin-right: 20px;
+  }
+
+  .section:not(:has(> .default-content-wrapper)) .cards-recognition.promo > ul:has(> li:nth-child(2):last-child) :is(.cards-recognition-card-image, .cards-recognition-card-body),
+  .cards-recognition.promo.spotlight > ul :is(.cards-recognition-card-image, .cards-recognition-card-body) {
+    margin-right: 0;
+  }
+}
+
+/* title hover (source .cmp-di-promo__content__title:hover, no transition): green + underline.
+ * The whole-card link overlay belongs to the title link, so hovering anywhere on a linked card
+ * highlights the title. */
+.cards-recognition:is(.promo, .related) .cards-recognition-card-body :is(h2, h3, h4) a:any-link:hover,
+.cards-recognition.promo.spotlight .cards-recognition-card-links a:any-link:hover {
+  color: var(--c-green);
+  text-decoration: underline;
+}
+
+/* ---------- promo spotlight: Deloitte Insights home "Spotlight" (topic + 4 links) ----------
+ * Source: 3 x 393px columns (1180px), 8px column padding + 16px promo padding, 1px #ccc vertical
+ * dividers, 285px images, upright dek, link list under a #ccc rule (18px / 700 / 24.75px, 16px apart).
+ */
+.cards-recognition.promo.spotlight .cards-recognition-card-body :is(h2, h3, h4, h5, h6) {
+  margin-bottom: 8px;
+  line-height: 26.4px;
+}
+
+.cards-recognition.promo.spotlight .cards-recognition-card-body p {
+  font-style: normal;
+  line-height: 21.6px;
+}
+
+.cards-recognition.promo.spotlight .cards-recognition-card-links {
+  margin: 49px 0 0;
+  padding: 8px 0 0;
+  border-top: 1px solid var(--di-line, #ccc);
+}
+
+.cards-recognition.promo.spotlight .cards-recognition-card-links li {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24.75px;
+}
+
+.cards-recognition.promo.spotlight .cards-recognition-card-links a:any-link {
+  padding: 0 2px;
+  color: var(--c-black);
+}
+
+@media (width >= 769px) {
+  .cards-recognition.promo.spotlight > ul {
+    max-width: 1180px;
+  }
+
+  .cards-recognition.promo.spotlight .cards-recognition-card {
+    padding: 0 24px 0 16px;
+    border-right: 1px solid var(--di-line, #ccc);
+  }
+
+  .cards-recognition.promo.spotlight .cards-recognition-card:nth-child(3n + 2) {
+    padding: 0 24px;
+  }
+
+  .cards-recognition.promo.spotlight .cards-recognition-card:nth-child(3n) {
+    padding: 0 16px 0 24px;
+    border-right: 0;
+  }
+
+  .cards-recognition.promo.spotlight .cards-recognition-card-image img {
+    height: 285px;
+  }
+
+  .cards-recognition.promo.spotlight .cards-recognition-card-body {
+    padding-top: 24px;
+  }
+}
+
+/* ---------- related: Deloitte Insights article "Related content" (cmp-di-promo featured-detailed-opt3) ----------
+ * Horizontal cards: image left (74x55 mobile / 180x135 from 768px), title, dek (hidden on mobile),
+ * uppercase grey meta line. 2 x 541px columns 98px apart, 1px #ccc rule below the grid.
+ */
+.cards-recognition-wrapper:has(> .cards-recognition.related) {
+  padding: 0;
+}
+
+.cards-recognition.related {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 16px 16px;
+  border-bottom: 1px solid var(--di-line, #ccc);
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+}
+
+.cards-recognition.related > ul {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cards-recognition.related .cards-recognition-card {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.cards-recognition.related .cards-recognition-card-image {
+  display: block;
+  flex: 0 0 74px;
+  min-height: 0;
+  margin-right: 16px;
+
+  /* the source media box keeps the inline image's 4px descender (card 59px / 139px) */
+  padding-bottom: 4px;
+}
+
+.cards-recognition.related .cards-recognition-card-image picture {
+  margin: 0;
+}
+
+.cards-recognition.related .cards-recognition-card-image img {
+  width: 74px;
+  height: 55px;
+  object-fit: cover;
+}
+
+.cards-recognition.related .cards-recognition-card-image + .cards-recognition-card-body,
+.cards-recognition.related .cards-recognition-card-body {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-top: 0;
+  line-height: normal;
+}
+
+.cards-recognition.related .cards-recognition-card-body :is(h2, h3, h4, h5, h6) {
+  margin: 0 0 4.5px;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 19.8px;
+}
+
+.cards-recognition.related .cards-recognition-card-body a:any-link {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+/* dek: hidden on mobile like the source */
+.cards-recognition.related .cards-recognition-card-image + .cards-recognition-card-body p,
+.cards-recognition.related .cards-recognition-card-body p {
+  display: none;
+  margin: 0 0 12px;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-serif, 'Sabon LT Pro', calibri, serif);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 21.96px;
+}
+
+/* meta line (content type • read time): trailing paragraph after title and dek */
+.cards-recognition.related .cards-recognition-card-body > p:last-child:nth-child(n + 3),
+.cards-recognition.related .cards-recognition-card-body > .prosemirror-editor:last-child:nth-child(n + 3) p {
+  display: block;
+  margin: 0;
+  padding-top: 3px;
+  color: var(--di-grey, #707070);
+  font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
+  font-size: 14px;
+  font-style: normal;
+  line-height: 15.96px;
+  text-transform: uppercase;
+}
+
+@media (width >= 768px) {
+  .cards-recognition.related {
+    margin: 0 auto;
+    padding: 0 16px 64px;
+  }
+
+  .cards-recognition.related > ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 98px;
+    max-width: none;
+  }
+
+  .cards-recognition.related .cards-recognition-card-image {
+    flex-basis: 180px;
+    margin-right: 20px;
+  }
+
+  .cards-recognition.related .cards-recognition-card-image img {
+    width: 180px;
+    height: 135px;
+  }
+
+  .cards-recognition.related .cards-recognition-card-body :is(h2, h3, h4, h5, h6) {
+    margin-bottom: 5.5px;
+    font-size: 22px;
+    line-height: 25.96px;
+  }
+
+  .cards-recognition.related .cards-recognition-card-image + .cards-recognition-card-body p,
+  .cards-recognition.related .cards-recognition-card-body p {
+    display: block;
+  }
+}
+
+@media (width >= 1212px) {
+  .cards-recognition.related {
+    padding-right: 0;
+    padding-left: 0;
+  }
+}
+
+/* ---------- connected: Deloitte Insights "Get connected" email/social columns ----------
+ * Source (#connected .row > .col-lg-4): 3 columns 20px apart inside 15px container padding,
+ * 22px / 800 / 26px heading, 17px / 21px copy (30px below), underlined ink links.
+ * Only the link is clickable (no whole-card overlay). Stacked below 992px.
+ */
+.cards-recognition-wrapper:has(> .cards-recognition.connected) {
+  padding: 0;
+}
+
+.cards-recognition.connected {
+  margin: 0;
+  padding: 0 15px;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+}
+
+.cards-recognition.connected > ul {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cards-recognition.connected .cards-recognition-card {
+  padding: 20px 0 16px;
+}
+
+.cards-recognition.connected .cards-recognition-card-body :is(h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 21px;
+}
+
+.cards-recognition.connected .cards-recognition-card-body p {
+  margin: 0 0 16px;
+  color: var(--di-ink, #1f1f1f);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 21px;
+}
+
+.cards-recognition.connected .cards-recognition-card-body p:has(> a:only-child) {
+  margin: 0;
+}
+
+.cards-recognition.connected .cards-recognition-card-body a:any-link {
+  color: var(--di-ink, #1f1f1f);
+  text-decoration: underline;
+}
+
+.cards-recognition.connected .cards-recognition-card-body a:any-link:hover {
+  color: rgb(36 102 19);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cards-recognition.connected .cards-recognition-card-body a:any-link {
+    transition: color 0.3s linear;
+  }
+}
+
+.cards-recognition.connected .cards-recognition-card-linked a[href]::after {
+  content: none;
+}
+
+@media (width >= 768px) {
+  .cards-recognition.connected {
+    margin: 0;
+    padding: 0 15px;
+  }
+
+  .cards-recognition.connected > ul {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    max-width: none;
+    margin: 0;
+  }
+}
+
+@media (width >= 992px) {
+  .cards-recognition.connected > ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+
+  .cards-recognition.connected .cards-recognition-card {
+    padding: 0;
+  }
+
+  .cards-recognition.connected .cards-recognition-card-body :is(h2, h3, h4, h5, h6) {
+    line-height: 26px;
+  }
+
+  .cards-recognition.connected .cards-recognition-card-body p {
+    margin-bottom: 30px;
+  }
+
+  .cards-recognition.connected .cards-recognition-card-body p:has(> a:only-child) {
+    margin-bottom: 0;
   }
 }

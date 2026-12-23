@@ -49,26 +49,68 @@ function buildStory(row, kind) {
   return story;
 }
 
+function stripButton(dir, label) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = `insights-mosaic-strip-${dir}`;
+  btn.setAttribute('aria-label', label);
+  return btn;
+}
+
+/**
+ * Small stories scroll sideways one card per click (source: slick, 1 slide per step,
+ * bookends). Previous is unavailable at the start and Next at the end; touch/trackpad
+ * scrolling keeps working and keeps the controls in sync.
+ */
 function buildStrip(stories) {
   const strip = div('insights-mosaic-strip');
   const track = div('insights-mosaic-strip-track');
   track.append(...stories);
   strip.append(track);
-  if (stories.length > 1) {
-    const next = document.createElement('button');
-    next.type = 'button';
-    next.className = 'insights-mosaic-strip-next';
-    next.setAttribute('aria-label', 'Show more stories');
-    next.addEventListener('click', () => {
-      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      track.scrollTo({
-        left: atEnd ? 0 : track.scrollLeft + track.clientWidth * 0.8,
-        behavior: reduce ? 'auto' : 'smooth',
-      });
+  if (stories.length < 2) return strip;
+
+  const prev = stripButton('prev', 'Show previous stories');
+  const next = stripButton('next', 'Show more stories');
+  const maxScroll = () => Math.max(0, track.scrollWidth - track.clientWidth);
+  const step = () => (stories[1].offsetLeft - stories[0].offsetLeft) || stories[0].offsetWidth || 1;
+
+  const setDisabled = (btn, other, disabled) => {
+    if (btn.disabled === disabled) return;
+    const hadFocus = document.activeElement === btn;
+    btn.disabled = disabled;
+    // a control that disappears under the keyboard hands focus to the other one
+    if (disabled && hadFocus && !other.disabled) other.focus();
+  };
+  const update = () => {
+    const left = track.scrollLeft;
+    const max = maxScroll();
+    setDisabled(prev, next, left <= 1);
+    setDisabled(next, prev, max <= 1 || left >= max - 1);
+  };
+  const go = (dir) => {
+    const s = step();
+    const index = Math.round(track.scrollLeft / s) + dir;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    track.scrollTo({
+      left: Math.max(0, Math.min(maxScroll(), index * s)),
+      behavior: reduce ? 'auto' : 'smooth',
     });
-    strip.append(next);
-  }
+  };
+
+  prev.addEventListener('click', () => go(-1));
+  next.addEventListener('click', () => go(1));
+  let frame = 0;
+  track.addEventListener('scroll', () => {
+    if (frame) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      update();
+    });
+  }, { passive: true });
+  if ('ResizeObserver' in window) new ResizeObserver(update).observe(track);
+  else window.addEventListener('resize', update);
+  prev.disabled = true;
+  strip.append(prev, next);
   return strip;
 }
 

@@ -88,6 +88,46 @@ function revealTiles(block, tiles) {
   block.classList.add('has-reveal');
 }
 
+let idCount = 0;
+
+/* floating "Back to top" pill; fades in once the page is scrolled past the threshold */
+const TOP_THRESHOLD = 400;
+function backToTop(block) {
+  const button = el('button', 'story-hub-top');
+  button.type = 'button';
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 20 20');
+  svg.setAttribute('width', '16');
+  svg.setAttribute('height', '16');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  const path = document.createElementNS(ns, 'path');
+  path.setAttribute('d', 'M10 16V4M4 10l6-6 6 6');
+  svg.append(path);
+  button.append(svg, 'Back to top');
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    button.classList.toggle('is-visible', window.scrollY > TOP_THRESHOLD);
+  };
+  window.addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(update);
+  }, { passive: true });
+  update();
+  button.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: reducedMotion() ? 'instant' : 'smooth' });
+    const heading = block.querySelector('h1');
+    if (heading) {
+      if (!heading.hasAttribute('tabindex')) heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+    }
+  });
+  return button;
+}
+
 function embed(href) {
   if (/\.(mp4|webm)(\?|#|$)/i.test(href)) {
     const v = el('video');
@@ -169,12 +209,14 @@ function buildTile(row) {
     const badges = [...pictureCell.childNodes].filter((n) => n.textContent.trim()).map((n) => {
       const badge = el('p', 'story-hub-badge');
       badge.textContent = n.textContent.trim();
+      if (/special edition/i.test(badge.textContent)) badge.classList.add('is-special');
       return badge;
     });
     if (badges.length) {
+      /* pinned to the tile's top-left corner, outside the bottom-anchored body */
       const holder = el('div', 'story-hub-badges');
       holder.append(...badges);
-      body.prepend(holder);
+      tile.append(holder);
     }
   }
   tile.append(body);
@@ -197,18 +239,47 @@ export default function decorate(block) {
 
   const tiles = el('ul', 'story-hub-tiles');
   let nav = null;
+  let trigger = null;
+  let panel = null;
   bodyRows.forEach((row) => {
     const isNav = row.querySelector('ul, ol') && !row.querySelector('picture, h1, h2, h3, h4, h5, h6');
     if (isNav && !nav) {
       nav = el('nav', 'story-hub-nav');
       nav.setAttribute('aria-label', 'Filter stories');
-      const list = el('ul', 'story-hub-nav-list');
-      const labelText = [...row.querySelectorAll('p')].map((p) => p.textContent.trim()).find(Boolean);
-      if (labelText) {
-        const label = el('span', 'story-hub-nav-label');
-        label.textContent = labelText;
-        nav.append(label);
+      const uid = `story-hub-${idCount += 1}`;
+      /* condensed intro title on the left of the bar (decorative repeat of the h1/h2) */
+      const h1 = intro && intro.querySelector('h1');
+      if (h1) {
+        const title = el('p', 'story-hub-nav-title');
+        title.setAttribute('aria-hidden', 'true');
+        title.textContent = h1.textContent.trim();
+        const h2 = intro.querySelector('h2');
+        if (h2) {
+          const sub = el('span');
+          sub.textContent = h2.textContent.trim();
+          title.append(' ', sub);
+        }
+        nav.append(title);
       }
+      const controls = el('div', 'story-hub-nav-controls');
+      const labelText = [...row.querySelectorAll('p')].map((p) => p.textContent.trim()).find(Boolean);
+      const label = el('span', 'story-hub-nav-label');
+      label.id = `${uid}-label`;
+      label.textContent = labelText || 'Filter stories:';
+      if (!labelText) label.classList.add('is-sr');
+      /* every option sits in a disclosure panel under the bar, so all of them stay reachable */
+      trigger = el('button', 'story-hub-nav-trigger');
+      trigger.type = 'button';
+      trigger.id = `${uid}-trigger`;
+      trigger.setAttribute('aria-expanded', 'false');
+      trigger.setAttribute('aria-controls', `${uid}-panel`);
+      trigger.setAttribute('aria-labelledby', `${label.id} ${trigger.id}`);
+      controls.append(label, trigger);
+      nav.append(controls);
+      panel = el('div', 'story-hub-nav-panel');
+      panel.id = `${uid}-panel`;
+      panel.hidden = true;
+      const list = el('ul', 'story-hub-nav-list');
       row.querySelectorAll('li').forEach((li, i) => {
         const text = li.textContent.trim();
         if (!text) return;
@@ -221,7 +292,10 @@ export default function decorate(block) {
         item.append(button);
         list.append(item);
       });
-      nav.append(list);
+      const firstButton = list.querySelector('.story-hub-nav-button');
+      trigger.textContent = firstButton ? firstButton.textContent : '';
+      panel.append(list);
+      nav.append(panel);
       return;
     }
     tiles.append(buildTile(row));
@@ -232,9 +306,37 @@ export default function decorate(block) {
   status.setAttribute('role', 'status');
 
   if (nav) {
+    const setOpen = (open, focusTrigger) => {
+      panel.hidden = !open;
+      trigger.setAttribute('aria-expanded', String(open));
+      nav.classList.toggle('is-open', open);
+      if (!open && focusTrigger) trigger.focus();
+    };
+    trigger.addEventListener('click', () => {
+      const open = trigger.getAttribute('aria-expanded') !== 'true';
+      setOpen(open);
+      if (open) {
+        const current = panel.querySelector('[aria-pressed="true"]') || panel.querySelector('button');
+        if (current) current.focus();
+      }
+    });
+    nav.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !panel.hidden) {
+        e.preventDefault();
+        setOpen(false, true);
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (!panel.hidden && !nav.contains(e.target)) setOpen(false);
+    });
+    nav.addEventListener('focusout', (e) => {
+      if (!panel.hidden && e.relatedTarget && !nav.contains(e.relatedTarget)) setOpen(false);
+    });
     nav.addEventListener('click', (e) => {
       const button = e.target.closest('.story-hub-nav-button');
       if (!button) return;
+      trigger.textContent = button.textContent;
+      setOpen(false, true);
       nav.querySelectorAll('.story-hub-nav-button').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
       const v = button.dataset.filter;
       [...tiles.children].forEach((tile) => {
@@ -258,7 +360,7 @@ export default function decorate(block) {
       const offset = parseFloat(getComputedStyle(target).top) || 0;
       window.scrollTo({
         top: target.getBoundingClientRect().top + window.scrollY - offset,
-        behavior: reducedMotion() ? 'auto' : 'smooth',
+        behavior: reducedMotion() ? 'instant' : 'smooth',
       });
       const focusable = target.querySelector('button, a[href]');
       if (focusable) focusable.focus({ preventScroll: true });
@@ -267,5 +369,6 @@ export default function decorate(block) {
   }
   if (nav) block.append(nav, status);
   block.append(tiles);
+  block.append(backToTop(block));
   revealTiles(block, tiles);
 }
