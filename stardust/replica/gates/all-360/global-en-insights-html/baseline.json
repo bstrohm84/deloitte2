@@ -1,0 +1,71 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-19T11:05:59.300Z",
+  "url": "https://www.deloitte.com/global/en/insights.html",
+  "width": 360,
+  "vh": 900,
+  "height": 7416,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 4,
+    "chains": 9,
+    "delays": [
+      2000,
+      3000,
+      30000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7416,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    7416,
+    7416
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-19T11:06:33.427Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-19T11:05:55.622Z",
+    "contentHash": "sha256:60caecf48b8846a5944c29770f4951c9697e255bd7ae935935b66e6fa8359d62"
+  }
+}

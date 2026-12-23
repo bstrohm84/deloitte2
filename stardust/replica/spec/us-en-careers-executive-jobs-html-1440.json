@@ -1,0 +1,415 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-18T22:15:14.966Z",
+  "url": "https://www.deloitte.com/us/en/careers/executive-jobs.html",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.deloitte.com/us/en/careers/executive-jobs.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 5416,
+  "scrollWidth": 1440,
+  "root": "main, [role=\"main\"]",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+    "n": 78
+   }
+  ],
+  "loadedFaces": [
+   "Open Sans 300 normal",
+   "Open Sans 400 normal",
+   "Open Sans 400 italic",
+   "Open Sans 600 normal",
+   "Open Sans 700 normal",
+   "Dcom-EDE 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/24 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 16,
+    "roles": {
+     "p": 5,
+     "li": 11
+    },
+    "sample": "Becoming a partner, principal, or managing director (PPMD) is a defining moment…"
+   },
+   {
+    "key": "14/21 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "link": 10
+    },
+    "sample": "Case studies"
+   },
+   {
+    "key": "12/18 600 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "Terms of Use"
+   },
+   {
+    "key": "44/60 700 Open Sans",
+    "fontSize": 44,
+    "lineHeight": 60,
+    "fontWeight": "700",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "span": 5
+    },
+    "sample": "6"
+   },
+   {
+    "key": "24/normal 300 Open Sans",
+    "fontSize": 24,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h2": 1,
+     "h3": 1,
+     "h4": 3
+    },
+    "sample": "Seach executive jobs at Deloitte"
+   },
+   {
+    "key": "24/32.16 300 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 32.16,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 5
+    },
+    "sample": "Every new PPMD is assigned a 6-member advisory board"
+   },
+   {
+    "key": "24/36 300 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "About Deloitte"
+   },
+   {
+    "key": "40/normal 300 Open Sans",
+    "fontSize": 40,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h1": 1,
+     "h2": 1,
+     "h3": 2
+    },
+    "sample": "Executives at Deloitte"
+   },
+   {
+    "key": "24/32 300 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 32,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h4": 4
+    },
+    "sample": "Bhanu Rajaram"
+   },
+   {
+    "key": "14/21 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Who we are"
+   },
+   {
+    "key": "12/18 400 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 2,
+     "link": 2
+    },
+    "sample": "© 2026. See Terms of Use for more information."
+   },
+   {
+    "key": "14/normal 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "button": 1,
+     "h5": 1
+    },
+    "sample": "US - EN"
+   },
+   {
+    "key": "32/44 700 Open Sans",
+    "fontSize": 32,
+    "lineHeight": 44,
+    "fontWeight": "700",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Commitments to our people"
+   },
+   {
+    "key": "20/normal 600 Open Sans",
+    "fontSize": 20,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h5": 1
+    },
+    "sample": "Benefits"
+   },
+   {
+    "key": "16/normal 600 Open Sans",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Join us"
+   },
+   {
+    "key": "14/24 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   },
+   {
+    "key": "14/19 600 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 19,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Print"
+   },
+   {
+    "key": "12/24 400 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "* Benefits described herein are examples of benefits currently offered by Deloi…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 44
+   },
+   {
+    "color": "rgb(208, 208, 206)",
+    "n": 29
+   },
+   {
+    "color": "rgb(0, 124, 176)",
+    "n": 3
+   },
+   {
+    "color": "rgb(245, 246, 246)",
+    "n": 1
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 76,
+   "right": 14,
+   "content": 1350,
+   "leftCommon": {
+    "x": 455,
+    "n": 11
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":48,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#header","firstText":"Who we are"},
+  {"i":1,"region":"main","y":48,"h":376,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.image.image--hero","firstText":""},
+  {"i":2,"region":"main","y":48,"h":2846,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.content-width-700--with-padding","firstText":"Executives at Deloitte"},
+  {"i":3,"region":"main","y":2894,"h":702,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.aem-GridColumn","firstText":"Deloitte leadership stories, in their words"},
+  {"i":4,"region":"main","y":3596,"h":536,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.cmp-layout-container--show","firstText":"Ready to lead with Deloitte?"},
+  {"i":5,"region":"main","y":2894,"h":1554,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.content-width-700--with-padding","firstText":"* Benefits described herein are examples of benefits curren…"},
+  {"i":6,"region":"footer","y":4528,"h":888,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#Footer","firstText":"Let's connect"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Deloitte logo return to homepage","x":56,"y":16,"w":86,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,56],"src":"https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg","href":"/us/en.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Who we are","x":192,"y":15,"w":97,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"What we do","x":329,"y":15,"w":97,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Our Thinking","x":466,"y":15,"w":104,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":610,"y":15,"w":70,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":1108,"y":10,"w":84,"h":28,"fontFamily":"Open Sans","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(208, 208, 206)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"US - EN","x":1208,"y":14,"w":96,"h":21,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(208, 208, 206)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":0,"y":48,"w":1440,"h":376,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,282],"src":"https://media.deloitte.com/is/image/deloitte/careers-executives-headerbanner:Desktop?$Responsive$&fmt=webp&fit=stretch,1&dpr=on,1"},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Executives at Deloitte","x":370,"y":488,"w":700,"h":55,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Seach executive jobs at Deloitte","x":370,"y":567,"w":700,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Becoming a partner, principal, or managing director (PPMD) is a defining moment…","x":370,"y":624,"w":700,"h":96,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Print","x":370,"y":755,"w":57,"h":32,"fontFamily":"Open Sans","fontSize":14,"lineHeight":19,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"javascript:window.print();"},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Why Deloitte?","x":370,"y":870,"w":700,"h":55,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Deloitte provides industry-leading audit, consulting, tax, and advisory service…","x":370,"y":949,"w":700,"h":72,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"6","x":469,"y":1125,"w":25,"h":60,"fontFamily":"Open Sans","fontSize":44,"lineHeight":60,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Every new PPMD is assigned a 6-member advisory board","x":394,"y":1185,"w":175,"h":232,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32.16,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":5},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"1","x":707,"y":1125,"w":25,"h":60,"fontFamily":"Open Sans","fontSize":44,"lineHeight":60,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Integrated approach to mental, physical, and financial well-being","x":633,"y":1185,"w":175,"h":232,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32.16,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":6},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"25","x":934,"y":1125,"w":50,"h":60,"fontFamily":"Open Sans","fontSize":44,"lineHeight":60,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Years Deloitte has been named one of Fortune's 100 Best Companies to Work for®","x":871,"y":1185,"w":175,"h":232,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32.16,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"#1","x":514,"y":1541,"w":54,"h":60,"fontFamily":"Open Sans","fontSize":44,"lineHeight":60,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Consulting service provider worldwide by revenue in Gartner® Market Share report","x":394,"y":1601,"w":294,"h":168,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32.16,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"6K","x":872,"y":1541,"w":54,"h":60,"fontFamily":"Open Sans","fontSize":44,"lineHeight":60,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Partners, principals, and managing directors in the United States","x":752,"y":1601,"w":294,"h":168,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32.16,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Commitments to our people","x":370,"y":1869,"w":700,"h":44,"fontFamily":"Open Sans","fontSize":32,"lineHeight":44,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Taking care of each other is the lifeline of our other shared values: lead the …","x":370,"y":1929,"w":700,"h":48,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"div","role":"h5","text":"Benefits","x":370,"y":1977,"w":700,"h":75,"fontFamily":"Open Sans","fontSize":20,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Well-being is a priority at Deloitte. To help you thrive physically, mentally, …","x":403,"y":2085,"w":634,"h":48,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Competitive salary and bonus.","x":455,"y":2149,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Comprehensive health and welfare plan offerings, including medical, dental, vis…","x":455,"y":2189,"w":582,"h":48,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Retirement plans, including 401(k) and profit-sharing features.","x":455,"y":2253,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Voluntary deferred compensation programs.","x":455,"y":2293,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Wealth management and financial planning resources.","x":455,"y":2333,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Tax planning and preparation.","x":455,"y":2373,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Retiree medical plan.","x":455,"y":2413,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"In-house concierge-style Integrated Mental Health Services.","x":455,"y":2453,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Flexibility in when, where, and how you work.","x":455,"y":2493,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Annual well-being subsidy.","x":455,"y":2533,"w":582,"h":24,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"li","role":null,"text":"Family planning and support (e.g., Fertility IQ, adoption/surrogacy reimburseme…","x":455,"y":2573,"w":582,"h":72,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte leadership stories, in their words","x":388,"y":2974,"w":664,"h":110,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"Bhanu Rajaram, Full-length portrait of a professional in a black suit, standing…","x":56,"y":3108,"w":320,"h":320,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[320,320],"src":"https://media.deloitte.com/is/image/deloitte/leadership-story-bhanu-rajaram-700?fmt=webp&fit=stretch,1&wid=320&dpr=off","href":"#"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Bhanu Rajaram","x":76,"y":3376,"w":165,"h":32,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"Tammy Watson, Portrait of a professional with arms crossed, wearing a dark dres…","x":392,"y":3108,"w":320,"h":320,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[320,320],"src":"https://media.deloitte.com/is/image/deloitte/leadership-story-tammy-watson-700?fmt=webp&fit=stretch,1&wid=320&dpr=off","href":"#"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Tammy Watson","x":412,"y":3376,"w":166,"h":32,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"Dameon Pope, Portrait of a professional in glasses and a rust blazer, smiling s…","x":728,"y":3108,"w":320,"h":320,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[320,320],"src":"https://media.deloitte.com/is/image/deloitte/leadership-story-dameon-pope-700?fmt=webp&fit=stretch,1&wid=320&dpr=off","href":"#"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Dameon Pope","x":748,"y":3376,"w":154,"h":32,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"Robyn Crittenden, Head-and-shoulders portrait of a professional in a dark blaze…","x":1064,"y":3108,"w":320,"h":320,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[320,320],"src":"https://media.deloitte.com/is/image/deloitte/leadership-story-robyn-crittenden-700?fmt=webp&fit=stretch,1&wid=320&dpr=off","href":"#"},
+  {"section":3,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Robyn Crittenden","x":1084,"y":3376,"w":189,"h":32,"fontFamily":"Open Sans","fontSize":24,"lineHeight":32,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"Small group workshop: speaker gestures beside a rolling whiteboard as two colle…","x":14,"y":3596,"w":805,"h":536,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[800,533],"src":"https://media.deloitte.com/is/image/deloitte/jane-searing-800x533-1?fmt=webp&fit=stretch,1&wid=800&dpr=off"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Ready to lead with Deloitte?","x":875,"y":3596,"w":551,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Make your next career move more impactful than ever and explore becoming a part…","x":875,"y":3645,"w":551,"h":48,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2},
+  {"section":4,"region":"main","kind":"control","tag":"a","role":"link","text":"Join us","x":876,"y":3726,"w":83,"h":26,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 124, 176)","lines":1,"href":"mailto:USDeloitteExecutiveInquiries@deloitte.com?subject=Inquiry%20in%20regards%20to%20becoming%20a%20Deloitte%20U.S.%20Executive&body=To%20better%20evaluate%20if%20available%20opportunities%20exist%20in%20the%20US%20that%20are%20tailored%20to%20your%20expertise,%20please%20submit%20an%20inquiry%20with%20the%20below%20information.%0D%0A1.%20%20%20%20%20Your%20LinkedIn%20profile%20link%20or%20resume.%0D%0A2.%20%20%20%20%20Your%20preferred%20email%20and%20phone%20number.%0D%0A%0D%0AWe%20appreciate%20your%20consideration.%0D%0A%0D%0ABest%20regards,%0D%0APPMD%20Talent%20Acquisition%20Team"},
+  {"section":5,"region":"main","kind":"text","tag":"p","role":null,"text":"* Benefits described herein are examples of benefits currently offered by Deloi…","x":370,"y":4212,"w":700,"h":156,"fontFamily":"Open Sans","fontSize":12,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":6},
+  {"section":6,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Let's connect","x":56,"y":4608,"w":1328,"h":55,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(245, 246, 246)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Deloitte","x":56,"y":4696,"w":155,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/about.html?icid=bn_about"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":56,"y":4748,"w":115,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/contact/contact-us.html?icid=bn_contact-us"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Submit RFP","x":56,"y":4800,"w":123,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/contact/rfp.html?icid=bn_rfp"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Newsroom","x":56,"y":4852,"w":118,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/about/recognition/news.html?icid=bn_news"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"View locations","x":56,"y":4904,"w":153,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/offices/us-locations.html?icid=bn_office-locator"},
+  {"section":6,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"What we do","x":291,"y":4695,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Case studies","x":291,"y":4747,"w":79,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/what-we-do/content/client-stories-and-successes.html?icid=bn_client-stories-and-successes"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Services","x":291,"y":4787,"w":51,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/what-we-do.html?icid=bn_what-we-do"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Industries","x":291,"y":4827,"w":62,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/industries.html?icid=bn_Industries"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alliances","x":291,"y":4867,"w":54,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/alliances/deloitte-alliances.html?icid=bn_deloitte-alliances"},
+  {"section":6,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"Our thinking","x":515,"y":4695,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Overview","x":515,"y":4747,"w":58,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/our-thinking.html?icid=bn_our-thinking"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Deloitte Insights","x":515,"y":4787,"w":101,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/insights.html?icid=bn_insights"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Dbriefs","x":515,"y":4827,"w":45,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=bn_upcoming-webcasts"},
+  {"section":6,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"Careers","x":739,"y":4695,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers home","x":739,"y":4747,"w":89,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/careers/careers.html?icid=bn_careers"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Job Search","x":739,"y":4787,"w":84,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"https://www.deloitte.com/us/en/careers/job-search.html"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alumni","x":739,"y":4827,"w":44,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/careers/alumni.html?icid=bn_alumni"},
+  {"section":6,"region":"footer","kind":"text","tag":"h5","role":"h5","text":"Follow us","x":1200,"y":4979,"w":184,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":56,"y":5122,"w":76,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/terms-of-use.html?icid=bn_terms-of-use"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":164,"y":5122,"w":42,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/privacy-index.html?icid=bn_privacy-index"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Data Privacy Framework","x":237,"y":5122,"w":141,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/data-privacy-framework.html?icid=bn_data-privacy-framework"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Notice","x":411,"y":5122,"w":95,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://cookienotice.deloitte.com/"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Settings","x":538,"y":5122,"w":89,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"javascript:void(0);"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal information for Job Seekers","x":56,"y":5156,"w":193,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=bn_join-deloitte-legal-information-for-job-seekers"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Labor Condition Applications","x":281,"y":5156,"w":167,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/about/content/labor-condition-applications.html?icid=bn_labor-condition-applications"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Do Not Sell or Share My Personal Information","x":56,"y":5190,"w":263,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/do-not-sell-my-personal-information.html?icid=bn_do-not-sell-my-personal-information"},
+  {"section":6,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026. See Terms of Use for more information.","x":56,"y":5224,"w":664,"h":18,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":126,"y":5224,"w":73,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/legal/legal.html"},
+  {"section":6,"region":"footer","kind":"text","tag":"p","role":null,"text":"Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK privat…","x":56,"y":5254,"w":664,"h":126,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":7},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.deloitte.com/about","x":490,"y":5344,"w":138,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/about/governance/network-brand-alliances/about-the-network.html"}
+ ]
+}

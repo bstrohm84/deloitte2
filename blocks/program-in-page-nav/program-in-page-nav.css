@@ -1,0 +1,133 @@
+/* program-in-page-nav — live in-page-navigation: fixed dot rail on the right (>= 1024 px); the
+   links panel stays width 0 (collapsed) and the device toggle is not rendered */
+.program-in-page-nav {
+  position: fixed;
+  top: 40%;
+  right: 40px;
+  z-index: 2005;
+  width: 20px;
+  height: 20px;
+  transform: translateY(-50%);
+}
+
+.program-in-page-nav-section {
+  display: none;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.program-in-page-nav-links {
+  position: absolute;
+  right: 49px;
+  bottom: 0;
+  width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.program-in-page-nav-links ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.program-in-page-nav-links a {
+  color: #53565a;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.program-in-page-nav-links li.active a {
+  color: #26890d;
+}
+
+.program-in-page-nav-dots {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 49px;
+  margin: 0 0 17px;
+}
+
+.program-in-page-nav-dots::before {
+  content: '';
+  position: absolute;
+  top: 7px;
+  bottom: 7px;
+  left: 50%;
+  z-index: 0;
+  border-right: 1px solid #53565a;
+  transform: translate(-50%);
+}
+
+.program-in-page-nav-dots ul {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.program-in-page-nav-dots li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-basis: 20px;
+  cursor: pointer;
+}
+
+.program-in-page-nav-dots li:first-child::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  z-index: 0;
+  width: 20px;
+  height: 10px;
+  border-radius: 11px 11px 0 0;
+  background: #fff;
+}
+
+.program-in-page-nav-dots li:last-child::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  z-index: 0;
+  width: 20px;
+  height: calc(100% - 10px);
+  border-radius: 0 0 11px 11px;
+  background: #fff;
+}
+
+.program-in-page-nav-dots i {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 20px;
+  height: 20px;
+}
+
+.program-in-page-nav-dots i::before {
+  content: '';
+  position: absolute;
+  top: calc(50% + 4px);
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 100%;
+  background: #53565a;
+  transform: translate(-50%, -50%);
+  transition: 0.3s ease-in-out;
+}
+
+.program-in-page-nav-dots li.active i::before,
+.program-in-page-nav-dots li:hover i::before {
+  background: #26890d;
+}
+
+@media (width >= 1024px) {
+  .program-in-page-nav-section {
+    display: block;
+  }
+}

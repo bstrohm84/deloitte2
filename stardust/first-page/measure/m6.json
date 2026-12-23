@@ -1,0 +1,1810 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/measure.mjs",
+    "writtenAt": "2026-12-18T20:53:13.313Z",
+    "urls": [
+      "https://www.deloitte.com/us/en.html"
+    ],
+    "widths": [
+      1440,
+      360
+    ],
+    "selectors": [
+      ".cmp-header__search",
+      ".cmp-header__search .icon-search",
+      ".cmp-header__site-selector",
+      ".cmp-header__site-selector .icon-global",
+      ".cmp-header__site-selector .icon-chevron-down",
+      ".cmp-header__lets-connect",
+      ".cmp-header__lets-connect i",
+      ".cmp-header__user-login",
+      ".cmp-header__user-login i",
+      ".cmp-header__nav-icon i",
+      ".cmp-header__primary-nav",
+      ".cmp-header__logo",
+      ".cmp-header__logo__menu-wrapper",
+      ".cmp-header__primary-nav-link i",
+      ".cmp-btn__link .button-container",
+      ".cmp-btn__link a",
+      ".cmp-dual-slider-v2__next i",
+      ".cmp-dual-slider-v2__prev i",
+      ".swiper-pagination-fraction",
+      ".swiper-pagination-current",
+      ".cmp-footer-v2__social-section h5",
+      ".cmp-footer-v2__links-and-social-wrapper",
+      ".cmp-footer-v2__links-section",
+      ".cmp-footer-v2__secondary-footer-links"
+    ],
+    "props": [
+      "display",
+      "position",
+      "boxSizing",
+      "width",
+      "height",
+      "maxWidth",
+      "margin",
+      "padding",
+      "gap",
+      "backgroundColor",
+      "backgroundImage",
+      "color",
+      "fontFamily",
+      "fontSize",
+      "fontWeight",
+      "lineHeight",
+      "letterSpacing",
+      "textTransform",
+      "textAlign",
+      "borderRadius",
+      "border",
+      "boxShadow",
+      "opacity",
+      "objectFit"
+    ],
+    "allMatches": false,
+    "failed": [],
+    "warnings": []
+  },
+  "widths": [
+    1440,
+    360
+  ],
+  "selectors": [
+    ".cmp-header__search",
+    ".cmp-header__search .icon-search",
+    ".cmp-header__site-selector",
+    ".cmp-header__site-selector .icon-global",
+    ".cmp-header__site-selector .icon-chevron-down",
+    ".cmp-header__lets-connect",
+    ".cmp-header__lets-connect i",
+    ".cmp-header__user-login",
+    ".cmp-header__user-login i",
+    ".cmp-header__nav-icon i",
+    ".cmp-header__primary-nav",
+    ".cmp-header__logo",
+    ".cmp-header__logo__menu-wrapper",
+    ".cmp-header__primary-nav-link i",
+    ".cmp-btn__link .button-container",
+    ".cmp-btn__link a",
+    ".cmp-dual-slider-v2__next i",
+    ".cmp-dual-slider-v2__prev i",
+    ".swiper-pagination-fraction",
+    ".swiper-pagination-current",
+    ".cmp-footer-v2__social-section h5",
+    ".cmp-footer-v2__links-and-social-wrapper",
+    ".cmp-footer-v2__links-section",
+    ".cmp-footer-v2__secondary-footer-links"
+  ],
+  "root": {
+    "https://www.deloitte.com/us/en.html": {
+      "360": {
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "scrollHeight": 7498,
+        "overflowX": 0
+      },
+      "1440": {
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "scrollHeight": 5242,
+        "overflowX": 0
+      }
+    }
+  },
+  "pages": {
+    "https://www.deloitte.com/us/en.html": {
+      "360": {
+        ".cmp-header__search": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 220,
+              "y": 0,
+              "w": 20,
+              "h": 48
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "list-item",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "20px",
+              "height": "48px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__search .icon-search": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 220,
+              "y": 14,
+              "w": 20,
+              "h": 20
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "20px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__site-selector": [],
+        ".cmp-header__site-selector .icon-global": [],
+        ".cmp-header__site-selector .icon-chevron-down": [],
+        ".cmp-header__lets-connect": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 28px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__lets-connect i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "24px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__user-login": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 268,
+              "y": 12,
+              "w": 20,
+              "h": 24
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "list-item",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "20px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 28px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__user-login i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 268,
+              "y": 13,
+              "w": 20,
+              "h": 20
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "20px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__nav-icon i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 316,
+              "y": 15,
+              "w": 20,
+              "h": 20
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "20px",
+              "fontWeight": "400",
+              "lineHeight": "20px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__primary-nav": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "Who we are Overview Governance Recognit…",
+            "props": {
+              "display": "none",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "732px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "32px 24px",
+              "gap": "32px normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__logo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 8,
+              "w": 85,
+              "h": 32
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "85px",
+              "height": "15.875px",
+              "maxWidth": "85px",
+              "margin": "0px",
+              "padding": "8px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "0px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__logo__menu-wrapper": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 8,
+              "w": 104,
+              "h": 32
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "104px",
+              "height": "31.875px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__primary-nav-link i": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 2px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(255, 255, 255)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "14.4px",
+              "fontWeight": "400",
+              "lineHeight": "14.4px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(255, 255, 255)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-btn__link .button-container": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 63,
+              "y": 4880,
+              "w": 233,
+              "h": 28
+            },
+            "visible": true,
+            "text": "Explore more client stories",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "231.25px",
+              "height": "26px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "2.88px",
+              "border": "1px solid rgba(0, 0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-btn__link a": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 64,
+              "y": 4881,
+              "w": 231,
+              "h": 26
+            },
+            "visible": true,
+            "text": "Explore more client stories",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "content-box",
+              "width": "231.25px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 4px",
+              "gap": "4px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 124, 176)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 124, 176)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__next i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "16px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__prev i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(117, 120, 123)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "16px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(117, 120, 123)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".swiper-pagination-fraction": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "1/3",
+            "props": {
+              "display": "contents",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".swiper-pagination-current": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "1",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px 2px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-footer-v2__social-section h5": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 152,
+              "y": 6811,
+              "w": 184,
+              "h": 19
+            },
+            "visible": true,
+            "text": "Follow us",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "184px",
+              "height": "19px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-footer-v2__links-and-social-wrapper": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 5919,
+              "w": 312,
+              "h": 945
+            },
+            "visible": true,
+            "text": "About Deloitte Contact us Submit RFP Ne…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "312px",
+              "height": "945px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "56px 0px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-footer-v2__links-section": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 24,
+              "y": 5919,
+              "w": 312,
+              "h": 836
+            },
+            "visible": true,
+            "text": "About Deloitte Contact us Submit RFP Ne…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "312px",
+              "height": "836px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "40px 80px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "300",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-footer-v2__secondary-footer-links": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 24,
+              "y": 6203,
+              "w": 312,
+              "h": 184
+            },
+            "visible": true,
+            "text": "What we do Case studies Services Indust…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "312px",
+              "height": "184px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "40px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "300",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      },
+      "1440": {
+        ".cmp-header__search": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1108,
+              "y": 0,
+              "w": 84,
+              "h": 48
+            },
+            "visible": true,
+            "text": "Search",
+            "props": {
+              "display": "list-item",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "84.0312px",
+              "height": "48px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__search .icon-search": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1112,
+              "y": 11,
+              "w": 24,
+              "h": 24
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "24px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__site-selector": [],
+        ".cmp-header__site-selector .icon-global": [],
+        ".cmp-header__site-selector .icon-chevron-down": [],
+        ".cmp-header__lets-connect": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1320,
+              "y": 11,
+              "w": 24,
+              "h": 26
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "list-item",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "24px",
+              "height": "26px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 16px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__lets-connect i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1320,
+              "y": 11,
+              "w": 24,
+              "h": 24
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "24px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__user-login": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1360,
+              "y": 11,
+              "w": 24,
+              "h": 26
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "list-item",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "24px",
+              "height": "26px",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 16px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__user-login i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1360,
+              "y": 11,
+              "w": 24,
+              "h": 24
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "24px",
+              "fontWeight": "400",
+              "lineHeight": "24px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__nav-icon i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "13.3333px",
+              "fontWeight": "400",
+              "lineHeight": "13.3333px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__primary-nav": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 192,
+              "y": 12,
+              "w": 488,
+              "h": 24
+            },
+            "visible": true,
+            "text": "Who we are What we do Our Thinking Care…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "487.641px",
+              "height": "24px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__logo": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 8,
+              "w": 86,
+              "h": 32
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "86px",
+              "height": "16.0625px",
+              "maxWidth": "86px",
+              "margin": "0px",
+              "padding": "8px 0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "0px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__logo__menu-wrapper": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 8,
+              "w": 885,
+              "h": 32
+            },
+            "visible": true,
+            "text": "Who we are What we do Our Thinking Care…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "885.328px",
+              "height": "32.0625px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-header__primary-nav-link i": [
+          {
+            "index": 0,
+            "of": 8,
+            "rect": {
+              "x": 275,
+              "y": 18,
+              "w": 14,
+              "h": 14
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "inline",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "auto",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px 0px 0px 2px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "14px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-btn__link .button-container": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 1151,
+              "y": 3426,
+              "w": 233,
+              "h": 28
+            },
+            "visible": true,
+            "text": "Explore more client stories",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "231.25px",
+              "height": "26px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "2.88px",
+              "border": "1px solid rgba(0, 0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-btn__link a": [
+          {
+            "index": 0,
+            "of": 2,
+            "rect": {
+              "x": 1152,
+              "y": 3427,
+              "w": 231,
+              "h": 26
+            },
+            "visible": true,
+            "text": "Explore more client stories",
+            "props": {
+              "display": "flex",
+              "position": "relative",
+              "boxSizing": "content-box",
+              "width": "231.25px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px 0px 4px",
+              "gap": "4px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 124, 176)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "600",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 124, 176)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__next i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1364,
+              "y": 3406,
+              "w": 16,
+              "h": 16
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "16.0156px",
+              "height": "16px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "16px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-dual-slider-v2__prev i": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1292,
+              "y": 3406,
+              "w": 16,
+              "h": 16
+            },
+            "visible": true,
+            "text": "",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "16.0156px",
+              "height": "16px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(117, 120, 123)",
+              "fontFamily": "Dcom-EDE",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "16px",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(117, 120, 123)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".swiper-pagination-fraction": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            },
+            "visible": false,
+            "text": "1 / 3",
+            "props": {
+              "display": "contents",
+              "position": "absolute",
+              "boxSizing": "border-box",
+              "width": "100%",
+              "height": "auto",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".swiper-pagination-current": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1320,
+              "y": 3403,
+              "w": 9,
+              "h": 22
+            },
+            "visible": true,
+            "text": "1",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "border-box",
+              "width": "9.15625px",
+              "height": "22px",
+              "maxWidth": "none",
+              "margin": "0px 2px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(0, 0, 0)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "center",
+              "borderRadius": "0px",
+              "border": "0px none rgb(0, 0, 0)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-footer-v2__social-section h5": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 1200,
+              "y": 4783,
+              "w": 184,
+              "h": 19
+            },
+            "visible": true,
+            "text": "Follow us",
+            "props": {
+              "display": "block",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "184px",
+              "height": "19px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-footer-v2__links-and-social-wrapper": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 4499,
+              "w": 1328,
+              "h": 337
+            },
+            "visible": true,
+            "text": "About Deloitte Contact us Submit RFP Ne…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "1328px",
+              "height": "337px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "40px 0px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-footer-v2__links-section": [
+          {
+            "index": 0,
+            "of": 1,
+            "rect": {
+              "x": 56,
+              "y": 4499,
+              "w": 1328,
+              "h": 244
+            },
+            "visible": true,
+            "text": "About Deloitte Contact us Submit RFP Ne…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "1328px",
+              "height": "244px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "40px 80px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "300",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ],
+        ".cmp-footer-v2__secondary-footer-links": [
+          {
+            "index": 0,
+            "of": 3,
+            "rect": {
+              "x": 291,
+              "y": 4499,
+              "w": 144,
+              "h": 244
+            },
+            "visible": true,
+            "text": "What we do Case studies Services Indust…",
+            "props": {
+              "display": "flex",
+              "position": "static",
+              "boxSizing": "content-box",
+              "width": "144px",
+              "height": "244px",
+              "maxWidth": "none",
+              "margin": "0px",
+              "padding": "0px",
+              "gap": "40px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "backgroundImage": "none",
+              "color": "rgb(208, 208, 206)",
+              "fontFamily": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+              "fontSize": "16px",
+              "fontWeight": "300",
+              "lineHeight": "normal",
+              "letterSpacing": "normal",
+              "textTransform": "none",
+              "textAlign": "start",
+              "borderRadius": "0px",
+              "border": "0px none rgb(208, 208, 206)",
+              "boxShadow": "none",
+              "opacity": "1",
+              "objectFit": "fill"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

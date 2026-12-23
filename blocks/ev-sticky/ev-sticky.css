@@ -1,0 +1,251 @@
+/* sticky event bar (live sticky-bar --events --top): fixed inner parked at translateY(-100%) */
+.ev-sticky {
+  position: relative;
+  height: 0;
+  background: var(--c-white);
+}
+
+.ev-sticky .ev-sticky-inner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2000;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  height: 50px;
+  border-bottom: 1px solid #d0d0ce;
+  background: var(--c-white);
+  transform: translateY(-100%);
+  transition: 0.5s ease 0.1s;
+  will-change: transform;
+}
+
+.ev-sticky.is-sticky .ev-sticky-inner,
+.ev-sticky .ev-sticky-inner:focus-within {
+  z-index: 2002;
+  transform: translate(0);
+}
+
+.ev-sticky .ev-sticky-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.ev-sticky .ev-sticky-info {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 16px 14px 12px;
+}
+
+.ev-sticky .ev-sticky-title p {
+  padding-bottom: 4px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+.ev-sticky .ev-sticky-date,
+.ev-sticky .ev-sticky-cta,
+.ev-sticky .share-bar-print-text {
+  display: none;
+}
+
+.ev-sticky .ev-sticky-date p {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.ev-sticky .ev-sticky-share {
+  display: flex;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  width: 33.33%;
+  padding: 0 14px;
+}
+
+.ev-sticky .ev-sticky-cta {
+  flex: 0 0 auto;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  width: 15%;
+  padding: 0 14px;
+}
+
+.ev-sticky .ev-sticky-cta a.button:hover {
+  border-color: var(--c-blue-hover);
+  background: var(--c-blue-hover);
+}
+
+.ev-sticky .icon-external-link {
+  font-size: 16px;
+}
+
+/* share bar (print + five round social links) */
+.ev-sticky .share-bar {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  position: relative;
+}
+
+.ev-sticky .share-bar-print {
+  min-height: 32px;
+  margin-right: 16px;
+  padding-right: 16px;
+  border-right: 1px solid var(--c-black);
+}
+
+.ev-sticky .share-bar-print-link {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  color: var(--c-black);
+}
+
+.ev-sticky .share-bar-print-link i {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  font-size: 16px;
+}
+
+.ev-sticky .share-bar-print-link .share-bar-print-text {
+  padding-left: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 19px;
+}
+
+.ev-sticky .share-bar-list {
+  display: flex;
+}
+
+.ev-sticky .share-bar-list li {
+  margin-right: 8px;
+  padding: 3px 0;
+  line-height: 24px;
+}
+
+.ev-sticky .share-bar-list li:last-child {
+  margin-right: 0;
+}
+
+.ev-sticky .share-bar-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  color: var(--c-white);
+  font-size: 18px;
+  transition: all 0.3s linear;
+}
+
+.ev-sticky .share-bar-link:hover {
+  opacity: 0.7;
+}
+
+.ev-sticky .share-bar-link-linkedin { background: #007bb6; }
+.ev-sticky .share-bar-link-twitter { background: #000; }
+.ev-sticky .share-bar-link-facebook { background: #3b5998; }
+.ev-sticky .share-bar-link-pinterest { background: #cc2127; }
+.ev-sticky .share-bar-link-email { background: #00a3e0; }
+.ev-sticky .icon-print-o::before { content: '\e909'; }
+.ev-sticky .icon-facebook::before { content: '\f09a'; }
+.ev-sticky .icon-pinterest::before { content: '\e832'; }
+.ev-sticky .icon-email::before { content: '\f003'; }
+
+@media (width >= 768px) {
+  .ev-sticky .ev-sticky-inner {
+    height: 88px;
+  }
+
+  .ev-sticky .ev-sticky-info {
+    padding: 0 14px 0 42px;
+  }
+
+  .ev-sticky .ev-sticky-title p {
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 28px;
+  }
+
+  .ev-sticky .ev-sticky-share {
+    width: 21.46%;
+  }
+
+  .ev-sticky .ev-sticky-date {
+    display: block;
+  }
+
+  .ev-sticky .ev-sticky-cta {
+    display: flex;
+  }
+
+  .ev-sticky .share-bar-print-link .share-bar-print-text {
+    display: inline;
+  }
+}
+
+/* back to top (live scroll-to-top: active once scrollY >= innerHeight, not near the end) */
+.ev-sticky-top .back-to-top {
+  position: fixed;
+  right: 40px;
+  bottom: 76px;
+  z-index: 1500;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid #000;
+  border-radius: 100px;
+  background-color: #000;
+  display: none;
+  opacity: 0;
+  transform: translateY(100px);
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.ev-sticky-top .back-to-top::after {
+  content: '\e899';
+  display: inline-block;
+  color: #fff;
+  font-family: var(--font-icon);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  rotate: -90deg;
+}
+
+.ev-sticky-top .back-to-top:hover::after {
+  animation: ev-bounce 1s ease-in-out 2;
+}
+
+.ev-sticky-top .back-to-top:focus {
+  outline: 1px dashed #000;
+}
+
+.ev-sticky-top .back-to-top.back-to-top-active,
+.ev-sticky-top .back-to-top:focus {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes ev-bounce {
+  50% { transform: translate(10px); }
+}
+
+@media (width >= 1024px) {
+  .ev-sticky-top .back-to-top {
+    display: block;
+  }
+}

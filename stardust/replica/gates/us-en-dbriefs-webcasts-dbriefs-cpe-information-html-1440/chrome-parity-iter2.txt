@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html (live side from the live snapshot stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-1440/live-snapshot.json, frozen 2026-12-18T23:32:00.161Z — no live navigation)
+  build: http://localhost:8791/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-proposed.html
+
+■ header: ✓ parity — 6 paired of 6/6 texts, 1/1 icons
+  region live:  header#header[role=banner] — [role=banner] landmark, box 0,0 1440×48; selector #header
+  region build: header#header.site-header[role=banner] — [role=banner] landmark, box 0,0 1440×48; selector #header
+  advisory     REST STATE: 1 live / 0 build text(s) inside panels not shown at rest left out (live: aria-hidden 1; build: none) — --strict-names counts them
+
+■ footer: ✓ parity — 32 paired of 32/32 texts, 1/1 icons
+  region live:  footer#Footer[role=contentinfo] — [role=contentinfo] landmark, box 0,3267 1440×888; selector #Footer
+  region build: footer#Footer.site-footer — outermost <footer>, box 0,3267 1440×887; selector #Footer
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

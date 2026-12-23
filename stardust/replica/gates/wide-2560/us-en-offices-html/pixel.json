@@ -1,0 +1,75 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-offices-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-offices-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 900,
+    "mode": "overlap"
+  },
+  "heightDelta": -157129,
+  "differingPixels": 171344,
+  "pct": 13.22,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-offices-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 21.8
+    },
+    {
+      "y0": 500,
+      "y1": 900,
+      "pct": 2.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 13.22,
+    "differingPixels": 171344,
+    "compared": {
+      "width": 1440,
+      "height": 900,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 21.8,
+        "unaligned": 21.8
+      },
+      {
+        "y0": 500,
+        "y1": 900,
+        "pct": 2.6,
+        "unaligned": 2.6
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 99.51,
+      "steps": 2,
+      "totalShift": 157129
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": "pixel 13.22% > 10%"
+}

@@ -1,0 +1,4 @@
+/* feedback fragment: display none on the live page (all states kept, hidden) */
+.static-feedback .static-feedback-panel[hidden] {
+  display: none;
+}

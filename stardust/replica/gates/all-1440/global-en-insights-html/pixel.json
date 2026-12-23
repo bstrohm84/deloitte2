@@ -1,0 +1,344 @@
+{
+  "a": "stardust/replica/gates/all-1440/global-en-insights-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/global-en-insights-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 6302,
+    "mode": "overlap"
+  },
+  "heightDelta": 15,
+  "differingPixels": 616763,
+  "pct": 6.8,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/global-en-insights-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 19.04,
+  "textBoxes": 434,
+  "textPixels": 1736441,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 8.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 5.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 6.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 8.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.8
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 8.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 9.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 4.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6302,
+      "pct": 2.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.6,
+    "differingPixels": 509585,
+    "compared": {
+      "width": 1440,
+      "height": 6317,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3198,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 4294,
+        "shift": -13,
+        "cumulative": -15
+      }
+    ],
+    "maxOffset": 15,
+    "totalShift": 15,
+    "insertedRows": 0,
+    "deletedRows": 15,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 8.2,
+        "unaligned": 8.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 5.3,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 6.2,
+        "unaligned": 6.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 13.4,
+        "unaligned": 13.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 8.9,
+        "unaligned": 8.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 6.6,
+        "unaligned": 7.8
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.4,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 9.6,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 7,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 2.6,
+        "unaligned": 8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0.1,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6317,
+        "pct": 0.1,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/global-en-insights-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 63,
+    "totalShift": 15,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/global/en/insights",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/global/en/insights",
+      "source": "https://www.deloitte.com/global/en/insights.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "5ed7c2f5bfb1b4cb",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "df40e93ca4fb1574",
+      "instruments": "5014c7b0f991df80",
+      "page content": "4dc88dfe741cf645",
+      "shared code": "75d6b134435910fb",
+      "block ins-columns": "e5f1b1130ff55f4b",
+      "block ins-intro": "22c0732d98b2569e",
+      "block ins-stories": "bcc35d9d4f6a5b48"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 2,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 25,
+          "extraLinks": 2,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 29,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 6,
+          "offPage": 1,
+          "textNodes": 188,
+          "controls": 115,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "div.ins-stories.strip > div.ins-stories-list > div.ins-stories-item > a.ins-stories-link.has-media",
+            "text": "fund, scale, or stop? ai is exposing the limits of tradition",
+            "cutMin": 115,
+            "cutMax": 115
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "a.ins-stories-link.has-media > div.ins-stories-body > div.ins-stories-title > h3#fund-scale-or-stop-ai-is-exposing-the-limits-of-traditional-approaches-to-tech-investment",
+            "text": "fund, scale, or stop? ai is exposing the limits of tradition",
+            "cutMin": 113,
+            "cutMax": 113
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "div.ins-stories-body > div.ins-stories-type > p > strong",
+            "text": "article • 9-min read",
+            "cutMin": 80,
+            "cutMax": 80
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "div.ins-stories.strip > div.ins-stories-list > div.ins-stories-item > a.ins-stories-link.has-media",
+            "text": "frontier ai agents are testing enterprise control limits: 4 ",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "a.ins-stories-link.has-media > div.ins-stories-body > div.ins-stories-title > h3#frontier-ai-agents-are-testing-enterprise-control-limits-4-questions-for-leaders",
+            "text": "frontier ai agents are testing enterprise control limits: 4 ",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.ins-stories-list",
+            "path": "div.ins-stories-body > div.ins-stories-type > p > strong",
+            "text": "article • 9-min read",
+            "cutMin": 0,
+            "cutMax": 0
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 5,
+          "offPage": 0,
+          "textNodes": 241,
+          "controls": 114,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T16:46:22.988Z"
+  }
+}

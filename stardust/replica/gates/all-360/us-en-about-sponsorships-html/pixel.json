@@ -1,0 +1,378 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-about-sponsorships-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-about-sponsorships-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8857,
+    "mode": "overlap"
+  },
+  "heightDelta": -101,
+  "differingPixels": 1173421,
+  "pct": 39.25,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/us-en-about-sponsorships-html/diff.png",
+  "masks": [
+    {
+      "yA": 48,
+      "h": 552,
+      "yB": 48
+    }
+  ],
+  "maskedRows": 552,
+  "textPct": 31.9,
+  "textBoxes": 121,
+  "textPixels": 455530,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 33
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 41.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 53.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 41
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 46.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 15.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 47.9
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 52.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 66.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 44.3
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 48
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 50.1
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 55.4
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 27.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 1.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 17.8
+    },
+    {
+      "y0": 8500,
+      "y1": 8857,
+      "pct": 13.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.07,
+    "differingPixels": 124357,
+    "compared": {
+      "width": 360,
+      "height": 8477,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 600,
+        "shift": 55,
+        "cumulative": 55
+      },
+      {
+        "y": 3312,
+        "shift": 95,
+        "cumulative": 150
+      },
+      {
+        "y": 5110,
+        "shift": -31,
+        "cumulative": 119
+      },
+      {
+        "y": 7002,
+        "shift": -39,
+        "cumulative": 80
+      },
+      {
+        "y": 7549,
+        "shift": -1,
+        "cumulative": 79
+      },
+      {
+        "y": 8857,
+        "shift": 22,
+        "cumulative": 101
+      }
+    ],
+    "maxOffset": 150,
+    "totalShift": 243,
+    "insertedRows": 172,
+    "deletedRows": 71,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.4,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 12.5,
+        "unaligned": 33
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.9,
+        "unaligned": 41.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 7.5,
+        "unaligned": 53.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.8,
+        "unaligned": 41
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 5.3,
+        "unaligned": 46.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 18.7,
+        "unaligned": 15.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 47.9
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 52.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 66.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 6.2,
+        "unaligned": 44.3
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 48
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 50.1
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 55.4
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 7.8,
+        "unaligned": 27.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.4,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0.9,
+        "unaligned": 17.8
+      },
+      {
+        "y0": 8500,
+        "y1": 8857,
+        "pct": 5.8,
+        "unaligned": 13.1
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-about-sponsorships-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 89,
+    "totalShift": 243,
+    "pass": false
+  },
+  "reason": "offsets: 6 step(s), 243px total — +55px at y=600, +95px at y=3312, −31px at y=5110, −39px at y=7002, −1px at y=7549, +22px at y=8857 (bound 89px)",
+  "maskReason": "captureState: landing-hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop, as the archetype video-hero promise)",
+  "capturesDropped": {
+    "masks": [
+      "48:552"
+    ],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/about/sponsorships",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/about/sponsorships",
+      "source": "https://www.deloitte.com/us/en/about/sponsorships.html",
+      "masks": "5acb83eab61a9f22",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "05fa444eb17243be",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "067fa9e669da55c7",
+      "instruments": "5014c7b0f991df80",
+      "page content": "d5ab94f50ed74e1e",
+      "shared code": "75d6b134435910fb",
+      "block landing-hero": "65d796bfb87cba24",
+      "block landing-mosaic": "ec10fdef29ea68c1",
+      "block promo-cards": "e8bdb95a07282edc"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 6,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 7,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 85,
+          "controls": 49,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.promo-card-title",
+            "path": "li.promo-card > a > div.promo-card-title > h3#back-to-back-formula-1-constructors-championships-are-won-with-split-second-decisions",
+            "text": "back-to-back formula 1 constructors’ championships are won w",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 1,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 2,
+          "textNodes": 75,
+          "controls": 43,
+          "total": 1
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:37:27.837Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-19T08:40:09.453Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.deloitte.com/us/en.html",
+    "da": {
+      "org": "aemcoder",
+      "site": "9ca42fe4",
+      "ref": "main"
+    },
+    "liveHost": "main--9ca42fe4--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 65,
+    "discovered": 70,
+    "capped": true,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-12-19T19:46:44.921Z",
+    "pages": {
+      "total": 65,
+      "verified": 65,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 31,
+      "converted": 31,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-about-sponsorships-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-about-sponsorships-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3902,
+    "mode": "overlap"
+  },
+  "heightDelta": 113,
+  "differingPixels": 1564293,
+  "pct": 15.66,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-about-sponsorships-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 24.8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 26.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 32.5
+    },
+    {
+      "y0": 3500,
+      "y1": 3902,
+      "pct": 42.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.06,
+    "differingPixels": 631582,
+    "compared": {
+      "width": 2560,
+      "height": 4070,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1601,
+        "shift": -88,
+        "cumulative": -88
+      },
+      {
+        "y": 3009,
+        "shift": -80,
+        "cumulative": -168
+      },
+      {
+        "y": 3964,
+        "shift": 55,
+        "cumulative": -113
+      }
+    ],
+    "maxOffset": 168,
+    "totalShift": 223,
+    "insertedRows": 55,
+    "deletedRows": 168,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 17.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 24.8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 26.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 16.1,
+        "unaligned": 32.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 11.3,
+        "unaligned": null
+      },
+      {
+        "y0": 4000,
+        "y1": 4015,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-about-sponsorships-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 223,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 223px total — −88px at y=1601, −80px at y=3009, +55px at y=3964 (bound 40px)"
+}

@@ -1,0 +1,67 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-19T20:26:22.924Z",
+ "source": "https://www.deloitte.com/us/en.html",
+ "build": "https://main--9ca42fe4--aemcoder.aem.live/us/en",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-2",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 2,
+  "warn": 2,
+  "decided": 0,
+  "classed": 2
+ },
+ "findings": [
+  {
+   "key": "state-missing@390 search [type]",
+   "width": 390,
+   "path": "search",
+   "id": "state-missing",
+   "action": "type",
+   "severity": "error",
+   "detail": "typing \"what\" shows 5 suggestion(s) on the source, none on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "Same as state-missing@1440 search [type]: the 5 suggestions the source shows for 'what' come from the ds-oe-search backend (dynamics plan row 3, an owner decision on the search backend). The build's search panel opens, takes focus and submits to /us/en/search-results.html?qr={q}; it has no suggestion source, and suggestions cannot be authored verbatim."
+   }
+  },
+  {
+   "key": "budget-truncated@390 (source)",
+   "width": 390,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "budget-truncated@390 (build)",
+   "width": 390,
+   "path": "(build)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the build record stopped at depth 4 at menu > What we do > Services > AI & Engineering"
+  },
+  {
+   "key": "state-missing@1440 search [type]",
+   "width": 1440,
+   "path": "search",
+   "id": "state-missing",
+   "action": "type",
+   "severity": "error",
+   "detail": "typing \"what\" shows 5 suggestion(s) on the source, none on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "Typeahead suggestions on the source come from the ds-oe-search web component's first-party search backend (stardust/first-page/dynamics/dynamic-features.generated-plan.md row 3: 'Search (ds-oe-search web component) — embed-passthrough → search page link; owner decision on the search backend'). The prototype's search panel opens, takes focus and submits GET to /us/en/search-results.html?qr={q} as on the source, but static suggestions would be invented content. Only the site owner can choose and connect a suggestion backend."
+   }
+  }
+ ]
+}

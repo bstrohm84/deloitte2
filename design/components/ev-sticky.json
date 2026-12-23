@@ -1,0 +1,59 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ev-sticky",
+  "title": "Ev sticky",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "is-sticky",
+      "class": "is-sticky"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".ev-sticky-inner",
+      "description": "fixed bar parked above the viewport; .is-sticky slides it in"
+    },
+    {
+      "part": "title",
+      "selector": ".ev-sticky-title",
+      "description": "event title"
+    },
+    {
+      "part": "date",
+      "selector": ".ev-sticky-date",
+      "description": "date + time line"
+    },
+    {
+      "part": "share",
+      "selector": ".ev-sticky-share",
+      "description": "generated print + social share bar"
+    },
+    {
+      "part": "cta",
+      "selector": ".ev-sticky-cta",
+      "description": "event CTA button"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "date",
+      "type": "text",
+      "part": "date"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "cta",
+      "description": "strong link = primary button"
+    }
+  ]
+}

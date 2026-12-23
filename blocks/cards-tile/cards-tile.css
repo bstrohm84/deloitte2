@@ -1,0 +1,364 @@
+/*
+ * cards-tile: Deloitte mosaic grid image tiles (cmp-mosaic-grid__cell--image-tile) and, for the
+ * `cyan` variant, boxed landing promo cards (cmp-promo--landing-card-with-box).
+ * Values come from the captured source (computed styles, screenshots, live mosaic / promo CSS).
+ * Mobile first; tablet (width >= 768px); desktop (width >= 1201px: the source tablet grid ends at 1200px).
+ * Looks: default = black band, teal = blue band, green = green band, cyan-2 = flush black tiles,
+ * overlay = gradient caption on the image, cyan = white boxed cards.
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+/* content column: 1328px at 1440 (1440 - 2 x 56px gutter), 327px at 375 */
+.cards-tile-wrapper {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.cards-tile-wrapper + .cards-tile-wrapper {
+  margin-top: 16px;
+}
+
+.cards-tile {
+  --ctl-gap: 16px;
+  --ctl-pad: 20px;
+  --ctl-band: var(--c-black);
+  --ctl-band-hover: var(--c-black);
+  --ctl-ink: var(--c-grey-1);
+  --ctl-title-size: 24px;
+  --ctl-title-lh: 32px;
+  --ctl-text-size: 16px;
+  --ctl-text-lh: 24px;
+
+  color: var(--c-black);
+  font-family: var(--font-body);
+}
+
+.cards-tile ul:has(.cards-tile-card) {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--ctl-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- mosaic tile (every look except cyan) ---------- */
+
+/* mosaic grid tiles sit in 8px cell padding, the grid pulls out by the same 8px */
+.cards-tile:not(.cyan, .cyan-2) {
+  margin: 0 -8px;
+}
+
+.cards-tile:not(.cyan, .cyan-2) ul:has(.cards-tile-card) {
+  padding: 8px;
+}
+
+.cards-tile:not(.cyan) .cards-tile-card {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border-radius: var(--radius-s);
+  background: var(--ctl-band);
+}
+
+.cards-tile:not(.cyan) .cards-tile-card-image {
+  position: absolute;
+  inset: 0;
+  line-height: 0;
+}
+
+.cards-tile:not(.cyan) .cards-tile-card-image picture,
+.cards-tile:not(.cyan) .cards-tile-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.cards-tile:not(.cyan) .cards-tile-card-image img {
+  object-fit: cover;
+}
+
+/* caption panel: a band at the bottom at rest, the whole tile on hover / focus */
+.cards-tile:not(.cyan) .cards-tile-card-body {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: var(--ctl-pad);
+  overflow: hidden;
+  background: var(--ctl-band);
+  color: var(--ctl-ink);
+}
+
+.cards-tile:not(.cyan) .cards-tile-card-body :is(h1, h2, h3, h4, h5, h6) {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0;
+  color: inherit;
+  font-family: var(--font-body);
+  font-size: var(--ctl-title-size);
+  font-weight: 300;
+  line-height: var(--ctl-title-lh);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.cards-tile:not(.cyan) .cards-tile-card-body p {
+  display: -webkit-box;
+  max-height: 0;
+  overflow: hidden;
+  margin: 0;
+  opacity: 0;
+  color: inherit;
+  font-size: var(--ctl-text-size);
+  line-height: var(--ctl-text-lh);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  transition: opacity 0.4s ease-out;
+}
+
+.cards-tile:not(.cyan) .cards-tile-card-body a:any-link {
+  color: inherit;
+}
+
+.cards-tile:not(.cyan) .cards-tile-card:is(:hover, :focus-within) .cards-tile-card-body {
+  top: 0;
+  background: var(--ctl-band-hover);
+}
+
+.cards-tile:not(.cyan) .cards-tile-card:is(:hover, :focus-within) .cards-tile-card-body :is(h1, h2, h3, h4, h5, h6) {
+  -webkit-line-clamp: 4;
+}
+
+.cards-tile:not(.cyan) .cards-tile-card:is(:hover, :focus-within) .cards-tile-card-body p {
+  max-height: none;
+  margin-top: 8px;
+  opacity: 1;
+}
+
+/* mobile plus marker (cmp-mosaic-grid__title__arrow .icon-plus) */
+.cards-tile:not(.cyan) .cards-tile-card-body::after {
+  content: '\f067';
+  position: absolute;
+  top: var(--ctl-pad);
+  right: var(--ctl-pad);
+  font-family: var(--font-icon);
+  font-size: 20px;
+  line-height: var(--ctl-title-lh);
+}
+
+.cards-tile:not(.cyan) .cards-tile-card-body:has(:is(h1, h2, h3, h4, h5, h6)) {
+  padding-right: calc(var(--ctl-pad) + 32px);
+}
+
+/* the whole tile follows its first link */
+.cards-tile .cards-tile-card-linked :is(h1, h2, h3, h4, h5, h6) a[href]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.cards-tile .cards-tile-card a:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+  outline-offset: 2px;
+}
+
+/* teal: blue mosaic cell (cmp-mosaic-grid__cell--blue) */
+.cards-tile.teal {
+  --ctl-band: #005587;
+  --ctl-band-hover: #005587;
+}
+
+/* green: accessible green cell, white type */
+.cards-tile.green {
+  --ctl-band: var(--c-green);
+  --ctl-band-hover: var(--c-green);
+  --ctl-ink: var(--c-white);
+}
+
+/* cyan-2: flush tiles (no-padding grid), square corners */
+.cards-tile.cyan-2 {
+  --ctl-gap: 0;
+
+  margin: 0 -8px;
+}
+
+.cards-tile.cyan-2 .cards-tile-card {
+  border-radius: 0;
+}
+
+/* overlay: caption on a gradient over the image, raised tiles */
+.cards-tile.overlay {
+  --ctl-band: transparent;
+  --ctl-band-hover: rgb(0 0 0 / 80%);
+}
+
+.cards-tile.overlay .cards-tile-card {
+  background: var(--c-black);
+  box-shadow: var(--shadow-m);
+}
+
+/* cmp-mosaic-grid__panel--with-gradient: the shade rises from the caption over the image */
+.cards-tile.overlay .cards-tile-card::after {
+  content: '';
+  position: absolute;
+  inset: 45% 0 0;
+  z-index: 0;
+  background: linear-gradient(180deg, rgb(0 0 0 / 0%) 0%, rgb(0 0 0 / 90%) 100%);
+  pointer-events: none;
+}
+
+.cards-tile.overlay .cards-tile-card-body {
+  z-index: 1;
+}
+
+/* ---------- cyan: boxed landing promo cards ---------- */
+.cards-tile.cyan {
+  --ctl-gap: 32px;
+}
+
+.cards-tile.cyan .cards-tile-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  overflow: hidden;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius-s);
+  background: var(--c-white);
+  box-shadow: 0 3px 16px #00000012;
+}
+
+.cards-tile.cyan .cards-tile-card-image {
+  margin-bottom: 16px;
+  line-height: 0;
+}
+
+.cards-tile.cyan .cards-tile-card-image img {
+  width: 100%;
+  height: auto;
+}
+
+.cards-tile.cyan .cards-tile-card-body {
+  margin-inline-start: 4px;
+}
+
+.cards-tile.cyan .cards-tile-card-body :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0 0 16px;
+  color: var(--c-black);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 25.74px;
+}
+
+.cards-tile.cyan .cards-tile-card-body :is(h1, h2, h3, h4, h5, h6) a:any-link {
+  color: inherit;
+}
+
+.cards-tile.cyan .cards-tile-card-body p {
+  display: -webkit-box;
+  overflow: hidden;
+  margin: 0 0 16px;
+  color: var(--c-grey-3);
+  font-size: 14px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+/* CTA paragraph: link label with arrow (cmp-promo__content__link-label-with-arrow) */
+.cards-tile.cyan .cards-tile-card-body p:has(a:any-link) {
+  display: block;
+  margin: 0;
+  overflow: visible;
+}
+
+.cards-tile.cyan .cards-tile-card-body p a:any-link {
+  position: relative;
+  z-index: 2;
+  color: var(--c-link);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  background-image: linear-gradient(currentcolor, currentcolor);
+  background-position: 0% 100%;
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  transition: background-size 0.3s ease;
+}
+
+.cards-tile.cyan .cards-tile-card-body p a:any-link::after {
+  content: '\e899';
+  display: inline-block;
+  margin-left: 8px;
+  font-family: var(--font-icon);
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.cards-tile.cyan .cards-tile-card-body p a:any-link:hover {
+  background-size: 100% 1px;
+}
+
+/* ---------- tablet ---------- */
+@media (width >= 768px) {
+  .cards-tile ul:has(.cards-tile-card) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cards-tile:not(.cyan) .cards-tile-card-body::after {
+    content: none;
+  }
+
+  .cards-tile:not(.cyan) .cards-tile-card-body:has(:is(h1, h2, h3, h4, h5, h6)) {
+    padding-right: var(--ctl-pad);
+  }
+}
+
+/* ---------- desktop: column count follows the tile count, as the mosaic grid does ---------- */
+@media (width >= 1201px) {
+  .cards-tile ul:has(.cards-tile-card) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .cards-tile ul:has(.cards-tile-card:nth-child(3):last-child),
+  .cards-tile ul:has(.cards-tile-card:nth-child(5)) {
+    --ctl-pad: 24px;
+
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cards-tile ul:has(.cards-tile-card:nth-child(2):last-child),
+  .cards-tile.green ul:has(.cards-tile-card) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* half-width tiles (aem-GridColumn--default--6) use the large type */
+  .cards-tile:not(.cyan) ul:has(.cards-tile-card:nth-child(2):last-child),
+  .cards-tile.green ul:has(.cards-tile-card) {
+    --ctl-pad: 32px;
+    --ctl-title-size: 32px;
+    --ctl-title-lh: 44px;
+    --ctl-text-size: 20px;
+    --ctl-text-lh: 36px;
+  }
+
+  .cards-tile.cyan {
+    --ctl-gap: 24px;
+  }
+
+  /* swiper slides: 424px wide, 24px apart */
+  .cards-tile.cyan ul:has(.cards-tile-card:nth-child(1):first-child) {
+    grid-template-columns: repeat(3, minmax(0, 424px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cards-tile:not(.cyan) .cards-tile-card-body p,
+  .cards-tile.cyan .cards-tile-card-body p a:any-link {
+    transition: none;
+  }
+}

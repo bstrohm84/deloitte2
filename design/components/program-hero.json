@@ -1,0 +1,40 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-hero",
+  "title": "Program hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".program-hero-media",
+      "description": "banner media"
+    },
+    {
+      "part": "image-lg",
+      "selector": ".program-hero-image-lg",
+      "description": "desktop picture (>= 768px)"
+    },
+    {
+      "part": "image-sm",
+      "selector": ".program-hero-image-sm",
+      "description": "mobile crop"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "image-lg"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "part": "image-sm"
+    }
+  ]
+}

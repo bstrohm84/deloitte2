@@ -1,0 +1,817 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-19T11:19:52.313Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.deloitte.com",
+    "eds": "https://main--9ca42fe4--aemcoder.aem.page",
+    "edsHostOverride": "https://main--9ca42fe4--aemcoder.aem.page",
+    "only": [
+      "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "us-en-dbriefs-webcasts-webcast-help-html",
+      "us-en-legal-deloitte-ethics-contacts-html",
+      "us-en-legal-accessibility-statement-html",
+      "us-en-legal-global-report-legal-html",
+      "us-en-legal-predictrisk-privacy-notice-html",
+      "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+      "us-en-legal-sustainability-fusion-framework-terms-of-use-html"
+    ]
+  },
+  "totals": {
+    "pages": 8,
+    "pass": 6,
+    "pixelOnlyPass": 6,
+    "overridePass": 0,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 2,
+    "failHeight": 1,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 8,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 1,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 6
+  },
+  "rows": [
+    {
+      "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "path": "/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 26.55,
+      "textPct": 14.28,
+      "heightDelta": 649,
+      "originH": 5690,
+      "edsH": 5041,
+      "alignedPct": 26.5,
+      "alignedUsed": true,
+      "totalShift": 653,
+      "steps": [
+        {
+          "y": 983,
+          "shift": -43,
+          "cumulative": -43
+        },
+        {
+          "y": 1385,
+          "shift": -26,
+          "cumulative": -69
+        },
+        {
+          "y": 1512,
+          "shift": 1,
+          "cumulative": -68
+        },
+        {
+          "y": 2138,
+          "shift": -28,
+          "cumulative": -96
+        },
+        {
+          "y": 2326,
+          "shift": 1,
+          "cumulative": -95
+        },
+        {
+          "y": 2508,
+          "shift": -1,
+          "cumulative": -96
+        },
+        {
+          "y": 2899,
+          "shift": -2,
+          "cumulative": -98
+        },
+        {
+          "y": 4040,
+          "shift": -287,
+          "cumulative": -385
+        },
+        {
+          "y": 5426,
+          "shift": -264,
+          "cumulative": -649
+        }
+      ],
+      "offsetBound": 57,
+      "offsetTolerance": 284,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": false,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "unwaived": [
+        "pixel",
+        "height",
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 26.5% (unaligned 26.55%) > 10%",
+        "Δh 649px > 5% of 5690",
+        "content MISSING 4 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 4,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3000-3500:46.7%",
+        "3500-4000:78.3%",
+        "4500-5000:90.2%",
+        "5000-5041:95.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+      "path": "/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 5.82,
+      "textPct": 13.12,
+      "heightDelta": 31,
+      "originH": 3802,
+      "edsH": 3771,
+      "alignedPct": 1.55,
+      "alignedUsed": true,
+      "totalShift": 35,
+      "steps": [
+        {
+          "y": 573,
+          "shift": -32,
+          "cumulative": -32
+        },
+        {
+          "y": 800,
+          "shift": 2,
+          "cumulative": -30
+        },
+        {
+          "y": 2494,
+          "shift": -1,
+          "cumulative": -31
+        }
+      ],
+      "offsetBound": 38,
+      "offsetTolerance": 190,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+      "path": "/us/en/dbriefs-webcasts/webcast-help",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.56,
+      "textPct": 13.26,
+      "heightDelta": -158,
+      "originH": 13748,
+      "edsH": 13906,
+      "alignedPct": 2.41,
+      "alignedUsed": true,
+      "totalShift": 322,
+      "steps": [
+        {
+          "y": 533,
+          "shift": -32,
+          "cumulative": -32
+        },
+        {
+          "y": 3061,
+          "shift": -45,
+          "cumulative": -77
+        },
+        {
+          "y": 3703,
+          "shift": 1,
+          "cumulative": -76
+        },
+        {
+          "y": 4272,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 6046,
+          "shift": 1,
+          "cumulative": -76
+        },
+        {
+          "y": 6309,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 7804,
+          "shift": 1,
+          "cumulative": -76
+        },
+        {
+          "y": 8319,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 10666,
+          "shift": 1,
+          "cumulative": -76
+        },
+        {
+          "y": 10867,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 11827,
+          "shift": 236,
+          "cumulative": 159
+        },
+        {
+          "y": 12440,
+          "shift": -1,
+          "cumulative": 158
+        }
+      ],
+      "offsetBound": 137,
+      "offsetTolerance": 687,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "offsets: 12 step(s), 322px total — −32px at y=533, −45px at y=3061, +1px at y=3703, −1px at y=4272, +1px at y=6046, −1px at y=6309, … 6 more (bound 137px) — one step of 236px, over 200px (roster tolerance 687px)"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-webcast-help-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "12000-12500:26.7%",
+        "13000-13500:33.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-legal-accessibility-statement-html",
+      "path": "/us/en/legal/accessibility-statement",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.98,
+      "textPct": 7.81,
+      "heightDelta": 73,
+      "originH": 2760,
+      "edsH": 2687,
+      "alignedPct": 2.92,
+      "alignedUsed": true,
+      "totalShift": 73,
+      "steps": [
+        {
+          "y": 852,
+          "shift": -72,
+          "cumulative": -72
+        },
+        {
+          "y": 1452,
+          "shift": -1,
+          "cumulative": -73
+        }
+      ],
+      "offsetBound": 28,
+      "offsetTolerance": 138,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 73px total, largest step 72px (strict bound 28px, tolerance 138px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-legal-accessibility-statement-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:19.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-legal-deloitte-ethics-contacts-html",
+      "path": "/us/en/legal/deloitte-ethics-contacts",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.81,
+      "textPct": 8.53,
+      "heightDelta": -26,
+      "originH": 4268,
+      "edsH": 4294,
+      "alignedPct": 0.8,
+      "alignedUsed": true,
+      "totalShift": 28,
+      "steps": [
+        {
+          "y": 1792,
+          "shift": 27,
+          "cumulative": 27
+        },
+        {
+          "y": 2960,
+          "shift": -1,
+          "cumulative": 26
+        }
+      ],
+      "offsetBound": 43,
+      "offsetTolerance": 213,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-legal-deloitte-ethics-contacts-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-legal-global-report-legal-html",
+      "path": "/us/en/legal/global-report-legal",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.94,
+      "textPct": 2.07,
+      "heightDelta": 1,
+      "originH": 3995,
+      "edsH": 3994,
+      "alignedPct": 0.17,
+      "alignedUsed": true,
+      "totalShift": 1,
+      "steps": [
+        {
+          "y": 2687,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 40,
+      "offsetTolerance": 199,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-legal-global-report-legal-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "us-en-legal-predictrisk-privacy-notice-html",
+      "path": "/us/en/legal/predictrisk-privacy-notice",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 8.33,
+      "textPct": 13.59,
+      "heightDelta": 95,
+      "originH": 14365,
+      "edsH": 14270,
+      "alignedPct": 0.81,
+      "alignedUsed": true,
+      "totalShift": 95,
+      "steps": [
+        {
+          "y": 310,
+          "shift": -24,
+          "cumulative": -24
+        },
+        {
+          "y": 2757,
+          "shift": -6,
+          "cumulative": -30
+        },
+        {
+          "y": 12461,
+          "shift": -64,
+          "cumulative": -94
+        },
+        {
+          "y": 13057,
+          "shift": -1,
+          "cumulative": -95
+        }
+      ],
+      "offsetBound": 144,
+      "offsetTolerance": 718,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-legal-predictrisk-privacy-notice-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "12500-13000:19%",
+        "13500-14000:21.4%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+      "path": "/us/en/legal/sustainability-fusion-framework-terms-of-use",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.57,
+      "textPct": 1,
+      "heightDelta": 1,
+      "originH": 7335,
+      "edsH": 7334,
+      "alignedPct": 0.15,
+      "alignedUsed": true,
+      "totalShift": 1,
+      "steps": [
+        {
+          "y": 6027,
+          "shift": -1,
+          "cumulative": -1
+        }
+      ],
+      "offsetBound": 73,
+      "offsetTolerance": 366,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

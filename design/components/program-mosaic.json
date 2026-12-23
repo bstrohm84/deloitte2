@@ -1,0 +1,69 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-mosaic",
+  "title": "Program mosaic",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".program-mosaic-title",
+      "description": "section heading"
+    },
+    {
+      "part": "tile",
+      "selector": ".program-mosaic-tile",
+      "description": "one story tile"
+    },
+    {
+      "part": "link",
+      "selector": ".program-mosaic-link",
+      "description": "tile opening the story dialog"
+    },
+    {
+      "part": "dialog",
+      "selector": ".program-mosaic-dialog",
+      "description": "story dialog"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "stories",
+      "type": "list",
+      "required": true,
+      "part": "tile",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "role",
+          "type": "text"
+        },
+        {
+          "name": "story",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

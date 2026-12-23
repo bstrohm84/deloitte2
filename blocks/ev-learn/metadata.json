@@ -1,0 +1,11 @@
+{
+  "variantName": "ev-learn",
+  "baseBlock": "custom",
+  "canonicalModel": "ev-learn",
+  "visualCharacteristics": "\"Learn more about\" horizontal list of topic links; on mobile the links fold into a dropdown opened by a chevron.",
+  "contentPattern": "One cell: a heading or paragraph title, then a list of links. Without a title the links stay inline on mobile.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Dbriefs webcast and event detail pages (article template)",
+  "reuseGuidance": "Reuse ev-learn for the same pattern on new pages; its design contract is design/components/ev-learn.json."
+}

@@ -1,0 +1,239 @@
+{
+  "a": "stardust/replica/gates/all-360/us-en-legal-deloitte-ethics-contacts-html/origin.png",
+  "b": "stardust/replica/gates/all-360/us-en-legal-deloitte-ethics-contacts-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4268,
+    "mode": "overlap"
+  },
+  "heightDelta": -26,
+  "differingPixels": 58606,
+  "pct": 3.81,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/us-en-legal-deloitte-ethics-contacts-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 8.53,
+  "textBoxes": 91,
+  "textPixels": 346801,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.6
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 8
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.2
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 10.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4268,
+      "pct": 12.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.8,
+    "differingPixels": 12338,
+    "compared": {
+      "width": 360,
+      "height": 4295,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1792,
+        "shift": 27,
+        "cumulative": 27
+      },
+      {
+        "y": 2960,
+        "shift": -1,
+        "cumulative": 26
+      }
+    ],
+    "maxOffset": 27,
+    "totalShift": 28,
+    "insertedRows": 27,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.2,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 8
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.9,
+        "unaligned": 10.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4268,
+        "pct": 0,
+        "unaligned": 12.8
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/us-en-legal-deloitte-ethics-contacts-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 43,
+    "totalShift": 28,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/deloitte-ethics-contacts",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/legal/deloitte-ethics-contacts",
+      "source": "https://www.deloitte.com/us/en/legal/deloitte-ethics-contacts.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "d003f9d9d8bf53bd",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d84073b867ab0c3c",
+      "instruments": "5014c7b0f991df80",
+      "page content": "a236474855247b59",
+      "shared code": "75d6b134435910fb",
+      "block static-accordion": "8b82d952fbe47e93",
+      "block static-text": "e9cbbdd2a9223fc2",
+      "block static-title": "cee08417aee04e1a"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 59,
+          "controls": 47,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 2,
+          "textNodes": 61,
+          "controls": 47,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:51:50.521Z"
+  }
+}

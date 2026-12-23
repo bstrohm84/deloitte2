@@ -1,0 +1,20 @@
+{
+  "variantName": "tabs-category",
+  "baseBlock": "tabs",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Horizontal category tab bar with an underline indicator switching content panels; vertical option shows a numbered stacked tab list beside its panel.",
+  "contentPattern": "One row per tab: first cell is the label, second cell the panel content. A panel cell holding only a same-origin /fragments/ link loads that fragment. A row with only a link (no panel) renders as a navigation tab link.",
+  "options": [
+    {
+      "class": "vertical",
+      "label": "Vertical"
+    }
+  ],
+  "memberVariantIds": [
+    "v_859a2eb52d82",
+    "v_81c8556c52d7",
+    "v_a269aec60319"
+  ],
+  "usage": "Life-at-Deloitte, careers and product pages: category tabs and numbered feature lists.",
+  "reuseGuidance": "Reuse tabs-category for the same pattern on new pages; add a new option class rather than forking when only colour or alignment differs."
+}

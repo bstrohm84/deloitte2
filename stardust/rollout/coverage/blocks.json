@@ -1,0 +1,633 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-19T08:40:09.504Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-19T19:46:44.921Z",
+  "blocks": [
+    {
+      "id": "band",
+      "label": "band",
+      "kind": "module",
+      "signature": "module:band",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-html"
+      ],
+      "usedByPages": [
+        "us-en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "band",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "di-band",
+      "label": "di-band",
+      "kind": "module",
+      "signature": "module:di-band",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-insights-research-centers-html"
+      ],
+      "usedByPages": [
+        "us-en-insights-research-centers-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "di-band",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "di-intro",
+      "label": "di-intro",
+      "kind": "module",
+      "signature": "module:di-intro",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-insights-research-centers-html"
+      ],
+      "usedByPages": [
+        "us-en-insights-research-centers-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "di-intro",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "di-sets",
+      "label": "di-sets",
+      "kind": "module",
+      "signature": "module:di-sets",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-insights-research-centers-html"
+      ],
+      "usedByPages": [
+        "us-en-insights-research-centers-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "di-sets",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "di-subscribe",
+      "label": "di-subscribe",
+      "kind": "module",
+      "signature": "module:di-subscribe",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-insights-research-centers-html"
+      ],
+      "usedByPages": [
+        "us-en-insights-research-centers-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "di-subscribe",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "ev-banner",
+      "label": "ev-banner",
+      "kind": "module",
+      "signature": "module:ev-banner",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "ev-banner",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "ev-hero",
+      "label": "ev-hero",
+      "kind": "module",
+      "signature": "module:ev-hero",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "ev-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "ev-in-page-nav",
+      "label": "ev-in-page-nav",
+      "kind": "module",
+      "signature": "module:ev-in-page-nav",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "ev-in-page-nav",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "ev-learn",
+      "label": "ev-learn",
+      "kind": "module",
+      "signature": "module:ev-learn",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "ev-learn",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "ev-related",
+      "label": "ev-related",
+      "kind": "module",
+      "signature": "module:ev-related",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "ev-related",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "ev-resources",
+      "label": "ev-resources",
+      "kind": "module",
+      "signature": "module:ev-resources",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "ev-resources",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "ev-sticky",
+      "label": "ev-sticky",
+      "kind": "module",
+      "signature": "module:ev-sticky",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "ev-sticky",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "help-band",
+      "label": "help-band",
+      "kind": "module",
+      "signature": "module:help-band",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-services-html"
+      ],
+      "usedByPages": [
+        "us-en-services-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "help-band",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero-fixed",
+      "label": "hero-fixed",
+      "kind": "module",
+      "signature": "module:hero-fixed",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-html"
+      ],
+      "usedByPages": [
+        "us-en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "hero-fixed",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "office-locator",
+      "label": "office-locator",
+      "kind": "module",
+      "signature": "module:office-locator",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-offices-html"
+      ],
+      "usedByPages": [
+        "us-en-offices-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "office-locator",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pg-breadcrumb",
+      "label": "pg-breadcrumb",
+      "kind": "module",
+      "signature": "module:pg-breadcrumb",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "usedByPages": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pg-breadcrumb",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pg-feedback",
+      "label": "pg-feedback",
+      "kind": "module",
+      "signature": "module:pg-feedback",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "usedByPages": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pg-feedback",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pg-hero",
+      "label": "pg-hero",
+      "kind": "module",
+      "signature": "module:pg-hero",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "usedByPages": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pg-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pg-in-page-nav",
+      "label": "pg-in-page-nav",
+      "kind": "module",
+      "signature": "module:pg-in-page-nav",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "usedByPages": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pg-in-page-nav",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pg-mosaic",
+      "label": "pg-mosaic",
+      "kind": "module",
+      "signature": "module:pg-mosaic",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "usedByPages": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pg-mosaic",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pg-sticky",
+      "label": "pg-sticky",
+      "kind": "module",
+      "signature": "module:pg-sticky",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "usedByPages": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pg-sticky",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pi-band",
+      "label": "pi-band",
+      "kind": "module",
+      "signature": "module:pi-band",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pi-band",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pi-fab",
+      "label": "pi-fab",
+      "kind": "module",
+      "signature": "module:pi-fab",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pi-fab",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pi-feedback",
+      "label": "pi-feedback",
+      "kind": "module",
+      "signature": "module:pi-feedback",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pi-feedback",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pi-hero",
+      "label": "pi-hero",
+      "kind": "module",
+      "signature": "module:pi-hero",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pi-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pi-sticky",
+      "label": "pi-sticky",
+      "kind": "module",
+      "signature": "module:pi-sticky",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "usedByPages": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "pi-sticky",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "section-bar",
+      "label": "section-bar",
+      "kind": "module",
+      "signature": "module:section-bar",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-html"
+      ],
+      "usedByPages": [
+        "us-en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "section-bar",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "service-list",
+      "label": "service-list",
+      "kind": "module",
+      "signature": "module:service-list",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-services-html"
+      ],
+      "usedByPages": [
+        "us-en-services-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "service-list",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "svc-breadcrumb",
+      "label": "svc-breadcrumb",
+      "kind": "module",
+      "signature": "module:svc-breadcrumb",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-services-html"
+      ],
+      "usedByPages": [
+        "us-en-services-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "svc-breadcrumb",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "svc-hero",
+      "label": "svc-hero",
+      "kind": "module",
+      "signature": "module:svc-hero",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-services-html"
+      ],
+      "usedByPages": [
+        "us-en-services-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "svc-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "video-hero",
+      "label": "video-hero",
+      "kind": "module",
+      "signature": "module:video-hero",
+      "source": null,
+      "usedByTemplates": [
+        "us-en-html"
+      ],
+      "usedByPages": [
+        "us-en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "verified",
+        "edsBlockName": "video-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

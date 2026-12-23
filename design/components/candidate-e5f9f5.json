@@ -1,0 +1,22 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-e5f9f5",
+  "title": "link-list-component",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

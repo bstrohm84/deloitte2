@@ -1,0 +1,964 @@
+{
+  "slug": "global-en-insights-html",
+  "type": "insights",
+  "renderBranch": "A'",
+  "template": "us-en-insights-research-centers-html",
+  "modules": [
+    "ins-intro",
+    "ins-stories",
+    "ins-columns"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "span",
+    "span",
+    "aem-Grid"
+  ],
+  "canonShas": {
+    "header": "0a81b572aaa5",
+    "footer": "7ffb6fa23aa3",
+    "css": "c641811bc26e"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Deloitte Insights",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Deloitte Insights",
+    "url": "https://www.deloitte.com/global/en/insights.html"
+  },
+  "migratedAt": "2026-12-19T10:53:57Z",
+  "designSha": "4585c367e12a",
+  "migrationJsonSha": "68908bc100fb",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "067382ab7947",
+  "sourceProposedSha": "033109c9d1e6",
+  "fidelityTier": "sibling",
+  "archetypeSource": "us-en-insights-research-centers-html",
+  "archetypeSha": "04d95ae6fa77",
+  "variants": [
+    "ins-intro global",
+    "ins-stories feature pair strip",
+    "ins-columns rail spotlight videos top10 collections promos"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "capture: h1 1, h2 1, h3 48 (+2 carousel cards offscreen in headings[] but in DOM), h4 13 main (+2 footer chrome), editorial images 18 = content/global/en/insights.html: h1 1, h2 1, h3 50, h4 13, img 20 (18 + 2 art-direction renditions, contentDeviations[] art-direction), links 88 incl. 44 list links; label/desc restructures in contentDeviations[]",
+    "content-fidelity": "headings, body, CTA hrefs (incl. ?icid queries) verbatim from stardust/current/pages/global-en-insights-html.{json,html}; restructures logged"
+  },
+  "contentDeviations": [
+    {
+      "kind": "restructure",
+      "source": "promo content-type + read-time as two nodes (\"Article\" • \"6-min read\")",
+      "target": "one bold label paragraph \"Article • 6-min read\"",
+      "reason": "one authorable label per card; text verbatim"
+    },
+    {
+      "kind": "restructure",
+      "source": "More From link list: li > a + p description",
+      "target": "li > a + <br> + description text",
+      "reason": "DA list items hold inline content only; the block wraps the description for styling"
+    },
+    {
+      "kind": "dynamic-omitted",
+      "source": "strip carousel next/prev arrow buttons",
+      "target": "horizontally scrollable strip",
+      "reason": "carousel control is behaviour, not content; all five cards authored"
+    },
+    {
+      "kind": "art-direction",
+      "source": "lead feature stories: one <picture> with per-breakpoint Scene7 renditions (landscape below 769px, 480x720 smart crop from 769px)",
+      "target": "two authored images per feature story (narrow first, wide second)",
+      "reason": "the crops are different pixels; one authored image cannot reproduce both"
+    }
+  ],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/us/en/insights.html?icid=disidenav_insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey.html?icid=disidenav_digital-media-trends-consumption-habits-survey",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/financial-services/financial-services-industry-predictions.html?icid=disidenav_financial-services-industry-predictions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/talent/human-capital-trends.html?icid=disidenav_human-capital-trends",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/technology-management/tech-trends.html?icid=disidenav_tech-trends",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html?icid=disidenav_technology-media-and-telecom-predictions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=disidenav_weekly-update",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/economy.html?icid=disidenav_economy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/sustainability.html?icid=disidenav_sustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/operations.html?icid=disidenav_operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/business-strategy-growth.html?icid=disidenav_business-strategy-growth",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/technology-management.html?icid=disidenav_technology-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/talent.html?icid=disidenav_talent",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/about.html?icid=disidenav_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/deloitte-insights-magazine.html?icid=disidenav_deloitte-insights-magazine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/top-10-business-insights.html?icid=disidenav_top-10-business-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/multimedia/videos.html?icid=disidenav_videos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/consumer-industry-center.html?icid=disidenav_consumer-industry-center",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/automotive.html?icid=disidenav_automotive",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/consumer-products.html?icid=disidenav_consumer-products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/consumer-industry-center/food.html?icid=disidenav_food",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/consumer-industry-center/hospitality.html?icid=disidenav_hospitality",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/retail-distribution.html?icid=disidenav_retail-distribution",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/transportation.html?icid=disidenav_transportation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-integrated-research.html?icid=disidenav_center-for-integrated-research",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-integrated-research/enterprise-growth-and-innovation.html?icid=disidenav_enterprise-growth-and-innovation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-integrated-research/environmental-and-social-issues.html?icid=disidenav_environmental-and-social-issues",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-integrated-research/technology-and-transformation.html?icid=disidenav_technology-and-transformation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-integrated-research/workforce-trends.html?icid=disidenav_workforce-trends",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics.html?icid=disidenav_economics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics/business-investment.html?icid=disidenav_business-investment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics/consumer-spending.html?icid=disidenav_consumer-spending",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics/fiscal-and-monetary-policy.html?icid=disidenav_fiscal-and-monetary-policy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics/globalization-and-international-trade.html?icid=disidenav_globalization-and-international-trade",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics/housing.html?icid=disidenav_housing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics/labor-markets.html?icid=disidenav_labor-markets",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics/prices-and-inflation.html?icid=disidenav_prices-and-inflation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-energy-industrials.html?icid=disidenav_center-energy-industrials",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/aerospace-defense.html?icid=disidenav_aerospace-defense",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/chemicals-and-specialty-materials.html?icid=disidenav_chemicals-and-specialty-materials",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/engineering-and-construction.html?icid=disidenav_engineering-and-construction",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/manufacturing-industrial-products.html?icid=disidenav_manufacturing-industrial-products",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/mining-metals.html?icid=disidenav_mining-metals",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/oil-and-gas.html?icid=disidenav_oil-and-gas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/power-and-utilities.html?icid=disidenav_power-and-utilities",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/renewable-energy.html?icid=disidenav_renewable-energy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-financial-services.html?icid=disidenav_center-for-financial-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/banking-and-capital-markets.html?icid=disidenav_banking-and-capital-markets",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/real-estate.html?icid=disidenav_real-estate",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/insurance.html?icid=disidenav_insurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/investment-management.html?icid=disidenav_investment-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/private-capital.html?icid=disidenav_private-capital",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-financial-services/cross-industry.html?icid=disidenav_cross-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-government-insights.html?icid=disidenav_center-for-government-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-government-insights/defense-security-justice.html?icid=disidenav_defense-security-justice",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-government-insights/government-health-care.html?icid=disidenav_government-health-care",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/articles-on-higher-education.html?icid=disidenav_articles-on-higher-education",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/government-public-sector-services/human-services.html?icid=disidenav_human-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-government-insights/state-and-local-government.html?icid=disidenav_state-and-local-government",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-government-insights/transportation-infrastructure.html?icid=disidenav_transportation-infrastructure",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-government-insights/whole-of-government.html?icid=disidenav_whole-of-government",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-health-solutions.html?icid=disidenav_center-for-health-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-health-solutions/health-plans-and-payers.html?icid=disidenav_health-plans-and-payers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-health-solutions/hospitals-health-systems-and-providers.html?icid=disidenav_hospitals-health-systems-and-providers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-health-solutions/medtech-and-health-tech-organizations.html?icid=disidenav_medtech-and-health-tech-organizations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-health-solutions/pharmaceutical-manufacturers.html?icid=disidenav_pharmaceutical-manufacturers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html?icid=disidenav_center-for-technology-media-telecommunications",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/media-and-entertainment.html?icid=disidenav_media-and-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/technology.html?icid=disidenav_technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/telecommunications.html?icid=disidenav_telecommunications",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/semiconductor.html?icid=disidenav_semiconductor",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/sports.html?icid=disidenav_sports",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/talent/human-capital-trends.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/technology-management/tech-trends.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/industries/industry-outlooks.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/about/about-deloitte-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/deloitte-insights-magazine.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/business-strategy-growth.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/leadership.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/operations.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/technology-management.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/talent.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/economy.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=disubnav_weekly-update",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/technology-management/tech-trends.html?icid=disubnav_tech-trends",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/talent/human-capital-trends.html?icid=disubnav_human-capital-trends",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey.html?icid=disubnav_digital-media-trends-consumption-habits-survey",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html?icid=disubnav_technology-media-and-telecom-predictions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/financial-services/financial-services-industry-predictions.html?icid=disubnav_financial-services-industry-predictions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/economy.html?icid=disubnav_economy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/sustainability.html?icid=disubnav_sustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/operations.html?icid=disubnav_operations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/business-strategy-growth.html?icid=disubnav_business-strategy-growth",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/technology-management.html?icid=disubnav_technology-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/talent.html?icid=disubnav_talent",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/about/about-deloitte-insights.html?icid=disubnav_about-deloitte-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/deloitte-insights-magazine.html?icid=disubnav_deloitte-insights-magazine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/top-10-business-insights.html?icid=disubnav_top-10-business-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/multimedia/videos.html?icid=disubnav_videos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/talent/human-capital-trends.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/technology-management/tech-trends.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/industries/industry-outlooks.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/about/about-deloitte-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/deloitte-insights-magazine.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/business-strategy-growth.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/leadership.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/operations.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/technology-management.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/talent.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/economy.html?icid=topics-for-you_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/improve-human-ai-interaction.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/emerging-technologies/personal-ai-agents-at-work.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/business-strategy-growth/change-management-roi.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/leadership/building-stronger-ceo-board-relationship.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/economy/asia-pacific/india-economic-outlook.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/government-public-sector-services/future-of-infrastructure.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/ai-investment-strategy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/frontier-ai-challenges-enterprise-controls.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/top-10-business-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/digital-media-trends-consumption-habits-survey/2025.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/enterprise-ai-control-plane.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/ai-agents-human-workplace.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/leadership.html?icid=trending-topics_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/innovation.html?icid=trending-topics_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/finance-transformation.html?icid=trending-topics_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/government-public-sector-services/future-of-infrastructure.html?icid=future-of-infrastructure_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/government-public-sector-services/future-of-infrastructure/2026/infrastructure-convergence-government-planning-governance-investment.html?icid=future-of-infrastructure_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/government-public-sector-services/future-of-infrastructure/2026/infrastructure-financing-capital-fit.html?icid=future-of-infrastructure_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/government-public-sector-services/future-of-infrastructure/2026/infrastructure-delivery-permitting-procurement-coordination.html?icid=future-of-infrastructure_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/government-public-sector-services/future-of-infrastructure/2026/infrastructure-convergence-resilience-strategy.html?icid=future-of-infrastructure_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/government-public-sector-services/future-of-infrastructure/2026/ai-connected-infrastructure-operational-intelligence.html?icid=future-of-infrastructure_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=more-from-deloitte-insights_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/deloitte-insights-magazine.html?icid=more-from-deloitte-insights_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/business-strategy-growth.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/business-strategy-growth/data-governance.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/business-strategy-growth/chro-roles-and-responsibilities.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/future-of-workforce-planning.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/leadership/board-composition-skill-needs.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/finance-transformation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/economy/us-economic-forecast/united-states-outlook-analysis.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/ai-banking-chatbots-from-frustration-to-delight.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions/2026/crypto-smart-contracts-cre-fund-life-cycle.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/banking-frontier-ai-models.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/emerging-technologies.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/digital-infrastructure-strategy.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/digital-media-trends-consumption-habits-survey.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/tech-trends/2026/using-ai-in-cybersecurity.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/leadership/technology-for-sustainability.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/multimedia/videos.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/top-10-business-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/future-of-workforce-planning/democratized-workforce-planning.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/finance-transformation/pillar-two-tax-compliance-update.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/business-strategy-growth/4q-2025-cfo-signals-survey.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/emerging-technologies/ai-tokens-how-to-navigate-spend-dynamics.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/retail-distribution/reshaping-customer-loyalty-programs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/tech-trends.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/tech-trends/2026/physical-ai-humanoid-robots.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/tech-trends/2026/agentic-ai-strategy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/tech-trends/2026/ai-infrastructure-compute-strategy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions/2026/ai-native-products-institutional-banking.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions/2026/stablecoins-retail-payments.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions/2026/agentic-ai-life-insurers-coverage-gap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/human-ai-interaction-design.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/managing-disinformation-at-scale.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/decision-making-with-ai.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/gen-ai-inside-software.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/compute-power-ai.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/ai-agent-orchestration.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/tech-trends/2026/ai-future-it-function.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/tech-trends/2026/using-ai-in-cybersecurity.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/technology-management/tech-trends/2026/2026-technology-signals.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions/2026/private-capital-defined-contribution-plans.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions/2026/private-capital-retail-investor-funds.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions/2026/housing-shifts-rental-models-cre-owners.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/financial-services/financial-services-industry-predictions/2026/crypto-smart-contracts-cre-fund-life-cycle.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/ai-cultural-debt.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/orchestrating-for-agility.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/modernizing-corporate-functions.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/human-ai-interaction-design.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/creating-an-adaptable-workforce.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/topics/talent/human-capital-trends/2026/decisions-that-echo.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/ai-for-robots-drones.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/saas-ai-agents.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/new-supply-chain-tech.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/short-form-video-series.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/industry/technology/technology-media-and-telecom-predictions/2026/video-podcasts-reach.html?icid=explore-by-chapter_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/top-10-business-insights.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/global/en/insights/multimedia/podcasts.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=_click",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights.html?icid=dibottom_insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/deloitte-insights-magazine.html?icid=dibottom_deloitte-insights-magazine",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/top-10-business-insights.html?icid=dibottom_top-10-business-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=dibottom_weekly-update",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/about/about-deloitte-insights.html?icid=dibottom_about-deloitte-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-integrated-research.html?icid=dibottom_center-for-integrated-research",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/economics.html?icid=dibottom_economics",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/consumer-industry-center.html?icid=dibottom_consumer-industry-center",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-energy-industrials.html?icid=dibottom_center-energy-industrials",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-financial-services.html?icid=dibottom_center-for-financial-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-government-insights.html?icid=dibottom_center-for-government-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-health-solutions.html?icid=dibottom_center-for-health-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html?icid=dibottom_center-for-technology-media-telecommunications",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/about/governance/network-brand-alliances/about-the-network.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/legal/legal.html?icid=dibottom_legal",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/legal/privacy/privacy-index.html?icid=dibottom_privacy-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/legal/privacy/data-privacy-framework.html?icid=dibottom_data-privacy-framework",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=dibottom_join-deloitte-legal-information-for-job-seekers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/about/content/labor-condition-applications.html?icid=dibottom_labor-condition-applications",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html?icid=dibottom_do-not-sell-my-personal-information",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "global/en/insights.html",
+  "outputPathDefault": null,
+  "sidecar": "global/en/insights._meta.json",
+  "driverVersion": "1"
+}

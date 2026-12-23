@@ -1,0 +1,104 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ins-stories",
+  "title": "Insights lead stories",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "feature",
+      "class": "feature",
+      "description": "text left (258px), image right 480x300; stacked image-first on mobile"
+    },
+    {
+      "name": "pair",
+      "class": "pair",
+      "description": "two up, image 384px on top"
+    },
+    {
+      "name": "strip",
+      "class": "strip",
+      "description": "row of small cards (189px, image 135px) scrolling sideways, with a next control"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".ins-stories-list",
+      "description": "the stories; grid (pair) or scroll row (strip)"
+    },
+    {
+      "part": "item",
+      "selector": ".ins-stories-item",
+      "repeats": true,
+      "description": "one story"
+    },
+    {
+      "part": "link",
+      "selector": ".ins-stories-link",
+      "description": "card-as-link (EW6): the story's first link"
+    },
+    {
+      "part": "media",
+      "selector": ".ins-stories-media",
+      "description": "cover image"
+    },
+    {
+      "part": "title",
+      "selector": ".ins-stories-title",
+      "description": "22px weight 800 (18px 700 in strip), letter-spacing 0.5px"
+    },
+    {
+      "part": "desc",
+      "selector": ".ins-stories-desc",
+      "description": "Sabon italic 18/21.6"
+    },
+    {
+      "part": "type",
+      "selector": ".ins-stories-type",
+      "description": "content-type label, Adelle Sans 14px uppercase grey"
+    },
+    {
+      "part": "next",
+      "selector": ".ins-stories-next",
+      "description": "strip only: code-made scroll control (aria-label next), not authored"
+    }
+  ],
+  "properties": [
+    {
+      "name": "stories",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "one row per story, cells read by content",
+      "of": [
+        {
+          "name": "image",
+          "type": "image"
+        },
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true,
+          "description": "linked heading"
+        },
+        {
+          "name": "description",
+          "type": "richtext"
+        },
+        {
+          "name": "type",
+          "type": "text",
+          "description": "wholly bold paragraph, e.g. Article • 6-min read"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true,
+          "description": "first link in the story"
+        }
+      ]
+    }
+  ]
+}

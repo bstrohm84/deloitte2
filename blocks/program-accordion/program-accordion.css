@@ -1,0 +1,244 @@
+/* program-accordion — live accordion-v3 (standard, accessible green); closes the text column */
+.program-accordion-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 24px 72px;
+}
+
+.program-accordion-head {
+  position: relative;
+}
+
+.program-accordion-head:has(.is-expanded) {
+  box-shadow: 0 8px 5px -10px #53565a;
+}
+
+.program-accordion-button {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  width: 100%;
+  padding: 24px;
+  border-radius: 16px;
+  background: #e7f2d3;
+  color: #000;
+  text-align: left;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.1s;
+}
+
+.program-accordion-button.is-expanded {
+  background: #26890d;
+  color: #fff;
+}
+
+.program-accordion-title :is(h2, h3, h4, h5, h6, p) {
+  padding-right: 96px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.program-accordion-icon {
+  position: absolute;
+  top: 50%;
+  right: 30px;
+  width: 24px;
+  height: 24px;
+  transform: translateY(-50%);
+}
+
+.program-accordion-icon::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background: #000;
+  transform: translateY(-50%);
+}
+
+.program-accordion-icon::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 12px;
+  width: 2px;
+  height: 24px;
+  background: #000;
+  transform: translate(-50%);
+}
+
+.program-accordion-button.is-expanded .program-accordion-icon::before {
+  background: #fff;
+}
+
+.program-accordion-button.is-expanded .program-accordion-icon::after {
+  display: none;
+}
+
+.program-accordion-panel {
+  position: relative;
+  margin-top: 8px;
+  padding: 24px;
+  overflow: hidden;
+  border: 1px solid #e7e9e8;
+  border-radius: 16px;
+  background: #fff;
+  opacity: 1;
+  transition: cubic-bezier(0, 1, 1, 1) 0.35s opacity;
+}
+
+.program-accordion-panel.is-hidden {
+  height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+}
+
+.program-accordion-body {
+  margin-bottom: 40px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.program-accordion-body p {
+  margin-bottom: 16px;
+}
+
+.program-accordion-body ul {
+  padding: 0 0 0 52px;
+  list-style: disc;
+}
+
+.program-accordion-body li {
+  margin: 0 0 16px;
+  line-height: 24px;
+}
+
+.program-accordion-body li:last-child {
+  margin-bottom: 0;
+}
+
+@media (width >= 768px) {
+  .program-accordion-wrapper {
+    padding: 0 56px 144px;
+  }
+
+  .program-accordion-panel {
+    padding: 24px 32px;
+  }
+
+  .program-accordion-body {
+    margin-bottom: 80px;
+  }
+}
+
+/* variant numbered — the platform features list: numbered rows, the open row's picture on the
+   right (live list-image-v2 tabs) */
+.program-accordion.numbered {
+  position: relative;
+  counter-reset: feature;
+}
+
+.program-accordion.numbered .program-accordion-item {
+  margin-bottom: 24px;
+  counter-increment: feature;
+}
+
+.program-accordion.numbered .program-accordion-head:has(.is-expanded) {
+  box-shadow: none;
+}
+
+.program-accordion.numbered .program-accordion-button {
+  padding: 8px 0 8px 40px;
+  border-radius: 0;
+  background: none;
+  color: #000;
+}
+
+.program-accordion.numbered .program-accordion-button::before {
+  content: counter(feature);
+  position: absolute;
+  top: 8px;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+}
+
+.program-accordion.numbered .program-accordion-button.is-expanded {
+  border-left: 4px solid #26890d;
+}
+
+.program-accordion.numbered .program-accordion-title :is(h5, h4, h3, p) {
+  padding-right: 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.program-accordion.numbered .is-expanded .program-accordion-title :is(h5, h4, h3, p) {
+  font-weight: 600;
+}
+
+.program-accordion.numbered .program-accordion-icon {
+  display: none;
+}
+
+.program-accordion.numbered .program-accordion-panel {
+  position: static;
+  margin: 0;
+  padding: 8px 0 0 40px;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+}
+
+.program-accordion.numbered .program-accordion-panel.is-hidden {
+  display: none;
+}
+
+.program-accordion.numbered .program-accordion-body {
+  margin: 0;
+}
+
+.program-accordion.numbered .program-accordion-panel p:has(img) {
+  margin: 16px 0 0;
+  line-height: 0;
+}
+
+.program-accordion.numbered .program-accordion-panel img {
+  width: 100%;
+  height: auto;
+}
+
+@media (width >= 1024px) {
+  .program-accordion-wrapper:has(.program-accordion.numbered) {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px 0 269px;
+  }
+
+  .program-accordion.numbered {
+    width: 473px;
+    padding-top: 48px;
+  }
+
+  .program-accordion.numbered .program-accordion-panel p:has(img) {
+    position: absolute;
+    top: 48px;
+    left: 530px;
+    width: 600px;
+    margin: 0;
+  }
+}

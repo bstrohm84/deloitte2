@@ -1,0 +1,222 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-events-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-events-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2895,
+    "mode": "overlap"
+  },
+  "heightDelta": 58,
+  "differingPixels": 275570,
+  "pct": 6.61,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/us-en-events-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 10.43,
+  "textBoxes": 76,
+  "textPixels": 272102,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 13.9
+    },
+    {
+      "y0": 2500,
+      "y1": 2895,
+      "pct": 22.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 4.17,
+    "differingPixels": 178828,
+    "compared": {
+      "width": 1440,
+      "height": 2975,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1907,
+        "shift": -79,
+        "cumulative": -79
+      },
+      {
+        "y": 2657,
+        "shift": -1,
+        "cumulative": -80
+      },
+      {
+        "y": 2953,
+        "shift": 22,
+        "cumulative": -58
+      }
+    ],
+    "maxOffset": 80,
+    "totalShift": 102,
+    "insertedRows": 22,
+    "deletedRows": 80,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 15.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 13.9
+      },
+      {
+        "y0": 2500,
+        "y1": 2953,
+        "pct": 5.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-events-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 30,
+    "totalShift": 102,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 102px total — −79px at y=1907, −1px at y=2657, +22px at y=2953 (bound 30px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/events",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/events",
+      "source": "https://www.deloitte.com/us/en/events.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "058baec18367ace5",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "cefa9e6b2e278d71",
+      "instruments": "5014c7b0f991df80",
+      "page content": "219bbef0ef5abda5",
+      "shared code": "75d6b134435910fb",
+      "block static-band": "6ee749e6389519fa",
+      "block svc-feed": "db46cbd821705ff8",
+      "block svc-hero": "44616aa78ab00ce6"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 63,
+          "controls": 47,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.svc-feed-desc",
+            "path": "li.svc-feed-card.svc-feed-event > div.svc-feed-top > div.svc-feed-desc > p",
+            "text": "hear why now is not the time to wait, but the time for legal",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 1,
+          "textNodes": 66,
+          "controls": 46,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:31:24.561Z"
+  }
+}

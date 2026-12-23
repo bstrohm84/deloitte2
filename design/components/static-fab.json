@@ -1,0 +1,47 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-fab",
+  "title": "Static fab",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "panel",
+      "selector": ".static-fab-panel",
+      "description": "fixed quick-link stack, right edge"
+    },
+    {
+      "part": "button",
+      "selector": ".static-fab-button",
+      "description": "round 49px quick link, label expands on hover"
+    },
+    {
+      "part": "toggle",
+      "selector": ".static-fab-toggle",
+      "description": "round toggle under 1201px"
+    },
+    {
+      "part": "backdrop",
+      "selector": ".static-fab-backdrop",
+      "description": "dim overlay when expanded"
+    }
+  ],
+  "properties": [
+    {
+      "name": "links",
+      "type": "list",
+      "required": true,
+      "part": "button",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "description": "one quick link per paragraph; rfp in the href picks the RFP icon"
+        }
+      ]
+    }
+  ]
+}

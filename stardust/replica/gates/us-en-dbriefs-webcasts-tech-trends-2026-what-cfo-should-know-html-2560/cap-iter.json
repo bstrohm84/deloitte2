@@ -1,0 +1,483 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-18T23:06:23.860Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+      "http://localhost:8791/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+    "http://localhost:8791/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "div.cloudservice.generictracker > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer",
+      "isBody": false,
+      "leaves": 37,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1012,
+        "via": "max-width",
+        "selector": "div.no-padding.aem-GridColumn > div.cmp-video__container-content.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > div.position-relative",
+        "tier": 6,
+        "share": 0.27,
+        "section": 3,
+        "w1": 1012,
+        "maxWidth": "1012px"
+      },
+      {
+        "kind": "module",
+        "px": 450,
+        "via": "fixed",
+        "selector": "div.aem-GridColumn.aem-GridColumn--default--12 > div.position-relative > div.aem-Grid.aem-Grid--default--12 > div.aem-GridColumn.aem-GridColumn--default--6",
+        "tier": 8,
+        "share": 0.11,
+        "section": 3,
+        "w1": 450,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 450,
+        "via": "fixed",
+        "selector": "div.aem-GridColumn.aem-GridColumn--default--12 > div.position-relative > div.aem-Grid.aem-Grid--default--12 > div.aem-GridColumn.aem-GridColumn--default--6",
+        "tier": 8,
+        "share": 0.08,
+        "section": 3,
+        "w1": 450,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1012,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn",
+        "tier": 2,
+        "share": 0.08,
+        "section": 4,
+        "w1": 1012,
+        "maxWidth": "1012px"
+      },
+      {
+        "kind": "module",
+        "px": 252,
+        "via": "fixed",
+        "selector": "#link-list-v3-d0efde5d > div.cmp-link-list-v3__content > div > ul.cmp-link-list-v3__content__list",
+        "tier": 8,
+        "share": 0.05,
+        "section": 4,
+        "w1": 252,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 812,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn--default--none",
+        "tier": 2,
+        "share": 0.41,
+        "section": 5,
+        "w1": 812,
+        "maxWidth": "812px"
+      },
+      {
+        "kind": "module",
+        "px": 242,
+        "via": "fixed",
+        "selector": "div > div.cmp-text > p > b",
+        "tier": 8,
+        "share": 0.03,
+        "section": 5,
+        "w1": 242,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 538,
+        "via": "fixed",
+        "selector": "div > div.cmp-text > p > b",
+        "tier": 14,
+        "share": 0.11,
+        "section": 5,
+        "w1": 538,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1012,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.mt-15",
+        "tier": 2,
+        "share": 0.08,
+        "section": 6,
+        "w1": 1012,
+        "maxWidth": "1012px"
+      },
+      {
+        "kind": "module",
+        "px": 366,
+        "via": "fixed",
+        "selector": "div.cmp-link-list-v3__content > div > ul.cmp-link-list-v3__content__list > li",
+        "tier": 9,
+        "share": 0.03,
+        "section": 6,
+        "w1": 366,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "fixed",
+        "selector": "div > ul.cmp-link-list-v3__content__list > li > a",
+        "tier": 10,
+        "share": 0.03,
+        "section": 6,
+        "w1": 348,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "ul.cmp-link-list-v3__content__list > li > a > p",
+        "tier": 11,
+        "share": 0.03,
+        "section": 6,
+        "w1": 300,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.cmp-curated-nav--sibling",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.mt-8",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.event-details-header-banner.cmp-event-details",
+        "px": 1012,
+        "capSelector": "div.no-padding.aem-GridColumn > div.cmp-video__container-content.aem-Grid > div.aem-GridColumn.aem-GridColumn--default--12 > div.position-relative"
+      },
+      {
+        "index": 4,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn",
+        "px": 1012,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn"
+      },
+      {
+        "index": 5,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn--default--none",
+        "px": 812,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn--default--none"
+      },
+      {
+        "index": 6,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.mt-15",
+        "px": 1012,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.mt-15"
+      },
+      {
+        "index": 7,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.dcom-theme2-11",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1012,
+    "contentFrom": "module",
+    "maxCap": 1012,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 149
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 37,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1012,
+        "via": "max-width",
+        "selector": "#main > div.ev-banner > div.ev-banner__bg > div.ev-banner__inner",
+        "tier": 3,
+        "share": 0.27,
+        "section": 3,
+        "w1": 1012,
+        "maxWidth": "1012px"
+      },
+      {
+        "kind": "module",
+        "px": 450,
+        "via": "fixed",
+        "selector": "div.ev-banner__bg > div.ev-banner__inner > div.ev-banner__meta > div.ev-banner__col",
+        "tier": 5,
+        "share": 0.11,
+        "section": 3,
+        "w1": 450,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 450,
+        "via": "fixed",
+        "selector": "div.ev-banner__bg > div.ev-banner__inner > div.ev-banner__meta > div.ev-banner__col",
+        "tier": 5,
+        "share": 0.08,
+        "section": 3,
+        "w1": 450,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1012,
+        "via": "max-width",
+        "selector": "#main > div.ev-learn > div.ev-learn__inner",
+        "tier": 2,
+        "share": 0.08,
+        "section": 4,
+        "w1": 1012,
+        "maxWidth": "1012px"
+      },
+      {
+        "kind": "module",
+        "px": 276,
+        "via": "fixed",
+        "selector": "#main > div.ev-learn > div.ev-learn__inner > ul.ev-learn__list",
+        "tier": 3,
+        "share": 0.05,
+        "section": 4,
+        "w1": 276,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 812,
+        "via": "max-width",
+        "selector": "#main > div.ev-body",
+        "tier": 1,
+        "share": 0.41,
+        "section": 5,
+        "w1": 812,
+        "maxWidth": "812px"
+      },
+      {
+        "kind": "module",
+        "px": 242,
+        "via": "fixed",
+        "selector": "div.ev-body > div.ev-body__intro > p > b",
+        "tier": 4,
+        "share": 0.03,
+        "section": 5,
+        "w1": 242,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 538,
+        "via": "fixed",
+        "selector": "div.ev-body > div.ev-body__text > p > b",
+        "tier": 4,
+        "share": 0.11,
+        "section": 5,
+        "w1": 538,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1012,
+        "via": "max-width",
+        "selector": "#main > div.ev-resources",
+        "tier": 1,
+        "share": 0.08,
+        "section": 6,
+        "w1": 1012,
+        "maxWidth": "1012px"
+      },
+      {
+        "kind": "module",
+        "px": 366,
+        "via": "fixed",
+        "selector": "div.ev-icons > div.ev-icons__wrap > ul.ev-icons__list > li.ev-icons__item",
+        "tier": 5,
+        "share": 0.03,
+        "section": 6,
+        "w1": 366,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "fixed",
+        "selector": "div.ev-icons__wrap > ul.ev-icons__list > li.ev-icons__item > a",
+        "tier": 6,
+        "share": 0.03,
+        "section": 6,
+        "w1": 348,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 300,
+        "via": "fixed",
+        "selector": "ul.ev-icons__list > li.ev-icons__item > a > p.ev-icons__label",
+        "tier": 7,
+        "share": 0.03,
+        "section": 6,
+        "w1": 300,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > div.ev-sticky",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#main > div.ev-hero",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#main > div.ev-spacer",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#main > div.ev-banner",
+        "px": 1012,
+        "capSelector": "#main > div.ev-banner > div.ev-banner__bg > div.ev-banner__inner"
+      },
+      {
+        "index": 4,
+        "selector": "#main > div.ev-learn",
+        "px": 1012,
+        "capSelector": "#main > div.ev-learn > div.ev-learn__inner"
+      },
+      {
+        "index": 5,
+        "selector": "#main > div.ev-body",
+        "px": 812,
+        "capSelector": "#main > div.ev-body"
+      },
+      {
+        "index": 6,
+        "selector": "#main > div.ev-resources",
+        "px": 1012,
+        "capSelector": "#main > div.ev-resources"
+      },
+      {
+        "index": 7,
+        "selector": "#main > div.ev-related",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1012,
+    "contentFrom": "module",
+    "maxCap": 1012,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 78
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1012px = build 1012px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/8",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/8",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/8",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/8",
+        "detail": "1012px = 1012px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/8",
+        "detail": "1012px = 1012px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 6/8",
+        "detail": "812px = 812px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 7/8",
+        "detail": "1012px = 1012px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 8/8",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-2560/cap-iter.json"
+}

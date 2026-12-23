@@ -1,0 +1,37 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-links",
+  "title": "Static links",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "body",
+      "selector": ".static-links-body",
+      "description": "green left-border link list"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": false,
+      "part": "body"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "required": true,
+      "part": "body",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

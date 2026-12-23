@@ -1,0 +1,30 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-band",
+  "title": "Static band",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".static-band-inner",
+      "description": "pale green page-end band"
+    },
+    {
+      "part": "content",
+      "selector": ".static-band-content",
+      "description": "optional band content"
+    }
+  ],
+  "properties": [
+    {
+      "name": "content",
+      "type": "richtext",
+      "required": false,
+      "part": "content"
+    }
+  ]
+}

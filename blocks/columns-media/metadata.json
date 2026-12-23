@@ -1,0 +1,84 @@
+{
+  "variantName": "columns-media",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Two-column media/text layout: heading, paragraphs, CTA beside an image or video poster with a play button. Panel options box the block in a background panel; image-left options force the media to the left.",
+  "contentPattern": "One or more rows, each with a media cell (picture, or picture plus a video link) and a text cell (heading, paragraphs, lists, CTA). A video link (mp4/YouTube/Vimeo/Brightcove) in the media cell becomes a play overlay link.",
+  "options": [
+    {
+      "class": "image-left-panel",
+      "label": "Image Left Panel"
+    },
+    {
+      "class": "image-left-panel-cyan",
+      "label": "Image Left Panel Cyan"
+    },
+    {
+      "class": "image-dark",
+      "label": "Image Dark"
+    },
+    {
+      "class": "cyan",
+      "label": "Cyan"
+    },
+    {
+      "class": "image-left",
+      "label": "Image Left"
+    },
+    {
+      "class": "image-left-2",
+      "label": "Image Left 2"
+    },
+    {
+      "class": "image-left-panel-light",
+      "label": "Image Left Panel Light"
+    },
+    {
+      "class": "panel",
+      "label": "Panel"
+    },
+    {
+      "class": "panel-2",
+      "label": "Panel 2"
+    },
+    {
+      "class": "cyan-grey",
+      "label": "Cyan Grey"
+    },
+    {
+      "class": "image-left-panel-cyan-light",
+      "label": "Image Left Panel Cyan Light"
+    },
+    {
+      "class": "image-left-4",
+      "label": "Image Left 4"
+    },
+    {
+      "class": "image-left-3",
+      "label": "Image Left 3"
+    }
+  ],
+  "memberVariantIds": [
+    "v_093055e88bac",
+    "v_3f60339b684c",
+    "v_e2f4479260f5",
+    "v_7150df4d8911",
+    "v_5dba05d03edb",
+    "v_10113d5172ca",
+    "v_44a6051a7077",
+    "v_6257ea9d3dda",
+    "v_8239f630315d",
+    "v_b8b4ef9a1915",
+    "v_05295fa662c1",
+    "v_50bccb946e2d",
+    "v_6df9c8303ea2",
+    "v_80d9b1b80588",
+    "v_8ae4cefc88c3",
+    "v_9e45f7185bcd",
+    "v_de05d19bf02f",
+    "v_f0315b867751",
+    "v_f922665ceaee"
+  ],
+  "usage": "Landing, alliance and service pages: promo split sections with an image or video.",
+  "reuseGuidance": "Reuse columns-media for the same pattern on new pages; add a new option class rather than forking when only colour or alignment differs."
+}

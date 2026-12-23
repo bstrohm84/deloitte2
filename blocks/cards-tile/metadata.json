@@ -1,0 +1,46 @@
+{
+  "variantName": "cards-tile",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Image tiles in a 3-column grid with rounded corners; caption band (dark/teal/green/cyan by option) below the image; overlay puts the caption on the image in a 4-column grid of portraits.",
+  "contentPattern": "One row per tile. Cells: picture-only cell and a body cell (heading or text, optional description, link). The tile links to its first link; a link wrapping only the image is moved to the caption.",
+  "options": [
+    {
+      "class": "teal",
+      "label": "Teal"
+    },
+    {
+      "class": "green",
+      "label": "Green"
+    },
+    {
+      "class": "cyan",
+      "label": "Cyan"
+    },
+    {
+      "class": "image",
+      "label": "Image"
+    },
+    {
+      "class": "overlay",
+      "label": "Overlay"
+    },
+    {
+      "class": "cyan-2",
+      "label": "Cyan 2"
+    }
+  ],
+  "memberVariantIds": [
+    "v_98b799d43f82",
+    "v_3a068508f8d7",
+    "v_02846c29ab58",
+    "v_5e1d40f052fc",
+    "v_6ed65888d0d0",
+    "v_9602b76fbadc",
+    "v_109a02739cc7",
+    "v_4d69e4b498c6",
+    "v_e077f7c0de9f"
+  ],
+  "usage": "News and service tiles (Digital workplace, HR strategy...), people/story portrait tiles.",
+  "reuseGuidance": "Reuse cards-tile for the same pattern on new pages; add an option class (see options) rather than forking. Structural CSS only; visual styling is applied by the design pass."
+}

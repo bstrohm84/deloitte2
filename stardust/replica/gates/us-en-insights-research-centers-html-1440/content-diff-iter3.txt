@@ -1,0 +1,22 @@
+
+Content diff @ 1440px (profile "generic", roots: .bodyresponsivegridcontainer, header, footer)
+source side: the live snapshot stardust/replica/gates/us-en-insights-research-centers-html-1440/live-snapshot.json (frozen 2026-12-18T23:52:36.883Z) — no live navigation
+root ".bodyresponsivegridcontainer"
+  source: 26 text nodes — 8 headings, 0 eyebrows, 2 CTAs, 16 body; 15 img
+  build: 26 text nodes — 8 headings, 0 eyebrows, 2 CTAs, 16 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 26 / build 26
+  attributes (placeholder/aria-label/title): source 11 / build 11; icons: source 21 / build 21
+root "header"
+  source: 188 text nodes — 23 headings, 30 eyebrows, 108 CTAs, 27 body; 17 img
+  build: 188 text nodes — 23 headings, 30 eyebrows, 108 CTAs, 27 body; 14 img
+  editable texts (outermost h*/p/ul/ol): source 30 / build 30
+  attributes (placeholder/aria-label/title): source 25 / build 25; icons: source 21 / build 21
+root "footer"
+  source: 29 text nodes — 2 headings, 0 eyebrows, 23 CTAs, 4 body; 3 img
+  build: 29 text nodes — 2 headings, 0 eyebrows, 23 CTAs, 4 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 5 / build 5; icons: source 6 / build 6
+
+Findings: 1 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 1
+  🟠 FONT FORK [header]: 20 matched line(s) render a DIFFERENT face: heading "For You": source Adelle Sans Condensed→sys vs build Adelle Sans Condensed→sys (-18%); heading "2026 Global Human Capital Tr": source Adelle Sans Condensed→sys vs build Adelle Sans Condensed→sys (-18%); heading "Tech Trends 2026": source Adelle Sans Condensed→sys vs build Adelle Sans Condensed→sys (-18%); heading "2026 Industry outlooks": source Adelle Sans Condensed→sys vs build Adelle Sans Condensed→sys (-18%); heading "TMT Predictions 2026": source Adelle Sans Condensed→sys vs build Adelle Sans Condensed→sys (-18%); heading "About Deloitte Insights": source Adelle Sans Condensed→sys vs build Adelle Sans Condensed→sys (-18%); heading "Deloitte Insights Magazine, ": source Adelle Sans Condensed→sys vs build Adelle Sans Condensed→sys (-18%); heading "Dbriefs": source Adelle Sans Condensed→sys vs build Adelle Sans Condensed→sys (-18%) (+12 more). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.

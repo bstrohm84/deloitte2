@@ -1,0 +1,161 @@
+/* event details header banner (live event-details-header-banner) */
+.ev-banner {
+  position: relative;
+}
+
+.ev-banner .ev-banner-inner {
+  display: flow-root;
+  position: relative;
+  box-sizing: border-box;
+  max-width: 1012px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.ev-banner .ev-banner-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin-right: 16px;
+  padding: 8px;
+  border-radius: 0 0 4px 4px;
+  background: #bbbcbc;
+}
+
+.ev-banner .ev-banner-badge p {
+  line-height: 24px;
+}
+
+.ev-banner .ev-banner-meta {
+  margin-top: 80px;
+}
+
+.ev-banner .ev-banner-col {
+  box-sizing: border-box;
+  padding-bottom: 24px;
+}
+
+.ev-banner .ev-banner-kind p {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+}
+
+.ev-banner .ev-banner-sub {
+  margin-top: -4px;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.ev-banner .ev-banner-sub p {
+  display: block;
+}
+
+.ev-banner .ev-banner-date {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  text-align: left;
+}
+
+.ev-banner .ev-banner-day :is(h2, h3, h4, h5, h6) {
+  font-size: 30px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.ev-banner .ev-banner-day strong {
+  font-weight: 600;
+}
+
+.ev-banner .ev-banner-rule {
+  border-top: 1px solid #75787b;
+}
+
+.ev-banner .ev-banner-time p {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.ev-banner .ev-banner-title h1 {
+  margin-bottom: 32px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.ev-banner .ev-banner-title p,
+.ev-banner .ev-banner-text p {
+  margin-bottom: 16px;
+  line-height: 24px;
+}
+
+.ev-banner .ev-banner-cta {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 80px;
+}
+
+.ev-banner .ev-banner-cta .icon-external-link {
+  font-size: 16px;
+}
+
+.ev-banner .ev-banner-cta a.button {
+  padding: 8px 24px;
+}
+
+@media (width >= 376px) {
+  .ev-banner .ev-banner-cta a.button {
+    padding: 8px 40px;
+  }
+}
+
+@media (width >= 768px) {
+  .ev-banner .ev-banner-inner {
+    padding: 0 56px;
+  }
+
+  .ev-banner .ev-banner-badge {
+    margin-right: 56px;
+  }
+
+  .ev-banner .ev-banner-meta {
+    display: flex;
+    margin-top: 64px;
+  }
+
+  .ev-banner .ev-banner-col {
+    width: 50%;
+  }
+
+  .ev-banner .ev-banner-sub p {
+    display: inline;
+  }
+
+  .ev-banner .ev-banner-sub p + p::before {
+    content: ' | ';
+  }
+
+  .ev-banner .ev-banner-date {
+    margin-left: auto;
+    text-align: right;
+  }
+
+  .ev-banner .ev-banner-day :is(h2, h3, h4, h5, h6) {
+    font-size: 36px;
+  }
+
+  .ev-banner .ev-banner-title h1 {
+    font-size: 40px;
+  }
+}
+
+.ev-banner .ev-banner-cta a.button:hover {
+  border-color: var(--c-blue-hover);
+  background: var(--c-blue-hover);
+}
+
+/* variant teal — live dcom-theme3-8 event banner (events pages) */
+.ev-banner.teal {
+  background: #9dd4cf;
+}

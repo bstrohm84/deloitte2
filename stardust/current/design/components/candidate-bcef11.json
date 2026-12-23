@@ -1,0 +1,29 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-bcef11",
+  "title": "promo",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "description",
+      "type": "richtext"
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "required": true
+    }
+  ]
+}

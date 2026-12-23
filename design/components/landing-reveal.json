@@ -1,0 +1,62 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "landing-reveal",
+  "title": "Landing reveal",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "intro",
+      "selector": ".landing-reveal-intro",
+      "description": "eyebrow, title, text"
+    },
+    {
+      "part": "card",
+      "selector": ".landing-reveal-card",
+      "description": "linked story card: title, link label, picture",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "part": "intro"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "intro"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "intro"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "part": "card",
+      "of": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        },
+        {
+          "name": "image",
+          "type": "image"
+        }
+      ]
+    }
+  ]
+}

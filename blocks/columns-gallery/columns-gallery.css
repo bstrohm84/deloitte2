@@ -1,0 +1,74 @@
+/* columns-gallery: photo collage strip (source cmp-photo-collage--layout-3a) */
+.columns-gallery-wrapper {
+  box-sizing: border-box;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.columns-gallery {
+  color: var(--c-black);
+}
+
+.columns-gallery .columns-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr);
+  aspect-ratio: 327 / 164;
+}
+
+.columns-gallery .columns-gallery-item {
+  box-sizing: border-box;
+  min-height: 0;
+  padding: 0 8px 8px 0;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.columns-gallery .columns-gallery-item picture,
+.columns-gallery .columns-gallery-item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (width >= 768px) {
+  .columns-gallery .columns-gallery-grid {
+    aspect-ratio: 1328 / 498;
+  }
+
+  /* three images: the first takes half the row */
+  .columns-gallery.columns-gallery-3-cols .columns-gallery-grid {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  .columns-gallery .columns-gallery-item:last-child {
+    padding-right: 0;
+  }
+}
+
+/* scroll-linked entrance (source: tiles slide in by 30% of their size, 0.05s linear smoothing).
+   Only applied once JS has initialised `columns-gallery-motion`; tiles are static without it. */
+.columns-gallery.columns-gallery-motion .columns-gallery-item {
+  transition: transform 0.05s linear;
+}
+
+.columns-gallery.columns-gallery-motion .columns-gallery-item:nth-child(3n + 1) {
+  transform: translateX(calc(-30% * var(--columns-gallery-rest, 0)));
+}
+
+.columns-gallery.columns-gallery-motion .columns-gallery-item:nth-child(3n + 2) {
+  transform: translateY(calc(30% * var(--columns-gallery-rest, 0)));
+}
+
+.columns-gallery.columns-gallery-motion .columns-gallery-item:nth-child(3n) {
+  transform: translateX(calc(30% * var(--columns-gallery-rest, 0)));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .columns-gallery.columns-gallery-motion .columns-gallery-item:nth-child(n) {
+    transform: none;
+    transition: none;
+  }
+}

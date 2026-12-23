@@ -1,0 +1,93 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "promo-cards",
+  "title": "Promo cards",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "spaced",
+      "class": "spaced",
+      "description": "headless set keeps the 64px empty header"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".promo-cards-title",
+      "description": "band title"
+    },
+    {
+      "part": "card",
+      "selector": ".promo-card",
+      "repeats": true,
+      "description": "card-as-link"
+    },
+    {
+      "part": "brand",
+      "selector": ".promo-card-brand",
+      "description": "optional brand logo"
+    },
+    {
+      "part": "meta",
+      "selector": ".promo-card-meta",
+      "description": "type | read time"
+    },
+    {
+      "part": "image",
+      "selector": ".promo-card-image",
+      "description": "card picture + optional tag"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "brand",
+          "type": "image"
+        },
+        {
+          "name": "heading",
+          "type": "link",
+          "required": true,
+          "description": "heading holding the card link"
+        },
+        {
+          "name": "description",
+          "type": "text"
+        },
+        {
+          "name": "type",
+          "type": "text"
+        },
+        {
+          "name": "read-time",
+          "type": "text"
+        },
+        {
+          "name": "tag-icon",
+          "type": "image"
+        },
+        {
+          "name": "tag",
+          "type": "text"
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

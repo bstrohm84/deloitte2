@@ -1,0 +1,67 @@
+{
+  "version": "2025.10",
+  "sets": {
+    "base": {
+      "sources": [
+        {
+          "$ref": "tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "media": {
+      "contexts": {
+        "base": [],
+        "width-768px": [
+          {
+            "gutter": {
+              "$type": "dimension",
+              "$value": {
+                "value": 56,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--gutter"
+                }
+              }
+            },
+            "bar": {
+              "h": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 48,
+                  "unit": "px"
+                }
+              },
+              "gap": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 80,
+                  "unit": "px"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "default": "base",
+      "$extensions": {
+        "com.stardust": {
+          "conditions": {
+            "width-768px": "@media (width >= 768px)"
+          }
+        }
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/base"
+    },
+    {
+      "$ref": "#/modifiers/media"
+    }
+  ]
+}

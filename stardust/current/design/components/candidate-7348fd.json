@@ -1,0 +1,16 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-7348fd",
+  "title": "feedbackbanner",
+  "properties": [
+    {
+      "name": "prompt",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "link",
+      "type": "link"
+    }
+  ]
+}

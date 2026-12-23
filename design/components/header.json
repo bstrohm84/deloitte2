@@ -1,0 +1,117 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".site-header-bar",
+      "description": "black 48px bar: logo, nav, actions"
+    },
+    {
+      "part": "logo",
+      "selector": ".site-header-logo",
+      "description": "brand link with the Deloitte logo"
+    },
+    {
+      "part": "nav-item",
+      "selector": ".site-header-nav-item",
+      "repeats": true,
+      "description": "top-level menu trigger"
+    },
+    {
+      "part": "mega",
+      "selector": ".mega",
+      "repeats": true,
+      "description": "click-opened panel: tabs + link sections + feature card"
+    },
+    {
+      "part": "drawer",
+      "selector": ".site-header-drawer",
+      "description": "mobile drawer, one level at a time"
+    },
+    {
+      "part": "search",
+      "selector": ".site-header-search",
+      "description": "search trigger + overlay form"
+    },
+    {
+      "part": "selector",
+      "selector": ".site-selector",
+      "description": "site selector dialog with location filter"
+    },
+    {
+      "part": "actions",
+      "selector": ".site-header-actions",
+      "description": "search, locale, connect, My Deloitte, burger"
+    }
+  ],
+  "properties": [
+    {
+      "name": "logo",
+      "type": "image",
+      "required": true,
+      "part": "logo",
+      "description": "brand section: linked logo image"
+    },
+    {
+      "name": "nav",
+      "type": "list",
+      "required": true,
+      "part": "nav-item",
+      "description": "nested list: top item > tab > link > sub-link",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "search-link",
+      "type": "link",
+      "part": "search",
+      "description": "tools section: search results page link (label = button text)"
+    },
+    {
+      "name": "search-placeholder",
+      "type": "text",
+      "part": "search"
+    },
+    {
+      "name": "connect-link",
+      "type": "link",
+      "part": "actions"
+    },
+    {
+      "name": "login-link",
+      "type": "link",
+      "part": "actions"
+    },
+    {
+      "name": "locations",
+      "type": "list",
+      "part": "selector",
+      "description": "selector section: label, title, info, current list, location list",
+      "of": [
+        {
+          "name": "location",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "feature",
+      "type": "richtext",
+      "part": "mega",
+      "description": "features section: heading naming a top item, picture, link, type line"
+    }
+  ]
+}

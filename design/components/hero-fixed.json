@@ -1,0 +1,76 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero-fixed",
+  "title": "Hero fixed",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "non-visible",
+      "class": "non-visible"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".hero-fixed-media",
+      "description": "fixed full-viewport background layer"
+    },
+    {
+      "part": "image-lg",
+      "selector": ".hero-fixed-image-lg",
+      "description": "desktop picture (>= 1024px)"
+    },
+    {
+      "part": "image-sm",
+      "selector": ".hero-fixed-image-sm",
+      "description": "mobile picture"
+    },
+    {
+      "part": "title",
+      "selector": ".hero-fixed-title",
+      "description": "the page h1"
+    },
+    {
+      "part": "lede",
+      "selector": ".hero-fixed-lede",
+      "description": "lede paragraph"
+    },
+    {
+      "part": "actions",
+      "selector": ".hero-fixed-actions",
+      "description": "primary CTA"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "image-lg"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "part": "image-sm"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "lede",
+      "type": "richtext",
+      "part": "lede"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "actions",
+      "description": "bold link = filled button"
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/us-en-services-html-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/us-en-services-html-1440/live-snapshot.json (frozen 2026-12-18T22:24:49.475Z) — no live navigation; proto-full.png = stardust/replica/gates/us-en-services-html-1440/baseline.png
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 23 images, build renders 7. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+  • CONTENT GAP: source 31 headings / 8 content-boxes / main 3064px vs build 23 / 4 / 3064px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3064,
+  "textLen": 4792,
+  "images": [
+   {
+    "src": "deloitte.svg",
+    "natural": "300x56",
+    "rendered": "86x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "deloitte-print.png",
+    "natural": "182x34",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "200x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "2.2_Deloitte_Logo.png",
+    "natural": "200x41",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=5991292&tm=gtm002&Ver=2&mid=8a67b142-efd7-4edb-ba42-9a4df34375f7&bo=1&sid=8971dc80fb2411f1b0aea521e0d459f8&vid=89729e90fb2411f184f8a3e3022e533c&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=1440&sh=900&sc=24&tl=Our%20services%20%7C%20Deloitte%20US&p=https%3A%2F%2Fwww.deloitte.com%2Fus%2Fen%2Fservices.html&r=&lt=479&evt=pageLoad&sv=2&cdb=AQER&rn=646928",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=211036876&Ver=2&mid=80b322c0-a1ea-4e9f-a70c-5924f07e330e&bo=1&sid=8971dc80fb2411f1b0aea521e0d459f8&vid=89729e90fb2411f184f8a3e3022e533c&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=1440&sh=900&sc=24&tl=Our%20services%20%7C%20Deloitte%20US&p=https%3A%2F%2Fwww.deloitte.com%2Fus%2Fen%2Fservices.html&r=&lt=479&evt=pageLoad&sv=2&cdb=AQER&rn=27127",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "?adv=13ig8ev&ct=0:5psd7sl&fmt=3",
+    "natural": "1x1",
+    "rendered": "1x1",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Our services",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Explore our services",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI & Engineering",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Assurance",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Audit",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Business Process Solutions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Customer",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cyber",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Private",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Direct Tax",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Enterprise Performance",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Finance Transformation",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Global Employer Services",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Human Capital",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Indirect Tax",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Legal Business Services",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Operate US",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Regulatory, Risk & Forensic",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Strategy & Transactions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Tax Transformation Consulting",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "2026 Global Tax Policy Survey",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bringing AI to the forefront of ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Investing in a more authentic cu",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Taking flight as a more cyber-re",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The last mile to a sustainable f",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A blue-sky approach to separatio",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "A tale of data-driven turnaround",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI and a proactive path to (proj",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How else we can help",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Industries",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Alliances",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-container__row",
+    "width": 1056,
+    "left": 192
+   },
+   {
+    "sel": "cmp-title",
+    "width": 1328,
+    "left": 56
+   },
+   {
+    "sel": "aem-Grid",
+    "width": 1328,
+    "left": 56
+   },
+   {
+    "sel": "aem-Grid",
+    "width": 1328,
+    "left": 56
+   },
+   {
+    "sel": "aem-Grid",
+    "width": 1328,
+    "left": 56
+   },
+   {
+    "sel": "aem-Grid",
+    "width": 1328,
+    "left": 56
+   },
+   {
+    "sel": "aem-Grid",
+    "width": 1328,
+    "left": 56
+   },
+   {
+    "sel": "aem-Grid",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3064,
+  "textLen": 4792,
+  "images": [
+   {
+    "src": "deloitte.svg",
+    "natural": "300x56",
+    "rendered": "86x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "200x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "natural": "1x1",
+    "rendered": "1x1",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Our services",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Explore our services",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AI & Engineering",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Assurance",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Audit",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Business Process Solutions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Customer",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cyber",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte Private",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Direct Tax",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Enterprise Performance",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Finance Transformation",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Global Employer Services",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Human Capital",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Indirect Tax",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Legal Business Services",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Operate US",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Regulatory, Risk & Forensic",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Strategy & Transactions",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Tax Transformation Consulting",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "How else we can help",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "40px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Industries",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Alliances",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "page-hero__row",
+    "width": 1056,
+    "left": 192
+   },
+   {
+    "sel": "svc-list__head",
+    "width": 1328,
+    "left": 56
+   },
+   {
+    "sel": "svc-list__grid",
+    "width": 1328,
+    "left": 56
+   },
+   {
+    "sel": "help-band",
+    "width": 1440,
+    "left": 0
+   }
+  ]
+ }
+}

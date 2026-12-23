@@ -1,0 +1,86 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "off-hero",
+  "title": "Office locator hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".off-hero-media",
+      "description": "authored pictures (hidden); their URLs paint the art-directed background"
+    },
+    {
+      "part": "intro",
+      "selector": ".off-hero-intro",
+      "description": "h1 + intro paragraph, 7/12 columns from 768px"
+    },
+    {
+      "part": "stats",
+      "selector": ".off-hero-stats",
+      "description": "region numbers: row with dividers from 1024px, stacked and ruled below"
+    },
+    {
+      "part": "stat",
+      "selector": ".off-hero-stat",
+      "repeats": true
+    },
+    {
+      "part": "primary",
+      "selector": ".off-hero-primary",
+      "description": "grey 'Primary offices' box with two generated empty slides; shown under 768px"
+    }
+  ],
+  "properties": [
+    {
+      "name": "images",
+      "type": "list",
+      "part": "media",
+      "description": "1-3 pictures: all widths | desktop + mobile | desktop + tablet + mobile",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "intro"
+    },
+    {
+      "name": "intro",
+      "type": "richtext",
+      "part": "intro"
+    },
+    {
+      "name": "stats",
+      "type": "list",
+      "part": "stat",
+      "of": [
+        {
+          "name": "number",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "primary-title",
+      "type": "text",
+      "part": "primary",
+      "description": "heading alone in its row"
+    }
+  ]
+}

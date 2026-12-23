@@ -1,0 +1,49 @@
+{
+  "variantName": "cards-contact",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Contact / leader cards: round headshot beside name, role, optional bio, email and phone links with icons, and round social icons. Grid by default; slider and carousel page horizontally with a progress bar, counter and prev/next arrows (carousel puts an optional title column on the left).",
+  "contentPattern": "Optional first row with one text-only cell = block title. Then one row per person: cell 1 = photo, cell 2 = name (heading, optionally linked), role, bio, mailto: link, tel: link, social profile links (LinkedIn, X ...).",
+  "options": [
+    {
+      "class": "slider",
+      "label": "Slider"
+    },
+    {
+      "class": "dark-light",
+      "label": "Dark Light"
+    },
+    {
+      "class": "dark",
+      "label": "Dark"
+    },
+    {
+      "class": "alt",
+      "label": "Alt"
+    },
+    {
+      "class": "dark-2",
+      "label": "Dark 2"
+    },
+    {
+      "class": "carousel",
+      "label": "Carousel"
+    }
+  ],
+  "memberVariantIds": [
+    "v_43842bcacc0f",
+    "v_468759c73536",
+    "v_b3a21bb80f76",
+    "v_96dd84f10d24",
+    "v_cd822b959683",
+    "v_b3346a445aaa",
+    "v_2e929ca3f28f",
+    "v_7f2fdd04e453",
+    "v_23bd519aeab2",
+    "v_789516542293",
+    "v_9fc194704e0e",
+    "v_b04201cf2149"
+  ],
+  "usage": "\"Get in touch\" and \"Connect with our leaders\" sections on service, alliance and landing pages.",
+  "reuseGuidance": "Reuse for any people/contact listing. Choose slider or carousel when there are more than three people."
+}

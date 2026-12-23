@@ -1,0 +1,130 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "off-country",
+  "title": "Office locator country",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".off-country-title",
+      "description": "country h3 with the location count in em"
+    },
+    {
+      "part": "info",
+      "selector": ".off-country-info",
+      "description": "language / about / contact links with icons, then social icons"
+    },
+    {
+      "part": "lead",
+      "selector": ".off-country-lead"
+    },
+    {
+      "part": "subtitle",
+      "selector": ".off-country-subtitle",
+      "repeats": true,
+      "description": "city group heading (empty and aria-hidden when not authored)"
+    },
+    {
+      "part": "offices",
+      "selector": ".off-country-offices",
+      "repeats": true,
+      "description": "1 / 2 / 3 column grid of office cards"
+    },
+    {
+      "part": "office",
+      "selector": ".off-country-office",
+      "repeats": true,
+      "description": "green left rule; name, address, phone, map + details links"
+    }
+  ],
+  "properties": [
+    {
+      "name": "region",
+      "type": "select",
+      "options": [
+        "africa",
+        "asia",
+        "europe",
+        "northamerica",
+        "oceania",
+        "southamerica",
+        "australia"
+      ],
+      "description": "block variant the off-filter tabs filter on"
+    },
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "title",
+      "description": "h3 country name + <em> count"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "part": "info",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "type": "list",
+      "part": "info",
+      "description": "link text is the accessible name; shown as an icon",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "lead",
+      "type": "text",
+      "part": "lead"
+    },
+    {
+      "name": "groups",
+      "type": "list",
+      "part": "offices",
+      "of": [
+        {
+          "name": "subtitle",
+          "type": "text"
+        },
+        {
+          "name": "offices",
+          "type": "list",
+          "of": [
+            {
+              "name": "name",
+              "type": "link",
+              "required": true
+            },
+            {
+              "name": "address",
+              "type": "richtext"
+            },
+            {
+              "name": "phone",
+              "type": "richtext"
+            },
+            {
+              "name": "links",
+              "type": "richtext",
+              "description": "View map + Office details links"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

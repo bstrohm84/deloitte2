@@ -1,0 +1,55 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "svc-feed",
+  "title": "Listing feed",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "svc-feed-events",
+      "class": "svc-feed-events"
+    },
+    {
+      "name": "svc-feed-stories",
+      "class": "svc-feed-stories"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".svc-feed-head",
+      "description": "optional feed title above the tab bar"
+    },
+    {
+      "part": "bar",
+      "selector": ".svc-feed-bar",
+      "description": "filter tab bar (tabs from 1024px, the active tab alone below)"
+    },
+    {
+      "part": "tab",
+      "selector": ".svc-feed-tab",
+      "description": "one tab; count badge in .svc-feed-count"
+    },
+    {
+      "part": "band",
+      "selector": ".svc-feed-band",
+      "description": "grey card band"
+    },
+    {
+      "part": "card",
+      "selector": ".svc-feed-card",
+      "description": "event card or story card-as-link"
+    },
+    {
+      "part": "date",
+      "selector": ".svc-feed-date",
+      "description": "event date badge over the image"
+    },
+    {
+      "part": "more",
+      "selector": ".svc-feed-more",
+      "description": "\"Show more\" control"
+    }
+  ]
+}

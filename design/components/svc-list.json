@@ -1,0 +1,100 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "svc-list",
+  "title": "Services list",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "banded",
+      "class": "banded"
+    },
+    {
+      "name": "three-up",
+      "class": "three-up"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".svc-list-head",
+      "description": "centred section title"
+    },
+    {
+      "part": "intro",
+      "selector": ".svc-list-intro",
+      "description": "centred intro paragraph"
+    },
+    {
+      "part": "grid",
+      "selector": ".svc-list-grid",
+      "description": "1 / 2 / 4 column card grid"
+    },
+    {
+      "part": "card",
+      "selector": ".svc-card",
+      "repeats": true,
+      "description": "card-as-link with a green left bar"
+    },
+    {
+      "part": "card-title",
+      "selector": ".svc-card-title"
+    },
+    {
+      "part": "card-desc",
+      "selector": ".svc-card-desc",
+      "description": "clamped to 7 lines from 768px"
+    },
+    {
+      "part": "card-more",
+      "selector": ".svc-card-more",
+      "description": "link label + arrow (external: new-window glyph)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "head"
+    },
+    {
+      "name": "intro",
+      "type": "richtext",
+      "part": "intro"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true,
+          "description": "paragraph holding the card link (label shown as the affordance)"
+        },
+        {
+          "name": "variant",
+          "type": "select",
+          "options": [
+            "green",
+            "plain"
+          ],
+          "default": "green",
+          "description": "plain drops the green left bar"
+        }
+      ]
+    }
+  ]
+}

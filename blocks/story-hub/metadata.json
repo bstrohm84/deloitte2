@@ -1,0 +1,13 @@
+{
+  "variantName": "story-hub",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Client stories hub: a dark intro banner (eyebrow title, subtitle, short text, play button for an intro video), a sticky category bar that filters the stories, then a dense three-column mosaic of square image tiles with the story title and teaser overlaid on a dark gradient; each tile links to its story.",
+  "contentPattern": "Row 1: intro (heading, paragraphs, optional background picture, optional video link - mp4/webm, YouTube or Vimeo - which becomes the play button). A row holding only a list (with an optional label paragraph) is the category bar; a first entry starting with All shows every tile. Every other row is a tile: picture | linked heading and teaser text | optional comma-separated categories (without it the tile text is matched).",
+  "options": [],
+  "memberVariantIds": [
+    "v_014a884320a4-1"
+  ],
+  "usage": "Client stories and successes hub page (story-hub template).",
+  "reuseGuidance": "Use story-hub for a filterable mosaic of story tiles with an intro banner. The catalog notes this page could also be cut into separate sections (intro banner, sticky in-page nav, tile mosaic); for a plain grid of linked cards use cards-tile or cards-teaser."
+}

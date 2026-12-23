@@ -1,0 +1,54 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ev-inpage",
+  "title": "Ev inpage",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "ev-inpage-has-links",
+      "class": "ev-inpage-has-links"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "section",
+      "selector": ".ev-inpage-section",
+      "description": "hidden panel; shown by the toggle when links exist"
+    },
+    {
+      "part": "title",
+      "selector": ".ev-inpage-title",
+      "description": "'Jump to:' label"
+    },
+    {
+      "part": "links",
+      "selector": ".ev-inpage-list",
+      "description": "anchor list"
+    },
+    {
+      "part": "toggle",
+      "selector": ".ev-inpage-toggle",
+      "description": "plus button (only with links)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "part": "links",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

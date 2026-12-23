@@ -1,0 +1,291 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-18T23:12:59.513Z",
+  "url": "https://www.deloitte.com/us/en/insights/research-centers.html",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.deloitte.com/us/en/insights/research-centers.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3434,
+  "scrollWidth": 1440,
+  "root": "main, [role=\"main\"]",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Adelle Sans Condensed\", Calibri, sans-serif",
+    "n": 39
+   },
+   {
+    "stack": "\"Sabon LT Pro\", Calibri, sans-serif",
+    "n": 8
+   },
+   {
+    "stack": "\"Adelle Sans\", Calibri, sans-serif",
+    "n": 6
+   }
+  ],
+  "loadedFaces": [
+   "Adelle Sans 400 normal",
+   "Adelle Sans 700 normal",
+   "Adelle Sans Condensed 300 normal",
+   "Adelle Sans Condensed 400 normal",
+   "Adelle Sans Condensed 400 italic",
+   "Adelle Sans Condensed 800 normal",
+   "Adelle Sans Condensed 900 normal",
+   "Sabon LT Pro 400 normal",
+   "Sabon LT Pro 400 italic",
+   "Dcom-EDE 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "18/21.6 400 Adelle Sans Condensed",
+    "fontSize": 18,
+    "lineHeight": 21.6,
+    "fontWeight": "400",
+    "fontFamily": "Adelle Sans Condensed",
+    "textTransform": "none",
+    "n": 13,
+    "roles": {
+     "link": 13
+    },
+    "sample": "Home"
+   },
+   {
+    "key": "22/25.96 800 Adelle Sans Condensed",
+    "fontSize": 22,
+    "lineHeight": 25.96,
+    "fontWeight": "800",
+    "fontFamily": "Adelle Sans Condensed",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "h3": 8
+    },
+    "sample": "Deloitte Center for Integrated Research"
+   },
+   {
+    "key": "18/21.96 400 Sabon LT Pro",
+    "fontSize": 18,
+    "lineHeight": 21.96,
+    "fontWeight": "400",
+    "fontFamily": "Sabon LT Pro",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "The Deloitte Center for Integrated Research offers rigorously researched and da…"
+   },
+   {
+    "key": "14/21 400 Adelle Sans Condensed",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Adelle Sans Condensed",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "Terms of Use"
+   },
+   {
+    "key": "18/22.5 300 Adelle Sans Condensed",
+    "fontSize": 18,
+    "lineHeight": 22.5,
+    "fontWeight": "300",
+    "fontFamily": "Adelle Sans Condensed",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "p": 4,
+     "link": 2
+    },
+    "sample": "Deloitte Insights and our research centers deliver proprietary research designe…"
+   },
+   {
+    "key": "14/16 700 Adelle Sans uppercase",
+    "fontSize": 14,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "Adelle Sans",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "link": 3,
+     "button": 1
+    },
+    "sample": "SPOTLIGHT"
+   },
+   {
+    "key": "36/38 900 Adelle Sans Condensed",
+    "fontSize": 36,
+    "lineHeight": 38,
+    "fontWeight": "900",
+    "fontFamily": "Adelle Sans Condensed",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Cross-industry research centers"
+   },
+   {
+    "key": "14/21 700 Adelle Sans uppercase",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "700",
+    "fontFamily": "Adelle Sans",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "h4": 2
+    },
+    "sample": "DELOITTE INSIGHTS"
+   },
+   {
+    "key": "42/44 900 Adelle Sans Condensed",
+    "fontSize": 42,
+    "lineHeight": 44,
+    "fontWeight": "900",
+    "fontFamily": "Adelle Sans Condensed",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Deloitte's Research Centers"
+   },
+   {
+    "key": "22/26 350 Adelle Sans Condensed",
+    "fontSize": 22,
+    "lineHeight": 26,
+    "fontWeight": "350",
+    "fontFamily": "Adelle Sans Condensed",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Get exclusive research, analysis, and insights on the industry, organizational,…"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 25
+   },
+   {
+    "color": "rgb(31, 31, 31)",
+    "n": 19
+   },
+   {
+    "color": "rgb(204, 204, 204)",
+    "n": 8
+   },
+   {
+    "color": "rgb(112, 112, 112)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 146,
+   "right": 166,
+   "content": 1128,
+   "leftCommon": {
+    "x": 146,
+    "n": 10
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":60,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#DI Header","firstText":"SPOTLIGHT"},
+  {"i":1,"region":"main","y":60,"h":246,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.content-width-di","firstText":"Deloitte's Research Centers"},
+  {"i":2,"region":"main","y":306,"h":80,"background":"rgb(248, 248, 248)","paddingTop":40,"paddingBottom":40,"selectorHint":"div.responsivegrid.pt-5","firstText":""},
+  {"i":3,"region":"main","y":306,"h":2134,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.content-width-di","firstText":"Cross-industry research centers"},
+  {"i":4,"region":"main","y":2440,"h":116,"background":"rgb(248, 248, 248)","paddingTop":40,"paddingBottom":20,"selectorHint":"div.responsivegrid.pt-5","firstText":""},
+  {"i":5,"region":"footer","y":2556,"h":879,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer","firstText":"Deloitte Insights and our research centers deliver propriet…"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Deloitte Insights logo","x":190,"y":16,"w":68,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[396,184],"src":"https://www.deloitte.com/content/dam/insights/logos/del-insights-logowhitergb.png","href":"/us/en/insights.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"SPOTLIGHT","x":533,"y":14,"w":125,"h":32,"fontFamily":"Adelle Sans","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"TOPICS","x":668,"y":14,"w":98,"h":32,"fontFamily":"Adelle Sans","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"MORE","x":776,"y":14,"w":89,"h":32,"fontFamily":"Adelle Sans","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"For You","x":1233,"y":22,"w":77,"h":16,"fontFamily":"Adelle Sans","fontSize":14,"lineHeight":16,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Deloitte's Research Centers","x":146,"y":136,"w":755,"h":44,"fontFamily":"Adelle Sans Condensed","fontSize":42,"lineHeight":44,"fontWeight":"900","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Get exclusive research, analysis, and insights on the industry, organizational,…","x":146,"y":188,"w":755,"h":52,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":26,"fontWeight":"350","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(112, 112, 112)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Cross-industry research centers","x":146,"y":418,"w":765,"h":38,"fontFamily":"Adelle Sans Condensed","fontSize":36,"lineHeight":38,"fontWeight":"900","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":146,"y":480,"w":363,"h":384,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[480,220],"src":"https://media.deloitte.com/is/image/deloitte/center-cir-image?$Responsive$&fmt=webp&fit=stretch,1&wid=480&hei=220&dpr=off","href":"/us/en/insights/research-centers/center-for-integrated-research.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte Center for Integrated Research","x":146,"y":880,"w":363,"h":52,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":25.96,"fontWeight":"800","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":2,"href":"/us/en/insights/research-centers/center-for-integrated-research.html"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"The Deloitte Center for Integrated Research offers rigorously researched and da…","x":146,"y":936,"w":363,"h":88,"fontFamily":"Sabon LT Pro","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":4,"href":"/us/en/insights/research-centers/center-for-integrated-research.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":529,"y":480,"w":363,"h":384,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[425,425],"src":"https://media.deloitte.com/is/image/deloitte/center-econ-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off","href":"/us/en/insights/research-centers/economics.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte Global Economics Research Center","x":529,"y":880,"w":363,"h":52,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":25.96,"fontWeight":"800","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":2,"href":"/us/en/insights/research-centers/economics.html"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"Economic forces shape our personal, business, and political situations, and the…","x":529,"y":936,"w":363,"h":132,"fontFamily":"Sabon LT Pro","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":6,"href":"/us/en/insights/research-centers/economics.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Industry research centers","x":146,"y":1144,"w":765,"h":38,"fontFamily":"Adelle Sans Condensed","fontSize":36,"lineHeight":38,"fontWeight":"900","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":146,"y":1206,"w":363,"h":384,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[425,425],"src":"https://media.deloitte.com/is/image/deloitte/cic-center-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off","href":"/us/en/insights/research-centers/consumer-industry-center.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte Consumer Industry Center","x":146,"y":1606,"w":363,"h":26,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":25.96,"fontWeight":"800","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":1,"href":"/us/en/insights/research-centers/consumer-industry-center.html"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"The Deloitte Consumer Industry Center delivers insights that help leaders in th…","x":146,"y":1636,"w":363,"h":132,"fontFamily":"Sabon LT Pro","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":6,"href":"/us/en/insights/research-centers/consumer-industry-center.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":529,"y":1206,"w":363,"h":384,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[425,425],"src":"https://media.deloitte.com/is/image/deloitte/center-eri-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off","href":"/us/en/insights/research-centers/center-energy-industrials.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte Research Center for Energy & Industrials","x":529,"y":1606,"w":363,"h":52,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":25.96,"fontWeight":"800","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":2,"href":"/us/en/insights/research-centers/center-energy-industrials.html"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"The Deloitte Research Center for Energy & Industrials combines rigorous researc…","x":529,"y":1662,"w":363,"h":110,"fontFamily":"Sabon LT Pro","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":5,"href":"/us/en/insights/research-centers/center-energy-industrials.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":911,"y":1206,"w":363,"h":384,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[425,425],"src":"https://media.deloitte.com/is/image/deloitte/fsi-center-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off","href":"/us/en/insights/research-centers/center-for-financial-services.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte Center for Financial Services","x":911,"y":1606,"w":363,"h":26,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":25.96,"fontWeight":"800","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":1,"href":"/us/en/insights/research-centers/center-for-financial-services.html"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"The Deloitte Center for Financial Services provides timely insights on the most…","x":911,"y":1636,"w":363,"h":88,"fontFamily":"Sabon LT Pro","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":4,"href":"/us/en/insights/research-centers/center-for-financial-services.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":146,"y":1808,"w":363,"h":384,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[425,425],"src":"https://media.deloitte.com/is/image/deloitte/center-cgi-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off","href":"/us/en/insights/research-centers/center-for-government-insights.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte Center for Government Insights","x":146,"y":2208,"w":363,"h":52,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":25.96,"fontWeight":"800","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":2,"href":"/us/en/insights/research-centers/center-for-government-insights.html"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"The Deloitte Center for Government Insights produces groundbreaking research to…","x":146,"y":2264,"w":363,"h":132,"fontFamily":"Sabon LT Pro","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":6,"href":"/us/en/insights/research-centers/center-for-government-insights.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":529,"y":1808,"w":363,"h":384,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[425,425],"src":"https://media.deloitte.com/is/image/deloitte/lshc-center-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off","href":"/us/en/insights/research-centers/center-for-health-solutions.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte Center for Health Solutions","x":529,"y":2208,"w":363,"h":26,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":25.96,"fontWeight":"800","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":1,"href":"/us/en/insights/research-centers/center-for-health-solutions.html"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"Discover unique perspectives on industry-transforming issues. Explore expert id…","x":529,"y":2238,"w":363,"h":110,"fontFamily":"Sabon LT Pro","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":5,"href":"/us/en/insights/research-centers/center-for-health-solutions.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":911,"y":1808,"w":363,"h":384,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[425,425],"src":"https://media.deloitte.com/is/image/deloitte/center-tmt-image:425-x-425?$Responsive$&fmt=webp&fit=stretch,1&wid=425&hei=425&dpr=off","href":"/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Deloitte Center for Technology, Media & Telecommunications","x":911,"y":2208,"w":363,"h":52,"fontFamily":"Adelle Sans Condensed","fontSize":22,"lineHeight":25.96,"fontWeight":"800","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":2,"href":"/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":"link","text":"The Deloitte Center for Technology, Media & Telecommunications conducts researc…","x":911,"y":2264,"w":363,"h":132,"fontFamily":"Sabon LT Pro","fontSize":18,"lineHeight":21.96,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(31, 31, 31)","lines":6,"href":"/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"},
+  {"section":5,"region":"footer","kind":"text","tag":"p","role":null,"text":"Deloitte Insights and our research centers deliver proprietary research designe…","x":130,"y":2596,"w":286,"h":90,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":22.5,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":4},
+  {"section":5,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"DELOITTE INSIGHTS","x":438,"y":2606,"w":273,"h":21,"fontFamily":"Adelle Sans","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Home","x":438,"y":2643,"w":42,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights.html?icid=dibottom_insights"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Deloitte Insights Magazine","x":438,"y":2687,"w":183,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/deloitte-insights-magazine.html?icid=dibottom_deloitte-insights-magazine"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Top 10 Reading Guide","x":438,"y":2731,"w":147,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/top-10-business-insights.html?icid=dibottom_top-10-business-insights"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Weekly Global Economic Outlook","x":438,"y":2775,"w":230,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=dibottom_weekly-update"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Deloitte Insights","x":438,"y":2819,"w":159,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/about/about-deloitte-insights.html?icid=dibottom_about-deloitte-insights"},
+  {"section":5,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"DELOITTE RESEARCH CENTERS","x":733,"y":2606,"w":273,"h":21,"fontFamily":"Adelle Sans","fontSize":14,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cross-Industry","x":733,"y":2643,"w":102,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/research-centers/center-for-integrated-research.html?icid=dibottom_center-for-integrated-research"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Economics","x":733,"y":2687,"w":76,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/research-centers/economics.html?icid=dibottom_economics"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consumer","x":733,"y":2731,"w":72,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/research-centers/consumer-industry-center.html?icid=dibottom_consumer-industry-center"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Energy & Industrials","x":733,"y":2775,"w":139,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/research-centers/center-energy-industrials.html?icid=dibottom_center-energy-industrials"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Financial Services","x":733,"y":2819,"w":125,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/research-centers/center-for-financial-services.html?icid=dibottom_center-for-financial-services"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Government & Public Services","x":733,"y":2863,"w":209,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/research-centers/center-for-government-insights.html?icid=dibottom_center-for-government-insights"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Life Sciences & Health Care","x":733,"y":2907,"w":191,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/research-centers/center-for-health-solutions.html?icid=dibottom_center-for-health-solutions"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Tech, Media & Telecom","x":733,"y":2951,"w":158,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":21.6,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/insights/research-centers/center-for-technology-media-telecommunications.html?icid=dibottom_center-for-technology-media-telecommunications"},
+  {"section":5,"region":"footer","kind":"image","tag":"img","role":"link","text":"Deloitte logo","x":1030,"y":2611,"w":61,"h":13,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[70,15],"src":"https://www.deloitte.com/content/dam/insights/icons/svg/DEL_SEC_RGB_70x15.png","href":"/us/en.html"},
+  {"section":5,"region":"footer","kind":"text","tag":"p","role":null,"text":"Learn about Deloitte’s offerings, people, and culture as a global provider of a…","x":1028,"y":2647,"w":273,"h":113,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":22.5,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":5},
+  {"section":5,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026. See Terms of Use for more information.","x":1028,"y":2777,"w":273,"h":45,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":22.5,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":1111,"y":2777,"w":88,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":22.5,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www2.deloitte.com/us/en/legal/legal.html"},
+  {"section":5,"region":"footer","kind":"text","tag":"p","role":null,"text":"Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK privat…","x":1028,"y":2840,"w":273,"h":450,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":22.5,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":20},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.deloitte.com/about","x":1028,"y":3223,"w":165,"h":23,"fontFamily":"Adelle Sans Condensed","fontSize":18,"lineHeight":22.5,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.deloitte.com/us/en/about/governance/network-brand-alliances/about-the-network.html"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":228,"y":3351,"w":69,"h":18,"fontFamily":"Adelle Sans Condensed","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(204, 204, 204)","lines":1,"href":"/us/en/legal/legal.html?icid=dibottom_legal"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":332,"y":3351,"w":39,"h":18,"fontFamily":"Adelle Sans Condensed","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(204, 204, 204)","lines":1,"href":"/us/en/legal/privacy/privacy-index.html?icid=dibottom_privacy-index"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Data Privacy Framework","x":407,"y":3351,"w":130,"h":18,"fontFamily":"Adelle Sans Condensed","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(204, 204, 204)","lines":1,"href":"/us/en/legal/privacy/data-privacy-framework.html?icid=dibottom_data-privacy-framework"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Notice","x":573,"y":3351,"w":76,"h":18,"fontFamily":"Adelle Sans Condensed","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(204, 204, 204)","lines":1,"href":"https://cookienotice.deloitte.com/?icid=dibottom_https://cookienotice.deloitte.com/"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Settings","x":685,"y":3351,"w":84,"h":18,"fontFamily":"Adelle Sans Condensed","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(204, 204, 204)","lines":1,"href":"javascript:void(0);"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal Information for Job Seekers","x":805,"y":3351,"w":179,"h":18,"fontFamily":"Adelle Sans Condensed","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(204, 204, 204)","lines":1,"href":"/us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=dibottom_join-deloitte-legal-information-for-job-seekers"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Labor Condition Applications","x":1020,"y":3351,"w":157,"h":18,"fontFamily":"Adelle Sans Condensed","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(204, 204, 204)","lines":1,"href":"/us/en/about/content/labor-condition-applications.html?icid=dibottom_labor-condition-applications"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Do Not Sell or Share My Personal Information","x":591,"y":3372,"w":242,"h":18,"fontFamily":"Adelle Sans Condensed","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(204, 204, 204)","lines":1,"href":"/us/en/legal/privacy/do-not-sell-my-personal-information.html?icid=dibottom_do-not-sell-my-personal-information"}
+ ]
+}

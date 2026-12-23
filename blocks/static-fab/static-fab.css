@@ -1,0 +1,174 @@
+/* floating quick links (live in-page-nav): below 1201px a round toggle at bottom right expands
+   the buttons over a backdrop; from 1201px the buttons sit fixed right 40px at 40% height */
+.static-fab .static-fab-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2005;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+.static-fab .static-fab-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 16px;
+  opacity: 0;
+  transform: scale(0.4) translateY(40px);
+  transform-origin: bottom right;
+  transition: 0.3s ease-in-out;
+  pointer-events: none;
+}
+
+.static-fab[aria-expanded='true'] .static-fab-buttons {
+  opacity: 1;
+  transform: scale(1) translate(0);
+  pointer-events: auto;
+}
+
+.static-fab .static-fab-item {
+  margin: 0;
+}
+
+.static-fab .static-fab-button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  width: 49px;
+  height: 49px;
+  padding: 0 14px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 100px;
+  background-color: var(--c-white);
+  box-shadow: 0 3px 35px #0003;
+  color: var(--c-black);
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.static-fab .static-fab-buttons .static-fab-button {
+  gap: 24px;
+  width: auto;
+  padding-left: 20px;
+}
+
+.static-fab .static-fab-button i {
+  width: 22px;
+  color: var(--c-black);
+  font-size: 1.7em;
+}
+
+.static-fab .static-fab-button .icon-contact-form {
+  margin-top: 3px;
+}
+
+.static-fab .icon-submit-rfp-form::before { content: '\e83b'; }
+.static-fab .icon-plus::before { content: '\f067'; }
+
+.static-fab .static-fab-label {
+  white-space: nowrap;
+}
+
+.static-fab .static-fab-toggle {
+  display: flex;
+  opacity: 0;
+  transform: translateY(100px);
+}
+
+.static-fab .static-fab-toggle.static-fab-toggle-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.3s ease;
+}
+
+.static-fab .static-fab-toggle.static-fab-toggle-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.static-fab .static-fab-toggle .static-fab-button {
+  background-color: var(--c-black);
+}
+
+.static-fab .static-fab-toggle .static-fab-button i {
+  color: var(--c-white);
+}
+
+.static-fab[aria-expanded='true'] .static-fab-toggle .static-fab-button {
+  transform: rotate(45deg);
+}
+
+.static-fab .static-fab-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  background-color: #000000b3;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease-in-out;
+}
+
+.static-fab .static-fab-backdrop.static-fab-backdrop-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@media (width >= 1201px) {
+  .static-fab .static-fab-panel {
+    top: 40%;
+    right: 40px;
+    bottom: auto;
+    transform: translateY(-50%);
+  }
+
+  .static-fab .static-fab-buttons,
+  .static-fab[aria-expanded='true'] .static-fab-buttons {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+
+  .static-fab .static-fab-buttons .static-fab-button {
+    gap: 0;
+    width: 49px;
+    padding: 0 14px;
+  }
+
+  .static-fab .static-fab-label {
+    max-width: 0;
+    margin-right: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: 0.3s opacity ease-in-out 0.2s, 0.3s margin-right ease-in-out,
+      0.3s max-width ease-in-out;
+  }
+
+  .static-fab .static-fab-buttons .static-fab-button:hover,
+  .static-fab .static-fab-buttons .static-fab-button:focus-visible {
+    width: auto;
+    padding: 0 14px 0 24px;
+  }
+
+  .static-fab .static-fab-button:hover .static-fab-label,
+  .static-fab .static-fab-button:focus-visible .static-fab-label {
+    max-width: 160px;
+    margin-right: 24px;
+    opacity: 1;
+    transition: 0.3s opacity ease-in-out, 0.3s margin-right ease-in-out 0.2s,
+      0.3s max-width ease-in-out;
+  }
+
+  .static-fab .static-fab-toggle,
+  .static-fab .static-fab-backdrop {
+    display: none;
+  }
+}

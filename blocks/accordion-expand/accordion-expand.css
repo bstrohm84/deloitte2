@@ -1,0 +1,358 @@
+/*
+ * accordion-expand: Deloitte cmp-accordion-v3 (standard, has-icon, has-circle).
+ * Values from the captured source (computed styles + screenshots).
+ * Default look: grey (#e7e9e8) rounded headers, 810px column, flush panel text.
+ * cyan: light-blue headers (rgb 160 220 255), blue (#007cb0) open header, boxed panel.
+ * Mobile first; desktop spacing from 768px (source mb-mob / mb breakpoint).
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+.accordion-expand-wrapper {
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* an imported block with no rows (parser artefact) renders nothing */
+.accordion-expand-wrapper:not(:has(.accordion-expand-item)) {
+  display: none;
+}
+
+.accordion-expand {
+  --ae-head-bg: var(--color-primary);
+  --ae-head-bg-hover: var(--color-primary);
+  --ae-head-ink: var(--c-black);
+  --ae-head-bg-open: var(--color-primary);
+  --ae-head-ink-open: var(--c-black);
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 810px;
+  margin: 0 auto 40px;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+
+.accordion-expand.cyan {
+  --ae-head-bg: rgb(160 220 255);
+  --ae-head-bg-hover: rgb(128 176 204);
+  --ae-head-bg-open: var(--c-link);
+  --ae-head-ink-open: var(--c-white);
+
+  max-width: var(--content-max);
+}
+
+.accordion-expand .accordion-expand-item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* header bar */
+.accordion-expand .accordion-expand-item-label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 27px;
+  padding: 24px 80px 24px 24px;
+  border-radius: 12px;
+  background: var(--ae-head-bg);
+  color: var(--ae-head-ink);
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion-expand .accordion-expand-item-label::-webkit-details-marker {
+  display: none;
+}
+
+.accordion-expand .accordion-expand-item-label :is(h1, h2, h3, h4, h5, h6, p) {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: inherit;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: normal;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.accordion-expand .accordion-expand-item[open] .accordion-expand-item-label :is(h1, h2, h3, h4, h5, h6, p) {
+  white-space: normal;
+}
+
+.accordion-expand .accordion-expand-item-label:focus-visible,
+.accordion-expand .accordion-expand-item-body a:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+}
+
+/* plus / minus icon: two 24 x 2px bars, 30px from the right edge */
+.accordion-expand .accordion-expand-item-label::before,
+.accordion-expand .accordion-expand-item-label::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 30px;
+  width: 24px;
+  height: 2px;
+  margin-top: -1px;
+  background: currentcolor;
+}
+
+.accordion-expand .accordion-expand-item-label::after {
+  transform: rotate(90deg);
+}
+
+.accordion-expand .accordion-expand-item[open] .accordion-expand-item-label {
+  background: var(--ae-head-bg-open);
+  color: var(--ae-head-ink-open);
+}
+
+.accordion-expand .accordion-expand-item[open] .accordion-expand-item-label::after {
+  transform: rotate(0deg);
+}
+
+/* panel */
+.accordion-expand .accordion-expand-item-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 8px;
+  padding: 0 0 48px;
+}
+
+.accordion-expand .accordion-expand-item-body p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.accordion-expand .accordion-expand-item-body a:any-link {
+  color: var(--c-link);
+  text-decoration: none;
+}
+
+/* standalone panel links are auto-decorated as buttons: keep them as text links */
+main .accordion-expand .accordion-expand-item-body a.button:any-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--c-link);
+  font-weight: 400;
+  line-height: inherit;
+  text-align: inherit;
+}
+
+/* the import's <strong> around a lone link becomes .button.primary: keep its bold weight */
+main .accordion-expand .accordion-expand-item-body a.button.primary:any-link {
+  font-weight: 700;
+}
+
+/* off-site links carry the source new-window glyph (live .cmp-text a.anchor-new-window:after) */
+.accordion-expand .accordion-expand-item-body a[href^='http']:not([href*='//www.deloitte.com'])::after {
+  content: '\f08e';
+  padding-left: 4px;
+  font-family: var(--font-icon);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* cyan: open header leaves room for its minus icon; panel is a bordered white box */
+.accordion-expand.cyan .accordion-expand-item[open] .accordion-expand-item-label {
+  padding-right: 120px;
+}
+
+.accordion-expand.cyan .accordion-expand-item-body {
+  gap: 18px;
+  padding: 24px 24px 56px;
+  border: 1px solid rgb(232 232 232);
+  border-radius: 12px;
+}
+
+/* recognition rows: linked title 18px (20px desktop), trailing "| Leader" note 13.5px (15px) */
+.accordion-expand.cyan .accordion-expand-item-body p {
+  font-size: 13.5px;
+  line-height: 27px;
+}
+
+.accordion-expand.cyan .accordion-expand-item-body p :is(a, strong, b) {
+  font-size: 18px;
+}
+
+.accordion-expand.cyan .accordion-expand-item-body p :is(strong, b) {
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accordion-expand .accordion-expand-item-label {
+    transition: background-color 0.1s linear;
+  }
+
+  .accordion-expand .accordion-expand-item-label::after {
+    transition: transform 0.2s ease;
+  }
+
+  /* scroll-in fade-up (source data-aos="fade-up", 0.4s ease-out); JS adds the class */
+  .accordion-expand.accordion-expand-reveal {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+  }
+
+  .accordion-expand.accordion-expand-reveal.is-revealed {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (hover: hover) {
+  .accordion-expand .accordion-expand-item:not([open]) .accordion-expand-item-label:hover {
+    background: var(--ae-head-bg-hover);
+  }
+}
+
+@media (width >= 768px) {
+  .accordion-expand {
+    margin-bottom: 80px;
+  }
+
+  .accordion-expand.cyan .accordion-expand-item-body {
+    gap: 20px;
+    padding: 24px 32px 88px;
+  }
+
+  .accordion-expand.cyan .accordion-expand-item-body p {
+    font-size: 15px;
+    line-height: 30px;
+  }
+
+  .accordion-expand.cyan .accordion-expand-item-body p :is(a, strong, b) {
+    font-size: 20px;
+  }
+}
+
+/*
+ * endnotes: Deloitte Insights article endnotes (cmp-di-accordion--no-left-right-border).
+ * Flat rows in the 680px article column, 1px rgb(204 204 204) rules above, between and
+ * below the rows, Adelle Sans 14/700 titles, Dcom-EDE plus/minus glyph on the right,
+ * Sabon 18/30 panel text. No transitions and no scroll reveal (JS skips it).
+ */
+.accordion-expand-wrapper:has(> .accordion-expand.endnotes) {
+  padding: 0 16px;
+}
+
+.accordion-expand.endnotes {
+  --ae-head-bg: transparent;
+  --ae-head-bg-hover: transparent;
+  --ae-head-ink: rgb(31 31 31);
+  --ae-head-bg-open: transparent;
+  --ae-head-ink-open: rgb(31 31 31);
+
+  gap: 0;
+  max-width: 680px;
+  margin: 0 auto 24px;
+  border-top: 1px solid rgb(204 204 204);
+  border-bottom: 1px solid rgb(204 204 204);
+  color: var(--c-black);
+  font-family: var(--di-cond);
+}
+
+.accordion-expand.endnotes .accordion-expand-item + .accordion-expand-item {
+  border-top: 1px solid rgb(204 204 204);
+}
+
+.accordion-expand.endnotes .accordion-expand-item-label {
+  min-height: 28px;
+  padding: 12px 24px 12px 0;
+  border-radius: 0;
+  transition: none;
+}
+
+.accordion-expand.endnotes .accordion-expand-item-label :is(h1, h2, h3, h4, h5, h6, p) {
+  font-family: var(--di-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 26px;
+  white-space: normal;
+}
+
+/* plus (\f067) closed / minus (\f068) open, 24px Dcom-EDE glyph in a 24 x 28 box */
+.accordion-expand.endnotes .accordion-expand-item-label::before {
+  content: none;
+}
+
+.accordion-expand.endnotes .accordion-expand-item-label::after {
+  content: '\f067';
+  top: 12px;
+  right: 0;
+  width: 24px;
+  height: 28px;
+  margin-top: 0;
+  background: none;
+  font-family: var(--font-icon);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+  text-align: center;
+  transform: none;
+  transition: none;
+}
+
+.accordion-expand.endnotes .accordion-expand-item[open] .accordion-expand-item-label::after {
+  content: '\f068';
+  transform: none;
+}
+
+@media (hover: hover) {
+  .accordion-expand.endnotes .accordion-expand-item-label:hover::after {
+    color: var(--c-green);
+  }
+}
+
+.accordion-expand.endnotes .accordion-expand-item-body {
+  gap: 0;
+  margin-top: 0;
+  padding: 2px 0 8px;
+}
+
+.accordion-expand.endnotes .accordion-expand-item-body p {
+  margin: 0 0 12px;
+  color: var(--c-black);
+  font-family: var(--di-serif);
+  font-size: 18px;
+  line-height: 30px;
+}
+
+.accordion-expand.endnotes .accordion-expand-item-body p :is(strong, b) {
+  font-family: var(--di-cond);
+  font-weight: 700;
+}
+
+/* copyright row (source .cmp-di-copyright): Sabon 16/28 rgb(31 31 31), bold stays Sabon */
+.accordion-expand.endnotes .accordion-expand-item:has([id^='copyright']) .accordion-expand-item-body p {
+  color: rgb(31 31 31);
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.accordion-expand.endnotes .accordion-expand-item:has([id^='copyright']) .accordion-expand-item-body p :is(strong, b) {
+  font-family: var(--di-serif);
+}
+
+@media (width >= 768px) {
+  .accordion-expand-wrapper:has(> .accordion-expand.endnotes) {
+    padding: 0 var(--gutter);
+  }
+
+  .accordion-expand.endnotes {
+    margin-bottom: 20px;
+  }
+}

@@ -1,0 +1,3108 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:49:09.018Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/us-en-events-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T11:57:04.899Z",
+   "contentHash": "sha256:8d3c928982c0ee23e9d21e3d652f9cc3c61f35afd8a59001b753d89d399001ac"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/events.html",
+  "at": "2026-12-19T11:57:04.899Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 4215,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-oe-search-bar > div#cmp-advanced-search > button#search-button",
+    "x": 220,
+    "y": 14,
+    "w": 20,
+    "h": 20,
+    "n": 1119,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__user-login > a",
+    "x": 268,
+    "y": 13,
+    "w": 20,
+    "h": 22,
+    "n": 1136,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-1f3e1eb5 > h1.cmp-title__text",
+    "x": 27,
+    "y": 527,
+    "w": 306,
+    "h": 84,
+    "n": 1210,
+    "level": 1,
+    "text": "connect with our events"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-1f3e1eb5 > h1.cmp-title__text > span",
+    "x": 27,
+    "y": 526,
+    "w": 247,
+    "h": 85,
+    "n": 1211,
+    "text": "Connect with our events"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-d06383e9 > div.cmp-text > p",
+    "x": 27,
+    "y": 627,
+    "w": 306,
+    "h": 72,
+    "n": 1215,
+    "text": "A collection of events, webinars and conferences showcasing Deloitte's insights "
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-advanced-filter-bar__nav-list > li.cmp-advanced-filter-bar__nav-list-dropdown-container > button.cmp-advanced-filter-bar__nav-list-dropdown-btn",
+    "x": 24,
+    "y": 851,
+    "w": 146,
+    "h": 56,
+    "n": 1234,
+    "text": "all 2"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-advanced-filter-bar__nav-list > li.cmp-advanced-filter-bar__nav-list-dropdown-container > button.cmp-advanced-filter-bar__nav-list-dropdown-btn",
+    "x": 24,
+    "y": 851,
+    "w": 146,
+    "h": 56,
+    "n": 1234,
+    "label": "all",
+    "value": "all 2",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-advanced-filter-bar__nav-list > li.cmp-advanced-filter-bar__nav-list-item.cmp-advanced-filter-bar__nav-list-item--more-filter > a",
+    "x": 309,
+    "y": 868,
+    "w": 32,
+    "h": 22,
+    "n": 1244,
+    "text": "more filters",
+    "href": "void(0)"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.events-promo.cmp-events-promo-v2 > div.cmp-events-promo__top-content > h3.cmp-events-promo__title.dot-ellipsis",
+    "x": 40,
+    "y": 964,
+    "w": 280,
+    "h": 84,
+    "n": 1253,
+    "level": 3,
+    "text": "from vision to value: legal’s role in the race to embrace genai"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__top-content > h3.cmp-events-promo__title.dot-ellipsis > a",
+    "x": 40,
+    "y": 964,
+    "w": 230,
+    "h": 83,
+    "n": 1254,
+    "text": "from vision to value: legal’s role in the race to embrace genai",
+    "href": "/us/en/events/legals-role-in-the-race-to-embrace-genai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__top-content > div.cmp-events-promo__event-types > span.cmp-events-promo__event-type",
+    "x": 40,
+    "y": 1064,
+    "w": 45,
+    "h": 19,
+    "n": 1256,
+    "text": "Virtual"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__top-content > div.cmp-events-promo__event-types > span.cmp-events-promo__event-subtype",
+    "x": 93,
+    "y": 1064,
+    "w": 57,
+    "h": 19,
+    "n": 1258,
+    "text": "Webinar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__top-content > div.cmp-events-promo__event-date > span.cmp-events-promo__event-day",
+    "x": 40,
+    "y": 1091,
+    "w": 33,
+    "h": 19,
+    "n": 1260,
+    "text": "Wed."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__event-date > div > span.cmp-events-promo__event-month",
+    "x": 90,
+    "y": 1091,
+    "w": 80,
+    "h": 19,
+    "n": 1263,
+    "text": "18 Jun. 2025"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__top-content > div.cmp-events-promo__event-date > span.cmp-events-promo__event-time",
+    "x": 187,
+    "y": 1091,
+    "w": 55,
+    "h": 19,
+    "n": 1265,
+    "text": "11:00 ET"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__top-content > div.cmp-events-promo__description.dot-ellipsis > p",
+    "x": 40,
+    "y": 1126,
+    "w": 280,
+    "h": 63,
+    "n": 1267,
+    "text": "Hear why now is not the time to wait, but the time for legal leaders to proactiv"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__bottom-content > div.cmp-events-promo__links > a.cmp-events-promo__link",
+    "x": 40,
+    "y": 1229,
+    "w": 83,
+    "h": 22,
+    "n": 1270,
+    "text": "register",
+    "href": "/events/7334254580744048641/comments/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__bottom-content > div.cmp-events-promo__links > a.cmp-events-promo__link.cmp-events-promo__view-details",
+    "x": 156,
+    "y": 1229,
+    "w": 92,
+    "h": 22,
+    "n": 1274,
+    "text": "view details",
+    "href": "/us/en/events/legals-role-in-the-race-to-embrace-genai.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__bottom-content > div.cmp-events-promo__image.img-position--bottom > img",
+    "x": 40,
+    "y": 1267,
+    "w": 280,
+    "h": 187,
+    "n": 1276,
+    "text": "",
+    "file": "embrace-genai-primary-1:720-x-480"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__image.img-position--bottom > div.cmp-events-promo__image__event-date-month > span.cmp-events-promo__image__event-month",
+    "x": 266,
+    "y": 1301,
+    "w": 30,
+    "h": 14,
+    "n": 1279,
+    "text": "Jun."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.events-promo.cmp-events-promo-v2 > div.cmp-events-promo__top-content > h3.cmp-events-promo__title.dot-ellipsis",
+    "x": 40,
+    "y": 1502,
+    "w": 280,
+    "h": 56,
+    "n": 1282,
+    "level": 3,
+    "text": "dbriefs | financial executives"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__top-content > h3.cmp-events-promo__title.dot-ellipsis > a",
+    "x": 40,
+    "y": 1502,
+    "w": 171,
+    "h": 55,
+    "n": 1283,
+    "text": "dbriefs | financial executives",
+    "href": "/us/en/events/financial-executive.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__top-content > div.cmp-events-promo__event-types > span.cmp-events-promo__event-type",
+    "x": 40,
+    "y": 1574,
+    "w": 45,
+    "h": 19,
+    "n": 1285,
+    "text": "Virtual"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__event-date > div > span.cmp-events-promo__event-month",
+    "x": 40,
+    "y": 1601,
+    "w": 169,
+    "h": 19,
+    "n": 1289,
+    "text": "Dec. 2024 (multiple dates)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__bottom-content > div.cmp-events-promo__links > a.cmp-events-promo__link.cmp-events-promo__view-details",
+    "x": 40,
+    "y": 1690,
+    "w": 92,
+    "h": 22,
+    "n": 1294,
+    "text": "view details",
+    "href": "/us/en/events/financial-executive.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__bottom-content > div.cmp-events-promo__image.img-position--bottom > img",
+    "x": 40,
+    "y": 1728,
+    "w": 280,
+    "h": 187,
+    "n": 1296,
+    "text": "",
+    "file": "default-nonprofile-thumbnail"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__image.img-position--bottom > div.cmp-events-promo__image__event-date-month > span.cmp-events-promo__image__event-date",
+    "x": 215,
+    "y": 1736,
+    "w": 81,
+    "h": 26,
+    "n": 1298,
+    "text": "11 - 18"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-events-promo__image.img-position--bottom > div.cmp-events-promo__image__event-date-month > span.cmp-events-promo__image__event-month",
+    "x": 215,
+    "y": 1762,
+    "w": 81,
+    "h": 14,
+    "n": 1299,
+    "text": "Dec."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.cmp-title.font-size-h3 > h3",
+    "x": 24,
+    "y": 2518,
+    "w": 312,
+    "h": 43,
+    "n": 1357,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2594,
+    "w": 143,
+    "h": 30,
+    "n": 1363,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2643,
+    "w": 105,
+    "h": 30,
+    "n": 1365,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2692,
+    "w": 113,
+    "h": 30,
+    "n": 1367,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2741,
+    "w": 108,
+    "h": 30,
+    "n": 1369,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2790,
+    "w": 140,
+    "h": 30,
+    "n": 1371,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 2862,
+    "w": 96,
+    "h": 24,
+    "n": 1374,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 2905,
+    "w": 79,
+    "h": 19,
+    "n": 1377,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 2945,
+    "w": 51,
+    "h": 19,
+    "n": 1379,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 2985,
+    "w": 62,
+    "h": 19,
+    "n": 1381,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 3025,
+    "w": 54,
+    "h": 19,
+    "n": 1383,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 3086,
+    "w": 101,
+    "h": 24,
+    "n": 1386,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3129,
+    "w": 58,
+    "h": 19,
+    "n": 1389,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3169,
+    "w": 101,
+    "h": 19,
+    "n": 1391,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3209,
+    "w": 45,
+    "h": 19,
+    "n": 1393,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 3270,
+    "w": 89,
+    "h": 24,
+    "n": 1396,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3313,
+    "w": 89,
+    "h": 19,
+    "n": 1399,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3353,
+    "w": 84,
+    "h": 19,
+    "n": 1401,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3393,
+    "w": 44,
+    "h": 19,
+    "n": 1405,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title-v2.font-weight__regular > div.cmp-title > h5.cmp-title__text",
+    "x": 24,
+    "y": 3510,
+    "w": 184,
+    "h": 19,
+    "n": 1414,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 24,
+    "y": 3540,
+    "w": 24,
+    "h": 22,
+    "n": 1417,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 64,
+    "y": 3540,
+    "w": 24,
+    "h": 22,
+    "n": 1420,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 104,
+    "y": 3540,
+    "w": 24,
+    "h": 22,
+    "n": 1423,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 144,
+    "y": 3540,
+    "w": 24,
+    "h": 22,
+    "n": 1426,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 184,
+    "y": 3540,
+    "w": 24,
+    "h": 22,
+    "n": 1429,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3653,
+    "w": 76,
+    "h": 17,
+    "n": 1438,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 3653,
+    "w": 42,
+    "h": 17,
+    "n": 1440,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3687,
+    "w": 141,
+    "h": 17,
+    "n": 1442,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 3687,
+    "w": 95,
+    "h": 17,
+    "n": 1444,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 3721,
+    "w": 89,
+    "h": 17,
+    "n": 1448,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3755,
+    "w": 193,
+    "h": 17,
+    "n": 1450,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3789,
+    "w": 167,
+    "h": 17,
+    "n": 1452,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3823,
+    "w": 263,
+    "h": 17,
+    "n": 1454,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 3865,
+    "w": 312,
+    "h": 18,
+    "n": 1462,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 94,
+    "y": 3865,
+    "w": 73,
+    "h": 17,
+    "n": 1463,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 3895,
+    "w": 312,
+    "h": 252,
+    "n": 1466,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 153,
+    "y": 4111,
+    "w": 138,
+    "h": 17,
+    "n": 1467,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 1,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 2,
+    "textNodes": 58,
+    "controls": 41,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-events-promo__description.dot-ellipsis",
+     "path": "div.events-promo.cmp-events-promo-v2 > div.cmp-events-promo__top-content > div.cmp-events-promo__description.dot-ellipsis > p",
+     "text": "hear why now is not the time to wait, but the time for legal",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/events",
+  "at": "2026-12-19T17:49:08.966Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4196,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-left > a.site-header-logo",
+    "x": 24,
+    "y": 8,
+    "w": 85,
+    "h": 32,
+    "text": "deloitte",
+    "href": "/us/en"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-search > button",
+    "x": 220,
+    "y": 10,
+    "w": 28,
+    "h": 28,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-login > a.site-header-icon-link",
+    "x": 268,
+    "y": 12,
+    "w": 20,
+    "h": 24,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-image-sm > picture > img",
+    "x": 0,
+    "y": 48,
+    "w": 360,
+    "h": 803,
+    "text": "",
+    "file": "media_13e544c3b2ff1ec46fcd37a3d0d1a23475"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-col > div.svc-hero-title > h1#connect-with-our-events",
+    "x": 27,
+    "y": 527,
+    "w": 306,
+    "h": 84,
+    "level": 1,
+    "text": "connect with our events"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-hero-text > div.svc-hero-para > p",
+    "x": 27,
+    "y": 627,
+    "w": 306,
+    "h": 72,
+    "text": "A collection of events, webinars and conferences showcasing Deloitte's insights "
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-bar > div.svc-feed-bar-inner > button.svc-feed-toggle",
+    "x": 24,
+    "y": 851,
+    "w": 146,
+    "h": 56,
+    "text": "all 2"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-bar > div.svc-feed-bar-inner > button.svc-feed-toggle",
+    "x": 24,
+    "y": 851,
+    "w": 146,
+    "h": 56,
+    "label": "trigger",
+    "value": "all 2",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.svc-feed-tabs > li.svc-feed-tab.svc-feed-tab-more > a",
+    "x": 304,
+    "y": 860,
+    "w": 32,
+    "h": 38,
+    "text": "more filters",
+    "href": "/us/en/events"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-top > div.svc-feed-title > h3#from-vision-to-value-legals-role-in-the-race-to-embrace-genai",
+    "x": 40,
+    "y": 964,
+    "w": 236,
+    "h": 84,
+    "level": 3,
+    "text": "from vision to value: legal’s role in the race to embrace genai"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-title > h3#from-vision-to-value-legals-role-in-the-race-to-embrace-genai > a",
+    "x": 40,
+    "y": 964,
+    "w": 230,
+    "h": 83,
+    "text": "from vision to value: legal’s role in the race to embrace genai",
+    "href": "/us/en/events/legals-role-in-the-race-to-embrace-genai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-type > p > strong",
+    "x": 40,
+    "y": 1064,
+    "w": 114,
+    "h": 19,
+    "text": "Virtual: Webinar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-dates > ul > li",
+    "x": 40,
+    "y": 1091,
+    "w": 33,
+    "h": 19,
+    "text": "Wed."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-dates > ul > li",
+    "x": 73,
+    "y": 1091,
+    "w": 97,
+    "h": 19,
+    "text": "18 Jun. 2025"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-dates > ul > li",
+    "x": 170,
+    "y": 1091,
+    "w": 72,
+    "h": 19,
+    "text": "11:00 ET"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-top > div.svc-feed-desc > p",
+    "x": 40,
+    "y": 1127,
+    "w": 268,
+    "h": 103,
+    "text": "Hear why now is not the time to wait, but the time for legal leaders to proactiv"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-links > p > a.svc-feed-external",
+    "x": 40,
+    "y": 1229,
+    "w": 83,
+    "h": 22,
+    "text": "register",
+    "href": "/events/7334254580744048641/comments/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-links > p > a",
+    "x": 156,
+    "y": 1229,
+    "w": 92,
+    "h": 22,
+    "text": "view details",
+    "href": "/us/en/events/legals-role-in-the-race-to-embrace-genai.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 1267,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_11f93f8e2682f58251e73f3ba8ef2c8fbb"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-date > div.svc-feed-month > p",
+    "x": 269,
+    "y": 1301,
+    "w": 25,
+    "h": 14,
+    "text": "Jun."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-top > div.svc-feed-title > h3#dbriefs--financial-executives",
+    "x": 40,
+    "y": 1502,
+    "w": 236,
+    "h": 56,
+    "level": 3,
+    "text": "dbriefs | financial executives"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-title > h3#dbriefs--financial-executives > a",
+    "x": 40,
+    "y": 1502,
+    "w": 171,
+    "h": 55,
+    "text": "dbriefs | financial executives",
+    "href": "/us/en/events/financial-executive.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-type > p > strong",
+    "x": 40,
+    "y": 1574,
+    "w": 48,
+    "h": 19,
+    "text": "Virtual"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-dates > ul > li",
+    "x": 40,
+    "y": 1601,
+    "w": 169,
+    "h": 19,
+    "text": "Dec. 2024 (multiple dates)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-links > p > a",
+    "x": 40,
+    "y": 1690,
+    "w": 92,
+    "h": 22,
+    "text": "view details",
+    "href": "/us/en/events/financial-executive.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 40,
+    "y": 1728,
+    "w": 280,
+    "h": 187,
+    "text": "",
+    "file": "media_1972c64fd5edfacb13045dcb38f688a077"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-date > div.svc-feed-day > p",
+    "x": 215,
+    "y": 1736,
+    "w": 81,
+    "h": 26,
+    "text": "11 - 18"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.svc-feed-date > div.svc-feed-month > p",
+    "x": 241,
+    "y": 1762,
+    "w": 28,
+    "h": 14,
+    "text": "Dec."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-inner > h3#lets-connect",
+    "x": 24,
+    "y": 2478,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 2554,
+    "w": 143,
+    "h": 30,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 2603,
+    "w": 105,
+    "h": 30,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 2652,
+    "w": 113,
+    "h": 30,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 2701,
+    "w": 108,
+    "h": 30,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 2750,
+    "w": 140,
+    "h": 30,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#what-we-do",
+    "x": 24,
+    "y": 2822,
+    "w": 96,
+    "h": 24,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2864,
+    "w": 79,
+    "h": 19,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2904,
+    "w": 51,
+    "h": 19,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2944,
+    "w": 62,
+    "h": 19,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2984,
+    "w": 54,
+    "h": 19,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#our-thinking",
+    "x": 24,
+    "y": 3046,
+    "w": 101,
+    "h": 24,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3088,
+    "w": 58,
+    "h": 19,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3128,
+    "w": 101,
+    "h": 19,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3168,
+    "w": 45,
+    "h": 19,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#careers",
+    "x": 24,
+    "y": 3230,
+    "w": 89,
+    "h": 24,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3272,
+    "w": 89,
+    "h": 19,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > em > a",
+    "x": 24,
+    "y": 3312,
+    "w": 85,
+    "h": 19,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3352,
+    "w": 44,
+    "h": 19,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social > div.site-footer-social-box > h5#follow-us",
+    "x": 24,
+    "y": 3470,
+    "w": 184,
+    "h": 19,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3500,
+    "w": 24,
+    "h": 24,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 64,
+    "y": 3500,
+    "w": 24,
+    "h": 24,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 104,
+    "y": 3500,
+    "w": 24,
+    "h": 24,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 144,
+    "y": 3500,
+    "w": 24,
+    "h": 24,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 184,
+    "y": 3500,
+    "w": 24,
+    "h": 24,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3612,
+    "w": 76,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 3612,
+    "w": 42,
+    "h": 17,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3646,
+    "w": 141,
+    "h": 17,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 3646,
+    "w": 96,
+    "h": 17,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 3680,
+    "w": 89,
+    "h": 17,
+    "text": "cookie settings",
+    "href": "/us/en/events"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3714,
+    "w": 193,
+    "h": 17,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3748,
+    "w": 167,
+    "h": 17,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3782,
+    "w": 263,
+    "h": 17,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 3824,
+    "w": 312,
+    "h": 18,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 94,
+    "y": 3824,
+    "w": 73,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 3854,
+    "w": 312,
+    "h": 252,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 153,
+    "y": 4070,
+    "w": 138,
+    "h": 17,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 1,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 0,
+    "textNodes": 55,
+    "controls": 41,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a",
+     "path": "div.svc-feed-bar-inner > ul.svc-feed-tabs > li.svc-feed-tab.svc-feed-tab-more > a",
+     "text": "more filters",
+     "cutMin": 84,
+     "cutMax": 84
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.svc-feed-desc",
+     "path": "li.svc-feed-card.svc-feed-event > div.svc-feed-top > div.svc-feed-desc > p",
+     "text": "hear why now is not the time to wait, but the time for legal",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 84,
+     "path": "div.svc-feed-bar-inner > ul.svc-feed-tabs > li.svc-feed-tab.svc-feed-tab-more > a",
+     "text": "more filters",
+     "clipper": "a",
+     "rect": {
+      "l": 334,
+      "t": 868,
+      "r": 420,
+      "b": 890,
+      "w": 86,
+      "h": 22
+     },
+     "clip": {
+      "l": 304,
+      "t": 860,
+      "r": 336,
+      "b": 898,
+      "w": 32,
+      "h": 38
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 2,
+     "path": "li.svc-feed-card.svc-feed-event > div.svc-feed-top > div.svc-feed-desc > p",
+     "text": "hear why now is not the time to wait, but the time for legal",
+     "clipper": "div.svc-feed-desc",
+     "rect": {
+      "l": 40,
+      "t": 1127,
+      "r": 308,
+      "b": 1146,
+      "w": 268,
+      "h": 19
+     },
+     "clip": {
+      "l": 40,
+      "t": 1126,
+      "r": 320,
+      "b": 1189,
+      "w": 280,
+      "h": 63
+     },
+     "lines": 5
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "connect with our events",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 1,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "CONTROL MISSING"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "from vision to value: legal’s role in the race to embrace genai",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 7,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "dbriefs | financial executives",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "all = \"all 2\" (band \"connect with our events\") has no served counterpart",
+   "band": 1,
+   "label": "all",
+   "value": "all 2"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 27,
+    "y": 526,
+    "w": 247,
+    "h": 43
+   },
+   {
+    "x": 27,
+    "y": 568,
+    "w": 94,
+    "h": 43
+   },
+   {
+    "x": 27,
+    "y": 628,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 652,
+    "w": 254,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 676,
+    "w": 188,
+    "h": 22
+   },
+   {
+    "x": 40,
+    "y": 868,
+    "w": 18,
+    "h": 22
+   },
+   {
+    "x": 80,
+    "y": 870,
+    "w": 8,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 964,
+    "w": 193,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 992,
+    "w": 230,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1020,
+    "w": 143,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1064,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 85,
+    "y": 1064,
+    "w": 4,
+    "h": 19
+   },
+   {
+    "x": 93,
+    "y": 1064,
+    "w": 57,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1091,
+    "w": 33,
+    "h": 19
+   },
+   {
+    "x": 90,
+    "y": 1091,
+    "w": 80,
+    "h": 19
+   },
+   {
+    "x": 187,
+    "y": 1091,
+    "w": 55,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1127,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1148,
+    "w": 254,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1169,
+    "w": 250,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1229,
+    "w": 63,
+    "h": 22
+   },
+   {
+    "x": 156,
+    "y": 1229,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 266,
+    "y": 1270,
+    "w": 30,
+    "h": 36
+   },
+   {
+    "x": 269,
+    "y": 1298,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1502,
+    "w": 171,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1530,
+    "w": 97,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1574,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1601,
+    "w": 169,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1690,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 215,
+    "y": 1731,
+    "w": 81,
+    "h": 36
+   },
+   {
+    "x": 241,
+    "y": 1759,
+    "w": 28,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2518,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 2594,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2643,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2692,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2741,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2790,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2862,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2905,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2945,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2985,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3025,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3086,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3129,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3169,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3209,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3270,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3313,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3353,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3393,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3510,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3653,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 3653,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3687,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 3687,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3721,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3755,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3789,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3823,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3865,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 3865,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 3865,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3895,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3913,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3931,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3949,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3967,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3985,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4003,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4021,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4039,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4057,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4075,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4093,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4111,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 4111,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 4111,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4129,
+    "w": 307,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 27,
+    "y": 527,
+    "w": 231,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 569,
+    "w": 88,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 628,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 652,
+    "w": 254,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 676,
+    "w": 188,
+    "h": 22
+   },
+   {
+    "x": 48,
+    "y": 868,
+    "w": 18,
+    "h": 22
+   },
+   {
+    "x": 79,
+    "y": 869,
+    "w": 8,
+    "h": 19
+   },
+   {
+    "x": 334,
+    "y": 868,
+    "w": 86,
+    "h": 22
+   },
+   {
+    "x": 40,
+    "y": 964,
+    "w": 193,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 992,
+    "w": 230,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1020,
+    "w": 143,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1064,
+    "w": 114,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1091,
+    "w": 33,
+    "h": 19
+   },
+   {
+    "x": 90,
+    "y": 1091,
+    "w": 80,
+    "h": 19
+   },
+   {
+    "x": 187,
+    "y": 1091,
+    "w": 55,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1127,
+    "w": 268,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1148,
+    "w": 254,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1169,
+    "w": 250,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1229,
+    "w": 63,
+    "h": 22
+   },
+   {
+    "x": 156,
+    "y": 1229,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 266,
+    "y": 1270,
+    "w": 30,
+    "h": 36
+   },
+   {
+    "x": 269,
+    "y": 1298,
+    "w": 25,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1502,
+    "w": 171,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1530,
+    "w": 97,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 1574,
+    "w": 48,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1601,
+    "w": 169,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 1690,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 215,
+    "y": 1731,
+    "w": 81,
+    "h": 36
+   },
+   {
+    "x": 241,
+    "y": 1759,
+    "w": 28,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2478,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 2554,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2603,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2652,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2701,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2750,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 2822,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2864,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2904,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2944,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2984,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3046,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3088,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3128,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3168,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3230,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3272,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3312,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3352,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3470,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3612,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 3612,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3646,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 3646,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3680,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3714,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3748,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3782,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3824,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 3824,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 3824,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3854,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3872,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3890,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3908,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3926,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3944,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3962,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3980,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 3998,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4016,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4034,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4052,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4070,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 4070,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 4070,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4088,
+    "w": 307,
+    "h": 17
+   }
+  ]
+ }
+}

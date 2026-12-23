@@ -1,0 +1,68 @@
+/* perspective data table (live cmp-table-black, 4 columns) in the 7/12 content column */
+.static-table {
+  display: flow-root;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto 32px;
+  padding: 0 38px;
+  text-align: start;
+}
+
+.static-table .static-table-title {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 27px;
+}
+
+.static-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+  font-size: 16px;
+}
+
+.static-table td {
+  padding: 13px 1px 13px 32px;
+  background: #f8f8f8;
+  color: var(--c-black);
+  text-align: left;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+
+.static-table .static-table-even td {
+  background: #f5f6f6;
+}
+
+.static-table td.static-table-start {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.static-table td.static-table-end {
+  padding-right: 29px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.static-table td p {
+  line-height: 28px;
+}
+
+.static-table td strong {
+  font-weight: 700;
+}
+
+@media (width >= 768px) {
+  .static-table {
+    width: min(812px, calc((min(100%, 1512px) - 112px) * 7 / 12));
+    margin-bottom: 64px;
+    padding: 0 70px;
+  }
+
+  .static-table .static-table-title {
+    font-size: 24px;
+    line-height: 33px;
+  }
+}

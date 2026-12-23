@@ -1,0 +1,324 @@
+/*
+ * contact-form: Deloitte contact-us form (aemformV2, guidetheme2 + custom-form-elements).
+ * Values from the captured source (computed styles + screenshots, 1440 / 375):
+ * - column: 1400px content width with the page gutter; the form takes 7/12 of it from 768px
+ *   (775px at 1440), 96px below the title band, intro copy 16/24 with #0076a8 links
+ * - fields inset 8px; 60px outlined inputs, 54px selects with a chevron, 171px textarea,
+ *   36px between fields; the label sits inside the field (source placeholder look) and floats
+ *   onto the top border on focus / when filled, so it stays visible
+ * - consent legend 16/22.86, Yes / No radios inline on a 38px line; 22px blue outlined checkbox
+ * - blue rounded Submit pill, 8px 40px, 16px semibold, flush with the column
+ * Mobile first; desktop column from 768px.
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+.contact-form-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 56px var(--gutter) 0;
+}
+
+.contact-form {
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+
+.contact-form .contact-form-form {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  margin-bottom: 32px;
+}
+
+/* ---------- intro / legal copy rows ---------- */
+.contact-form .contact-form-text:not(.contact-form-field) {
+  margin-bottom: 12px;
+}
+
+.contact-form .contact-form-text:not(.contact-form-field) p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.contact-form .contact-form-text:not(.contact-form-field) p + p {
+  margin-top: 16px;
+}
+
+/* intro-copy links are #007cb0 on the source; the consent links keep --color-link */
+.contact-form .contact-form-text:not(.contact-form-field) a:any-link {
+  color: var(--c-link);
+}
+
+.contact-form a:any-link {
+  color: var(--color-link);
+  text-decoration: none;
+}
+
+.contact-form a:any-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- field wrappers ---------- */
+.contact-form .contact-form-field {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 0 8px;
+}
+
+/* selects sit 8px closer to the field above (source rhythm) */
+.contact-form .contact-form-field.contact-form-select {
+  margin-top: -8px;
+}
+
+/* ---------- outlined controls ---------- */
+.contact-form .contact-form-field input:not([type='radio'], [type='checkbox']),
+.contact-form .contact-form-field select,
+.contact-form .contact-form-field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  height: 60px;
+  margin: 0;
+  padding: 0 10px 0 24px;
+  border: 1px solid var(--c-grey-2);
+  border-radius: 4px;
+  background-color: var(--c-white);
+  color: rgb(85 85 85);
+  font: inherit;
+  font-size: 16px;
+  line-height: 22.8571px;
+}
+
+.contact-form .contact-form-field select {
+  height: 54px;
+  padding-right: 56px;
+  padding-left: 16px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='10' viewBox='0 0 18 10'%3E%3Cpath d='M1 1l8 8 8-8' fill='none' stroke='%2375787b' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 4.6% center;
+  background-size: 18px 10px;
+  cursor: pointer;
+}
+
+.contact-form .contact-form-field textarea {
+  height: 171px;
+  min-height: 171px;
+  padding: 10px 10px 10px 24px;
+  resize: none;
+}
+
+/* source focus ring: 2px blue border plus a 1px dotted grey outline 6px out */
+.contact-form .contact-form-field input:not([type='radio'], [type='checkbox']):focus-visible,
+.contact-form .contact-form-field select:focus-visible,
+.contact-form .contact-form-field textarea:focus-visible {
+  border: 2px solid rgb(17 124 176);
+  outline: 1px dotted rgb(100 100 100);
+  outline-offset: 6px;
+}
+
+/* ---------- in-field label (floats onto the border when focused or filled) ---------- */
+.contact-form .contact-form-field:is(.contact-form-text, .contact-form-email, .contact-form-tel,
+  .contact-form-number, .contact-form-select, .contact-form-textarea) label {
+  position: absolute;
+  top: 17px;
+  left: 8px;
+  z-index: 1;
+  max-width: calc(100% - 32px);
+  overflow: hidden;
+  padding: 0 8px;
+  background: var(--c-white);
+  color: var(--c-black);
+  font-size: 16px;
+  line-height: 22.8571px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  pointer-events: none;
+  transition: top 0.2s ease-out, color 0.2s ease-out;
+}
+
+/* floated: moves onto the top border at full size (source keeps 16 / 22.86) */
+.contact-form .contact-form-field:is(.contact-form-text, .contact-form-email, .contact-form-tel,
+  .contact-form-number, .contact-form-textarea):has(input:focus, input:not(:placeholder-shown),
+  textarea:focus, textarea:not(:placeholder-shown)) label,
+.contact-form .contact-form-field.contact-form-select label {
+  top: -12px;
+}
+
+/* the floated label turns blue while its field has focus (black again once blurred) */
+.contact-form .contact-form-field:is(.contact-form-text, .contact-form-email, .contact-form-tel,
+  .contact-form-number, .contact-form-select, .contact-form-textarea):has(:is(input, select, textarea):focus) label {
+  color: rgb(17 124 176);
+}
+
+/* the select shows its label as the first (placeholder) option, so the floating label is
+   visually hidden until a value is chosen; it stays the accessible name */
+.contact-form .contact-form-field.contact-form-select:has(option[value='']:checked) label {
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  clip-path: inset(50%);
+}
+
+/* ---------- consent radios ---------- */
+.contact-form .contact-form-field.contact-form-radio {
+  margin-top: -7px;
+}
+
+.contact-form .contact-form-field fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.contact-form .contact-form-field legend {
+  margin-bottom: 2px;
+  padding: 0;
+  font-size: 16px;
+  line-height: 22.8571px;
+}
+
+.contact-form .contact-form-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-right: 33px;
+  line-height: 38px;
+}
+
+.contact-form .contact-form-option input[type='radio'] {
+  width: 13px;
+  height: 13px;
+  margin: 0 0 0 2px;
+  accent-color: var(--c-blue);
+  cursor: pointer;
+}
+
+.contact-form .contact-form-option label {
+  cursor: pointer;
+}
+
+/* ---------- terms checkbox ---------- */
+.contact-form .contact-form-field.contact-form-checkbox {
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: -4px;
+}
+
+.contact-form .contact-form-checkbox input[type='checkbox'] {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin: 7px 0 0 2px;
+  border: 2px solid var(--c-blue);
+  border-radius: 0;
+  appearance: none;
+  background: var(--c-white) no-repeat center / 14px 11px;
+  cursor: pointer;
+}
+
+.contact-form .contact-form-checkbox input[type='checkbox']:checked {
+  background-color: var(--c-blue);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewBox='0 0 14 11'%3E%3Cpath d='M1 5.5l4 4L13 1' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+.contact-form .contact-form-checkbox label {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.contact-form .contact-form-field input:is([type='radio'], [type='checkbox']):focus-visible {
+  outline: 2px solid var(--c-blue);
+  outline-offset: 2px;
+}
+
+/* ---------- submit pill ---------- */
+.contact-form .contact-form-actions button.button {
+  box-sizing: border-box;
+  padding: 8px 40px;
+  border: 1px solid var(--c-blue);
+  border-radius: var(--radius-xl);
+  background: var(--c-blue);
+  color: var(--c-white);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+  cursor: pointer;
+}
+
+.contact-form .contact-form-actions button.button:hover {
+  border-color: var(--c-blue-hover);
+  background: var(--c-blue-hover);
+}
+
+.contact-form .contact-form-actions button.button:focus-visible {
+  outline: 2px solid var(--c-blue);
+  outline-offset: 2px;
+}
+
+.contact-form .contact-form-actions button.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.contact-form .contact-form-status {
+  margin-top: -20px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.contact-form .contact-form-status:empty {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .contact-form {
+    width: calc(100% * 7 / 12);
+  }
+}
+
+/*
+ * contact page (layout--rtl, AEM grid "default" from 1201px): the form keeps columns 1-7 of the
+ * 12-column 1400 content row and the link cards (cards-link) sit in columns 9-12, starting 24px
+ * below the section top (32px above the intro copy). Below 1201px the cards stack under the form.
+ * Scoped to a section holding both blocks (only the contact-us page).
+ */
+@media (width >= 1201px) {
+  main > .section.contact-form-container.cards-link-container {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: start;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+  }
+
+  main > .section.contact-form-container.cards-link-container .contact-form-wrapper {
+    grid-column: 1 / 8;
+    grid-row: 1;
+    max-width: none;
+    margin: 0;
+    padding: 56px 0 0;
+  }
+
+  main > .section.contact-form-container.cards-link-container .contact-form {
+    width: auto;
+  }
+
+  main > .section.contact-form-container.cards-link-container .cards-link-wrapper {
+    grid-column: 9 / 13;
+    grid-row: 1;
+    padding: 24px 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-form .contact-form-field:is(.contact-form-text, .contact-form-email, .contact-form-tel,
+    .contact-form-number, .contact-form-select, .contact-form-textarea) label {
+    transition: none;
+  }
+}

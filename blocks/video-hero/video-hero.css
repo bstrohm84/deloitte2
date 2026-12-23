@@ -1,0 +1,133 @@
+/* video-hero — lifted from the gated prototype (us-en-proposed.css + motion.css), mobile first */
+.video-hero {
+  position: relative;
+  z-index: 1;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.video-hero video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.video-hero .video-hero-overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 100%;
+}
+
+.video-hero .video-hero-text {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  min-width: 0;
+  margin: 0 28px;
+  color: var(--c-white);
+  text-align: center;
+}
+
+.video-hero .video-hero-text::before {
+  content: '';
+  position: absolute;
+  inset: -80px;
+  z-index: -1;
+  border-radius: 100%;
+  background: #000000bf;
+  filter: blur(60px);
+}
+
+.video-hero .video-hero-title :is(h1, h2, h3) {
+  margin: 0 14px 22px;
+  color: inherit;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.video-hero .video-hero-lede p {
+  margin-bottom: 39px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.video-hero .video-hero-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 128px;
+  white-space: nowrap;
+}
+
+.video-hero .video-hero-cta p {
+  display: flex;
+  flex: 1 1 0;
+}
+
+.video-hero .video-hero-cta a.button:any-link {
+  flex: 1 1 auto;
+  padding: 12px 40px;
+  line-height: normal;
+}
+
+/* AOS slide-up (live: data-aos="slide-up", linear, 400 ms) */
+.video-hero [data-aos] {
+  transition-duration: 0.4s;
+  transition-timing-function: cubic-bezier(0.25, 0.25, 0.75, 0.75);
+}
+
+html .video-hero [data-aos='slide-up'].aos-init {
+  visibility: hidden;
+  transform: translate3d(0, 100%, 0);
+  transition-property: transform;
+}
+
+html .video-hero [data-aos='slide-up'].aos-init.aos-animate {
+  visibility: visible;
+  transform: translateZ(0);
+}
+
+@media (width >= 768px) {
+  .video-hero .video-hero-text {
+    width: auto;
+    min-width: 810px;
+    margin: 0;
+  }
+
+  .video-hero .video-hero-text::before {
+    filter: blur(105px);
+  }
+
+  .video-hero .video-hero-title :is(h1, h2, h3) {
+    margin-bottom: 24px;
+    font-size: 40px;
+  }
+
+  .video-hero .video-hero-lede p {
+    margin-bottom: 88px;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 30px;
+  }
+
+  .video-hero .video-hero-cta {
+    flex-direction: row;
+    margin-bottom: 48px;
+  }
+}
+
+@media (width >= 1024px) {
+  .video-hero .video-hero-overlay {
+    left: 25%;
+    width: 50%;
+  }
+}

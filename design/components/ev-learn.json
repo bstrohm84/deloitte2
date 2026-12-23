@@ -1,0 +1,50 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ev-learn",
+  "title": "Ev learn",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "untitled",
+      "class": "ev-learn-untitled",
+      "description": "set by decorate when no title is authored: links stay inline on mobile"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".ev-learn-title",
+      "description": "'Learn more about'"
+    },
+    {
+      "part": "list",
+      "selector": ".ev-learn-list",
+      "description": "horizontal links"
+    },
+    {
+      "part": "more",
+      "selector": ".ev-learn-more",
+      "description": "mobile dropdown toggle + menu"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "part": "list",
+      "of": [
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

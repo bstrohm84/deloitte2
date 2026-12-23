@@ -1,0 +1,42 @@
+{
+ "pages": 7,
+ "vendors": [
+  {
+   "host": "rum.hlx.page",
+   "pages": 7,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "www.deloitte.com",
+   "pages": 7,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "cdn.cookielaw.org",
+   "pages": 7,
+   "firstParty": false,
+   "role": "consent: OneTrust",
+   "class": "T",
+   "inCsp": false
+  },
+  {
+   "host": "assets.adobedtm.com",
+   "pages": 7,
+   "firstParty": false,
+   "role": "tag manager: Adobe Launch",
+   "class": "T",
+   "inCsp": false
+  }
+ ],
+ "inline": {
+  "dataLayer": 7,
+  "OneTrust": 7
+ },
+ "cspHosts": []
+}

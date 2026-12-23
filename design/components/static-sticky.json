@@ -1,0 +1,51 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "static-sticky",
+  "title": "Static sticky",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "is-sticky",
+      "class": "is-sticky"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".static-sticky-inner",
+      "description": "fixed bar parked above the viewport"
+    },
+    {
+      "part": "title",
+      "selector": ".static-sticky-title",
+      "description": "type label + page title"
+    },
+    {
+      "part": "share",
+      "selector": ".static-sticky-share",
+      "description": "print + social share bar"
+    },
+    {
+      "part": "progress",
+      "selector": ".static-sticky-progress",
+      "description": "page progress track and bar"
+    }
+  ],
+  "properties": [
+    {
+      "name": "type",
+      "type": "text",
+      "required": false,
+      "part": "title",
+      "description": "content type label, e.g. Perspective:"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variantName": "contact-form",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Single-column lead form: stacked outlined inputs and selects (topic, name, email, company, job title, phone, zip, location), a large message textarea, a Yes/No marketing-consent radio group, a privacy checkbox with links, and a rounded Submit button.",
+  "contentPattern": "One row per field: cell 1 label (trailing * = required; rich text for consent checkboxes), cell 2 type (text, email, tel, number, textarea, select, radio, checkbox, submit, action), cell 3 options for select/radio (comma separated or list), optional cell 4 field name. An \"action\" row holds the POST endpoint link; a \"submit\" row sets the button label. Rows without a known type render as text.",
+  "options": [],
+  "memberVariantIds": [
+    "v_438912fe324d"
+  ],
+  "usage": "Contact us page (contact-form template).",
+  "reuseGuidance": "Reuse contact-form for the same pattern on new pages; styling comes from the design pass."
+}

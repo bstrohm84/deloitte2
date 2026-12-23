@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "url": "https://www.deloitte.com/us/en/industries/energy-chemicals/about.html",
+  "path": "us/en/industries/energy-chemicals/about.html",
+  "timestamp": "2026-12-23T01:26:40.084Z",
+  "error": "page.goto: Target page, context or browser has been closed",
+  "errorStack": "page.goto: Target page, context or browser has been closed\n    at processUrl (/home/node/.excat-marketplaces/excat-marketplace/excat/skills/excat-content-import/scripts/run-bulk-import.js:1090:20)\n    at async main (/home/node/.excat-marketplaces/excat-marketplace/excat/skills/excat-content-import/scripts/run-bulk-import.js:1521:22)",
+  "template": "content-landing",
+  "importScript": "13630dbb1835"
+}

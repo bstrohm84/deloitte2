@@ -1,0 +1,119 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-19T19:42:53.766Z",
+  "origin": "https://main--9ca42fe4--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "Header mega-menu",
+   "id": "m-header-megamenu",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "45 × .site-header a.has-levels (min 40)",
+   "thirdParty": "",
+   "ms": 21859,
+   "environmentLimit": null
+  },
+  {
+   "feature": "YouTube embeds",
+   "id": "v-youtube",
+   "class": "V",
+   "status": "done",
+   "type": "video-plays",
+   "pass": true,
+   "detail": "iframe/video: true · no <video> · playback requests 9 (ok)",
+   "thirdParty": "www.youtube.com:200×7 fonts.gstatic.com:200×1 static.doubleclick.net:200×1 googleads.g.doubleclick.net:302×1 googleads.g.doubleclick.net:200×1 i.ytimg.com:200×1 www.google.com:200×1 www.gstatic.com:200×1 yt3.ggpht.com:200×1 www.youtube.com:204×2 jnn-pa.googleapis.com:200×1",
+   "ms": 6780,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Home hero autoplay loop video",
+   "id": "v-hero-video",
+   "class": "V",
+   "status": "done",
+   "type": "video-plays",
+   "pass": true,
+   "detail": "iframe/video: false · video playing (Δt 0.80s)",
+   "thirdParty": "",
+   "ms": 26059,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Home hero autoplay loop video",
+   "id": "v-hero-video",
+   "class": "V",
+   "status": "done",
+   "type": "video-plays",
+   "pass": true,
+   "detail": "iframe/video: false · video playing (Δt 0.81s)",
+   "thirdParty": "",
+   "ms": 7322,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Accordions, tabs, sliders, in-page nav, back-to-top",
+   "id": "c-client-widgets",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × .program-accordion-item (min 1)",
+   "thirdParty": "",
+   "ms": 2033,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Accordions, tabs, sliders, in-page nav, back-to-top",
+   "id": "c-client-widgets",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "8 × .off-filter-nav a, .off-filter-nav button (min 5)",
+   "thirdParty": "",
+   "ms": 2575,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Office locations",
+   "id": "cr-office-locator",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "754 × .off-country-office (min 469)",
+   "thirdParty": "",
+   "ms": 2569,
+   "environmentLimit": null
+  },
+  {
+   "feature": "No uncaught exceptions on the archetypes",
+   "id": "page-errors",
+   "class": "A",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 7 page(s)",
+   "thirdParty": "",
+   "ms": 33512,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (4 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6186,
+   "environmentLimit": null
+  }
+ ]
+}

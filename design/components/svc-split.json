@@ -1,0 +1,22 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "svc-split",
+  "title": "Split intro",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".svc-split-title",
+      "description": "heading, 6/12 column"
+    },
+    {
+      "part": "text",
+      "selector": ".svc-split-text",
+      "description": "paragraphs, 5/12 column offset by one"
+    }
+  ]
+}

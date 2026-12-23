@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-19T13-53-26-547Z",
+          "at": "2026-12-19T13:57:31.694Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-19T14-04-54-538Z",
+          "at": "2026-12-19T14:09:25.399Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T14-11-55-727Z",
+          "at": "2026-12-19T14:13:29.059Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-19T15-01-15-868Z",
+          "at": "2026-12-19T15:05:03.646Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-19T17-18-59-126Z",
+          "at": "2026-12-19T17:20:59.265Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

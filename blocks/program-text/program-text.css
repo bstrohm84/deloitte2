@@ -1,0 +1,290 @@
+/* program-text — the live 700 px text column (cmp-text / cmp-title in a content-width grid) */
+.program-text-wrapper {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.program-text {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.program-text sup {
+  vertical-align: top;
+  font-size: 0.75em;
+  line-height: 1;
+}
+
+.program-text h1 {
+  margin: 40px 0 24px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-text.intro h2 {
+  margin: 0 0 24px;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-text.intro p {
+  margin-bottom: 32px;
+}
+
+.program-text.why h2 {
+  margin: 40px 0 24px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-text.why p {
+  margin-bottom: 40px;
+}
+
+.program-text.commit h3 {
+  margin: 0 0 16px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 44px;
+}
+
+.program-text-wrapper:has(.program-text.fine) {
+  padding-bottom: 40px;
+}
+
+.program-text.fine p {
+  font-size: 12px;
+  line-height: 24px;
+}
+
+@media (width >= 768px) {
+  .program-text-wrapper {
+    padding: 0 56px;
+  }
+
+  .program-text h1 {
+    margin-top: 64px;
+    font-size: 40px;
+  }
+
+  .program-text.intro h2 {
+    font-size: 24px;
+  }
+
+  .program-text.why h2 {
+    margin-top: 80px;
+    font-size: 40px;
+  }
+
+  .program-text.why p {
+    margin-bottom: 80px;
+  }
+
+  .program-text-wrapper:has(.program-text.fine) {
+    padding-bottom: 80px;
+  }
+}
+
+/* stylelint-disable no-descending-specificity -- variant blocks below, scoped by variant class */
+
+/* variant faq — a titled run of questions in the 700 px column (bold question, answer) */
+.program-text.faq h3 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.program-text.faq p {
+  margin: 0 0 16px;
+}
+
+.program-text.faq h3 strong {
+  font-size: 16px;
+}
+
+.program-text.intro.bare h2 {
+  margin-bottom: 56px;
+}
+
+.program-text-wrapper:has(.program-text.faq.end) {
+  padding-bottom: 80px;
+}
+
+.program-text-wrapper:has(.program-text.faq) {
+  padding-top: 40px;
+}
+
+/* variant figure — an image filling the text column */
+.program-text.figure p {
+  margin: 0;
+  line-height: 0;
+}
+
+.program-text.figure img {
+  width: 100%;
+  height: auto;
+}
+
+.program-text-wrapper:has(.program-text.figure) {
+  padding-top: 40px;
+}
+
+/* variant wide — the 810 px column of the careers pages */
+.program-text-wrapper:has(.program-text.wide) {
+  max-width: 810px;
+  padding-top: 40px;
+}
+
+.program-text.wide h2 {
+  margin: 24px 0;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-text.wide p {
+  margin: 0 0 16px;
+}
+
+/* variant full — the full content width (product pages), 32 px light heading */
+.program-text-wrapper:has(.program-text.full) {
+  max-width: 1440px;
+  padding: 40px 20px 0;
+}
+
+.program-text.full {
+  max-width: 1272px;
+}
+
+.program-text.full h3 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-text.full p {
+  margin: 0 0 16px;
+}
+
+.program-text.full a.button.primary:any-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: #007cb0;
+  font-weight: 700;
+  text-align: left;
+}
+
+.program-text.full p:has(+ p a.button.secondary) a.button.primary:any-link {
+  display: inline-block;
+  padding: 8px 40px;
+  border: 1px solid var(--c-blue);
+  border-radius: 100px;
+  background: var(--c-blue);
+  color: var(--c-white);
+  font-weight: 600;
+  text-align: center;
+}
+
+/* spaced — the full-width run that follows a hidden tab strip and closes on empty lines */
+.program-text-wrapper:has(.program-text.full.spaced) {
+  padding-bottom: 40px;
+}
+
+/* variant note — the green disclaimer band */
+.program-text-wrapper:has(.program-text.note) {
+  max-width: 1440px;
+  margin-top: 80px;
+  padding: 0 20px;
+}
+
+.program-text.note {
+  padding: 24px 20px;
+  background: #e3f3d9;
+}
+
+.program-text.note p {
+  margin: 0;
+}
+
+/* variant quicklinks — "Quick links" bar under the hero */
+.program-text-wrapper:has(.program-text.quicklinks) {
+  max-width: 1440px;
+}
+
+.program-text.quicklinks .program-text-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  min-height: 57px;
+}
+
+.program-text.quicklinks h6 {
+  margin: 0 16px 0 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.program-text.quicklinks ul {
+  display: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.program-text.quicklinks li {
+  padding: 16px 24px;
+}
+
+.program-text.quicklinks a:any-link {
+  color: #000;
+}
+
+@media (width >= 768px) {
+  .program-text-wrapper:has(.program-text.faq) {
+    padding-top: 64px;
+  }
+
+  .program-text.faq h3 {
+    font-size: 32px;
+    line-height: 44px;
+  }
+
+  .program-text-wrapper:has(.program-text.figure) {
+    padding-top: 80px;
+  }
+
+  .program-text.wide h2 {
+    font-size: 40px;
+  }
+
+  .program-text-wrapper:has(.program-text.wide) {
+    padding: 40px 0 0;
+  }
+
+  .program-text-wrapper:has(.program-text.full) {
+    padding: 64px 20px 0;
+  }
+
+  .program-text.note {
+    padding: 32px 108px;
+  }
+
+  .program-text.quicklinks ul {
+    display: flex;
+  }
+
+  .program-text-wrapper:has(.program-text.full.spaced) {
+    padding-top: 240px;
+    padding-bottom: 104px;
+  }
+}

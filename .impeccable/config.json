@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "open sans",
+        "createdAt": "2026-12-18T21:13:11.801Z",
+        "reason": "replica: source site face, kept verbatim"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "stardust/prototypes/us-en-services-html-proposed.css"
+        ],
+        "createdAt": "2026-12-18T22:47:57.629Z",
+        "reason": "replica: the left accent bar is the live deloitte.com card design, measured from the source and gated; redesign is out of scope"
+      }
+    ]
+  }
+}

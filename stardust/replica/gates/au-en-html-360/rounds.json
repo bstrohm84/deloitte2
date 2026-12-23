@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-19T14-42-01-843Z",
+          "at": "2026-12-19T14:46:12.875Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-19T14-50-23-675Z",
+          "at": "2026-12-19T14:54:35.265Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T15-06-44-881Z",
+          "at": "2026-12-19T15:10:56.252Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T17-01-17-263Z",
+          "at": "2026-12-19T17:02:46.680Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cluster-landing 360 residual at the cap (3 rounds): aligned 11.37 %, dh -562 — the frozen US footer served on the AU page (foundation request filed) (stardust/eds-conversion-log.md, cluster-landing)",
+          "at": "2026-12-19T15:23:28.502Z",
+          "counted": 3
+        }
+      ]
+    }
+  }
+}

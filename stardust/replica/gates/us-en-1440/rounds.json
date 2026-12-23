@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-18T21:08:14.010Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-18T21:19:33.046Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-18T21:25:10.685Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-18T22:06:52.903Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "iter3 failed only on the header-contract probe (stardust/replica/gates/us-en-1440/header-contract-iter3.txt: NOT COMPARED at this stage) — an ordering defect, not a page residual; pixel/content/chrome-parity/clip passed. Header contract now compared (CAPPED, stardust/chrome/header-parity.json); one confirmation round.",
+          "at": "2026-12-18T22:05:58.337Z",
+          "counted": 3
+        },
+        {
+          "decision": "accept-residual",
+          "reason": "iter4: pixel PASS, chrome-parity quiet, Clipped 0, header contract CAPPED; its one nothing-lost 🟡 (hidden Services promo card aria-label dropped by the header rework) was restored after the round and the standalone content-diff re-run (content-diff-iter4b.txt) reads 0🔴/0🟡. No residual left at this width.",
+          "at": "2026-12-18T22:08:24.896Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

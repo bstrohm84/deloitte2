@@ -1,0 +1,13 @@
+{
+  "variantName": "cta-banner",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Light band with a large heading and a dark CTA button on one line, a divider rule underneath, then an indented supporting paragraph.",
+  "contentPattern": "Rows/cells holding a heading, a standalone link (becomes the button) and paragraph text, in any order.",
+  "options": [],
+  "memberVariantIds": [
+    "v_bfa1b8de06a5"
+  ],
+  "usage": "Insights research pages, e.g. the Global Economic Outlook weekly update closing CTA.",
+  "reuseGuidance": "Reuse cta-banner for the same pattern on new pages; styling comes from the design pass."
+}

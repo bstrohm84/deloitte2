@@ -1,0 +1,102 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ins-centers",
+  "title": "Insights promo sets",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "plain",
+      "class": "plain",
+      "description": "sets on white, no top band"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "set",
+      "selector": ".ins-centers-set",
+      "repeats": true,
+      "description": "one titled set on #f6f6f5; grey bands above/below the block"
+    },
+    {
+      "part": "head",
+      "selector": ".ins-centers-head",
+      "description": "set title, 36/38 (24/26 mobile) weight 900"
+    },
+    {
+      "part": "grid",
+      "selector": ".ins-centers-grid",
+      "description": "1 column, 3 columns from 769px"
+    },
+    {
+      "part": "card",
+      "selector": ".ins-centers-card",
+      "repeats": true,
+      "description": "card-as-link: image, title, italic serif description"
+    },
+    {
+      "part": "media",
+      "selector": ".ins-centers-media",
+      "description": "cover image 384px (257px mobile) tall"
+    },
+    {
+      "part": "title",
+      "selector": ".ins-centers-title",
+      "description": "card title 22px weight 800"
+    },
+    {
+      "part": "desc",
+      "selector": ".ins-centers-desc",
+      "description": "Sabon italic 18px description"
+    },
+    {
+      "part": "type",
+      "selector": ".ins-centers-type",
+      "description": "content-type label (wholly bold paragraph or h5/h6), Adelle Sans 14px uppercase grey"
+    }
+  ],
+  "properties": [
+    {
+      "name": "sets",
+      "type": "list",
+      "required": true,
+      "part": "set",
+      "description": "a heading-only row starts a set; following rows are its cards",
+      "of": [
+        {
+          "name": "title",
+          "type": "text",
+          "description": "heading-only row"
+        },
+        {
+          "name": "cards",
+          "type": "list",
+          "required": true,
+          "of": [
+            {
+              "name": "image",
+              "type": "image"
+            },
+            {
+              "name": "heading",
+              "type": "text",
+              "required": true,
+              "description": "linked heading"
+            },
+            {
+              "name": "description",
+              "type": "richtext"
+            },
+            {
+              "name": "link",
+              "type": "link",
+              "required": true,
+              "description": "first link in the row"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variantName": "share-bar",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Single inline row: a Print action with a printer icon, a thin vertical divider, then a row of small round social icons (LinkedIn, X, Facebook, Pinterest, email).",
+  "contentPattern": "One cell holding links: a link with the text Print (or href #print) and one link per network (linkedin.com, x.com/twitter.com, facebook.com, pinterest, mailto:). Known networks are rewritten to share the current page URL and title; other links are kept as-is. An icon image inside a link is kept as the icon.",
+  "options": [],
+  "memberVariantIds": [
+    "v_e7398268772c"
+  ],
+  "usage": "Top of webcast, event, about and careers pages (print plus social share).",
+  "reuseGuidance": "Use share-bar wherever a page offers print and social sharing; author only the networks the page needs."
+}

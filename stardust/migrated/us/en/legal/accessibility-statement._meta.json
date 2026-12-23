@@ -1,0 +1,1705 @@
+{
+  "slug": "us-en-legal-accessibility-statement-html",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+  "modules": [
+    "static-title",
+    "static-text"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "static-title",
+    "static-text",
+    "static-text"
+  ],
+  "canonShas": {
+    "header": "d316a6b5de8c",
+    "footer": "ebfc8b69312b",
+    "css": "ea2e449ad3a9"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Accessibility statement",
+    "description": "Deloitte is committed to enabling as many people as possible to access our website.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Accessibility statement",
+    "description": "Deloitte is committed to enabling as many people as possible to access our website.",
+    "url": "https://www.deloitte.com/us/en/legal/accessibility-statement.html"
+  },
+  "migratedAt": "2026-12-19T10:26:43Z",
+  "designSha": "08208d3cabee",
+  "migrationJsonSha": "68908bc100fb",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "9338040569fa",
+  "sourceProposedSha": "d595c8bce6ac",
+  "fidelityTier": "sibling",
+  "archetypeSource": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+  "archetypeSha": "6877bdc195a3",
+  "variants": [
+    "static-title-legal static-text-legal static-text-legal-subtitle"
+  ],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-count": "gate-all 1440 published content probe vs live: MISSING 0 / HIDDEN 0 (stardust/replica/gates/all-1440/us-en-legal-accessibility-statement-html/content.json)",
+    "content-fidelity": "verbatim from the hydrated capture (extract.mjs → gen.mjs, stardust/.work/rollout/cluster-static/x/us-en-legal-accessibility-statement-html.json); deviations logged",
+    "pixel-gate-1440": "OPEN: no row in the pixel table (prototypes-1440) — run gate-all.mjs --stage prototype so the page is measured",
+    "pixel-gate-360": "OPEN: no row in the pixel table (prototypes-360) — run gate-all.mjs --stage prototype so the page is measured",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /us/en/legal/accessibility-statement)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 9,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "../../../us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/recognition/news.html?icid=top_news",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/contact/contact-us.html?icid=top_contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/about.html?icid=top_about",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../us/en/about/articles/shared-values.html?icid=top_shared-values",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/story/facts-and-figures.html?icid=top_facts-and-figures",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/governance/network-brand-alliances.html?icid=top_network-brand-alliances",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit-assurance/articles/transparency-report.html?icid=top_transparency-report",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/content/client-stories-and-successes.html?icid=top_client-stories-and-successes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/blockchain-digital-assets.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/engineering-ai-data.html?icid=top_/content/websites/us/en/services/consulting/services/engineering-ai-data",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit-assurance/services/assurance.html?icid=top_assurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit-assurance.html?icid=top_audit",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/cyber.html?icid=top_cyber-risk",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/deloitte-private.html?icid=top_deloitte-private",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/direct-tax.html?icid=top_direct-tax",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/enterprise-technology-performance.html?icid=top_enterprise-technology-performance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/finance.html?icid=top_finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/global-employer-services.html?icid=top_global-employer-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/human-capital.html?icid=top_human-capital",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/indirect-tax.html?icid=top_indirect-tax",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/infrastructure.html?icid=top_infrastructure",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/legal-business.html?icid=top_legal-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/mergers-acquisitions/services/mergers-acquisitions-restructuring-services.html?icid=top_mergers-acquisitions-restructuring-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/operate-services.html?icid=top_operate-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/deloitte-forensic.html?icid=top_/content/websites/us/en/services/consulting/services/deloitte-forensic",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/strategy-transactions.html?icid=top_strategy-transactions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/sustainability.html?icid=top_sustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/technology-consulting.html?icid=top_technology-consulting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/trade-tariffs-supply-chain.html?icid=top_trade-tariffs-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/blockchain-digital-assets.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/industry-advantage-business-transformation.html?icid=top_industry-advantage-business-transformation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/consumer/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/energy/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/financial-services/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/government-public/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/life-sciences-health-care/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/investment-management/about/private-equity.html?icid=top_private-equity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/space.html?icid=top_space",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/blockchain-digital-assets.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/aws.html?icid=top_aws",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/google.html?icid=top_google",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/oracle.html?icid=top_oracle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/salesforce.html?icid=top_salesforce",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/sap.html?icid=top_sap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/servicenow.html?icid=top_servicenow",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/workday.html?icid=top_workday",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/deloitte-alliances.html?icid=top_deloitte-alliances",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/blockchain-digital-assets.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/our-thinking.html?icid=top_our-thinking",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=top_upcoming-webcasts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/automotive/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/banking-capital-markets/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/consumer-products/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/energy-chemicals/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/government-public/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/health-care/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/industrial-construction/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/insurance/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/interactive-gaming.html?icid=top_interactive-gaming",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/investment-management/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/life-sciences/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/media-entertainment.html?icid=top_media-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/mining-metals/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/power-utilities-renewables/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/real-estate/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/retail/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/semiconductor-industry.html?icid=top_semiconductor-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/technology/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/telecom-industry.html?icid=top_telecom-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/transportation/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/insights.html?icid=top_insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/insights/top-10-business-insights.html?icid=top_top-10-business-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=top_weekly-update",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/careers.html?icid=top_careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/student-careers.html?icid=top_student-careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/experienced-professionals.html?icid=top_experienced-professionals",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/life-at-deloitte.html?icid=top_life-at-deloitte",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/alumni.html?icid=top_alumni",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/about.html?icid=top_about",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/about.html?icid=top_about",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/about.html?icid=top_about",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../us/en/about/articles/shared-values.html?icid=top_shared-values",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/story/facts-and-figures.html?icid=top_facts-and-figures",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/governance.html?icid=top_governance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/governance/network-brand-alliances.html?icid=top_network-brand-alliances",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit-assurance/articles/transparency-report.html?icid=top_transparency-report",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/deloitte-life/awards-and-recognition.html?icid=top_awards-and-recognition",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/recognition/news.html?icid=top_news",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/contact/contact-us.html?icid=top_contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/content/client-stories-and-successes.html?icid=top_client-stories-and-successes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/engineering-ai-data.html?icid=top_/content/websites/us/en/services/consulting/services/engineering-ai-data",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/artificial-intelligence-and-data.html?icid=top_artificial-intelligence-and-data",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/cloud-consulting-services.html?icid=top_/content/websites/us/en/services/consulting/services/cloud-consulting-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/cloud-engineering.html?icid=top_/content/websites/us/en/services/consulting/services/cloud-engineering",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/operations-industry-domain-solutions.html?icid=top_operations-transformation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit-assurance/services/assurance.html?icid=top_assurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit-assurance/services/accounting-reporting-assurance.html?icid=top_/content/websites/us/en/services/audit/services/accounting-reporting-assurance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit-assurance/services/internal-audit.html?icid=top_internal-audit",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit/services/specialized-assurance-and-sustainability.html?icid=top_/content/websites/us/en/services/audit/services/specialized-assurance-and-sustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/audit-assurance.html?icid=top_audit",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/business-process-solutions.html?icid=top_business-process-solutions-overview",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/cyber.html?icid=top_cyber-risk",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/cyber-defense-resilience.html?icid=top_cyber-defense-resilience",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/cybersecurity-managed-services.html?icid=top_cybersecurity-managed-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/cyber-strategy-transformation.html?icid=top_cyber-strategy-transformation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/digital-trust-and-privacy.html?icid=top_digital-trust-and-privacy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/enterprise-security.html?icid=top_enterprise-security",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/ai-and-cybersecurity-solutions.html?icid=top_ai-and-cybersecurity-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/cybersecurity-platformization.html?icid=top_cybersecurity-platformization",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/deloitte-private.html?icid=top_deloitte-private",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/direct-tax.html?icid=top_direct-tax",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/business-tax.html?icid=top_business-tax",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/washington-national-tax.html?icid=top_washington-national-tax",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/multistate-tax-services.html?icid=top_multistate-tax-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/national-federal-tax-services.html?icid=top_national-federal-tax-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/international-tax.html?icid=top_international-tax",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/transfer-pricing.html?icid=top_transfer-pricing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/m-and-a-tax-services.html?icid=top_m-and-a-tax-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/enterprise-technology-performance.html?icid=top_enterprise-technology-performance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/emerging-erp-solutions.html?icid=top_emerging-erp-solutions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/operate.html?icid=top_operate",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/oracle.html?icid=top_oracle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/sap.html?icid=top_sap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/servicenow.html?icid=top_servicenow",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/supply-chain-network-operations.html?icid=top_supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/finance.html?icid=top_finance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/global-employer-services.html?icid=top_global-employer-service",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/ges-mobility.html?icid=top_mobility-payroll-immigration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/ges-reward.html?icid=top_ges-reward",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/human-capital.html?icid=top_human-capital",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/hr-strategy-technology.html?icid=top_hr-strategy-technology",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/insights-innovation-operate.html?icid=top_insights-innovation-operate",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/workforce-transformation-services.html?icid=top_workforce-transformation-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/indirect-tax.html?icid=top_indirect-tax",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/infrastructure.html?icid=top_infrastructure",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/legal-business.html?icid=top_legal-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/unlocking-value-contract-lifecycle-management.html?icid=top_unlocking-value-contract-lifecycle-management",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/legal-entity-management-services.html?icid=top_legal-entity-management-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/mergers-acquisitions/services/mergers-acquisitions-restructuring-services.html?icid=top_mergers-acquisitions-restructuring-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/mergers-acquisitions/services/private-equity-services.html?icid=top_private-equity-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/mergers-acquisitions/services/sustainable-infrastructure-m-and-a-strategy.html?icid=top_sustainable-infrastructure-m-and-a-strategy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/operate-services.html?icid=top_operate-services",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/deloitte-forensic.html?icid=top_/content/websites/us/en/services/consulting/services/deloitte-forensic",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/forensic-discovery-financial-crime.html?icid=top_forensic-discovery-financial-crime",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/regulatory-financial-risk.html?icid=top_regulatory-legal",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/strategy-transactions.html?icid=top_strategy-transactions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/infrastructure-real-estate.html?icid=top_infrastructure-real-estate",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/mergers-acquisitions.html?icid=top_mergers-acquisitions",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/restructuring-turnaround-cost-transformation.html?icid=top_restructuring-turnaround-cost-transformation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/strategy-business-design.html?icid=top_strategy-business-design",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/sustainability.html?icid=top_sustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/consulting/services/valuation-modeling.html?icid=top_valuation-modeling",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/sustainability.html?icid=top_sustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/services/tax/services/technology-consulting.html?icid=top_technology-consulting",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/trade-tariffs-supply-chain.html?icid=top_trade-tariffs-supply-chain",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/industries.html?icid=top_Industries",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../us/en/industries/industry-advantage-business-transformation.html?icid=top_industry-advantage-business-transformation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/consumer/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/automotive/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/consumer-products/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/retail/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/transportation.html?icid=top_transportation",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/energy/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/energy-chemicals/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/industrial-construction/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/mining-metals/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/power-utilities-renewables/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/financial-services/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/banking-capital-markets/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/insurance/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/investment-management/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/real-estate/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/government-public/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/life-sciences-health-care/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/health-care/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/life-sciences/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/investment-management/about/private-equity.html?icid=top_private-equity",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/capabilities/space.html?icid=top_space",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/technology/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/media-entertainment.html?icid=top_media-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/semiconductor-industry.html?icid=top_semiconductor-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/interactive-gaming.html?icid=top_interactive-gaming",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/deloitte-alliances.html?icid=top_deloitte-alliances",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/aws.html?icid=top_aws",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/google.html?icid=top_google",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/oracle.html?icid=top_oracle",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/salesforce.html?icid=top_salesforce",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/sap.html?icid=top_sap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/servicenow.html?icid=top_servicenow",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/workday.html?icid=top_workday",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/alliances/deloitte-alliances.html?icid=top_deloitte-alliances",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/our-thinking.html?icid=top_our-thinking",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/our-thinking.html?icid=top_our-thinking",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../us/en/our-thinking/industry-thinking.html?icid=top_industry-thinking",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/automotive/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/banking-capital-markets/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/consumer-products/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/energy-chemicals/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/government-public/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/health-care/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/industrial-construction/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/insurance/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/interactive-gaming.html?icid=top_interactive-gaming",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/investment-management/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/life-sciences/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/media-entertainment.html?icid=top_media-entertainment",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/mining-metals/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/power-utilities-renewables/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/real-estate/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/retail/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/semiconductor-industry.html?icid=top_semiconductor-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/sports-industry.html?icid=top_sports-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/technology/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/tmt/about/telecom-industry.html?icid=top_telecom-industry",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/industries/transportation/about.html?icid=top_about",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/insights.html?icid=top_insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/insights.html?icid=top_insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/insights/top-10-business-insights.html?icid=top_top-10-business-insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=top_weekly-update",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=top_upcoming-webcasts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers.html?icid=top_careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/careers.html?icid=top_careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/student-careers.html?icid=top_student-careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/experienced-professionals.html?icid=top_experienced-professionals",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/life-at-deloitte.html?icid=top_life-at-deloitte",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/alumni.html?icid=top_alumni",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/contact/contact-us.html?icid=top_contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../global/en.html?icid=site_selector_global",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../africa-lusofona/pt.html?icid=site_selector_africa-lusofona",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../afrique/fr.html?icid=site_selector_afrique",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../al/en.html?icid=site_selector_al",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../africa-lusofona/pt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-argentina/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ap/en.html?icid=site_selector_ap",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/au/en.html?icid=site_selector_au",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../at/de.html?icid=site_selector_at",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../az/az.html?icid=site_selector_az",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../az/en.html?icid=site_selector_az",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cbc/en/about/bahamas.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../bd/en.html?icid=site_selector_bd",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cbc/en/about/barbados.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../be/en.html?icid=site_selector_be",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../bj/fr.html?icid=site_selector_bj",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cbc/en/about/bermuda.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-bolivia/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ba/en.html?icid=site_selector_ba",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../br/pt.html?icid=site_selector_br",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cbc/en/about/british-virgin-islands.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/brunei-darussalam.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../bg/en.html?icid=site_selector_bg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/cambodia.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cm/fr.html?icid=site_selector_cm",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ca/en.html?icid=site_selector_ca",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ca/fr.html?icid=site_selector_ca",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../africa-lusofona/pt.html?icid=site_selector_africa-lusofona",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cbc/en.html?icid=site_selector_cbc",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cbc/en/about/cayman-islands.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ce/en.html?icid=site_selector_ce",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cl/es.html?icid=site_selector_cl",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cn/en.html?icid=site_selector_cn",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cn/zh.html?icid=site_selector_cn",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-colombia/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cg/fr.html?icid=site_selector_cg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-costa-rica/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ce/en/about/story/our-markets/deloitte-croatia.html?icid=site_selector_hr",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cy/en.html?icid=site_selector_cy",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cz-sk/cs.html?icid=site_selector_cz-sk",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cz-sk/en.html?icid=site_selector_cz-sk",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cz-sk/sk.html?icid=site_selector_cz-sk",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cd/fr.html?icid=site_selector_cd",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../dk/en.html?icid=site_selector_dk",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-republica-dominicana/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../an/en.html?icid=site_selector_an",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../emea/en.html?icid=site_selector_emea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-ecuador/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-el-salvador/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../et/en.html?icid=site_selector_et",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../fi/fi.html?icid=site_selector_fi",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../fr/fr/pages/home.html?icid=site_selector_fr",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ga/fr.html?icid=site_selector_ga",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ge/en.html?icid=site_selector_ge",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../de/de.html?icid=site_selector_de",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../gh/en.html?icid=site_selector_gh",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../gr/en.html?icid=site_selector_gr",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-guatemala/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-honduras/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../hu/en.html?icid=site_selector_hu",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../hu/hu.html?icid=site_selector_hu",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../is/is.html?icid=site_selector_is",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../in/en.html?icid=site_selector_in",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ui/en.html?icid=site_selector_ui",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/indonesia.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ie/en.html?icid=site_selector_ie",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../il/en.html?icid=site_selector_il",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../il/he.html?icid=site_selector_il",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../it/it.html?icid=site_selector_it",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ci/fr.html?icid=site_selector_ci",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cbc/en/about/deloitte-jamaica.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../jp/ja.html?icid=site_selector_jp",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../kz/en.html?icid=site_selector_kz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../kz/ru.html?icid=site_selector_kz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ke/en.html?icid=site_selector_ke",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../kr/ko.html?icid=site_selector_kr",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../latam/es.html?icid=site_selector_latam",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/lao-pdr.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../lv/en.html?icid=site_selector_lv",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../lt/en.html?icid=site_selector_lt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../lu/en.html?icid=site_selector_lu",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../mw/en.html?icid=site_selector_mw",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/malaysia.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../mt/en.html?icid=site_selector_mt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../mu/en.html?icid=site_selector_mu",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-mexico/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html?icid=site_selector_middle-east",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ma/fr.html?icid=site_selector_ma",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../africa-lusofona/pt.html?icid=site_selector_africa-lusofona",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/myanmar.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../na/en.html?icid=site_selector_na",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../nl/en.html?icid=site_selector_nl",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../nl/nl.html?icid=site_selector_nl",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../nz/en.html?icid=site_selector_nz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-nicaragua/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ng/en.html?icid=site_selector_ng",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../no/no.html?icid=site_selector_no",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-panama/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../pg/en.html?icid=site_selector_pg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-paraguay/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-peru/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/philippines.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../pl/pl.html?icid=site_selector_pl",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../pt/pt.html?icid=site_selector_pt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ro/ro.html?icid=site_selector_ro",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../sn/fr.html?icid=site_selector_sn",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../rs/sr.html?icid=site_selector_rs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/singapore.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../sk/en.html?icid=site_selector_sk",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../si/en.html?icid=site_selector_si",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../za/en.html?icid=site_selector_za",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en.html?icid=site_selector_southeast-asia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../es/es.html?icid=site_selector_es",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../lk/en.html?icid=site_selector_lk",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../se/sv.html?icid=site_selector_se",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ch/de.html?icid=site_selector_ch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ch/fr.html?icid=site_selector_ch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ch/en.html?icid=site_selector_ch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../tw/en.html?icid=site_selector_tw",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../tw/tc.html?icid=site_selector_tw",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../tz/en.html?icid=site_selector_tz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/thailand.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../tl/en.html?icid=site_selector_tl",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../tg/fr.html?icid=site_selector_tg",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../cbc/en/about/trinidad-and-tobago.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../tn/fr.html?icid=site_selector_tn",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../tr/en.html?icid=site_selector_tr",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../tr/tr.html?icid=site_selector_tr",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ug/en.html?icid=site_selector_ug",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ua/en.html?icid=site_selector_ua",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../ua/uk.html?icid=site_selector_ua",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../vi/en.html?icid=site_selector_vi",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-uruguay/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../content/websites/latam/es/about/story/nuestros-marketplaces/deloitte-venezuela/index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../southeast-asia/en/about/vietnam.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../middle-east/en.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../zm/en.html?icid=site_selector_zm",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/contact/contact-us.html?icid=top_contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/legal/privacy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/about.html?icid=bn_about",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../us/en/contact/contact-us.html?icid=bn_contact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/contact/rfp.html?icid=bn_rfp",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/recognition/news.html?icid=bn_news",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/offices/us-locations.html?icid=bn_office-locator",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do/content/client-stories-and-successes.html?icid=bn_client-stories-and-successes",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/what-we-do.html?icid=bn_what-we-do",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/industries.html?icid=bn_Industries",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../us/en/alliances/deloitte-alliances.html?icid=bn_deloitte-alliances",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.deloitte.com/us/en/our-thinking.html?icid=bn_our-thinking",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../../../us/en/insights.html?icid=bn_insights",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=bn_upcoming-webcasts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/careers.html?icid=bn_careers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/job-search.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/careers/alumni.html?icid=bn_alumni",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/legal/terms-of-use.html?icid=bn_terms-of-use",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/legal/privacy/privacy-index.html?icid=bn_privacy-index",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/legal/privacy/data-privacy-framework.html?icid=bn_data-privacy-framework",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=bn_join-deloitte-legal-information-for-job-seekers",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/content/labor-condition-applications.html?icid=bn_labor-condition-applications",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/legal/privacy/do-not-sell-my-personal-information.html?icid=bn_do-not-sell-my-personal-information",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/legal/legal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "../../../us/en/about/governance/network-brand-alliances/about-the-network.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "us/en/legal/accessibility-statement.html",
+  "outputPathDefault": null,
+  "sidecar": "us/en/legal/accessibility-statement._meta.json",
+  "driverVersion": "1"
+}

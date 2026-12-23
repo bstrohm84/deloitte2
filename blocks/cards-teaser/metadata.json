@@ -1,0 +1,120 @@
+{
+  "variantName": "cards-teaser",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Teaser card grid used across the site: white/grey cards with title, description, meta line (label | read time) and image; text-only link tiles with an accent left border and arrow; image tiles with caption band; slider with progress bar, counter and prev/next; 2x2 mosaic of featured tiles; thumbnail-left article teasers; pill link buttons; filterable story grid with an All/category toolbar.",
+  "contentPattern": "One row per card. Cells: an optional picture-only cell and a body cell (heading, text, a meta paragraph starting with <strong>Label</strong>, links). With title-left the first single-cell row (heading/text, no image) is the intro column. A card whose links all share one URL is fully clickable. filterable builds category buttons from the <strong> meta label.",
+  "options": [
+    {
+      "class": "alt",
+      "label": "Alt"
+    },
+    {
+      "class": "grey",
+      "label": "Grey"
+    },
+    {
+      "class": "grey-2",
+      "label": "Grey 2"
+    },
+    {
+      "class": "link-tile",
+      "label": "Link Tile"
+    },
+    {
+      "class": "image-light",
+      "label": "Image Light"
+    },
+    {
+      "class": "image-grey-light",
+      "label": "Image Grey Light"
+    },
+    {
+      "class": "slider",
+      "label": "Slider"
+    },
+    {
+      "class": "slider-light-shadow",
+      "label": "Slider Light Shadow"
+    },
+    {
+      "class": "title-left",
+      "label": "Title Left"
+    },
+    {
+      "class": "mosaic-2",
+      "label": "Mosaic 2"
+    },
+    {
+      "class": "dark",
+      "label": "Dark"
+    },
+    {
+      "class": "yellow",
+      "label": "Yellow"
+    },
+    {
+      "class": "image-light-2",
+      "label": "Image Light 2"
+    },
+    {
+      "class": "image-left",
+      "label": "Image Left"
+    },
+    {
+      "class": "image-green-light",
+      "label": "Image Green Light"
+    },
+    {
+      "class": "image-grey-light-2",
+      "label": "Image Grey Light 2"
+    },
+    {
+      "class": "light",
+      "label": "Light"
+    },
+    {
+      "class": "image-left-2",
+      "label": "Image Left 2"
+    },
+    {
+      "class": "cyan-light",
+      "label": "Cyan Light"
+    },
+    {
+      "class": "filterable",
+      "label": "Filterable"
+    }
+  ],
+  "memberVariantIds": [
+    "v_3e5c88af8aea",
+    "v_d732cc891aab",
+    "v_0d955cb734a6",
+    "v_991ef1cb61a6",
+    "v_9350b9c06f7f",
+    "v_b5995096b23c",
+    "v_1cd1f387cb1f",
+    "v_7abe51b8d3b2",
+    "v_b6fe96d6612b",
+    "v_e00dfe13b42c",
+    "v_039e119001b5",
+    "v_ef8d9f6d9476",
+    "v_1f92b10a4ea2",
+    "v_22841488f62a",
+    "v_26b631b28f14",
+    "v_2f3088c502e4",
+    "v_493d1f38515b",
+    "v_4d09243b0748",
+    "v_5616fd71f39f",
+    "v_7c48309e9f91",
+    "v_9b3ea4bd035a",
+    "v_a92ad45b1337",
+    "v_c04bb85584d2",
+    "v_c1e6350cf140",
+    "v_e43ea0989e87",
+    "v_fa7c066417cc",
+    "v_fe496cd7a9ca"
+  ],
+  "usage": "Podcast and related-content teasers, perspective sliders, link tiles (Services/Alliances), insights \"Your top 10\" mosaic, article lists with thumbnails, client story listing pages.",
+  "reuseGuidance": "Reuse cards-teaser for the same pattern on new pages; add an option class (see options) rather than forking. Structural CSS only; visual styling is applied by the design pass."
+}

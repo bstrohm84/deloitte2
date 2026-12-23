@@ -1,0 +1,203 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 3763,
+    "mode": "overlap"
+  },
+  "heightDelta": 51,
+  "differingPixels": 987985,
+  "pct": 10.26,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 33.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 16.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 11.3
+    },
+    {
+      "y0": 3500,
+      "y1": 3763,
+      "pct": 13.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.45,
+    "differingPixels": 339459,
+    "compared": {
+      "width": 2560,
+      "height": 3847,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 48,
+        "shift": -42,
+        "cumulative": -42
+      },
+      {
+        "y": 466,
+        "shift": -42,
+        "cumulative": -84
+      },
+      {
+        "y": 3814,
+        "shift": 33,
+        "cumulative": -51
+      }
+    ],
+    "maxOffset": 84,
+    "totalShift": 117,
+    "insertedRows": 33,
+    "deletedRows": 84,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.4,
+        "unaligned": 33.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2,
+        "unaligned": 4
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 16.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.2,
+        "unaligned": 11.3
+      },
+      {
+        "y0": 3500,
+        "y1": 3814,
+        "pct": 11.9,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 38,
+    "totalShift": 117,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 117px total — −42px at y=48, −42px at y=466, +33px at y=3814 (bound 38px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "0871baf977b4ef34",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "d39eddef1f05fb0c",
+      "instruments": "5014c7b0f991df80",
+      "page content": "f25c64f54cc325e7",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 77,
+          "controls": 62,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T18:21:38.760Z"
+  }
+}

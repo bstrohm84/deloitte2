@@ -1,0 +1,298 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/us-en-html/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/us-en-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 7551,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 30559,
+  "pct": 1.28,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/us-en-html/diff.png",
+  "masks": [
+    {
+      "yA": 948,
+      "h": 900,
+      "yB": 948
+    }
+  ],
+  "maskedRows": 900,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.9
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 5.7
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 1.7
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0.9
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 0
+    },
+    {
+      "y0": 7500,
+      "y1": 7551,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.15,
+    "differingPixels": 3496,
+    "compared": {
+      "width": 360,
+      "height": 6652,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4158,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6221,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 2,
+    "insertedRows": 1,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.5,
+        "unaligned": 5.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0.3,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7500,
+        "y1": 7551,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/prototypes-360/us-en-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "captureState: hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop) — the same --mask 948:900 the archetype gate rounds used",
+  "capturesDropped": {
+    "masks": [
+      "948:900"
+    ],
+    "edsUrl": "http://localhost:8792/us-en-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8792/us-en-proposed.html",
+      "source": "https://www.deloitte.com/us/en.html",
+      "masks": "31770066a246ef05",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "f8db89973f508ac3",
+      "reference": "054ffaa3fccde58f",
+      "archetype": "fe44a8cccd89edae",
+      "captures": "bfb77fcd9b3d216b",
+      "instruments": "5014c7b0f991df80",
+      "prototype": "205062b10c492a56",
+      "page content": "25afd4b9f6e363e9"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 63,
+          "controls": 43,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "h3.promo-card__title",
+            "path": "ul.promo-cards__list > li.promo-card > a > h3.promo-card__title",
+            "text": "auditor attestation rules could be evolving. management acco",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T08:33:38.620Z"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variantName": "cards-highlight",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Text-only highlight cards with a coloured accent edge on the left, heading clamped to two lines, short text below; four across on desktop.",
+  "contentPattern": "One row per card: heading + text (one or more cells, merged). A single link makes the whole card clickable.",
+  "options": [],
+  "memberVariantIds": [
+    "v_8d3d98b6d391"
+  ],
+  "usage": "Value-proposition / differentiator rows on service and alliance pages.",
+  "reuseGuidance": "Use for short text-only value statements; for cards with images use cards-teaser or cards-tile."
+}

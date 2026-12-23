@@ -1,0 +1,290 @@
+/*
+ * cards-link: Deloitte download / resource cards (cmp-download, cta text links).
+ * Values from the captured source (computed styles + screenshots).
+ * Grey (#f8f8f8) rounded card, 20px padding, 32px blue circular download icon, 14/20 title,
+ * 14px semibold blue text links stacked (8px apart desktop, 16px mobile).
+ * Hover: card greys to #ebebeb over 0.3s ease-in-out and the hovered link underlines.
+ * Mobile first; desktop spacing from 768px.
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+.cards-link-wrapper {
+  padding: 0 var(--gutter);
+}
+
+/* an imported block with no rows (parser artefact) renders nothing */
+.cards-link-wrapper:not(:has(.cards-link-card)) {
+  display: none;
+}
+
+.cards-link {
+  max-width: var(--content-max);
+  margin: 0 auto 32px;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+
+.cards-link .cards-link-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-link .cards-link-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 16px;
+  background: rgb(248 248 248);
+}
+
+/* download glyph in a blue circle when the card has no authored icon/image */
+.cards-link .cards-link-card:not(:has(.cards-link-image))::before {
+  content: '\f019';
+  display: flex;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--color-link);
+  color: var(--c-white);
+  font-family: var(--font-icon);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.cards-link .cards-link-image {
+  flex: 0 0 auto;
+  max-width: 200px;
+}
+
+.cards-link .cards-link-image img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.cards-link .cards-link-body {
+  flex: 1;
+  min-width: 0;
+}
+
+/* title */
+.cards-link .cards-link-body :is(h2, h3, h4, h5, h6, p) {
+  margin: 0 0 12px;
+  color: var(--c-black);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+}
+
+/* stacked text links (standalone ones are auto-decorated as buttons: keep them as links) */
+.cards-link .cards-link-body p:has(> a:only-child) {
+  margin: 0 0 16px;
+  line-height: normal;
+}
+
+.cards-link .cards-link-body p:has(> a:only-child):last-child,
+.cards-link .cards-link-body .prosemirror-editor:last-child p:has(> a:only-child) {
+  margin-bottom: 0;
+}
+
+.cards-link .cards-link-body a:any-link,
+main .cards-link .cards-link-body a.button:any-link {
+  display: block;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--c-link);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: normal;
+  text-align: start;
+  text-decoration: none;
+}
+
+.cards-link .cards-link-body a:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+}
+
+/* single-link card: whole card clickable with a trailing chevron */
+.cards-link .cards-link-single {
+  align-items: center;
+  padding-right: 64px;
+}
+
+.cards-link .cards-link-single a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.cards-link .cards-link-single::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 28px;
+  width: 12px;
+  height: 12px;
+  border-top: 2px solid var(--c-link);
+  border-right: 2px solid var(--c-link);
+  transform: translateY(-50%) rotate(45deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cards-link .cards-link-card {
+    transition: background-color 0.3s ease-in-out;
+  }
+}
+
+@media (hover: hover) {
+  .cards-link .cards-link-card:hover {
+    background: rgb(235 235 235);
+  }
+
+  .cards-link .cards-link-body a:any-link:hover,
+  main .cards-link .cards-link-body a.button:any-link:hover {
+    text-decoration: underline;
+  }
+}
+
+/*
+ * icon CTA cards (contact page: cmp-cta__standard-img--hyperlinked dcom-theme2-13):
+ * a single-link card with an authored icon image. The icon PNG (a grey glyph on transparency,
+ * imported at ~140px) shows at 24px centred in a 48px blue circle, vertically centred, 24px
+ * before a 19.2px semibold black title (17.6px mobile) and a 16/24 description; a grey arrow
+ * sits 20px from the right edge. Cards without an image keep the download look above.
+ * Icon CTA cards stack 24px apart (cmp-cta mb-3).
+ */
+.cards-link .cards-link-list:has(.cards-link-single .cards-link-image) {
+  gap: 24px;
+}
+
+.cards-link .cards-link-single:has(.cards-link-image) {
+  gap: 24px;
+  padding: 20px 84px 20px 28px;
+  background: var(--c-grey-bg);
+}
+
+.cards-link .cards-link-single .cards-link-image {
+  display: flex;
+  flex: 0 0 48px;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  max-width: none;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background: var(--c-link);
+}
+
+.cards-link .cards-link-single .cards-link-image picture {
+  display: contents;
+}
+
+.cards-link .cards-link-single .cards-link-image img {
+  width: 24px;
+  max-width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.cards-link .cards-link-single:has(.cards-link-image) .cards-link-body :is(h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: var(--c-black);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.cards-link .cards-link-single:has(.cards-link-image) .cards-link-body :is(h2, h3, h4, h5, h6) {
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.cards-link .cards-link-single:has(.cards-link-image) .cards-link-body a:any-link,
+main .cards-link .cards-link-single:has(.cards-link-image) .cards-link-body a.button:any-link {
+  display: inline;
+  color: var(--c-black);
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  text-decoration: none;
+}
+
+.cards-link .cards-link-single:has(.cards-link-image) .cards-link-body a:focus-visible {
+  outline: none;
+}
+
+.cards-link .cards-link-single:has(.cards-link-image) .cards-link-body a:focus-visible::after {
+  border-radius: 16px;
+  outline: 1px dashed var(--c-grey-3);
+}
+
+/* trailing arrow (cmp-cta__button-wrapper link icon) replaces the chevron */
+.cards-link .cards-link-single:has(.cards-link-image)::after {
+  content: '\e899';
+  right: 28px;
+  width: auto;
+  height: auto;
+  border: 0;
+  color: var(--c-grey-2);
+  font-family: var(--font-icon);
+  font-size: 28px;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cards-link .cards-link-single:has(.cards-link-image)::after {
+    transition: opacity 0.3s ease-in-out;
+  }
+}
+
+@media (hover: hover) {
+  .cards-link .cards-link-single:has(.cards-link-image):hover {
+    background: var(--c-grey-bg);
+  }
+
+  .cards-link .cards-link-single:has(.cards-link-image):hover::after {
+    opacity: 0.8;
+  }
+
+  .cards-link .cards-link-single:has(.cards-link-image) .cards-link-body a:any-link:hover,
+  main .cards-link .cards-link-single:has(.cards-link-image) .cards-link-body a.button:any-link:hover {
+    text-decoration: none;
+  }
+}
+
+@media (width >= 768px) {
+  .cards-link {
+    margin-bottom: 64px;
+  }
+
+  .cards-link .cards-link-body p:has(> a:only-child) {
+    margin-bottom: 8px;
+  }
+
+  .cards-link .cards-link-single:has(.cards-link-image) {
+    padding: 20px 76px 20px 20px;
+  }
+
+  .cards-link .cards-link-single:has(.cards-link-image) .cards-link-body :is(h2, h3, h4, h5, h6) {
+    font-size: 19.2px;
+  }
+
+  .cards-link .cards-link-single:has(.cards-link-image)::after {
+    right: 20px;
+  }
+}

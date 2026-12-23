@@ -1,0 +1,49 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ev-related",
+  "title": "Ev related",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "titled",
+      "class": "ev-related-titled",
+      "description": "set by decorate when the block holds only a heading: title band, card hidden"
+    },
+    {
+      "name": "no-card",
+      "class": "no-card",
+      "description": "authored variant: live band whose card container is hidden and no title (band gap + title slot only)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "card",
+      "selector": ".ev-related-card",
+      "description": "rounded white card on the grey band"
+    },
+    {
+      "part": "text",
+      "selector": ".ev-related-text",
+      "description": "text column"
+    },
+    {
+      "part": "media",
+      "selector": ".ev-related-media",
+      "description": "media column"
+    }
+  ],
+  "properties": [
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "text"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "media"
+    }
+  ]
+}

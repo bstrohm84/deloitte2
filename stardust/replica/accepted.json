@@ -1,0 +1,87 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:replica (Track A, hands-off)",
+  "writtenAt": "2026-12-18T21:30:00Z",
+  "slug": "us-en"
+ },
+ "accepted": [
+  {
+   "kind": "MISSING ICON",
+   "text": "close modal dialog",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js player chrome (hidden 0×0 text-track settings modal close glyph, U+F115 VideoJS font) — the loop video is rebuilt as a native muted autoplay <video> with no player UI; nothing visible is lost (dynamic-features row 5)"
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "previous slide",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "Swiper's default arrow <svg> is rendered 0×0 (hidden) on live; the visible arrow is the Dcom-EDE chevron glyph, reproduced on the same button"
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "next slide",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "Swiper's default arrow <svg> is rendered 0×0 (hidden) on live; the visible arrow is the Dcom-EDE chevron glyph, reproduced on the same button"
+  },
+  {
+   "kind": "MISSING SR-ONLY TEXT",
+   "text": "Video Player is loading.",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js loading-spinner announcement; the native <video> has no loading spinner to announce (vendor player UI, not page content)"
+  },
+  {
+   "kind": "MISSING SR-ONLY TEXT",
+   "text": "This is a modal window.",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content"
+  },
+  {
+   "kind": "MISSING SR-ONLY TEXT",
+   "text": "Beginning of dialog window",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content"
+  },
+  {
+   "kind": "MISSING SR-ONLY TEXT",
+   "text": "End of dialog window",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content"
+  },
+  {
+   "kind": "MISSING SR-ONLY TEXT",
+   "text": "Close Modal Dialog",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content; the loop video is a native muted autoplay <video> (dynamic-features row 5)"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Modal Window",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content; the loop video is a native muted autoplay <video> (dynamic-features row 5)"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Caption Settings Dialog",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content; the loop video is a native muted autoplay <video> (dynamic-features row 5)"
+  },
+  {
+   "kind": "MISSING TITLE",
+   "text": "restore all settings to the default values",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content; the loop video is a native muted autoplay <video> (dynamic-features row 5)"
+  },
+  {
+   "kind": "MISSING TITLE",
+   "text": "Done",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content; the loop video is a native muted autoplay <video> (dynamic-features row 5)"
+  },
+  {
+   "kind": "MISSING TITLE",
+   "text": "Close Modal Dialog",
+   "root": ".bodyresponsivegridcontainer",
+   "reason": "video.js text-track settings modal (never opened: controls disabled on live) — vendor player UI, not page content; the loop video is a native muted autoplay <video> (dynamic-features row 5)"
+  }
+ ]
+}

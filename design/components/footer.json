@@ -1,0 +1,111 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "top",
+      "selector": ".site-footer-top",
+      "description": "black band: title, primary links, columns, social"
+    },
+    {
+      "part": "primary",
+      "selector": ".site-footer-primary",
+      "description": "large primary link list"
+    },
+    {
+      "part": "column",
+      "selector": ".site-footer-col",
+      "repeats": true,
+      "description": "heading + link list"
+    },
+    {
+      "part": "social",
+      "selector": ".site-footer-social",
+      "description": "icon-only social links"
+    },
+    {
+      "part": "legal",
+      "selector": ".site-footer-legal",
+      "description": "white band: legal links + copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "top"
+    },
+    {
+      "name": "primary-links",
+      "type": "list",
+      "part": "primary",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "columns",
+      "type": "list",
+      "part": "column",
+      "of": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "links",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "social-links",
+      "type": "list",
+      "part": "social",
+      "description": "link text = accessible name; <em> link = opens in a new window",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "legal-links",
+      "type": "list",
+      "part": "legal",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "legal-copy",
+      "type": "richtext",
+      "part": "legal"
+    }
+  ]
+}

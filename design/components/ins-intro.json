@@ -1,0 +1,57 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ins-intro",
+  "title": "Insights page intro",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "inner",
+      "selector": ".ins-intro-inner",
+      "description": "content-width frame (--di-max)"
+    },
+    {
+      "part": "col",
+      "selector": ".ins-intro-col",
+      "description": "8/12 column from 769px, full width below"
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".ins-intro-eyebrow",
+      "description": "empty 20px eyebrow slot (as live)"
+    },
+    {
+      "part": "title",
+      "selector": ".ins-intro-title",
+      "description": "page h1, 42/44 (30/32 mobile) weight 900"
+    },
+    {
+      "part": "subtitle",
+      "selector": ".ins-intro-subtitle",
+      "description": "grey 22px subtitle"
+    },
+    {
+      "part": "divider",
+      "selector": ".ins-intro-divider",
+      "description": "grey 2px rule under the column"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "the h1"
+    },
+    {
+      "name": "subtitle",
+      "type": "richtext",
+      "part": "subtitle",
+      "description": "h2 or paragraphs after the h1"
+    }
+  ]
+}

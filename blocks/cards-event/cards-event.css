@@ -1,0 +1,268 @@
+/*
+ * cards-event: Deloitte events promo v2 cards (rounded-corners-1, box-shadow).
+ * Values from the captured source (computed styles + screenshots).
+ * White cards, 16px padding, 3 per row (gap 32px rows / 16px columns), title 20/28,
+ * "Virtual: …" type 14px semibold, date line 14px, grey description 14/21,
+ * Register | View details links, 3:2 image with a black date badge top right.
+ * Card hover: title underlines and the image zooms to 1.1 over 0.5s ease.
+ * Mobile first; 2 columns from 768px, 3 from 1200px.
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+.cards-event-wrapper {
+  padding: 0 var(--gutter);
+}
+
+.cards-event {
+  max-width: var(--content-max);
+  margin: 0 auto 32px;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+
+.cards-event .cards-event-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-event .cards-event-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border-radius: 4px;
+  background: var(--c-white);
+  box-shadow: var(--shadow-m);
+}
+
+.cards-event .cards-event-card[hidden] {
+  display: none;
+}
+
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) {
+  display: flex;
+  flex-direction: column;
+}
+
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) :is(h2, h3, h4, h5, h6) {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) :is(h2, h3, h4, h5, h6) a:any-link {
+  color: var(--c-black);
+  text-decoration: none;
+}
+
+/* description (default paragraph): clamped to 3 lines (source dot-ellipsis) */
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) p {
+  display: -webkit-box;
+  margin: 0 0 14px;
+  overflow: hidden;
+  color: var(--c-grey-2);
+  font-size: 14px;
+  line-height: 21px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+/* event type ("Virtual: Dbriefs") */
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) p:has(> strong:only-child) {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--c-black);
+  line-height: normal;
+}
+
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) p > strong:only-child {
+  font-weight: 600;
+}
+
+/* date line ("Thu. | 14 Jan. 2027 | 1:00 p.m. ET") */
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) p:nth-child(3),
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) .prosemirror-editor:nth-child(3) p {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--c-black);
+  line-height: normal;
+}
+
+/* Register | View details */
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) p:is(.cards-event-links, :has(> a ~ a)) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 12px;
+  margin: 12px 0 16px;
+  color: var(--c-grey-1);
+  font-size: 16px;
+  line-height: normal;
+}
+
+.cards-event :is(.cards-event-body, .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge) p:is(.cards-event-links, :has(> a ~ a)) a:any-link {
+  color: var(--c-link);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* off-site register links carry the source external-link glyph */
+.cards-event .cards-event-links a.cards-event-external:not([href*='//www.deloitte.com'])::after {
+  content: '\f08e';
+  padding-left: 4px;
+  font-family: var(--font-icon);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.cards-event .cards-event-card a:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+}
+
+/* image + date badge */
+.cards-event .cards-event-image {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+}
+
+.cards-event .cards-event-image picture,
+.cards-event .cards-event-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cards-event .cards-event-badge {
+  position: absolute;
+  top: 0;
+  right: 16px;
+  z-index: 1;
+  width: min-content;
+  padding: 8px;
+  background: var(--c-black);
+  color: var(--c-white);
+  font-size: 14px;
+  line-height: 14px;
+  text-align: center;
+}
+
+/* day number on the first line, month below (source __event-date / __event-month) */
+.cards-event .cards-event-badge::first-line {
+  font-size: 26px;
+  line-height: 26px;
+}
+
+.cards-event .cards-event-badge > * {
+  margin: 0;
+}
+
+/*
+ * Fallback for imported rows whose image cell is empty: decorate() then reads the empty cell
+ * as the body and the real body as the badge. Show that content as the card body instead.
+ */
+.cards-event .cards-event-card:has(> .cards-event-body:empty) > .cards-event-body {
+  display: none;
+}
+
+.cards-event .cards-event-card:has(> .cards-event-body:empty) .cards-event-image {
+  aspect-ratio: auto;
+  overflow: visible;
+}
+
+.cards-event .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  padding: 0;
+  background: none;
+  color: var(--c-black);
+  font-size: 16px;
+  line-height: normal;
+  text-align: start;
+}
+
+.cards-event .cards-event-card:has(> .cards-event-body:empty) .cards-event-badge::first-line {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+/* card hover / keyboard focus: underline title, zoom image */
+.cards-event .cards-event-card:is(:hover, :focus-within) .cards-event-body :is(h2, h3, h4, h5, h6) a:any-link {
+  text-decoration: underline;
+}
+
+.cards-event .cards-event-card:is(:hover, :focus-within) .cards-event-image picture {
+  transform: scale(1.1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cards-event .cards-event-image picture {
+    transition: transform 0.5s ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cards-event .cards-event-card:is(:hover, :focus-within) .cards-event-image picture {
+    transform: none;
+  }
+}
+
+/* ---------- filterable: tab bar (only built when cards carry tags) ---------- */
+.cards-event .cards-event-filters {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+  border-bottom: 1px solid rgb(112 112 112);
+}
+
+.cards-event .cards-event-filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.cards-event .cards-event-filters button[aria-selected='true'] {
+  background: var(--c-link);
+  color: var(--c-white);
+}
+
+.cards-event .cards-event-filter-count {
+  padding: 0 4px;
+  border: 1px solid;
+  font-size: 0.8em;
+}
+
+@media (width >= 768px) {
+  .cards-event .cards-event-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 16px;
+  }
+}
+
+@media (width >= 1200px) {
+  .cards-event .cards-event-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

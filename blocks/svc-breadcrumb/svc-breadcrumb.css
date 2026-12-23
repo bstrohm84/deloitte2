@@ -1,0 +1,53 @@
+/* svc-breadcrumb — lifted from the gated prototype (.crumbs), mobile first */
+.svc-breadcrumb {
+  position: relative;
+  display: none;
+  height: 0;
+}
+
+@media (width >= 1024px) {
+  .svc-breadcrumb {
+    display: block;
+  }
+}
+
+.svc-breadcrumb .svc-breadcrumb-nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  max-width: 50%;
+  padding: 24px 56px;
+  color: var(--c-white);
+}
+
+.svc-breadcrumb .svc-breadcrumb-nav ul {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.svc-breadcrumb .svc-breadcrumb-nav li {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.svc-breadcrumb .svc-breadcrumb-nav li::after {
+  content: '>';
+  padding: 0 8px;
+  font-size: 16px;
+}
+
+.svc-breadcrumb .svc-breadcrumb-nav li:last-child::after {
+  display: none;
+}
+
+.svc-breadcrumb .svc-breadcrumb-nav a:any-link {
+  color: inherit;
+}

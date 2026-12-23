@@ -1,0 +1,18 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.deloitte.com/us/en/careers/executive-jobs.html
+  modules  8 sections: capped 812 ×2, 1512 ×1, 358 ×1 · full-bleed ×4
+  contentMaxWidth 812px (module) · shellMaxWidth fluid · root div.cloudservice.generictracker > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer
+build  http://localhost:8791/us-en-careers-executive-jobs-html-proposed.html
+  modules  7 sections: capped 812 ×2, 1512 ×1 · full-bleed ×4
+  contentMaxWidth 812px (module) · shellMaxWidth fluid · root #main
+rows
+  ✓ content cap: live 812px = build 812px (±20, shared module cap)
+  ⚠ sections: live 8 vs build 7 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ⚠ module 1/8: live 358px (div.responsivegrid.aem-GridColumn--default--none > div.aem-Grid.aem-Grid--6 > div.breadcrumb.aem-GridColumn > div.cmp-breadcrumbs) → build full-bleed (#main > div.pg-crumbs-wrap)
+  ✓ module 2/8: full-bleed on both
+  ✓ module 3/8: full-bleed on both
+  ⚠ module 4/8: live full-bleed (div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.image.image--hero) → build 812px (#main > div.pg-col)
+  ⚠ module 5/8: live 812px → build 1512px, Δ700px (#our-stories)
+  ⚠ module 6/8: live 1512px (div.responsivegrid.aem-GridColumn > div.aem-Grid.aem-Grid--12 > div.mosaic-grid.cmp-mosaic-grid > div.cmp-mosaic-grid__bg-img) → build full-bleed (#main > div.pg-float)
+  ⚠ module 7/8: live full-bleed (div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.cmp-layout-container--show) → build 812px (#main > div.pg-col.pg-col--foot)
+cap-probe: PASS at 2560 — 0 of 9 rows failed (evidence stardust/replica/gates/us-en-careers-executive-jobs-html-2560/cap-iter.json)

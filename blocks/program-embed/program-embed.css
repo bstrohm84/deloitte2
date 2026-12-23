@@ -1,0 +1,124 @@
+/* program-embed — live video / infogram components: a heading over a 16:9 player */
+.program-embed {
+  box-sizing: border-box;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.program-embed h3 {
+  max-width: 664px;
+  margin: 0 auto;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-embed p {
+  margin: 16px 0 64px;
+}
+
+.program-embed .program-embed-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  margin-top: 0;
+  background: #000;
+}
+
+.program-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.program-embed .program-embed-source {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.program-embed.chart {
+  max-width: 858px;
+  padding-top: 80px;
+  padding-bottom: 0;
+}
+
+.program-embed.chart .program-embed-frame {
+  aspect-ratio: auto;
+  height: 859px;
+  margin: 0 24px;
+  background: none;
+}
+
+@media (width >= 768px) {
+  .program-embed {
+    padding: 80px 56px;
+  }
+
+  .program-embed h3 {
+    font-size: 40px;
+  }
+}
+
+/* variant beside — text column left (h2, 20 px copy), the player right (internship video) */
+.program-embed.beside {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  text-align: left;
+}
+
+.program-embed.beside .program-embed-text h2 {
+  margin: 0 0 16px;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-embed.beside .program-embed-text p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.program-embed.beside .program-embed-text a.button:any-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #007cb0;
+  font-size: inherit;
+  font-weight: 400;
+}
+
+@media (width >= 768px) {
+  .program-embed.beside .program-embed-text h2 {
+    font-size: 40px;
+  }
+
+  .program-embed.beside .program-embed-text p {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}
+
+@media (width >= 1024px) {
+  .program-embed.beside .program-embed-inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 80px;
+  }
+
+  .program-embed.beside .program-embed-text {
+    flex: 0 0 584px;
+  }
+
+  .program-embed.beside .program-embed-frame {
+    flex: 0 1 664px;
+  }
+}

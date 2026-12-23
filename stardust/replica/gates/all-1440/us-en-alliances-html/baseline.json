@@ -1,0 +1,76 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-19T13:56:24.714Z",
+  "url": "https://www.deloitte.com/us/en/alliances.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 6112,
+  "settle": true,
+  "chunks": 7,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 25,
+    "intervals": 13,
+    "chains": 12,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      30000,
+      300000,
+      86400000,
+      129600000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 6112,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    6112,
+    6112
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-19T13:57:05.549Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-19T13:55:18.447Z",
+    "contentHash": "sha256:2cdf886d8426807173d1afc5bd2d93d81d6e085eb7aad9974aeea01a74cce042"
+  }
+}

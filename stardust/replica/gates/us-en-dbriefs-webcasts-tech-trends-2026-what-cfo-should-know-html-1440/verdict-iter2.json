@@ -1,0 +1,59 @@
+{
+  "round": "iter2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-1440/diff-iter2.png",
+    "json": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-1440/pixel-iter2.json",
+    "pct": 0.25,
+    "alignedPct": 0.09,
+    "alignedUsed": true,
+    "totalShift": 1,
+    "steps": [
+      {
+        "y": 3957,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-18T22:39:51.957Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-1440/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-1440/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-1440/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-1440/clip-iter2.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-1440/live-snapshot.json",
+    "capturedAt": "2026-12-18T22:39:01.394Z",
+    "contentHash": "sha256:9f61de4de8910533841cc3809769dbf539aca97570c6475b37dd0795dc3010b9"
+  },
+  "structural": 0,
+  "nothingLost": 1,
+  "at": "2026-12-18T22:57:19.391Z"
+}

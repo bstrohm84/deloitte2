@@ -1,0 +1,38 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+  "width": 360,
+  "vh": 900,
+  "height": 5491,
+  "chunks": 7,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 23,
+    "intervals": 11,
+    "chains": 12,
+    "delays": [
+      2000,
+      3000,
+      4000,
+      5000,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-18T23:35:17.967Z",
+    "contentHash": "sha256:333efc141840dcfb8dbf7364e6b49b70f7c0217233456a9d33443aec20f6508e"
+  },
+  "at": "2026-12-18T23:36:14.027Z"
+}

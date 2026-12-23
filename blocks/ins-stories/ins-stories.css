@@ -1,0 +1,247 @@
+/* ins-stories — values measured on the live global Deloitte Insights homepage (DI clientlibs) */
+.ins-stories {
+  box-sizing: border-box;
+  padding: 0 16px;
+}
+
+.ins-stories *,
+.ins-stories *::before,
+.ins-stories *::after {
+  box-sizing: border-box;
+}
+
+.ins-stories .ins-stories-link {
+  display: flex;
+  flex-direction: column;
+  color: var(--di-ink, #1f1f1f);
+  text-decoration: none;
+}
+
+.ins-stories .ins-stories-media {
+  order: -1;
+}
+
+.ins-stories .ins-stories-media picture {
+  display: block;
+}
+
+.ins-stories .ins-stories-media img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 257px;
+  object-fit: cover;
+}
+
+.ins-stories .ins-stories-art-wide {
+  display: none;
+}
+
+.ins-stories .ins-stories-body {
+  padding-top: 12px;
+}
+
+.ins-stories .ins-stories-title :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 22px;
+  letter-spacing: 0.5px;
+}
+
+.ins-stories .ins-stories-desc p {
+  margin: 4px 0 0;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-serif, 'Sabon LT Pro', calibri, serif);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 21.6px;
+}
+
+.ins-stories .ins-stories-type p {
+  margin: 12px 0 0;
+  color: var(--di-grey, #707070);
+  font-family: var(--di-sans, 'Adelle Sans', calibri, sans-serif);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+.ins-stories .ins-stories-type strong {
+  font-weight: inherit;
+}
+
+.ins-stories.feature .ins-stories-item {
+  padding-bottom: 33px;
+}
+
+.ins-stories.pair .ins-stories-item {
+  padding-bottom: 52px;
+}
+
+.ins-stories.pair .ins-stories-body {
+  padding-top: 21px;
+}
+
+.ins-stories.pair .ins-stories-type p {
+  margin-top: 15px;
+}
+
+/* strip: a row of small cards that scrolls sideways; the next control sits on its right edge */
+.ins-stories.strip {
+  position: relative;
+}
+
+.ins-stories.strip .ins-stories-next {
+  position: absolute;
+  top: 50px;
+  right: 16px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.ins-stories.strip .ins-stories-next::before {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: 0 auto;
+  border-top: 2px solid var(--di-ink, #1f1f1f);
+  border-right: 2px solid var(--di-ink, #1f1f1f);
+  transform: rotate(45deg);
+}
+
+.ins-stories.strip .ins-stories-list {
+  display: flex;
+  gap: 16px;
+  padding: 0 0 5px 84px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.ins-stories.strip .ins-stories-item {
+  flex: 0 0 145px;
+}
+
+.ins-stories.strip .ins-stories-media img {
+  height: 123px;
+}
+
+.ins-stories.strip .ins-stories-title :is(h1, h2, h3, h4, h5, h6, p) {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 18px;
+  letter-spacing: normal;
+}
+
+@media (width >= 769px) {
+  .ins-stories {
+    padding: 0;
+  }
+
+  .ins-stories .ins-stories-art-narrow {
+    display: none;
+  }
+
+  .ins-stories .ins-stories-art-wide {
+    display: block;
+  }
+
+  .ins-stories .ins-stories-title :is(h1, h2, h3, h4, h5, h6, p) {
+    line-height: 26.4px;
+  }
+
+  .ins-stories.feature .ins-stories-item {
+    padding-bottom: 20px;
+  }
+
+  .ins-stories.feature .ins-stories-link {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .ins-stories.feature .ins-stories-media {
+    flex: 0 0 480px;
+    order: 0;
+    padding-bottom: 4px;
+  }
+
+  .ins-stories.feature .ins-stories-media img {
+    height: 300px;
+  }
+
+  .ins-stories.feature .ins-stories-body {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-top: 0;
+  }
+
+  .ins-stories.pair .ins-stories-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 15px;
+  }
+
+  .ins-stories.pair .ins-stories-item {
+    padding-bottom: 20px;
+  }
+
+  .ins-stories.pair .ins-stories-media img {
+    height: 384px;
+  }
+
+  .ins-stories.pair .ins-stories-body {
+    padding: 29px 10px 0 0;
+  }
+
+
+  .ins-stories.strip .ins-stories-list {
+    padding-left: 72px;
+  }
+
+  .ins-stories.strip .ins-stories-next {
+    top: 54px;
+    right: 0;
+  }
+
+  .ins-stories.strip .ins-stories-item {
+    flex-basis: 189px;
+    padding: 0 4px;
+  }
+
+  .ins-stories.strip .ins-stories-media img {
+    height: 135px;
+  }
+
+  .ins-stories.strip .ins-stories-title :is(h1, h2, h3, h4, h5, h6, p) {
+    line-height: 21.6px;
+  }
+
+  /* lead section: stories on the left, the ins-columns rail on the right */
+  main > .section.ins-stories-container.ins-columns-container {
+    display: grid;
+    grid-template-columns: minmax(0, 787fr) minmax(0, 393fr);
+    max-width: var(--di-max, 1180px);
+    margin: 0 auto 40px;
+  }
+
+  main > .section.ins-stories-container.ins-columns-container > .ins-stories-wrapper {
+    grid-column: 1;
+    padding: 0 13px 0 16px;
+    border-right: 1px solid var(--di-line, #ccc);
+  }
+
+  main > .section.ins-stories-container.ins-columns-container > .ins-columns-wrapper {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    padding: 0 16px 0 12px;
+  }
+}

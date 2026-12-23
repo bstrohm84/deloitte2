@@ -1,0 +1,70 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "landing-people",
+  "title": "Landing people",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "centered",
+      "class": "centered",
+      "description": "a centred row of large profiles under a centred head (about: US leaders)."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".landing-people-head",
+      "description": "eyebrow + title"
+    },
+    {
+      "part": "item",
+      "selector": ".landing-people-item",
+      "description": "one profile",
+      "repeats": true
+    },
+    {
+      "part": "controls",
+      "selector": ".landing-people-controls",
+      "description": "scrollbar + prev/next (carousel)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "part": "head"
+    },
+    {
+      "name": "profiles",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "of": [
+        {
+          "name": "photo",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "role",
+          "type": "text"
+        },
+        {
+          "name": "bio",
+          "type": "richtext"
+        },
+        {
+          "name": "linkedin",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

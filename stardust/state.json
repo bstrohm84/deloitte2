@@ -1,0 +1,2710 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-19T15:24:42Z",
+    "stardustVersion": "1.1.1"
+  },
+  "site": {
+    "originUrl": "https://www.deloitte.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-18T21:10:07.732Z",
+    "pageCap": null,
+    "totalDiscovered": 70,
+    "crawled": 69,
+    "seedUrl": "https://www.deloitte.com/us/en.html",
+    "scope": "pages (stardust/.labs/site-plan.pages)",
+    "captureGaps": [],
+    "redirects": [
+      {
+        "url": "https://www.deloitte.com/us/en/careers/experienced-hires.html",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.deloitte.com/us/en/careers/experienced-hires.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/careers/experienced-professionals.html",
+            "status": 200
+          }
+        ],
+        "target": "https://www.deloitte.com/us/en/careers/experienced-professionals.html"
+      },
+      {
+        "url": "https://www.deloitte.com/us/en/careers/join-deloitte-stride-cpa-licensure-program.html",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.deloitte.com/us/en/careers/join-deloitte-stride-cpa-licensure-program.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/careers/join-deloitte/stride-cpa-licensure-program.html",
+            "status": 200
+          }
+        ],
+        "target": "https://www.deloitte.com/us/en/careers/join-deloitte/stride-cpa-licensure-program.html"
+      },
+      {
+        "url": "https://www.deloitte.com/us/en/careers/join-deloitte-talent-networks.html",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.deloitte.com/us/en/careers/join-deloitte-talent-networks.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/careers/talent-network.html",
+            "status": 200
+          }
+        ],
+        "target": "https://www.deloitte.com/us/en/careers/talent-network.html"
+      },
+      {
+        "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-depot-maintenance-reducing-operational-friction.html",
+        "kind": "http",
+        "status": 301,
+        "chain": [
+          {
+            "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-depot-maintenance-reducing-operational-friction.html",
+            "status": 301
+          },
+          {
+            "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-sustainment-and-maintenance.html",
+            "status": 200
+          }
+        ],
+        "target": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-enabled-sustainment-and-maintenance.html"
+      }
+    ],
+    "failed": [
+      {
+        "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/finance-dealmakers-divestitures-and-carve-outs-getting-to-success.html",
+        "errorClass": "HTTPError",
+        "status": 404,
+        "message": "HTTP 404"
+      }
+    ]
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-18T20:53:41.834Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "us-en-html",
+      "url": "https://www.deloitte.com/us/en.html",
+      "title": "Deloitte US | Together Makes Progress",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:42:41.972Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-18T22:11:57Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T08:39:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-html.json",
+      "prototypePath": "stardust/prototypes/us-en-proposed.html",
+      "migratedPath": "stardust/migrated/us/en.html"
+    },
+    {
+      "slug": "us-en-industries-html",
+      "url": "https://www.deloitte.com/us/en/industries.html",
+      "title": "Industries | Deloitte",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:42:43.411Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:38:24Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T11:38:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-industries-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-services-html",
+      "url": "https://www.deloitte.com/us/en/services.html",
+      "title": "Our services | Deloitte US",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:42:50.693Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-18T22:47:49Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T08:39:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-services-html.json",
+      "prototypePath": "stardust/prototypes/us-en-services-html-proposed.html",
+      "migratedPath": "stardust/migrated/us/en/services.html"
+    },
+    {
+      "slug": "us-en-events-html",
+      "url": "https://www.deloitte.com/us/en/events.html",
+      "title": "Connect with our events",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:42:52.353Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:38:24Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T11:38:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-events-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-alliances-html",
+      "url": "https://www.deloitte.com/us/en/alliances.html",
+      "title": "Ecosystems & Alliances Overview | Deloitte US",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:42:59.299Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T14:11:59Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T14:12:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-alliances-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-about-html",
+      "url": "https://www.deloitte.com/us/en/about.html",
+      "title": "Who We Are | Deloitte",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:00.550Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T14:11:59Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T14:12:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-about-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-our-thinking-html",
+      "url": "https://www.deloitte.com/us/en/our-thinking.html",
+      "title": "Business insights, analyses, and perspectives | Deloitte US",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:08.881Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:38:24Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T11:38:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-our-thinking-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-offices-html",
+      "url": "https://www.deloitte.com/us/en/offices.html",
+      "title": "Global office locations",
+      "type": "unique",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:22.815Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-19T08:20:14Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T08:39:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-offices-html.json",
+      "prototypePath": "stardust/prototypes/us-en-offices-html-proposed.html",
+      "migratedPath": "stardust/migrated/us/en/offices.html"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+      "title": "HRCI Certification Credit Information | Deloitte US",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:21.236Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:26:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:44Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:24:36Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T11:24:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/webcast-help.html",
+      "title": "Dbriefs | Webcast Help | Deloitte US",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:31.189Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:26:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:44Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:24:36Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T11:24:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-webcast-help-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-insights-multimedia-html",
+      "url": "https://www.deloitte.com/us/en/insights/multimedia.html",
+      "title": "Multimedia",
+      "type": "insights",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:31.796Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:17:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:21:30Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:53:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-insights-multimedia-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+      "url": "https://www.deloitte.com/us/en/events/legals-role-in-the-race-to-embrace-genai.html",
+      "title": "From vision to value: Legal’s role in the race to embrace GenAI",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:39.270Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T13:34:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:37:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:06:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-events-legals-role-in-the-race-to-embrace-genai-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-legal-deloitte-ethics-contacts-html",
+      "url": "https://www.deloitte.com/us/en/legal/deloitte-ethics-contacts.html",
+      "title": "Report an ethics concern | Deloitte | Ethics contacts",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:56.399Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:26:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-legal-deloitte-ethics-contacts-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-legal-accessibility-statement-html",
+      "url": "https://www.deloitte.com/us/en/legal/accessibility-statement.html",
+      "title": "Accessibility statement",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:43:58.693Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:26:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-legal-accessibility-statement-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-legal-global-report-legal-html",
+      "url": "https://www.deloitte.com/us/en/legal/global-report-legal.html",
+      "title": "Legal terms | Deloitte | Global report",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:03.295Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:26:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-legal-global-report-legal-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-what-we-do-case-studies-collection-html",
+      "url": "https://www.deloitte.com/us/en/what-we-do/case-studies-collection.html",
+      "title": "Stories of Impact | Deloitte",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:07.067Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:38:24Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T11:38:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-what-we-do-case-studies-collection-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-insights-industry-html",
+      "url": "https://www.deloitte.com/us/en/insights/industry.html",
+      "title": "Industry | Deloitte Insights",
+      "type": "insights",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:13.533Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:17:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:21:30Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:53:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-insights-industry-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html",
+      "title": "Reinventing finance: Creating a modern multi-entity reporting model: Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:16.968Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T13:34:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:37:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:06:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-careers-executive-jobs-html",
+      "url": "https://www.deloitte.com/us/en/careers/executive-jobs.html",
+      "title": "Executive Careers | Deloitte US",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:23.793Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-18T23:09:18Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T08:39:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-careers-executive-jobs-html.json",
+      "prototypePath": "stardust/prototypes/us-en-careers-executive-jobs-html-proposed.html",
+      "migratedPath": "stardust/migrated/us/en/careers/executive-jobs.html"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html",
+      "title": "The AI workforce: Unlocking potential of finance talent in the AI era : Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:26.302Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T13:34:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:37:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:06:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html",
+      "title": "Treasury’s digital asset blueprint: The winning framework to go-live: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:33.045Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T13:34:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:37:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:06:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html",
+      "title": "Enhancing assurance coverage through integrated risk management: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:35.121Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T13:34:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:37:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:06:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html",
+      "title": "Strategic divestitures in 2026: What sellers must get right: Dbriefs | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:43.145Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T13:34:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:37:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:06:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html",
+      "title": "After the close: Managing the hidden risks in divestitures: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:44.073Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T13:34:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:37:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:06:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html",
+      "title": "Leveraging tech and data strategy for private markets: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:51.073Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T13:34:11Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:37:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:06:19Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-legal-predictrisk-privacy-notice-html",
+      "url": "https://www.deloitte.com/us/en/legal/predictrisk-privacy-notice.html",
+      "title": "Data Analytics Privacy Notice | Deloitte US",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:44:52.228Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:26:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-legal-predictrisk-privacy-notice-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html",
+      "title": "Navigating private credit structures: Federal & state tax considerations: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:01.375Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:12Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-about-sponsorships-html",
+      "url": "https://www.deloitte.com/us/en/about/sponsorships.html",
+      "title": "Our Sponsorships | Deloitte US",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:04.946Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T14:11:59Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T14:12:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-about-sponsorships-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+      "title": "Dbriefs – CPE Information | Deloitte US",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:09.506Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-19T00:01:10Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T08:39:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-dbriefs-cpe-information-html.json",
+      "prototypePath": "stardust/prototypes/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-proposed.html",
+      "migratedPath": "stardust/migrated/us/en/dbriefs-webcasts/dbriefs-cpe-information.html"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html",
+      "title": "AI tokenomics and infrastructure: Managing enterprise AI economics: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:12.701Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:12Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html",
+      "title": "Unleashing the potential of humans x AI in finance: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:18.254Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:12Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html",
+      "title": "Pillar Two: From first filing to future readiness: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:20.825Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:12Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html",
+      "title": "Taming the Beast: What financial controllers need to know about AI: Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:27.957Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:12Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html",
+      "title": "Beyond the numbers: How an AI-enabled FP&A is transforming finance: Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:29.062Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:12Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html",
+      "title": "Where mobility meets ﬁnance: Managing tax reimbursements: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:37.743Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:12Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html",
+      "title": "Retail–CPG collaboration: Growth in the value-seeking era : Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:37.783Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:12Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:22Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html",
+      "title": "Dbriefs | Download CPE Certificate | Deloitte US",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:44.955Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:26:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-issues-generative-ai-html",
+      "url": "https://www.deloitte.com/us/en/issues/generative-ai.html",
+      "title": "Generative AI | Deloitte Global",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:46.844Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:53:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:01:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-issues-generative-ai-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html",
+      "title": "Navigating entity restructuring and readiness and impacts to finance : Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:53.105Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html",
+      "title": "Aerospace and defense midyear outlook and airshow insights: Dbriefs Webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:45:55.570Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-careers-career-pathways-html",
+      "url": "https://www.deloitte.com/us/en/careers/career-pathways.html",
+      "title": "Career Pathways | Deloitte US",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:02.104Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:53:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:01:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-careers-career-pathways-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html",
+      "title": "Modernizing internal controls for private companies : Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:04.457Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-products-converge-html",
+      "url": "https://www.deloitte.com/us/en/products/converge.html",
+      "title": "Converge: Solutions for Industry Convergence | Deloitte US",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:11.174Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:53:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:01:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-products-converge-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html",
+      "title": "The Intelligent Close: Navigating AI Solutions For Close Optimization : Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:13.945Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-insights-research-centers-html",
+      "url": "https://www.deloitte.com/us/en/insights/research-centers.html",
+      "title": "Deloitte Research Centers",
+      "type": "insights",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:18.647Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-19T01:53:49Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T08:39:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-insights-research-centers-html.json",
+      "prototypePath": "stardust/prototypes/us-en-insights-research-centers-html-proposed.html",
+      "migratedPath": "stardust/migrated/us/en/insights/research-centers.html"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html",
+      "title": "Roots of energy resilience: Building durable energy systems: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:22.222Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html",
+      "title": "Indirect tax legislative updates in California and Colorado: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:26.151Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+      "title": "Building a mission-ready personnel security workforce: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:30.339Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-insights-topics-html",
+      "url": "https://www.deloitte.com/us/en/insights/topics.html",
+      "title": "Topics",
+      "type": "insights",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:33.112Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:17:46Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:21:30Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:53:57Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-insights-topics-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-products-mobility-advantage-html",
+      "url": "https://www.deloitte.com/us/en/products/mobility-advantage.html",
+      "title": "MobilityAdvantage | Deloitte US",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:39.525Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:53:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:01:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-products-mobility-advantage-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html",
+      "title": "Quarterly accounting roundup: Q3 2026 update on important developments: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:41.275Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:23Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:42Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html",
+      "title": "The 14% club: Turning cost transformation potential into value : Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:47.342Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+      "title": "Bridging market rails: Interoperability and fungibility : Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:48.865Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html",
+      "title": "Frontline workforce in the AI era: Hiring, scheduling & retention: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:55.854Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html",
+      "title": "2026 NASCIO-Deloitte cybersecurity study: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:46:56.863Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html",
+      "title": "Audit, controls, and regulatory evolution: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:03.351Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+      "title": "Private companies tax update: Pillar Two, GI3/R&D, and M&A : Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:04.191Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+      "url": "https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html",
+      "title": "Contractor Jobs - Frequently Asked Questions | Deloitte US",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:11.071Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:53:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:01:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-careers-deloitte-open-talent-faqs-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html",
+      "title": "What does the rise in agentic AI mean for Global Business Services? : Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:12.607Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-careers-internships-html",
+      "url": "https://www.deloitte.com/us/en/careers/internships.html",
+      "title": "Internships | Deloitte US",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:20.040Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T11:53:09Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T13:01:18Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-careers-internships-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+      "title": "Tech Trends 2026: What CFOs should know: Dbriefs webcast | Deloitte US",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:27.926Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-18T23:10:28Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T08:39:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html.json",
+      "prototypePath": "stardust/prototypes/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-proposed.html",
+      "migratedPath": "stardust/migrated/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html"
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html",
+      "title": "Talent acquisition in the AI era: Optimize your recruiting strategy : Dbriefs webcast",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:27.927Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T15:24:14Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T15:24:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+      "url": "https://www.deloitte.com/us/en/legal/sustainability-fusion-framework-terms-of-use.html",
+      "title": "Sustainability Fusion Framework Terms of Use | Deloitte US",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:35.162Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:26:37Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:44Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/us-en-legal-sustainability-fusion-framework-terms-of-use-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "au-en-html",
+      "url": "https://www.deloitte.com/au/en.html",
+      "title": "Deloitte Australia | Audit, Economics, Strategy and Operations, Financial, Risk Management, Tax Services",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:37.426Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T14:11:59Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T14:12:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/au-en-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "global-en-insights-html",
+      "url": "https://www.deloitte.com/global/en/insights.html",
+      "title": "Deloitte Insights",
+      "type": "insights",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-18T20:47:43.936Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-19T10:53:45Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-19T10:54:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/global-en-insights-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-19T15:24:27Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/us/en.html",
+        "outputPath": "us/en.html",
+        "slug": "us-en-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/industries.html",
+        "outputPath": "us/en/industries.html",
+        "slug": "us-en-industries-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/services.html",
+        "outputPath": "us/en/services.html",
+        "slug": "us-en-services-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/events.html",
+        "outputPath": "us/en/events.html",
+        "slug": "us-en-events-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/alliances.html",
+        "outputPath": "us/en/alliances.html",
+        "slug": "us-en-alliances-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/about.html",
+        "outputPath": "us/en/about.html",
+        "slug": "us-en-about-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/our-thinking.html",
+        "outputPath": "us/en/our-thinking.html",
+        "slug": "us-en-our-thinking-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/offices.html",
+        "outputPath": "us/en/offices.html",
+        "slug": "us-en-offices-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+        "outputPath": "us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+        "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/webcast-help.html",
+        "outputPath": "us/en/dbriefs-webcasts/webcast-help.html",
+        "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/insights/multimedia.html",
+        "outputPath": "us/en/insights/multimedia.html",
+        "slug": "us-en-insights-multimedia-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/events/legals-role-in-the-race-to-embrace-genai.html",
+        "outputPath": "us/en/events/legals-role-in-the-race-to-embrace-genai.html",
+        "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/legal/deloitte-ethics-contacts.html",
+        "outputPath": "us/en/legal/deloitte-ethics-contacts.html",
+        "slug": "us-en-legal-deloitte-ethics-contacts-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/legal/accessibility-statement.html",
+        "outputPath": "us/en/legal/accessibility-statement.html",
+        "slug": "us-en-legal-accessibility-statement-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/legal/global-report-legal.html",
+        "outputPath": "us/en/legal/global-report-legal.html",
+        "slug": "us-en-legal-global-report-legal-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/what-we-do/case-studies-collection.html",
+        "outputPath": "us/en/what-we-do/case-studies-collection.html",
+        "slug": "us-en-what-we-do-case-studies-collection-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/insights/industry.html",
+        "outputPath": "us/en/insights/industry.html",
+        "slug": "us-en-insights-industry-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html",
+        "outputPath": "us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html",
+        "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/careers/executive-jobs.html",
+        "outputPath": "us/en/careers/executive-jobs.html",
+        "slug": "us-en-careers-executive-jobs-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html",
+        "outputPath": "us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html",
+        "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html",
+        "outputPath": "us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html",
+        "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html",
+        "outputPath": "us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html",
+        "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html",
+        "outputPath": "us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html",
+        "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html",
+        "outputPath": "us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html",
+        "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html",
+        "outputPath": "us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html",
+        "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/legal/predictrisk-privacy-notice.html",
+        "outputPath": "us/en/legal/predictrisk-privacy-notice.html",
+        "slug": "us-en-legal-predictrisk-privacy-notice-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html",
+        "outputPath": "us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html",
+        "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/about/sponsorships.html",
+        "outputPath": "us/en/about/sponsorships.html",
+        "slug": "us-en-about-sponsorships-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+        "outputPath": "us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+        "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html",
+        "outputPath": "us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html",
+        "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html",
+        "outputPath": "us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html",
+        "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html",
+        "outputPath": "us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html",
+        "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html",
+        "outputPath": "us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html",
+        "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html",
+        "outputPath": "us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html",
+        "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html",
+        "outputPath": "us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html",
+        "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html",
+        "outputPath": "us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html",
+        "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html",
+        "outputPath": "us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html",
+        "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/issues/generative-ai.html",
+        "outputPath": "us/en/issues/generative-ai.html",
+        "slug": "us-en-issues-generative-ai-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html",
+        "outputPath": "us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html",
+        "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html",
+        "outputPath": "us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html",
+        "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/careers/career-pathways.html",
+        "outputPath": "us/en/careers/career-pathways.html",
+        "slug": "us-en-careers-career-pathways-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html",
+        "outputPath": "us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html",
+        "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/products/converge.html",
+        "outputPath": "us/en/products/converge.html",
+        "slug": "us-en-products-converge-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html",
+        "outputPath": "us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html",
+        "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/insights/research-centers.html",
+        "outputPath": "us/en/insights/research-centers.html",
+        "slug": "us-en-insights-research-centers-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html",
+        "outputPath": "us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html",
+        "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html",
+        "outputPath": "us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html",
+        "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+        "outputPath": "us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+        "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/insights/topics.html",
+        "outputPath": "us/en/insights/topics.html",
+        "slug": "us-en-insights-topics-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/products/mobility-advantage.html",
+        "outputPath": "us/en/products/mobility-advantage.html",
+        "slug": "us-en-products-mobility-advantage-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html",
+        "outputPath": "us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html",
+        "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html",
+        "outputPath": "us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html",
+        "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+        "outputPath": "us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+        "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html",
+        "outputPath": "us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html",
+        "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html",
+        "outputPath": "us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html",
+        "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html",
+        "outputPath": "us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html",
+        "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+        "outputPath": "us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+        "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/careers/deloitte-open-talent-faqs.html",
+        "outputPath": "us/en/careers/deloitte-open-talent-faqs.html",
+        "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html",
+        "outputPath": "us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html",
+        "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/careers/internships.html",
+        "outputPath": "us/en/careers/internships.html",
+        "slug": "us-en-careers-internships-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+        "outputPath": "us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+        "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html",
+        "outputPath": "us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html",
+        "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/us/en/legal/sustainability-fusion-framework-terms-of-use.html",
+        "outputPath": "us/en/legal/sustainability-fusion-framework-terms-of-use.html",
+        "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/au/en.html",
+        "outputPath": "au/en.html",
+        "slug": "au-en-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/global/en/insights.html",
+        "outputPath": "global/en/insights.html",
+        "slug": "global-en-insights-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 97,
+    "bundledAssets": [
+      "canon.css",
+      "fonts/Dcom-EDE-July2025.woff",
+      "fonts/OpenSans-Light.woff",
+      "fonts/OpenSans-Regular.woff2",
+      "fonts/OpenSans-Semibold.woff",
+      "img/AMER189387_Banner-1920x880_720-x-480.webp",
+      "img/Blog.svg",
+      "img/US189325_Banner-1920x880_720-x-480.webp",
+      "img/US189549_Banner-1920x880_720-x-480.webp",
+      "img/aa-pulse-blog-sec-regulation-sox-1920x880_720-x-480.webp",
+      "img/careers-800x600-lg.webp",
+      "img/careers-800x600-sm.webp",
+      "img/deloitte.svg",
+      "img/financial-services-provider-250-lg.webp",
+      "img/financial-services-provider-250-sm.webp",
+      "img/healthcare-hub-page-promo-lg.webp",
+      "img/healthcare-hub-page-promo-sm.webp",
+      "img/hpp-wnba-v2-lg.webp",
+      "img/hpp-wnba-v2-sm.webp",
+      "img/insights.svg",
+      "img/mclaren-logo.webp",
+      "img/mclaren-mastercard-formula-1-team-1_1920-x-880.webp",
+      "shared/canon.css",
+      "shared/motion.css",
+      "shared/motion.js",
+      "shared/us-en-careers-executive-jobs-html-program.js",
+      "shared/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-static.js",
+      "shared/us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-motion.js",
+      "shared/us-en-insights-research-centers-html-di-chrome.css",
+      "shared/us-en-insights-research-centers-html-di-chrome.js",
+      "shared/us-en-offices-html-locator.js",
+      "us-en-careers-executive-jobs-html-proposed.css",
+      "us-en-careers-executive-jobs-html/OpenSans-Bold.woff2",
+      "us-en-careers-executive-jobs-html/Thanks_icon.svg",
+      "us-en-careers-executive-jobs-html/careers-executives-headerbanner-mobile.webp",
+      "us-en-careers-executive-jobs-html/careers-executives-headerbanner.webp",
+      "us-en-careers-executive-jobs-html/jane-searing-800x533-1-375.webp",
+      "us-en-careers-executive-jobs-html/jane-searing-800x533-1.webp",
+      "us-en-careers-executive-jobs-html/leadership-story-bhanu-rajaram-700.webp",
+      "us-en-careers-executive-jobs-html/leadership-story-dameon-pope-700.webp",
+      "us-en-careers-executive-jobs-html/leadership-story-robyn-crittenden-700.webp",
+      "us-en-careers-executive-jobs-html/leadership-story-tammy-watson-700.webp",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html-proposed.css",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html/us-green-chart-res-2-1200-x-675.webp",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html/us-green-chart-res-2-1920-x-880.webp",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html/us-green-chart-res-2-480-x-720.webp",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html/us-green-chart-res-2-660-x-660.webp",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html/us-green-chart-res-2-720-x-480.webp",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html/us-green-chart-res-2-750-x-395.webp",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html/us-green-chart-res-2-768-x-880.webp",
+      "us-en-dbriefs-webcasts-dbriefs-cpe-information-html/us-green-chart-res-2-800-x-600.webp",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html-proposed.css",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html/Dark-green-icons-_0001_Vector Smart Object-1.jpg",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html/Dark-green-icons-_0002_Vector Smart Object-1.jpg",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html/Dark-green-icons-_0003_Vector Smart Object-1.jpg",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html/OpenSans-Bold.woff2",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html/cfo-may1920x360-Desktop.webp",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html/cfo-may1920x360-Mobile.webp",
+      "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html/cfo-may1920x360-Tablet.webp",
+      "us-en-insights-research-centers-html-proposed.css",
+      "us-en-insights-research-centers-html/fonts/AdelleSans-Bold-webfont.woff",
+      "us-en-insights-research-centers-html/fonts/AdelleSans-Condensed-Bold-webfont.woff",
+      "us-en-insights-research-centers-html/fonts/AdelleSans-Condensed-Extrabold-webfont.woff",
+      "us-en-insights-research-centers-html/fonts/AdelleSans-Condensed-Heavy-webfont.woff",
+      "us-en-insights-research-centers-html/fonts/AdelleSans-Condensed-Light-webfont.woff",
+      "us-en-insights-research-centers-html/fonts/AdelleSans-Condensed-Regular-webfont.woff",
+      "us-en-insights-research-centers-html/fonts/AdelleSans-Regular-webfont.woff",
+      "us-en-insights-research-centers-html/fonts/Dcom-EDE-Apr2026.woff",
+      "us-en-insights-research-centers-html/fonts/SabonLTPro-Regular-webfont.woff",
+      "us-en-insights-research-centers-html/img/DEL_SEC_RGB_70x15.png",
+      "us-en-insights-research-centers-html/img/center-cgi-image.webp",
+      "us-en-insights-research-centers-html/img/center-cir-image.webp",
+      "us-en-insights-research-centers-html/img/center-econ-image.webp",
+      "us-en-insights-research-centers-html/img/center-eri-image.webp",
+      "us-en-insights-research-centers-html/img/center-tmt-image.webp",
+      "us-en-insights-research-centers-html/img/cic-center-image.webp",
+      "us-en-insights-research-centers-html/img/del-insights-logowhitergb.png",
+      "us-en-insights-research-centers-html/img/deloitte-logo.svg",
+      "us-en-insights-research-centers-html/img/fsi-center-image.webp",
+      "us-en-insights-research-centers-html/img/fy-DI-sizzle-header.jpg",
+      "us-en-insights-research-centers-html/img/fy-GLOB189288_Banner-1920x880.jpg",
+      "us-en-insights-research-centers-html/img/fy-US188394_Banner-1920x880.jpg",
+      "us-en-insights-research-centers-html/img/fy-US188546_Banner-1920x880-5.jpg",
+      "us-en-insights-research-centers-html/img/fy-US188555_Banner-1920x880.jpg",
+      "us-en-insights-research-centers-html/img/fy-glob187719-banner.jpg",
+      "us-en-insights-research-centers-html/img/icon-alert.svg",
+      "us-en-insights-research-centers-html/img/lshc-center-image.webp",
+      "us-en-offices-html-proposed.css",
+      "us-en-offices-html/OpenSans-Bold.woff2",
+      "us-en-offices-html/global-1_1920-x-880.webp",
+      "us-en-offices-html/global-1_660-x-660.webp",
+      "us-en-offices-html/global-1_768-x-880.webp",
+      "us-en-proposed.css",
+      "us-en-services-html-proposed.css",
+      "us-en-services-html/service-deloitte-main-banner.webp",
+      "us-en-services-html/service-deloitte-main-banner_1920-x-624.webp",
+      "video/homepage-loop-1280.mp4"
+    ],
+    "pages": [
+      {
+        "slug": "us-en-html",
+        "file": "stardust/migrated/us/en.html",
+        "assetsBundled": 26
+      },
+      {
+        "slug": "us-en-services-html",
+        "file": "stardust/migrated/us/en/services.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-offices-html",
+        "file": "stardust/migrated/us/en/offices.html",
+        "assetsBundled": 10
+      },
+      {
+        "slug": "us-en-careers-executive-jobs-html",
+        "file": "stardust/migrated/us/en/careers/executive-jobs.html",
+        "assetsBundled": 16
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+        "assetsBundled": 17
+      },
+      {
+        "slug": "us-en-insights-research-centers-html",
+        "file": "stardust/migrated/us/en/insights/research-centers.html",
+        "assetsBundled": 31
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "us-en-insights-topics-html",
+        "file": "stardust/migrated/us/en/insights/topics.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "us-en-insights-multimedia-html",
+        "file": "stardust/migrated/us/en/insights/multimedia.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "us-en-insights-industry-html",
+        "file": "stardust/migrated/us/en/insights/industry.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/webcast-help.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "us-en-legal-deloitte-ethics-contacts-html",
+        "file": "stardust/migrated/us/en/legal/deloitte-ethics-contacts.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "us-en-legal-accessibility-statement-html",
+        "file": "stardust/migrated/us/en/legal/accessibility-statement.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "us-en-legal-global-report-legal-html",
+        "file": "stardust/migrated/us/en/legal/global-report-legal.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "us-en-legal-predictrisk-privacy-notice-html",
+        "file": "stardust/migrated/us/en/legal/predictrisk-privacy-notice.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-forgot-to-request-cpe-for-a-webcast-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "us-en-legal-sustainability-fusion-framework-terms-of-use-html",
+        "file": "stardust/migrated/us/en/legal/sustainability-fusion-framework-terms-of-use.html",
+        "assetsBundled": 9
+      },
+      {
+        "slug": "global-en-insights-html",
+        "file": "stardust/migrated/global/en/insights.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "us-en-industries-html",
+        "file": "stardust/migrated/us/en/industries.html",
+        "assetsBundled": 5
+      },
+      {
+        "slug": "us-en-events-html",
+        "file": "stardust/migrated/us/en/events.html",
+        "assetsBundled": 5
+      },
+      {
+        "slug": "us-en-our-thinking-html",
+        "file": "stardust/migrated/us/en/our-thinking.html",
+        "assetsBundled": 5
+      },
+      {
+        "slug": "us-en-what-we-do-case-studies-collection-html",
+        "file": "stardust/migrated/us/en/what-we-do/case-studies-collection.html",
+        "assetsBundled": 5
+      },
+      {
+        "slug": "us-en-issues-generative-ai-html",
+        "file": "stardust/migrated/us/en/issues/generative-ai.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "us-en-careers-career-pathways-html",
+        "file": "stardust/migrated/us/en/careers/career-pathways.html",
+        "assetsBundled": 2
+      },
+      {
+        "slug": "us-en-products-converge-html",
+        "file": "stardust/migrated/us/en/products/converge.html",
+        "assetsBundled": 2
+      },
+      {
+        "slug": "us-en-products-mobility-advantage-html",
+        "file": "stardust/migrated/us/en/products/mobility-advantage.html",
+        "assetsBundled": 2
+      },
+      {
+        "slug": "us-en-careers-deloitte-open-talent-faqs-html",
+        "file": "stardust/migrated/us/en/careers/deloitte-open-talent-faqs.html",
+        "assetsBundled": 2
+      },
+      {
+        "slug": "us-en-careers-internships-html",
+        "file": "stardust/migrated/us/en/careers/internships.html",
+        "assetsBundled": 2
+      },
+      {
+        "slug": "us-en-events-legals-role-in-the-race-to-embrace-genai-html",
+        "file": "stardust/migrated/us/en/events/legals-role-in-the-race-to-embrace-genai.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-reinventing-finance-creating-a-modern-multi-entity-reporting-model-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-treasurys-digital-asset-blueprint-winning-framework-to-go-live-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-enhancing-assurance-coverage-through-integrated-risk-management-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-strategic-divestitures-in-2026-what-sellers-must-get-right-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-after-the-close-managing-the-hidden-risks-in-divestitures-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-leveraging-tech-and-data-strategy-for-private-markets-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-alliances-html",
+        "file": "stardust/migrated/us/en/alliances.html",
+        "assetsBundled": 5
+      },
+      {
+        "slug": "us-en-about-html",
+        "file": "stardust/migrated/us/en/about.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "us-en-about-sponsorships-html",
+        "file": "stardust/migrated/us/en/about/sponsorships.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "au-en-html",
+        "file": "stardust/migrated/au/en.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-navigating-private-credit-structures-federal-state-tax-considerations-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-ai-tokenomics-infrastructure-managing-enterprise-ai-economics-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-unleashing-the-potential-humans-x-ai-in-finance-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-pillar-two-from-first-filing-future-readiness-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-taming-the-beast-what-financial-controllers-need-to-know-about-ai-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-where-mobility-meets-finance-managing-tax-reimbursements-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-retail-cpg-collaboration-growth-value-seeking-era-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-the-club-turning-cost-transformation-potential-into-value-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-bridging-market-rails-interoperability-and-fungibility-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-frontline-workforce-in-the-ai-era-hiring-scheduling-retention-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-2026-nascio-deloitte-cybersecurity-study-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-what-does-the-rise-in-agentic-ai-mean-for-global-business-services-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html",
+        "file": "stardust/migrated/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html",
+        "assetsBundled": 7
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-19T15:24:27Z",
+      "rendered": [
+        "us-en-dbriefs-webcasts-navigating-entity-restructuring-and-readiness-and-impacts-to-finance-html",
+        "us-en-dbriefs-webcasts-aerospace-defense-midyear-outlook-and-airshow-insights-html",
+        "us-en-dbriefs-webcasts-modernizing-internal-controls-for-private-companies-html",
+        "us-en-dbriefs-webcasts-the-intelligent-close-navigating-ai-solutions-for-close-optimization-html",
+        "us-en-dbriefs-webcasts-roots-of-energy-resilience-building-durable-energy-systems-html",
+        "us-en-dbriefs-webcasts-indirect-tax-legislative-updates-california-colorado-html",
+        "us-en-dbriefs-webcasts-building-a-mission-ready-personnel-security-workforce-html",
+        "us-en-dbriefs-webcasts-quarterly-accounting-roundup-q3-2026-update-on-important-developments-html"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

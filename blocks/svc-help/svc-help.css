@@ -1,0 +1,138 @@
+/* svc-help — lifted from the gated prototype (.help-band / .help-card), mobile first */
+.svc-help {
+  background: #ddefe8;
+}
+
+.svc-help .svc-help-inner {
+  box-sizing: border-box;
+  max-width: none;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.svc-help .svc-help-title {
+  margin: 0;
+  color: var(--c-black);
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+  text-align: center;
+}
+
+.svc-help .svc-help-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.svc-help .svc-help-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.svc-help .svc-help-card {
+  position: relative;
+  box-sizing: border-box;
+  flex: none;
+  padding: 24px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--c-white);
+  box-shadow: 0 3px 6px rgb(0 0 0 / 16%);
+}
+
+.svc-help .svc-help-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-inline-start: 8px solid #26890d;
+  border-top-left-radius: inherit;
+  border-bottom-left-radius: inherit;
+  transition: border 0.25s ease-in-out;
+}
+
+.svc-help .svc-help-card:hover::before {
+  border-left-width: 20px;
+}
+
+.svc-help .svc-help-card a {
+  display: block;
+  color: inherit;
+}
+
+.svc-help .svc-help-card a::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.svc-help .svc-help-card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 48px;
+  margin: 0;
+  color: var(--c-black);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+.svc-help .svc-help-card-title :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.svc-help .svc-help-card-title::after {
+  content: '';
+  display: block;
+  flex: 0 0 24px;
+  width: 24px;
+  min-width: 24px;
+  height: 24px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230076a8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat;
+  font-size: 0;
+}
+
+@media (width >= 768px) {
+  .svc-help .svc-help-inner {
+    max-width: 812px;
+    padding: 80px 56px;
+  }
+
+  .svc-help .svc-help-title {
+    font-size: 40px;
+  }
+
+  .svc-help .svc-help-cards {
+    flex-direction: row;
+    margin-top: 64px;
+  }
+
+  .svc-help .svc-help-card {
+    flex: 1 1 0;
+  }
+
+  .svc-help .svc-help-card-title::after {
+    content: '\e899';
+    display: inline;
+    flex: none;
+    width: auto;
+    min-width: 0;
+    height: auto;
+    background: none;
+    color: var(--c-link);
+    font-family: var(--font-icon);
+    font-size: 1.5em;
+    font-style: normal;
+    font-weight: 400;
+  }
+}

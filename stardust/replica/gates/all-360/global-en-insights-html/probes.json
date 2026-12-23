@@ -1,0 +1,94 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-19T17:02:46.970Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/all-360/global-en-insights-html/live-snapshot.json",
+  "capturedAt": "2026-12-19T11:05:55.622Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 6,
+   "extraLinks": 1,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 8,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 10,
+   "textNodes": 88,
+   "controls": 50,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ins-stories-list",
+    "path": "div.ins-stories.strip > div.ins-stories-list > div.ins-stories-item > a.ins-stories-link.has-media",
+    "text": "private capital–fueled economic growth might be knocking on ",
+    "cutMin": 62,
+    "cutMax": 62
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ins-stories-list",
+    "path": "a.ins-stories-link.has-media > div.ins-stories-body > div.ins-stories-title > h3#private-capitalfueled-economic-growth-might-be-knocking-on-indias-doors-soon",
+    "text": "private capital–fueled economic growth might be knocking on ",
+    "cutMin": 53,
+    "cutMax": 53
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.ins-stories-list",
+    "path": "div.ins-stories-body > div.ins-stories-type > p > strong",
+    "text": "article • 11-min read",
+    "cutMin": 27,
+    "cutMax": 27
+   }
+  ],
+  "origin": {
+   "textClipped": 5,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 0,
+   "textNodes": 99,
+   "controls": 47,
+   "total": 5
+  },
+  "source": "content-presence"
+ }
+}

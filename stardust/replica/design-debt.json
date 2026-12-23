@@ -1,0 +1,340 @@
+{
+  "looks": [
+    {
+      "block": "static-text",
+      "class": "spaced",
+      "pages": [
+        "/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information"
+      ],
+      "reason": "source FAQ run carries edge <br>/&nbsp; line breaks (blank line above each h4, between an h5 and its answer) that the DA pipeline strips"
+    },
+    {
+      "block": "static-band",
+      "class": "promos",
+      "pages": [
+        "/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information"
+      ],
+      "reason": "this source page's related band carries two curated promo cards, shown below desktop only (aem-GridColumn--default--hide)"
+    },
+    {
+      "block": "ins-centers",
+      "class": "two-up",
+      "pages": [
+        "/us/en/insights/multimedia"
+      ],
+      "reason": "this source page lays its two collection promos out two-up (cmp-di-promo--featured-1-2-up), 574px cards"
+    },
+    {
+      "block": "ins-centers",
+      "class": "bands-below",
+      "pages": [
+        "/us/en/insights/multimedia"
+      ],
+      "reason": "this source page has both grey layout bands after the promo set (top band empty container below the cards)"
+    },
+    {
+      "block": "ins-centers",
+      "class": "listing",
+      "pages": [
+        "/us/en/insights/industry"
+      ],
+      "reason": "client-rendered filter listing (featured-promo-basic cards 285px image, 517px card); filter bar and pagination space kept, controls not migrated (dynamic)"
+    },
+    {
+      "block": "ins-intro",
+      "class": "global",
+      "pages": [
+        "/global/en/insights"
+      ],
+      "reason": "global DI homepage intro: no eyebrow slot, h1 42/48, subtitle 21.6px weight 300"
+    },
+    {
+      "block": "program-text",
+      "class": "bare",
+      "pages": [
+        "/us/en/careers/deloitte-open-talent-faqs"
+      ],
+      "reason": "intro with no lede: the subtitle carries the 56px gap to the share bar"
+    },
+    {
+      "block": "program-text",
+      "class": "faq",
+      "pages": [
+        "/us/en/careers/deloitte-open-talent-faqs"
+      ],
+      "reason": "FAQ runs: bold question h3s set at 16px inside a 44px line (source <b> inside h3)"
+    },
+    {
+      "block": "program-text",
+      "class": "end",
+      "pages": [
+        "/us/en/careers/deloitte-open-talent-faqs"
+      ],
+      "reason": "closing FAQ run keeps the source 80px gap before the footer"
+    },
+    {
+      "block": "program-text",
+      "class": "wide",
+      "pages": [
+        "/us/en/careers/internships"
+      ],
+      "reason": "internships body runs in the 810px column (source 2-col premium template)"
+    },
+    {
+      "block": "program-text",
+      "class": "full",
+      "pages": [
+        "/us/en/products/converge"
+      ],
+      "reason": "full-width 1272px text runs (cmp-cta__container-content)"
+    },
+    {
+      "block": "program-text",
+      "class": "spaced",
+      "pages": [
+        "/us/en/products/converge"
+      ],
+      "reason": "source keeps a hidden tab strip (240px) above and three empty paragraphs below the first run"
+    },
+    {
+      "block": "program-text",
+      "class": "note",
+      "pages": [
+        "/us/en/products/mobility-advantage"
+      ],
+      "reason": "green disclaimer band (cmp-cta__standard-green-banner)"
+    },
+    {
+      "block": "program-text",
+      "class": "quicklinks",
+      "pages": [
+        "/us/en/issues/generative-ai"
+      ],
+      "reason": "Quick links bar under the hero (link-list-v3 quicklinks)"
+    },
+    {
+      "block": "program-hero",
+      "class": "side",
+      "pages": [
+        "/us/en/products/mobility-advantage"
+      ],
+      "reason": "square hero motif on the right of a black 440px band"
+    },
+    {
+      "block": "program-hero",
+      "class": "poster",
+      "pages": [
+        "/us/en/products/mobility-advantage"
+      ],
+      "reason": "MSE video stream: poster image only (dynamic-features row 6 pattern)"
+    },
+    {
+      "block": "program-columns",
+      "class": "loose",
+      "pages": [
+        "/us/en/issues/generative-ai"
+      ],
+      "reason": "80px top gap after the quick-links bar"
+    },
+    {
+      "block": "program-columns",
+      "class": "poster",
+      "pages": [
+        "/us/en/issues/generative-ai"
+      ],
+      "reason": "video text + poster on a pale green band (MSE stream not portable)"
+    },
+    {
+      "block": "program-columns",
+      "class": "panel",
+      "pages": [
+        "/us/en/careers/internships"
+      ],
+      "reason": "background image band with a white panel of icon items on the right"
+    },
+    {
+      "block": "program-columns",
+      "class": "locations",
+      "pages": [
+        "/us/en/careers/career-pathways"
+      ],
+      "reason": "locations container: image left, title + button lower right"
+    },
+    {
+      "block": "program-columns",
+      "class": "labelled",
+      "pages": [
+        "/us/en/products/mobility-advantage"
+      ],
+      "reason": "209px label column (product page container rows)"
+    },
+    {
+      "block": "program-columns",
+      "class": "icons",
+      "pages": [
+        "/us/en/products/mobility-advantage"
+      ],
+      "reason": "three icon features (list-image-v2)"
+    },
+    {
+      "block": "program-columns",
+      "class": "people",
+      "pages": [
+        "/us/en/products/mobility-advantage"
+      ],
+      "reason": "contact people carousel shown as a row (2 of 3 visible on source)"
+    },
+    {
+      "block": "program-cards",
+      "class": "landing",
+      "pages": [
+        "/us/en/careers/career-pathways"
+      ],
+      "reason": "landing cards on grey band with 3-line clamp"
+    },
+    {
+      "block": "program-cards",
+      "class": "related",
+      "pages": [
+        "/us/en/products/mobility-advantage"
+      ],
+      "reason": "labelled related-content pair"
+    },
+    {
+      "block": "program-cards",
+      "class": "stack",
+      "pages": [
+        "/us/en/issues/generative-ai"
+      ],
+      "reason": "insight promos two-up on grey band"
+    },
+    {
+      "block": "program-cards",
+      "class": "two",
+      "pages": [
+        "/us/en/issues/generative-ai"
+      ],
+      "reason": "two wide boxed topic cards"
+    },
+    {
+      "block": "program-embed",
+      "class": "beside",
+      "pages": [
+        "/us/en/careers/internships"
+      ],
+      "reason": "text column beside the YouTube playlist (2-col text mosaic)"
+    },
+    {
+      "block": "program-embed",
+      "class": "chart",
+      "pages": [
+        "/us/en/careers/internships"
+      ],
+      "reason": "Infogram embed (quote carousel) at the source height"
+    },
+    {
+      "block": "program-cta",
+      "class": "banner",
+      "pages": [
+        "/us/en/careers/internships"
+      ],
+      "reason": "dark 810px CTA banners (cmp-cta__banner)"
+    },
+    {
+      "block": "program-accordion",
+      "class": "numbered",
+      "pages": [
+        "/us/en/products/mobility-advantage"
+      ],
+      "reason": "platform features list-image-v2 tabs rendered as a numbered accordion"
+    },
+    {
+      "block": "landing-hero",
+      "class": "gradient",
+      "pages": [
+        "/us/en/alliances"
+      ],
+      "reason": "live cta bg-img hero: dark left gradient, white text, keeps the live white footprint above/below"
+    },
+    {
+      "block": "landing-cards",
+      "class": "wide",
+      "pages": [
+        "/us/en/alliances"
+      ],
+      "reason": "live services cards two per row, 24px title, 7-line description"
+    },
+    {
+      "block": "landing-text",
+      "class": "after",
+      "pages": [
+        "/us/en/alliances"
+      ],
+      "reason": "a lone CTA row directly under the previous block (client stories)"
+    },
+    {
+      "block": "landing-text",
+      "class": "intro",
+      "pages": [
+        "/us/en/about"
+      ],
+      "reason": "about page head: picture, gradient title, 24/36 light lede"
+    },
+    {
+      "block": "landing-text",
+      "class": "quote",
+      "pages": [
+        "/us/en/about"
+      ],
+      "reason": "small print with a bold lead"
+    },
+    {
+      "block": "landing-people",
+      "class": "centered",
+      "pages": [
+        "/us/en/about"
+      ],
+      "reason": "centred row of large profiles"
+    },
+    {
+      "block": "feature-split",
+      "class": "panel",
+      "pages": [
+        "/us/en/alliances"
+      ],
+      "reason": "live black cta panel (\"Conversations that spark\"): image left, light text in a black box"
+    },
+    {
+      "block": "feature-split",
+      "class": "structure",
+      "pages": [
+        "/us/en/about"
+      ],
+      "reason": "\"The structure of Deloitte US\": square image, 20/30 text column"
+    },
+    {
+      "block": "feature-split",
+      "class": "news",
+      "pages": [
+        "/us/en/about"
+      ],
+      "reason": "\"Deloitte in the news\": mint band, text left, video right"
+    },
+    {
+      "block": "promo-cards",
+      "class": "spaced",
+      "pages": [
+        "/us/en/about/sponsorships"
+      ],
+      "reason": "headless card set keeps the live empty header 64px"
+    },
+    {
+      "block": "story-slider",
+      "class": "flush",
+      "pages": [
+        "/us/en/alliances"
+      ],
+      "reason": "with dual: alliances stories, text column flush left, 48/72 titles"
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+/*
+ * cards-news: Deloitte list-image-v2 (ratio 1:1, left aligned) and press-release list.
+ * Values from the captured source (computed styles + screenshots).
+ * Default look: square image (160px mobile, 196px = 3/12 desktop) beside a linked
+ *   blue title and text, in an 810px column.
+ * filter-tabs: advanced filter bar (blue active tab, grey rule) over dated press releases
+ *   (date column 143px, 24px titles, grey summaries, #d0d0ce separators) and a pill
+ *   "Show more" button.
+ * Mobile first; desktop layout from 768px (source AEM grid tablet/default).
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+.cards-news-wrapper {
+  padding: 0 var(--gutter);
+}
+
+.cards-news {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+
+.cards-news .cards-news-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-news .cards-news-item[hidden] {
+  display: none;
+}
+
+.cards-news :is(h1, h2, h3, h4, h5, h6, p) {
+  margin: 0;
+}
+
+.cards-news a:any-link {
+  text-decoration: none;
+}
+
+.cards-news a:focus-visible,
+.cards-news button:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+}
+
+/* ---------- default: image list ---------- */
+.cards-news:not(.filter-tabs) {
+  max-width: 782px;
+  padding: 0 14px;
+}
+
+.cards-news:not(.filter-tabs) .cards-news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cards-news:not(.filter-tabs) .cards-news-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 16px;
+}
+
+.cards-news:not(.filter-tabs) .cards-news-meta picture,
+.cards-news:not(.filter-tabs) .cards-news-meta img {
+  display: block;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+}
+
+.cards-news:not(.filter-tabs) .cards-news-body :is(h2, h3, h4, h5, h6) {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+  text-align: left;
+}
+
+.cards-news:not(.filter-tabs) .cards-news-body :is(h2, h3, h4, h5, h6) a:any-link {
+  display: block;
+  color: var(--color-link);
+}
+
+/* off-site titles carry the source external-link glyph (icon-external-link) */
+.cards-news:not(.filter-tabs) .cards-news-body :is(h2, h3, h4, h5, h6) a[href^='http']:not([href*='//www.deloitte.com'])::after {
+  content: '\f08e';
+  padding-left: 6px;
+  font-family: var(--font-icon);
+  font-size: 0.875em;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.cards-news:not(.filter-tabs) .cards-news-body p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* ---------- filter-tabs: filter bar ---------- */
+.cards-news .cards-news-filters {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 var(--gutter);
+  border-bottom: 1px solid rgb(112 112 112);
+}
+
+.cards-news .cards-news-filters button {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 0;
+  padding: 16px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.cards-news .cards-news-filters button[aria-selected='true'] {
+  background: var(--c-link);
+  color: var(--c-white);
+}
+
+/* ---------- filter-tabs: press releases ---------- */
+.cards-news.filter-tabs .cards-news-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 15px 32px;
+  padding: 30px 0 14px;
+  border-bottom: 1px solid var(--c-grey-1);
+}
+
+/* date (bare cell text or first paragraph) and location */
+.cards-news.filter-tabs .cards-news-meta {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.cards-news.filter-tabs .cards-news-meta p {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+.cards-news.filter-tabs .cards-news-meta p:nth-child(2),
+.cards-news.filter-tabs .cards-news-meta .prosemirror-editor:nth-child(2) p {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.cards-news.filter-tabs .cards-news-body :is(h2, h3, h4, h5, h6) {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+}
+
+.cards-news.filter-tabs .cards-news-body :is(h2, h3, h4, h5, h6) a:any-link {
+  color: var(--c-black);
+}
+
+.cards-news.filter-tabs .cards-news-body p {
+  margin: 16px 0;
+  color: var(--c-grey-2);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* "Show more": pill button */
+.cards-news .cards-news-more {
+  display: block;
+  margin: 24px auto 0;
+  padding: 6px 40px;
+  border: 0;
+  border-radius: 100px;
+  background: var(--color-link);
+  color: var(--c-white);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.cards-news .cards-news-more[hidden] {
+  display: none;
+}
+
+@media (hover: hover) {
+  .cards-news.filter-tabs .cards-news-body :is(h2, h3, h4, h5, h6) a:any-link:hover {
+    text-decoration: underline;
+  }
+
+  .cards-news .cards-news-more:hover {
+    background: var(--c-blue-hover);
+  }
+}
+
+@media (width >= 768px) {
+  .cards-news:not(.filter-tabs) .cards-news-item {
+    display: grid;
+    grid-template-columns: 196px minmax(0, 1fr);
+    gap: 24px;
+    padding-bottom: 0;
+  }
+
+  .cards-news:not(.filter-tabs) .cards-news-meta picture,
+  .cards-news:not(.filter-tabs) .cards-news-meta img {
+    width: 196px;
+    height: 196px;
+  }
+
+  .cards-news:not(.filter-tabs) .cards-news-body :is(h2, h3, h4, h5, h6) {
+    font-size: 20px;
+  }
+
+  .cards-news .cards-news-filters button {
+    min-height: 71px;
+    padding: 0 26px 0 24px;
+    box-sizing: border-box;
+  }
+
+  /* the filter page fills 8 of 12 columns (885px of 1328px) */
+  .cards-news.filter-tabs {
+    width: calc(100% * 8 / 12);
+    max-width: calc(var(--content-max) * 8 / 12);
+    margin: 0;
+  }
+
+  .cards-news.filter-tabs .cards-news-item {
+    grid-template-columns: 143px minmax(0, 1fr);
+  }
+
+  .cards-news.filter-tabs .cards-news-item > .cards-news-body:only-child {
+    grid-column: 2;
+  }
+}

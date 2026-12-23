@@ -1,0 +1,45 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-share",
+  "title": "Program share",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".program-share-bar",
+      "description": "print + social share bar"
+    },
+    {
+      "part": "print",
+      "selector": ".program-share-print",
+      "description": "print action holding the Print label"
+    },
+    {
+      "part": "sticky",
+      "selector": ".program-share-sticky",
+      "description": "sticky copy of the bar (EW4)"
+    },
+    {
+      "part": "top",
+      "selector": ".program-share-top",
+      "description": "back-to-top button"
+    }
+  ],
+  "properties": [
+    {
+      "name": "print-label",
+      "type": "text",
+      "required": true,
+      "part": "print"
+    },
+    {
+      "name": "share-label",
+      "type": "text",
+      "part": "bar"
+    }
+  ]
+}

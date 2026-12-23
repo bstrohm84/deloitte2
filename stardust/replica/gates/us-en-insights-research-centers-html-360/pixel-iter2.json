@@ -1,0 +1,223 @@
+{
+  "a": "stardust/replica/gates/us-en-insights-research-centers-html-360/live.png",
+  "b": "stardust/replica/gates/us-en-insights-research-centers-html-360/build.png",
+  "compared": {
+    "width": 360,
+    "height": 6592,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 65696,
+  "pct": 2.77,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/us-en-insights-research-centers-html-360/diff-iter2.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 1.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.6
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 7.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 3.3
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 1.9
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 2.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 2.2
+    },
+    {
+      "y0": 6500,
+      "y1": 6592,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.93,
+    "differingPixels": 45697,
+    "compared": {
+      "width": 360,
+      "height": 6594,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1032,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1305,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 3908,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6302,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 4,
+    "insertedRows": 2,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.7,
+        "unaligned": 6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 2.6,
+        "unaligned": 2.6
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.2,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 2.7,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3.4,
+        "unaligned": 3.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 2.3,
+        "unaligned": 7.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 3.3,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 1.5,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 2.3,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 6500,
+        "y1": 6592,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/us-en-insights-research-centers-html-360/diff-iter2-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 4,
+    "pass": true
+  },
+  "reason": null
+}

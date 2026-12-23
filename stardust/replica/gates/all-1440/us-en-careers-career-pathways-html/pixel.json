@@ -1,0 +1,280 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-careers-career-pathways-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-careers-career-pathways-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4767,
+    "mode": "overlap"
+  },
+  "heightDelta": -43,
+  "differingPixels": 509987,
+  "pct": 7.43,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/us-en-careers-career-pathways-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 5.74,
+  "textBoxes": 93,
+  "textPixels": 609018,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 18.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 15.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 16
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 9.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 5.7
+    },
+    {
+      "y0": 4500,
+      "y1": 4767,
+      "pct": 5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.47,
+    "differingPixels": 101943,
+    "compared": {
+      "width": 1440,
+      "height": 4816,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1750,
+        "shift": 26,
+        "cumulative": 26
+      },
+      {
+        "y": 3118,
+        "shift": -5,
+        "cumulative": 21
+      },
+      {
+        "y": 3879,
+        "shift": 1,
+        "cumulative": 22
+      },
+      {
+        "y": 4471,
+        "shift": -1,
+        "cumulative": 21
+      },
+      {
+        "y": 4767,
+        "shift": 22,
+        "cumulative": 43
+      }
+    ],
+    "maxOffset": 43,
+    "totalShift": 55,
+    "insertedRows": 49,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.7,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 18.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 15.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.4,
+        "unaligned": 16
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.2,
+        "unaligned": 9.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.7,
+        "unaligned": 5.7
+      },
+      {
+        "y0": 4500,
+        "y1": 4767,
+        "pct": 7.6,
+        "unaligned": 5
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-careers-career-pathways-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 48,
+    "totalShift": 55,
+    "pass": false
+  },
+  "reason": "offsets: 5 step(s), 55px total — +26px at y=1750, −5px at y=3118, +1px at y=3879, −1px at y=4471, +22px at y=4767 (bound 48px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/careers/career-pathways",
+      "source": "https://www.deloitte.com/us/en/careers/career-pathways.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "fc78026d995a939f",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "cd3ba6167d2e93f0",
+      "instruments": "5014c7b0f991df80",
+      "page content": "6cc629713d57cb2a",
+      "shared code": "75d6b134435910fb",
+      "block program-breadcrumb": "566825620f811957",
+      "block program-cards": "a87da387c5237737",
+      "block program-columns": "21e7b72bea4ec9d1",
+      "block program-embed": "f60067369464bfcd",
+      "block program-feedback": "cda6c938b15c36a6",
+      "block program-hero": "557d2f3aeff1e9c2",
+      "block program-in-page-nav": "d095abe16e9b3ca2"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 69,
+          "controls": 52,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "p",
+            "path": "li.program-cards-card > a.program-cards-link > div.program-cards-body > p",
+            "text": "apply your experience to project-based contract work with de",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 2,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 2,
+          "textNodes": 70,
+          "controls": 50,
+          "total": 2
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:20:58.844Z"
+  }
+}

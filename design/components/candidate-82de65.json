@@ -1,0 +1,16 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-82de65",
+  "title": "pull-quote",
+  "properties": [
+    {
+      "name": "quote",
+      "type": "richtext",
+      "required": true
+    },
+    {
+      "name": "attribution",
+      "type": "text"
+    }
+  ]
+}

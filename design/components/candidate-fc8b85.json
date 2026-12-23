@@ -1,0 +1,18 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-fc8b85",
+  "title": "accordionv3",
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

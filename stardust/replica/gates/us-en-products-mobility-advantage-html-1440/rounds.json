@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-19T11-54-16-038Z",
+          "at": "2026-12-19T12:15:55.024Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-19T12-20-21-518Z",
+          "at": "2026-12-19T12:25:30.753Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T12-27-29-035Z",
+          "at": "2026-12-19T12:30:09.444Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T13-06-48-043Z",
+          "at": "2026-12-19T13:10:52.106Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T13-24-09-464Z",
+          "at": "2026-12-19T13:25:59.276Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T13-26-32-445Z",
+          "at": "2026-12-19T13:31:41.411Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-19T17-18-59-126Z",
+          "at": "2026-12-19T17:35:11.297Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "cluster-program 1440 residual: content MISSING 1 = live duplicate photo link 'Laura Edell' (name link served); pixel 8.35% passes (stardust/eds-conversion-log.md)",
+          "at": "2026-12-19T13:44:25.044Z",
+          "counted": 6
+        }
+      ]
+    }
+  }
+}

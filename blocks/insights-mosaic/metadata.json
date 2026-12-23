@@ -1,0 +1,13 @@
+{
+  "variantName": "insights-mosaic",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Two-column Insights home mosaic: a wide main column of story tiles (two large stories with text beside the image, a half-width pair, then a horizontally scrolling strip of small stories with a next arrow) and a narrow right rail of divided text panels (Featured, Trending insights, Trending topics numbered list, topic intro with links, More from Deloitte Insights).",
+  "contentPattern": "One row per item. A row with a picture is a story: picture | heading (linked to the article), dek paragraph and a meta paragraph (e.g. ARTICLE - 6-MIN READ). Stories 1-2 render wide, 3-4 as a pair, 5+ in the scrolling strip. A row with no picture is a rail panel: a label paragraph (e.g. FEATURED) then any headings, links, paragraphs or a numbered list, kept in authored order.",
+  "options": [],
+  "memberVariantIds": [
+    "v_8948f31b6176"
+  ],
+  "usage": "Insights home pages (global and US): the top story mosaic with the trending rail.",
+  "reuseGuidance": "Use insights-mosaic for an editorial story mosaic with a side rail. For a uniform grid of article cards use cards-teaser; for a filterable listing use list-filter."
+}

@@ -1,0 +1,95 @@
+/* page end: the empty promo slot (mb-10) + empty content-width-1400 (mb-10) as white space, then
+   the dcom-theme5-11 band (mt-10 + empty title mb-8) */
+.static-band {
+  display: flow-root;
+  padding-top: 80px;
+}
+
+.static-band .static-band-inner {
+  display: flow-root;
+  background: rgb(242 255 239);
+}
+
+.static-band .static-band-content {
+  box-sizing: border-box;
+  max-width: 1512px;
+  min-height: 32px;
+  margin: 40px auto 0;
+  padding: 0 24px;
+}
+
+@media (width >= 768px) {
+  .static-band {
+    padding-top: 160px;
+  }
+
+  .static-band .static-band-content {
+    min-height: 64px;
+    margin-top: 80px;
+    padding: 0 56px;
+  }
+}
+
+/* promos variant: curated promo cards in the band (live hides them from desktop) */
+.static-band.promos .static-band-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px 0 80px;
+}
+
+.static-band.promos .static-band-card {
+  display: block;
+  position: relative;
+  padding: 24px 16px 16px;
+  border-radius: 8px;
+  background: var(--c-white);
+  box-shadow: 0 3px 6px rgb(0 0 0 / 16%);
+}
+
+.static-band.promos .static-band-card-body :is(h2, h3, h4) {
+  margin: 0 16px 16px 0;
+  color: var(--c-black);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+
+.static-band.promos .static-band-card-body p {
+  margin-bottom: 40px;
+  color: rgb(83 86 90);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.static-band.promos .static-band-card-image {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.static-band.promos .static-band-card-image p {
+  margin: 0;
+}
+
+.static-band.promos .static-band-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.static-band.promos .icon-external-link {
+  position: absolute;
+  top: 24px;
+  right: 16px;
+  color: var(--c-link);
+  font-size: 16px;
+}
+
+@media (width >= 1024px) {
+  .static-band.promos .static-band-cards {
+    display: none;
+  }
+}

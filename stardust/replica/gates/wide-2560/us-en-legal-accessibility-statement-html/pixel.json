@@ -1,0 +1,103 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-legal-accessibility-statement-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-legal-accessibility-statement-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1582,
+    "mode": "overlap"
+  },
+  "heightDelta": 17,
+  "differingPixels": 285841,
+  "pct": 7.06,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-legal-accessibility-statement-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 10.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 11
+    },
+    {
+      "y0": 1500,
+      "y1": 1582,
+      "pct": 2.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.8,
+    "differingPixels": 242294,
+    "compared": {
+      "width": 2560,
+      "height": 1632,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 645,
+        "shift": -50,
+        "cumulative": -50
+      },
+      {
+        "y": 1599,
+        "shift": 33,
+        "cumulative": -17
+      }
+    ],
+    "maxOffset": 50,
+    "totalShift": 83,
+    "insertedRows": 33,
+    "deletedRows": 50,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10,
+        "unaligned": 10.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1.1,
+        "unaligned": 11
+      },
+      {
+        "y0": 1500,
+        "y1": 1599,
+        "pct": 27.5,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-legal-accessibility-statement-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 16,
+    "totalShift": 83,
+    "pass": false
+  },
+  "reason": "offsets: 2 step(s), 83px total — −50px at y=645, +33px at y=1599 (bound 16px)"
+}

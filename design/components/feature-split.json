@@ -1,0 +1,66 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "feature-split",
+  "title": "Feature split",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "panel",
+      "class": "panel",
+      "description": "black cta panel"
+    },
+    {
+      "name": "structure",
+      "class": "structure",
+      "description": "square image beside a 20/30 text column"
+    },
+    {
+      "name": "news",
+      "class": "news",
+      "description": "mint band: text left, video right"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".feature-split-media",
+      "description": "picture half"
+    },
+    {
+      "part": "text",
+      "selector": ".feature-split-text",
+      "description": "heading, body, CTA half"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "media"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "part": "media"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "text"
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "part": "text"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "text"
+    }
+  ]
+}

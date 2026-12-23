@@ -1,0 +1,18 @@
+{
+  "us-en-issues-generative-ai-html": {
+    "verdict": "accept-residual",
+    "waives": [
+      "pixel",
+      "height",
+      "content"
+    ],
+    "reason": "rounds.mjs all-pages: accept-residual (round cap reached). content MISSING is an empty 8px promo card (\"promo link\", no visible text or image) on the live page, not reproduced; story-slider (shared block) lays out shorter, bands below follow"
+  },
+  "us-en-products-mobility-advantage-html": {
+    "verdict": "accept-residual",
+    "waives": [
+      "content"
+    ],
+    "reason": "rounds.mjs all-pages: accept-residual (round cap reached). content MISSING is the \"Laura Edell\" profile link: present on the served page, its href repointed to www.deloitte.com because profile pages are outside the 70-page scope"
+  }
+}

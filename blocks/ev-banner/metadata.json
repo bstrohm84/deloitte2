@@ -1,0 +1,16 @@
+{
+  "variantName": "ev-banner",
+  "baseBlock": "hero",
+  "canonicalModel": "hero",
+  "visualCharacteristics": "Event header banner: status badge (\"Past Event\"), event type, a date block, the page title and a registration CTA, on a dark band (teal option for some events).",
+  "contentPattern": "Rows classified by content: a row with the h1 (title, its links become the CTA); a row with another heading (date block); plain paragraph rows (badge, then type). Any row may be omitted.",
+  "options": [
+    {
+      "class": "teal",
+      "label": "Teal"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Dbriefs webcast and event detail pages (article template)",
+  "reuseGuidance": "Reuse ev-banner for the same pattern on new pages; its design contract is design/components/ev-banner.json."
+}

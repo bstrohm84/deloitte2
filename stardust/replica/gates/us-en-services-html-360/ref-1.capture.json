@@ -1,0 +1,37 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.deloitte.com/us/en/services.html",
+  "width": 360,
+  "vh": 900,
+  "height": 10803,
+  "chunks": 13,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 3,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 24,
+    "intervals": 11,
+    "chains": 13,
+    "delays": [
+      2000,
+      3000,
+      5000,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/us-en-services-html-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-18T22:28:39.647Z",
+    "contentHash": "sha256:428190c8c8310ab5c9f8c5aef68c439a4a4b268dc24f43516bb332042d8fb91b"
+  },
+  "at": "2026-12-18T22:29:45.735Z"
+}

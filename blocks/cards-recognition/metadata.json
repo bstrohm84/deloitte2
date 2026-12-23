@@ -1,0 +1,28 @@
+{
+  "variantName": "cards-recognition",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Recognition and topic cards in a grid. Default: rounded translucent stat tiles (big figure heading + caption) over a section background. alt: topic columns with a large image, heading, intro text and a divided list of article links, separated by vertical rules. boxed: white rounded tiles with a circular-framed analyst logo above a linked award caption. promo: Deloitte Insights promo cards (full-width image, bold linked title, italic dek, uppercase content type), 3-up grid (2-up when there are two cards).",
+  "contentPattern": "One row per card. Cells: an optional picture-only cell (image/logo) and a body cell (heading, text, optional link, optional trailing list of links). Cards with exactly one link are fully clickable.",
+  "options": [
+    {
+      "class": "alt",
+      "label": "Alt"
+    },
+    {
+      "class": "boxed",
+      "label": "Boxed"
+    },
+    {
+      "class": "promo",
+      "label": "Promo"
+    }
+  ],
+  "memberVariantIds": [
+    "v_4b7214034066",
+    "v_0cacbcc24cdb",
+    "v_28e38ed4b9a1"
+  ],
+  "usage": "Stats over an image band, insights topic columns with related articles, analyst recognition (Gartner/IDC/ISG) logos on service pages.",
+  "reuseGuidance": "Reuse cards-recognition for the same pattern on new pages; add an option class (see options) rather than forking. Structural CSS only; visual styling is applied by the design pass."
+}

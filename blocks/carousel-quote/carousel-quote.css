@@ -1,0 +1,192 @@
+/* carousel-quote: one quote at a time, ruled on the left, green progress bar with "< n / total >" */
+
+.carousel-quote-wrapper {
+  max-width: 952px;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.carousel-quote {
+  position: relative;
+  padding-bottom: 40px;
+  color: var(--c-black);
+  font-family: var(--font-body);
+}
+
+.carousel-quote .carousel-quote-slides {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.carousel-quote .carousel-quote-slide {
+  display: none;
+  gap: 24px;
+}
+
+.carousel-quote .carousel-quote-slide.active,
+.carousel-quote .carousel-quote-slides > .carousel-quote-slide:only-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.carousel-quote .carousel-quote-image {
+  flex: 0 0 auto;
+}
+
+.carousel-quote .carousel-quote-image picture,
+.carousel-quote .carousel-quote-image img {
+  display: block;
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.carousel-quote .carousel-quote-content {
+  flex: 1 1 auto;
+  padding: 0 0 8px 12px;
+  border-left: 3px solid var(--c-black);
+}
+
+.carousel-quote .carousel-quote-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.carousel-quote .carousel-quote-content .carousel-quote-text {
+  margin: 0;
+  padding-top: 20px;
+  color: var(--c-green);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 24.5px;
+}
+
+.carousel-quote .carousel-quote-content p:not(.carousel-quote-text) {
+  margin-top: 16px;
+}
+
+/* controls: progress track + prev / counter / next */
+.carousel-quote .carousel-quote-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.carousel-quote .carousel-quote-progress {
+  flex: 1 1 auto;
+  height: 4px;
+  margin-right: 12px;
+  background: var(--color-primary);
+}
+
+.carousel-quote .carousel-quote-progress span {
+  display: block;
+  height: 100%;
+  background: #43b02a;
+}
+
+.carousel-quote .carousel-quote-counter {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.carousel-quote .carousel-quote-prev,
+.carousel-quote .carousel-quote-next {
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 2px;
+  border: 0;
+  background: none;
+  color: var(--c-grey-3);
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.carousel-quote .carousel-quote-prev::before {
+  content: '<';
+}
+
+.carousel-quote .carousel-quote-next::before {
+  content: '>';
+}
+
+.carousel-quote .carousel-quote-prev:hover,
+.carousel-quote .carousel-quote-next:hover {
+  text-decoration: underline;
+}
+
+.carousel-quote .carousel-quote-prev:focus-visible,
+.carousel-quote .carousel-quote-next:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+  outline-offset: 2px;
+}
+
+.carousel-quote .carousel-quote-prev:disabled,
+.carousel-quote .carousel-quote-next:disabled {
+  opacity: 0.5;
+  text-decoration: none;
+  cursor: default;
+}
+
+@media (width >= 900px) {
+  .carousel-quote {
+    padding-bottom: 80px;
+  }
+
+  .carousel-quote .carousel-quote-slide.active,
+  .carousel-quote .carousel-quote-slides > .carousel-quote-slide:only-child {
+    flex-direction: row;
+    align-items: center;
+    gap: 49px;
+  }
+
+  .carousel-quote .carousel-quote-image picture,
+  .carousel-quote .carousel-quote-image img {
+    width: 270px;
+    height: 270px;
+  }
+
+  .carousel-quote .carousel-quote-content {
+    padding: 0 0 32px 24px;
+  }
+
+  .carousel-quote .carousel-quote-content p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .carousel-quote .carousel-quote-content .carousel-quote-text {
+    font-size: 40px;
+    line-height: 52px;
+  }
+
+  .carousel-quote .carousel-quote-controls {
+    gap: 12px;
+    margin-top: 88px;
+  }
+
+  .carousel-quote .carousel-quote-progress {
+    height: 5px;
+    margin-right: 8px;
+  }
+
+  .carousel-quote .carousel-quote-counter,
+  .carousel-quote .carousel-quote-prev,
+  .carousel-quote .carousel-quote-next {
+    font-size: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-quote .carousel-quote-progress span {
+    transition: none;
+  }
+}

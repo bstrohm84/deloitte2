@@ -1,0 +1,72 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-19T17:56:56.144Z",
+  "url": "https://www.deloitte.com/au/en.html",
+  "width": 2560,
+  "vh": 900,
+  "height": 4999,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 29,
+    "intervals": 4,
+    "chains": 25,
+    "delays": [
+      2000,
+      3000,
+      10000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4999,
+    "pct": 1.43,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4999,
+    4999
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-19T17:57:38.117Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-19T17:55:51.589Z",
+    "contentHash": "sha256:03cf98c7f05305a81577fba8ec2b5681675235ed3b3a453682b975aa9592e8e7"
+  }
+}

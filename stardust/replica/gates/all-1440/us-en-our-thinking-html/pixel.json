@@ -1,0 +1,260 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-our-thinking-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-our-thinking-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 4035,
+    "mode": "overlap"
+  },
+  "heightDelta": -2,
+  "differingPixels": 165137,
+  "pct": 2.84,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/us-en-our-thinking-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 8.09,
+  "textBoxes": 127,
+  "textPixels": 708177,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.7
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.3
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 6.7
+    },
+    {
+      "y0": 4000,
+      "y1": 4035,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.89,
+    "differingPixels": 110532,
+    "compared": {
+      "width": 1440,
+      "height": 4057,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2817,
+        "shift": -14,
+        "cumulative": -14
+      },
+      {
+        "y": 3137,
+        "shift": -5,
+        "cumulative": -19
+      },
+      {
+        "y": 3739,
+        "shift": -1,
+        "cumulative": -20
+      },
+      {
+        "y": 4035,
+        "shift": 22,
+        "cumulative": 2
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 42,
+    "insertedRows": 22,
+    "deletedRows": 20,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.8,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.8,
+        "unaligned": 2.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.8,
+        "unaligned": 5.3
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.2,
+        "unaligned": 5.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 6.7
+      },
+      {
+        "y0": 4000,
+        "y1": 4035,
+        "pct": 38.6,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-our-thinking-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 40,
+    "totalShift": 42,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 42px total — −14px at y=2817, −5px at y=3137, −1px at y=3739, +22px at y=4035 (bound 40px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/our-thinking",
+      "source": "https://www.deloitte.com/us/en/our-thinking.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "8a9d0203c520c6bb",
+      "reference": "5a4a5f0a84633281",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "b32388f618fae672",
+      "instruments": "5014c7b0f991df80",
+      "page content": "48dd5e7a5e0faf02",
+      "shared code": "75d6b134435910fb",
+      "block promo-cards": "e8bdb95a07282edc",
+      "block svc-hero": "44616aa78ab00ce6",
+      "block svc-media": "0769eedb44f8e74f"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 76,
+          "controls": 50,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.promo-card-title",
+            "path": "li.promo-card > a > div.promo-card-title > h3#facing-uncertainty-on-several-fronts-north-american-finance-leaders-zero-in-on-cost-management",
+            "text": "facing uncertainty on several fronts, north american finance",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 1,
+          "textNodes": 77,
+          "controls": 49,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-19T17:34:46.519Z"
+  }
+}

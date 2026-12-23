@@ -1,0 +1,78 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ev-banner",
+  "title": "Ev banner",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "teal",
+      "class": "teal",
+      "description": "events-page banner on the teal theme (live dcom-theme3-8)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "badge",
+      "selector": ".ev-banner-badge",
+      "description": "status tab (Past Event)"
+    },
+    {
+      "part": "meta",
+      "selector": ".ev-banner-meta",
+      "description": "type + date columns"
+    },
+    {
+      "part": "type",
+      "selector": ".ev-banner-type",
+      "description": "kind + sub-lines"
+    },
+    {
+      "part": "date",
+      "selector": ".ev-banner-date",
+      "description": "day heading, rule, time line"
+    },
+    {
+      "part": "title",
+      "selector": ".ev-banner-title",
+      "description": "h1"
+    },
+    {
+      "part": "cta",
+      "selector": ".ev-banner-cta",
+      "description": "event CTA buttons"
+    }
+  ],
+  "properties": [
+    {
+      "name": "badge",
+      "type": "text",
+      "part": "badge"
+    },
+    {
+      "name": "type",
+      "type": "text",
+      "part": "type",
+      "description": "kind paragraph, then sub-line paragraphs"
+    },
+    {
+      "name": "date",
+      "type": "text",
+      "part": "date",
+      "description": "heading (bold day) + time paragraph"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "h1"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "cta"
+    }
+  ]
+}

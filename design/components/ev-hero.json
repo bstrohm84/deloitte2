@@ -1,0 +1,37 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ev-hero",
+  "title": "Ev hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".ev-hero-media",
+      "description": "376px cover band (200px mobile)"
+    },
+    {
+      "part": "image",
+      "selector": ".ev-hero-image",
+      "description": "desktop / tablet / mobile crops"
+    }
+  ],
+  "properties": [
+    {
+      "name": "images",
+      "type": "list",
+      "required": true,
+      "part": "image",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "description": "desktop, tablet, mobile order"
+        }
+      ]
+    }
+  ]
+}

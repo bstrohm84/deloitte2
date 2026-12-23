@@ -1,0 +1,149 @@
+/* perspective rich text (live text-v2 font-size__md: 20/30, h5 25/35) in the 7/12 column */
+.static-text {
+  display: flow-root;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  margin-bottom: 32px;
+  font-size: 18px;
+}
+
+.static-text h5 {
+  margin-bottom: 20px;
+  font-size: 20.25px;
+  font-weight: 600;
+  line-height: 29.24px;
+}
+
+.static-text p {
+  font-size: 1em;
+  line-height: 1.5em;
+}
+
+/* live: p margin-bottom 1em except the last — expressed on the following element */
+.static-text p + * {
+  margin-top: 18px;
+}
+
+.static-text ul {
+  padding-left: 52px;
+  list-style-type: disc;
+}
+
+.static-text li {
+  margin-bottom: 1em;
+  line-height: 27px;
+}
+
+.static-text a {
+  color: var(--c-link);
+}
+
+.static-text a:hover {
+  text-decoration: underline;
+}
+
+@media (width >= 768px) {
+  .static-text {
+    width: min(812px, calc((min(100%, 1512px) - 112px) * 7 / 12));
+    padding: 0 56px;
+    margin-bottom: 64px;
+    font-size: 20px;
+  }
+
+  .static-text p + * {
+    margin-top: 20px;
+  }
+
+  .static-text h5 {
+    font-size: 1.25em;
+    line-height: 1.4em;
+  }
+
+  .static-text li {
+    line-height: 30px;
+  }
+}
+
+/* further rich-text levels of the perspective siblings (live text-v2 font-size__md) */
+.static-text h3 {
+  margin-bottom: 20px;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 36px;
+}
+
+.static-text h4 {
+  margin-bottom: 20px;
+  font-size: 24.3px;
+  font-weight: 600;
+  line-height: 32.4px;
+}
+
+.static-text ol {
+  padding-left: 32px;
+  list-style-type: decimal;
+}
+
+.static-text sub {
+  font-size: 15px;
+  line-height: 0;
+}
+
+/* legal variant: the 900 content column (content-width-900--with-padding) */
+.static-text.legal {
+  width: 100%;
+  max-width: 1012px;
+  margin-bottom: 56px;
+}
+
+/* legal subtitle (live cmp-subtitle h3: grey 16 / 20, normal weight) */
+.static-text.legal h3 {
+  margin-bottom: 24px;
+  color: rgb(83 86 90);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.static-text.legal.subtitle {
+  margin-bottom: 0;
+}
+
+@media (width >= 768px) {
+  .static-text h3 {
+    font-size: 40px;
+    line-height: 55px;
+  }
+
+  .static-text h4 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .static-text.legal {
+    width: 100%;
+    max-width: 1012px;
+    margin-bottom: 64px;
+  }
+
+  .static-text.legal h3 {
+    margin-bottom: 32px;
+    font-size: 20px;
+  }
+
+  .static-text.legal.subtitle {
+    margin-bottom: 0;
+  }
+}
+
+/* spaced variant: re-expresses the stray edge line breaks the delivery pipeline drops (one source
+   page's FAQ run: a blank line above each h4 and between an h5 and its answer) — migration debt */
+.static-text.spaced h4 {
+  padding-top: 1.333em;
+}
+
+.static-text.spaced h5 + p {
+  padding-top: 1.5em;
+}

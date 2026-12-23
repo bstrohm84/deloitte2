@@ -1,0 +1,179 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-19T11:26:06.349Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.deloitte.com",
+    "eds": "https://main--9ca42fe4--aemcoder.aem.page",
+    "edsHostOverride": "https://main--9ca42fe4--aemcoder.aem.page",
+    "only": [
+      "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 1,
+    "pixelOnlyPass": 1,
+    "overridePass": 0,
+    "fail": 0,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "path": "/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 9.01,
+      "textPct": 12.21,
+      "heightDelta": 78,
+      "originH": 5690,
+      "edsH": 5612,
+      "alignedPct": 3.22,
+      "alignedUsed": true,
+      "totalShift": 124,
+      "steps": [
+        {
+          "y": 983,
+          "shift": -43,
+          "cumulative": -43
+        },
+        {
+          "y": 1385,
+          "shift": -26,
+          "cumulative": -69
+        },
+        {
+          "y": 1512,
+          "shift": 1,
+          "cumulative": -68
+        },
+        {
+          "y": 2138,
+          "shift": -28,
+          "cumulative": -96
+        },
+        {
+          "y": 2326,
+          "shift": 1,
+          "cumulative": -95
+        },
+        {
+          "y": 2508,
+          "shift": -1,
+          "cumulative": -96
+        },
+        {
+          "y": 2899,
+          "shift": -2,
+          "cumulative": -98
+        },
+        {
+          "y": 3271,
+          "shift": 20,
+          "cumulative": -78
+        },
+        {
+          "y": 3729,
+          "shift": 1,
+          "cumulative": -77
+        },
+        {
+          "y": 4382,
+          "shift": -1,
+          "cumulative": -78
+        }
+      ],
+      "offsetBound": 57,
+      "offsetTolerance": 284,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "offsets within the roster tolerance: 124px total, largest step 43px (strict bound 57px, tolerance 284px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 4,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:34.8%",
+        "5000-5500:22.7%"
+      ],
+      "error": null
+    }
+  ]
+}

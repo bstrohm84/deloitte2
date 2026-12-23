@@ -1,0 +1,63 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "program-cta",
+  "title": "Program cta",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "image",
+      "selector": ".program-cta-image",
+      "description": "large image (left on desktop)"
+    },
+    {
+      "part": "text",
+      "selector": ".program-cta-text",
+      "description": "heading + text"
+    },
+    {
+      "part": "actions",
+      "selector": ".program-cta-actions",
+      "description": "link(s)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "image"
+    },
+    {
+      "name": "image-mobile",
+      "type": "image",
+      "part": "image"
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "text"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "text"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "part": "actions",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+/* off-filter — lifted from the gated prototype (.ol-filter, filter-v2 bar), mobile first */
+main .off-filter-wrapper {
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 3;
+}
+
+.off-filter {
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  border-bottom: 1px solid #707070;
+  background: #fff;
+}
+
+.off-filter .off-filter-inner {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  max-width: 1512px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.off-filter .off-filter-nav {
+  position: relative;
+  height: 100%;
+}
+
+.off-filter .off-filter-toggle {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-width: 146px;
+  height: 100%;
+  padding: 16px;
+  background: #007cb0;
+  color: #fff;
+  font-size: 16px;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.off-filter .off-filter-arrow {
+  display: inline-block;
+  margin: 0 0 0 auto;
+}
+
+.off-filter .off-filter-arrow i {
+  display: inline-block;
+  font-size: 22px;
+  line-height: normal;
+  transform: rotate(180deg);
+  transition: all 0.2s ease-out, outline 0s;
+}
+
+.off-filter .off-filter-toggle[aria-expanded='true'] .off-filter-arrow i {
+  transform: rotate(0);
+}
+
+.off-filter .icon-angle-up::before {
+  content: '\f106';
+}
+
+.off-filter .off-filter-tabs ul {
+  position: absolute;
+  top: 3.7em;
+  z-index: 2;
+  display: none;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 1em 0.5em 0.5em;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 5px 50px #00000029;
+  line-height: 24px;
+}
+
+.off-filter .off-filter-nav.is-open .off-filter-tabs ul {
+  display: flex;
+}
+
+.off-filter .off-filter-tabs li {
+  width: 100%;
+}
+
+.off-filter .off-filter-tabs a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 0.5em;
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease, outline 0s;
+}
+
+.off-filter .off-filter-tabs a::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  width: 0;
+  height: 2em;
+}
+
+.off-filter .off-filter-tabs a:hover,
+.off-filter .off-filter-tabs a.active {
+  background: #f5f5f4;
+  color: #007cb0;
+  -webkit-text-stroke-width: 0.55px;
+  -webkit-text-stroke-color: currentcolor;
+}
+
+.off-filter .off-filter-tabs a:hover::after,
+.off-filter .off-filter-tabs a.active::after {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .off-filter .off-filter-inner {
+    padding: 0 56px;
+  }
+
+  .off-filter .off-filter-toggle {
+    white-space: normal;
+  }
+}
+
+@media (width >= 1024px) {
+  .off-filter {
+    height: 72px;
+  }
+
+  .off-filter .off-filter-toggle {
+    display: none;
+  }
+
+  .off-filter .off-filter-tabs {
+    height: 100%;
+  }
+
+  .off-filter .off-filter-tabs ul {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    height: 100%;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .off-filter .off-filter-tabs li {
+    width: auto;
+    height: 100%;
+  }
+
+  .off-filter .off-filter-tabs a {
+    justify-content: flex-start;
+    padding: 0 26px 0 24px;
+  }
+
+  .off-filter .off-filter-tabs a::after {
+    border-right: 1px solid #bbbcbc;
+  }
+
+  .off-filter .off-filter-tabs a:hover,
+  .off-filter .off-filter-tabs a.active {
+    background: #007cb0;
+    color: #fff;
+  }
+
+  .off-filter .off-filter-tabs a.active:hover {
+    background: #00638d;
+  }
+}
+
+/* back to top (scroll-to-top.css; active once scrollY >= innerHeight, not near the end) */
+.off-filter-top .back-to-top {
+  position: fixed;
+  right: 40px;
+  bottom: 76px;
+  z-index: 1500;
+  display: none;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid #000;
+  border-radius: 100px;
+  background-color: #000;
+  opacity: 0;
+  transform: translateY(100px);
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.off-filter-top .back-to-top::after {
+  content: '\e899';
+  display: inline-block;
+  color: #fff;
+  font-family: var(--font-icon);
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  rotate: -90deg;
+}
+
+.off-filter-top .back-to-top:focus {
+  outline: 1px dashed #000;
+}
+
+.off-filter-top .back-to-top.back-to-top-active,
+.off-filter-top .back-to-top:focus {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (width >= 1024px) {
+  .off-filter-top .back-to-top {
+    display: block;
+  }
+}

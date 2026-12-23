@@ -1,0 +1,4459 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:41:00.488Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-audit-controls-and-regulatory-evolution-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T16:16:07.849Z",
+   "contentHash": "sha256:8fcaf1b134aa63c7cd2cfeb25cbc3cbcc73fe0e8e575c40e36f78bc51f03a108"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html",
+  "at": "2026-12-19T16:16:07.849Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 4586,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-oe-search-bar > div#cmp-advanced-search > button#search-button",
+    "x": 220,
+    "y": 14,
+    "w": 20,
+    "h": 20,
+    "n": 1119,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__user-login > a",
+    "x": 268,
+    "y": 13,
+    "w": 20,
+    "h": 22,
+    "n": 1136,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.container-page-info.cmp-container__column > div.cmp-small-title.event-container-title > div.cmp-small-title__text",
+    "x": 28,
+    "y": -35,
+    "w": 184,
+    "h": 23,
+    "n": 1233,
+    "text": "Audit, controls, and regulatory evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-share-bar__container > div.cmp-share-bar__print > a.cmp-share-bar__print-link",
+    "x": 268,
+    "y": -42,
+    "w": 16,
+    "h": 32,
+    "n": 1246,
+    "text": "print",
+    "href": "window.print();"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-linkedin",
+    "x": 317,
+    "y": -42,
+    "w": 32,
+    "h": 32,
+    "n": 1255,
+    "text": "share on linkedin open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-twitter",
+    "x": 357,
+    "y": -42,
+    "w": 32,
+    "h": 32,
+    "n": 1257,
+    "text": "share on twitter open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cq-dd-image > div#image-v3-bdaff983 > img.cmp-image__image",
+    "x": 0,
+    "y": 48,
+    "w": 360,
+    "h": 200,
+    "n": 1276,
+    "text": "",
+    "file": "AnA-AI-Dbriefs-COSO-Banner:Mobile"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.content-width-900--with-padding.width-100 > div.cmp-event-details__past-event > p",
+    "x": 259,
+    "y": 256,
+    "w": 77,
+    "h": 24,
+    "n": 1287,
+    "text": "Past Event"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text.font-weight__bold > div.cmp-text__item > p.cmp-text__regular",
+    "x": 24,
+    "y": 328,
+    "w": 312,
+    "h": 21,
+    "n": 1293,
+    "text": "Virtual - Dbriefs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text__item > p.cmp-text__regular > span.cmp-event-details__event-type__left",
+    "x": 24,
+    "y": 345,
+    "w": 312,
+    "h": 18,
+    "n": 1297,
+    "text": "CPE credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text__item > p.cmp-text__regular > span.cmp-event-details__event-type__right",
+    "x": 24,
+    "y": 362,
+    "w": 153,
+    "h": 19,
+    "n": 1299,
+    "text": "Event language: English"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.font-size__x-large > div.cmp-title.font-size-h4 > h4.cmp-title__text",
+    "x": 24,
+    "y": 405,
+    "w": 194,
+    "h": 41,
+    "n": 1304,
+    "level": 4,
+    "text": "14 jul. 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text.font-size__sm > div.cmp-text__item.font-size-p > p.cmp-text__regular",
+    "x": 24,
+    "y": 447,
+    "w": 194,
+    "h": 21,
+    "n": 1310,
+    "text": "Tuesday, 01:00 p.m. ET | 1 Hr."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.font-size__md.mb-4 > div.cmp-title.font-size-h1 > h1.cmp-title__text",
+    "x": 24,
+    "y": 492,
+    "w": 312,
+    "h": 86,
+    "n": 1315,
+    "level": 1,
+    "text": "audit, controls, and regulatory evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.button.cmp-btn > div#button-3e20d54a > a",
+    "x": 25,
+    "y": 611,
+    "w": 198,
+    "h": 40,
+    "n": 1318,
+    "text": "view on-demand",
+    "href": "/index.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > p > b",
+    "x": 24,
+    "y": 821,
+    "w": 269,
+    "h": 24,
+    "n": 1345,
+    "text": "Innovations in Risk & Controls"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-d2b535f3 > div.cmp-text > p",
+    "x": 24,
+    "y": 865,
+    "w": 312,
+    "h": 135,
+    "n": 1346,
+    "text": "Participants will discover how leaders can help strengthen governance, manage co"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-share-bar__container > div.cmp-share-bar__print > a.cmp-share-bar__print-link",
+    "x": 24,
+    "y": 1027,
+    "w": 16,
+    "h": 32,
+    "n": 1351,
+    "text": "print",
+    "href": "window.print();"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-linkedin",
+    "x": 73,
+    "y": 1027,
+    "w": 32,
+    "h": 32,
+    "n": 1360,
+    "text": "share on linkedin open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-twitter",
+    "x": 113,
+    "y": 1027,
+    "w": 32,
+    "h": 32,
+    "n": 1362,
+    "text": "share on twitter open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-facebook",
+    "x": 153,
+    "y": 1027,
+    "w": 32,
+    "h": 32,
+    "n": 1364,
+    "text": "share on facebook open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-pinterest",
+    "x": 193,
+    "y": 1027,
+    "w": 32,
+    "h": 32,
+    "n": 1366,
+    "text": "share on pinterest open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-email",
+    "x": 233,
+    "y": 1027,
+    "w": 32,
+    "h": 32,
+    "n": 1368,
+    "text": "share on email open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-c8aa645 > div.cmp-text > p",
+    "x": 24,
+    "y": 1086,
+    "w": 312,
+    "h": 72,
+    "n": 1378,
+    "text": ", Audit & Assurance managing director, Deloitte & Touche LLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > p > a.anchor-new-window",
+    "x": 24,
+    "y": 1111,
+    "w": 112,
+    "h": 22,
+    "n": 1381,
+    "text": "scott jermy",
+    "href": "/us/en/about/people/profiles.sjermy+e114e08c.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-c8aa645 > div.cmp-text > p",
+    "x": 24,
+    "y": 1174,
+    "w": 312,
+    "h": 72,
+    "n": 1383,
+    "text": "senor manager, Deloitte & Touche LLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > p > a.anchor-new-window",
+    "x": 24,
+    "y": 1199,
+    "w": 201,
+    "h": 22,
+    "n": 1386,
+    "text": "ivan mendez gonzalez ,",
+    "href": "/in/ivanmendezgonzalez/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > p > a.anchor-new-window",
+    "x": 24,
+    "y": 1263,
+    "w": 292,
+    "h": 22,
+    "n": 1389,
+    "text": "1.0 overview cpe credit | auditing",
+    "href": "/us/en/dbriefs-webcasts/dbriefs-cpe-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > p > b",
+    "x": 24,
+    "y": 1303,
+    "w": 120,
+    "h": 22,
+    "n": 1392,
+    "text": "Key Takeaways"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-c8aa645 > div.cmp-text > p",
+    "x": 24,
+    "y": 1342,
+    "w": 312,
+    "h": 120,
+    "n": 1393,
+    "text": "As finance organizations adopt artificial intelligence (AI), automation, and oth"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > ul > li",
+    "x": 76,
+    "y": 1478,
+    "w": 260,
+    "h": 72,
+    "n": 1395,
+    "text": "Practical approaches to Internal Control over Financial Reporting (ICFR) conside"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text > ul > li",
+    "x": 76,
+    "y": 1566,
+    "w": 260,
+    "h": 72,
+    "n": 1396,
+    "text": "Gaining insights to stay ahead of change and make informed technology decisions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.pb-mob-3 > div#title-- > h3.cmp-title__text",
+    "x": 24,
+    "y": 1750,
+    "w": 312,
+    "h": 24,
+    "n": 1412,
+    "level": 3,
+    "text": "get in touch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-- > h3.cmp-title__text > span",
+    "x": 130,
+    "y": 1750,
+    "w": 100,
+    "h": 24,
+    "n": 1413,
+    "text": "Get in touch"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__container > div.cmp-profile-promo__image.img-circular > a",
+    "x": 24,
+    "y": 1798,
+    "w": 94,
+    "h": 94,
+    "n": 1419,
+    "text": "scott jermy",
+    "href": "/us/en/about/people/profiles.sjermy+e114e08c.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a > div#profilepromo-v3-d99a3a8c > img.cmp-image__image",
+    "x": 24,
+    "y": 1798,
+    "w": 94,
+    "h": 94,
+    "n": 1421,
+    "text": "scott jermy",
+    "file": "scott-jermy"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__container > div.cmp-profile-promo__content > h4.cmp-profile-promo__name",
+    "x": 24,
+    "y": 1924,
+    "w": 312,
+    "h": 20,
+    "n": 1423,
+    "level": 4,
+    "text": "scott jermy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__content > h4.cmp-profile-promo__name > a.cmp-profile-promo-href",
+    "x": 24,
+    "y": 1923,
+    "w": 88,
+    "h": 22,
+    "n": 1424,
+    "text": "scott jermy",
+    "href": "/us/en/about/people/profiles.sjermy+e114e08c.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__content > div.cmp-profile-promo__title > span",
+    "x": 24,
+    "y": 1948,
+    "w": 150,
+    "h": 19,
+    "n": 1426,
+    "text": "Deloitte - United States"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__bio > div.cmp-text.aem-GridColumn > div.cmp-text__item",
+    "x": 24,
+    "y": 1987,
+    "w": 312,
+    "h": 84,
+    "n": 1429,
+    "text": "Scott is a managing director in Deloitte’s Audit & Assurance business with more "
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__container > div.cmp-profile-promo__image.img-circular > a",
+    "x": 336,
+    "y": 1798,
+    "w": 94,
+    "h": 94,
+    "n": 1435,
+    "text": "erdi themelko",
+    "href": "/us/en/about/people/profiles.erdi-themelko+2a03025f.html"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a > div#profilepromo-v3-40936b36 > img.cmp-image__image",
+    "x": 336,
+    "y": 1798,
+    "w": 94,
+    "h": 94,
+    "n": 1437,
+    "text": "erdi themelko",
+    "file": "us-erdi-themelko"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__container > div.cmp-profile-promo__content > h4.cmp-profile-promo__name",
+    "x": 336,
+    "y": 1924,
+    "w": 312,
+    "h": 20,
+    "n": 1439,
+    "level": 4,
+    "text": "erdi themelko"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__content > h4.cmp-profile-promo__name > a.cmp-profile-promo-href",
+    "x": 336,
+    "y": 1923,
+    "w": 111,
+    "h": 22,
+    "n": 1440,
+    "text": "erdi themelko",
+    "href": "/us/en/about/people/profiles.erdi-themelko+2a03025f.html"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__content > div.cmp-profile-promo__title > span",
+    "x": 336,
+    "y": 1948,
+    "w": 150,
+    "h": 19,
+    "n": 1442,
+    "text": "Deloitte - United States"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__bio > div.cmp-text.aem-GridColumn > div.cmp-text__item",
+    "x": 336,
+    "y": 1987,
+    "w": 312,
+    "h": 84,
+    "n": 1445,
+    "text": "Erdi Themelko is a partner in Deloitte & Touche LLP’s Audit & Assurance business"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-slider__controls > div.cmp-slider__prevnext > div.cmp-slider__prev.swiper-button-prev",
+    "x": 248,
+    "y": 2125,
+    "w": 32,
+    "h": 32,
+    "n": 1451,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-slider__controls > div.cmp-slider__prevnext > div.cmp-slider__next.swiper-button-next",
+    "x": 304,
+    "y": 2125,
+    "w": 32,
+    "h": 32,
+    "n": 1458,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-link-list-v3__content__list > li.cmp-link-list-v3__content__list-item > a",
+    "x": 38,
+    "y": 2228,
+    "w": 216,
+    "h": 32,
+    "n": 1468,
+    "text": "view future dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "li.cmp-link-list-v3__content__list-item > a > img",
+    "x": 38,
+    "y": 2228,
+    "w": 32,
+    "h": 32,
+    "n": 1469,
+    "text": "",
+    "file": "Dark-green-icons-_0003_Vector%20Smart%20"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-link-list-v3__content__list > li.cmp-link-list-v3__content__list-item > a",
+    "x": 38,
+    "y": 2276,
+    "w": 266,
+    "h": 54,
+    "n": 1472,
+    "text": "recent on-demand dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "li.cmp-link-list-v3__content__list-item > a > img",
+    "x": 38,
+    "y": 2287,
+    "w": 32,
+    "h": 32,
+    "n": 1473,
+    "text": "",
+    "file": "Dark-green-icons-_0001_Vector%20Smart%20"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul.cmp-link-list-v3__content__list > li.cmp-link-list-v3__content__list-item > a",
+    "x": 38,
+    "y": 2346,
+    "w": 266,
+    "h": 54,
+    "n": 1476,
+    "text": "frequently asked questions (faqs)",
+    "href": "/us/en/dbriefs-webcasts/webcast-help.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "li.cmp-link-list-v3__content__list-item > a > img",
+    "x": 38,
+    "y": 2357,
+    "w": 32,
+    "h": 32,
+    "n": 1477,
+    "text": "",
+    "file": "Dark-green-icons-_0002_Vector%20Smart%20"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.cmp-title.font-size-h3 > h3",
+    "x": 24,
+    "y": 2889,
+    "w": 312,
+    "h": 43,
+    "n": 1526,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2965,
+    "w": 143,
+    "h": 30,
+    "n": 1532,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3014,
+    "w": 105,
+    "h": 30,
+    "n": 1534,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3063,
+    "w": 113,
+    "h": 30,
+    "n": 1536,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3112,
+    "w": 108,
+    "h": 30,
+    "n": 1538,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3161,
+    "w": 140,
+    "h": 30,
+    "n": 1540,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 3233,
+    "w": 96,
+    "h": 24,
+    "n": 1543,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 3276,
+    "w": 79,
+    "h": 19,
+    "n": 1546,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 3316,
+    "w": 51,
+    "h": 19,
+    "n": 1548,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 3356,
+    "w": 62,
+    "h": 19,
+    "n": 1550,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 3396,
+    "w": 54,
+    "h": 19,
+    "n": 1552,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 3457,
+    "w": 101,
+    "h": 24,
+    "n": 1555,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3500,
+    "w": 58,
+    "h": 19,
+    "n": 1558,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3540,
+    "w": 101,
+    "h": 19,
+    "n": 1560,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3580,
+    "w": 45,
+    "h": 19,
+    "n": 1562,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 3641,
+    "w": 89,
+    "h": 24,
+    "n": 1565,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3684,
+    "w": 89,
+    "h": 19,
+    "n": 1568,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3724,
+    "w": 84,
+    "h": 19,
+    "n": 1570,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 3764,
+    "w": 44,
+    "h": 19,
+    "n": 1574,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title-v2.font-weight__regular > div.cmp-title > h5.cmp-title__text",
+    "x": 24,
+    "y": 3881,
+    "w": 184,
+    "h": 19,
+    "n": 1583,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 24,
+    "y": 3911,
+    "w": 24,
+    "h": 22,
+    "n": 1586,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 64,
+    "y": 3911,
+    "w": 24,
+    "h": 22,
+    "n": 1589,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 104,
+    "y": 3911,
+    "w": 24,
+    "h": 22,
+    "n": 1592,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 144,
+    "y": 3911,
+    "w": 24,
+    "h": 22,
+    "n": 1595,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 184,
+    "y": 3911,
+    "w": 24,
+    "h": 22,
+    "n": 1598,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4024,
+    "w": 76,
+    "h": 17,
+    "n": 1607,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 4024,
+    "w": 42,
+    "h": 17,
+    "n": 1609,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4058,
+    "w": 141,
+    "h": 17,
+    "n": 1611,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 4058,
+    "w": 95,
+    "h": 17,
+    "n": 1613,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 4092,
+    "w": 89,
+    "h": 17,
+    "n": 1617,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4126,
+    "w": 193,
+    "h": 17,
+    "n": 1619,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4160,
+    "w": 167,
+    "h": 17,
+    "n": 1621,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4194,
+    "w": 263,
+    "h": 17,
+    "n": 1623,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 4236,
+    "w": 312,
+    "h": 18,
+    "n": 1631,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 94,
+    "y": 4236,
+    "w": 73,
+    "h": 17,
+    "n": 1632,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 4266,
+    "w": 312,
+    "h": 252,
+    "n": 1635,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 153,
+    "y": 4482,
+    "w": 138,
+    "h": 17,
+    "n": 1636,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 2,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 6,
+    "offPage": 5,
+    "textNodes": 73,
+    "controls": 59,
+    "total": 1
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.cmp-small-title__text",
+     "path": "div.aem-Grid.aem-Grid--4 > div.container-page-info.cmp-container__column > div.cmp-small-title.event-container-title > div.cmp-small-title__text",
+     "text": "audit, controls, and regulatory evolution",
+     "cutMin": 15,
+     "cutMax": 15
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.cmp-profile-promo__bio",
+     "path": "div.cmp-profile-promo__content > div.cmp-profile-promo__bio > div.cmp-text.aem-GridColumn > div.cmp-text__item",
+     "text": "scott is a managing director in deloitte’s audit & assurance",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ul.cmp-share-bar__list.no-padding",
+     "path": "div.cmp-share-bar__container > ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-linkedin",
+     "text": "",
+     "cutMin": 3,
+     "cutMax": 3
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "ul.cmp-share-bar__list.no-padding",
+     "path": "div.cmp-share-bar__container > ul.cmp-share-bar__list.no-padding > li.cmp-share-bar__item > a.cmp-share-bar__links.icon-twitter",
+     "text": "",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-profile-promo__image.img-circular",
+     "path": "div.profile-promo-v2.cmp-profile-promo > div.cmp-profile-promo__container > div.cmp-profile-promo__image.img-circular > a",
+     "text": "",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promocontainerv2.cmp-carousel-scrollbar",
+     "path": "div.cmp-profile-promo__container > div.cmp-profile-promo__content > h4.cmp-profile-promo__name > a.cmp-profile-promo-href",
+     "text": "erdi themelko",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promocontainerv2.cmp-carousel-scrollbar",
+     "path": "div.cmp-profile-promo__container > div.cmp-profile-promo__content > h4.cmp-profile-promo__name > a.cmp-profile-promo-href",
+     "text": "erdi themelko",
+     "cutMin": 87,
+     "cutMax": 87
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promocontainerv2.cmp-carousel-scrollbar",
+     "path": "div.cmp-profile-promo__container > div.cmp-profile-promo__content > div.cmp-profile-promo__title > span",
+     "text": "deloitte - united states",
+     "cutMin": 126,
+     "cutMax": 126
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution",
+  "at": "2026-12-19T17:41:00.414Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4587,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-left > a.site-header-logo",
+    "x": 24,
+    "y": 8,
+    "w": 85,
+    "h": 32,
+    "text": "deloitte",
+    "href": "/us/en"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-search > button",
+    "x": 220,
+    "y": 10,
+    "w": 28,
+    "h": 28,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-login > a.site-header-icon-link",
+    "x": 268,
+    "y": 12,
+    "w": 20,
+    "h": 24,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.ev-sticky-info > div.ev-sticky-title > p",
+    "x": 14,
+    "y": -45,
+    "w": 212,
+    "h": 42,
+    "text": "Audit, controls, and regulatory evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.share-bar > div.share-bar-print > a.share-bar-print-link",
+    "x": 254,
+    "y": -42,
+    "w": 16,
+    "h": 32,
+    "text": "print",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ul.share-bar-list > li > a.share-bar-link.share-bar-link-linkedin",
+    "x": 303,
+    "y": -42,
+    "w": 32,
+    "h": 32,
+    "text": "share on linkedin open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "ul.share-bar-list > li > a.share-bar-link.share-bar-link-twitter",
+    "x": 343,
+    "y": -42,
+    "w": 32,
+    "h": 32,
+    "text": "share on twitter open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-hero-image.ev-hero-image-mobile > picture > img",
+    "x": 0,
+    "y": 48,
+    "w": 360,
+    "h": 200,
+    "text": "",
+    "file": "media_1223c6400c5f824e6afa8c68cde85db1bc"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-banner-inner > div.ev-banner-badge > p",
+    "x": 259,
+    "y": 256,
+    "w": 77,
+    "h": 24,
+    "text": "Past Event"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-banner-type > div.ev-banner-kind > p",
+    "x": 24,
+    "y": 328,
+    "w": 312,
+    "h": 21,
+    "text": "Virtual - Dbriefs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-banner-type > div.ev-banner-sub > p",
+    "x": 24,
+    "y": 345,
+    "w": 312,
+    "h": 18,
+    "text": "CPE credits"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-banner-type > div.ev-banner-sub > p",
+    "x": 24,
+    "y": 363,
+    "w": 312,
+    "h": 18,
+    "text": "Event language: English"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-banner-date > div.ev-banner-day > h4#jul-2026",
+    "x": 24,
+    "y": 405,
+    "w": 194,
+    "h": 41,
+    "level": 4,
+    "text": "14 jul. 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-banner-date > div.ev-banner-time > p",
+    "x": 24,
+    "y": 447,
+    "w": 194,
+    "h": 21,
+    "text": "Tuesday, 01:00 p.m. ET | 1 Hr."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-banner-inner > div.ev-banner-title > h1#audit-controls-and-regulatory-evolution",
+    "x": 24,
+    "y": 492,
+    "w": 312,
+    "h": 86,
+    "level": 1,
+    "text": "audit, controls, and regulatory evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-banner-cta > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 610,
+    "w": 200,
+    "h": 42,
+    "text": "view on-demand",
+    "href": "/index.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-learn-inner > div.ev-learn-more > button.ev-learn-toggle",
+    "x": 48,
+    "y": 748,
+    "w": 40,
+    "h": 24,
+    "text": "learn more about"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-learn-inner > div.ev-learn-more > button.ev-learn-toggle",
+    "x": 48,
+    "y": 748,
+    "w": 40,
+    "h": 24,
+    "label": "learn more about",
+    "value": "learn more about",
+    "via": "trigger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body-intro > p > strong",
+    "x": 24,
+    "y": 821,
+    "w": 269,
+    "h": 24,
+    "text": "Innovations in Risk & Controls"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body.block > div.ev-body-intro > p",
+    "x": 24,
+    "y": 867,
+    "w": 312,
+    "h": 135,
+    "text": "Participants will discover how leaders can help strengthen governance, manage co"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.share-bar > div.share-bar-print > a.share-bar-print-link",
+    "x": 24,
+    "y": 1029,
+    "w": 16,
+    "h": 32,
+    "text": "print",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.share-bar-list > li > a.share-bar-link.share-bar-link-linkedin",
+    "x": 73,
+    "y": 1029,
+    "w": 32,
+    "h": 32,
+    "text": "share on linkedin open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.share-bar-list > li > a.share-bar-link.share-bar-link-twitter",
+    "x": 113,
+    "y": 1029,
+    "w": 32,
+    "h": 32,
+    "text": "share on twitter open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.share-bar-list > li > a.share-bar-link.share-bar-link-facebook",
+    "x": 153,
+    "y": 1029,
+    "w": 32,
+    "h": 32,
+    "text": "share on facebook open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.share-bar-list > li > a.share-bar-link.share-bar-link-pinterest",
+    "x": 193,
+    "y": 1029,
+    "w": 32,
+    "h": 32,
+    "text": "share on pinterest open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.share-bar-list > li > a.share-bar-link.share-bar-link-email",
+    "x": 233,
+    "y": 1029,
+    "w": 32,
+    "h": 32,
+    "text": "share on email open in new window",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body.block > div.ev-body-text > p",
+    "x": 24,
+    "y": 1088,
+    "w": 312,
+    "h": 72,
+    "text": ", Audit & Assurance managing director, Deloitte & Touche LLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > strong > a",
+    "x": 24,
+    "y": 1113,
+    "w": 112,
+    "h": 22,
+    "text": "scott jermy",
+    "href": "/us/en/about/people/profiles.sjermy+e114e08c.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body.block > div.ev-body-text > p",
+    "x": 24,
+    "y": 1176,
+    "w": 312,
+    "h": 72,
+    "text": "senor manager, Deloitte & Touche LLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body-text > p > a",
+    "x": 24,
+    "y": 1201,
+    "w": 201,
+    "h": 22,
+    "text": "ivan mendez gonzalez ,",
+    "href": "/in/ivanmendezgonzalez/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body-text > p.button-wrapper > a.button.primary",
+    "x": 24,
+    "y": 1265,
+    "w": 292,
+    "h": 22,
+    "text": "1.0 overview cpe credit | auditing",
+    "href": "/us/en/dbriefs-webcasts/dbriefs-cpe-information"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body-text > p > strong",
+    "x": 24,
+    "y": 1305,
+    "w": 120,
+    "h": 22,
+    "text": "Key Takeaways"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body.block > div.ev-body-text > p",
+    "x": 24,
+    "y": 1344,
+    "w": 312,
+    "h": 120,
+    "text": "As finance organizations adopt artificial intelligence (AI), automation, and oth"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body-text > ul > li",
+    "x": 76,
+    "y": 1480,
+    "w": 260,
+    "h": 72,
+    "text": "Practical approaches to Internal Control over Financial Reporting (ICFR) conside"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-body-text > ul > li",
+    "x": 76,
+    "y": 1568,
+    "w": 260,
+    "h": 72,
+    "text": "Gaining insights to stay ahead of change and make informed technology decisions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-promo.ev-resources-people > div.ev-resources-people-head > h3#get-in-touch",
+    "x": 24,
+    "y": 1752,
+    "w": 312,
+    "h": 48,
+    "level": 3,
+    "text": "get in touch"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person > div.ev-resources-person-image > a",
+    "x": 24,
+    "y": 1800,
+    "w": 94,
+    "h": 94,
+    "text": "scott jermy",
+    "href": "/us/en/about/people/profiles.sjermy+e114e08c.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 24,
+    "y": 1800,
+    "w": 94,
+    "h": 94,
+    "text": "scott jermy",
+    "file": "media_1fd5d638cc46ab6efe20e23c89c6827113"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#scott-jermy",
+    "x": 24,
+    "y": 1926,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "scott jermy"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person-name > h4#scott-jermy > a",
+    "x": 24,
+    "y": 1925,
+    "w": 88,
+    "h": 22,
+    "text": "scott jermy",
+    "href": "/us/en/about/people/profiles.sjermy+e114e08c.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person-body > div.ev-resources-person-title > p",
+    "x": 24,
+    "y": 1950,
+    "w": 312,
+    "h": 19,
+    "text": "Deloitte - United States"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person-body > div.ev-resources-person-bio > p",
+    "x": 24,
+    "y": 1989,
+    "w": 312,
+    "h": 84,
+    "text": "Scott is a managing director in Deloitte’s Audit & Assurance business with more "
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person > div.ev-resources-person-image > a",
+    "x": 336,
+    "y": 1800,
+    "w": 94,
+    "h": 94,
+    "text": "erdi themelko",
+    "href": "/us/en/about/people/profiles.erdi-themelko+2a03025f.html"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 336,
+    "y": 1800,
+    "w": 94,
+    "h": 94,
+    "text": "erdi themelko",
+    "file": "media_1d726e0455d500fb10fb99bb5d0a246081"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#erdi-themelko",
+    "x": 336,
+    "y": 1926,
+    "w": 312,
+    "h": 20,
+    "level": 4,
+    "text": "erdi themelko"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person-name > h4#erdi-themelko > a",
+    "x": 336,
+    "y": 1925,
+    "w": 111,
+    "h": 22,
+    "text": "erdi themelko",
+    "href": "/us/en/about/people/profiles.erdi-themelko+2a03025f.html"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person-body > div.ev-resources-person-title > p",
+    "x": 336,
+    "y": 1950,
+    "w": 312,
+    "h": 19,
+    "text": "Deloitte - United States"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-person-body > div.ev-resources-person-bio > p",
+    "x": 336,
+    "y": 1989,
+    "w": 312,
+    "h": 84,
+    "text": "Erdi Themelko is a partner in Deloitte & Touche LLP’s Audit & Assurance business"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-people-nav > div.ev-resources-people-pager > button.ev-resources-people-prev",
+    "x": 240,
+    "y": 2127,
+    "w": 32,
+    "h": 32,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-people-nav > div.ev-resources-people-pager > button.ev-resources-people-next",
+    "x": 304,
+    "y": 2127,
+    "w": 32,
+    "h": 32,
+    "text": "next slide"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.ev-resources-list > li.ev-resources-item > a",
+    "x": 38,
+    "y": 2230,
+    "w": 216,
+    "h": 32,
+    "text": "view future dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-icon > picture > img",
+    "x": 38,
+    "y": 2230,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "media_19566d18419b7fbf933845c93907e98649"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.ev-resources-list > li.ev-resources-item > a",
+    "x": 38,
+    "y": 2278,
+    "w": 266,
+    "h": 54,
+    "text": "recent on-demand dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-icon > picture > img",
+    "x": 38,
+    "y": 2289,
+    "w": 30,
+    "h": 32,
+    "text": "",
+    "file": "media_17c38d7e992cc7e144cf7210edc64bf570"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.ev-resources-list > li.ev-resources-item > a",
+    "x": 38,
+    "y": 2348,
+    "w": 266,
+    "h": 54,
+    "text": "frequently asked questions (faqs)",
+    "href": "/us/en/dbriefs-webcasts/webcast-help"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ev-resources-icon > picture > img",
+    "x": 38,
+    "y": 2359,
+    "w": 24,
+    "h": 32,
+    "text": "",
+    "file": "media_171f7182ccedf0394d7bb582bb8c2a7583"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-inner > h3#lets-connect",
+    "x": 24,
+    "y": 2891,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 2967,
+    "w": 143,
+    "h": 30,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 3016,
+    "w": 105,
+    "h": 30,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 3065,
+    "w": 113,
+    "h": 30,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 3114,
+    "w": 108,
+    "h": 30,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 3163,
+    "w": 140,
+    "h": 30,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#what-we-do",
+    "x": 24,
+    "y": 3235,
+    "w": 96,
+    "h": 24,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3277,
+    "w": 79,
+    "h": 19,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3317,
+    "w": 51,
+    "h": 19,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3357,
+    "w": 62,
+    "h": 19,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3397,
+    "w": 54,
+    "h": 19,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#our-thinking",
+    "x": 24,
+    "y": 3459,
+    "w": 101,
+    "h": 24,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3501,
+    "w": 58,
+    "h": 19,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3541,
+    "w": 101,
+    "h": 19,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3581,
+    "w": 45,
+    "h": 19,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#careers",
+    "x": 24,
+    "y": 3643,
+    "w": 89,
+    "h": 24,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3685,
+    "w": 89,
+    "h": 19,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > em > a",
+    "x": 24,
+    "y": 3725,
+    "w": 85,
+    "h": 19,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3765,
+    "w": 44,
+    "h": 19,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social > div.site-footer-social-box > h5#follow-us",
+    "x": 24,
+    "y": 3883,
+    "w": 184,
+    "h": 19,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3913,
+    "w": 24,
+    "h": 24,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 64,
+    "y": 3913,
+    "w": 24,
+    "h": 24,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 104,
+    "y": 3913,
+    "w": 24,
+    "h": 24,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 144,
+    "y": 3913,
+    "w": 24,
+    "h": 24,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 184,
+    "y": 3913,
+    "w": 24,
+    "h": 24,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4025,
+    "w": 76,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 4025,
+    "w": 42,
+    "h": 17,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4059,
+    "w": 141,
+    "h": 17,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 4059,
+    "w": 96,
+    "h": 17,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 4093,
+    "w": 89,
+    "h": 17,
+    "text": "cookie settings",
+    "href": "/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4127,
+    "w": 193,
+    "h": 17,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4161,
+    "w": 167,
+    "h": 17,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 4195,
+    "w": 263,
+    "h": 17,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 4237,
+    "w": 312,
+    "h": 18,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 94,
+    "y": 4237,
+    "w": 73,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 4267,
+    "w": 312,
+    "h": 252,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 153,
+    "y": 4483,
+    "w": 138,
+    "h": 17,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 2,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 5,
+    "offPage": 0,
+    "textNodes": 71,
+    "controls": 60,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.ev-resources-person-bio",
+     "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+     "text": "scott is a managing director in deloitte’s audit & assurance",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": null,
+     "path": "div.ev-body.block > div.ev-body-text > ul > li",
+     "text": "practical approaches to internal control over financial repo",
+     "cutMin": 9,
+     "cutMax": 9
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.ev-resources-person-image",
+     "path": "div.ev-resources-people-track > div.ev-resources-person > div.ev-resources-person-image > a",
+     "text": "",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.ev-resources-people-viewport",
+     "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#erdi-themelko > a",
+     "text": "erdi themelko",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.ev-resources-people-viewport",
+     "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#erdi-themelko > a",
+     "text": "erdi themelko",
+     "cutMin": 87,
+     "cutMax": 87
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.ev-resources-people-viewport",
+     "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-title > p",
+     "text": "deloitte - united states",
+     "cutMin": 126,
+     "cutMax": 126
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 9,
+     "path": "div.ev-body.block > div.ev-body-text > ul > li",
+     "text": "practical approaches to internal control over financial repo",
+     "clipper": null,
+     "rect": {
+      "l": 76,
+      "t": 1481,
+      "r": 250,
+      "b": 1503,
+      "w": 174,
+      "h": 22
+     },
+     "clip": null,
+     "lines": 3
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 20,
+     "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+     "text": "scott is a managing director in deloitte’s audit & assurance",
+     "clipper": "div.ev-resources-person-bio",
+     "rect": {
+      "l": 24,
+      "t": 1993,
+      "r": 323,
+      "b": 2012,
+      "w": 299,
+      "h": 19
+     },
+     "clip": {
+      "l": 24,
+      "t": 1985,
+      "r": 336,
+      "b": 2073,
+      "w": 312,
+      "h": 88
+     },
+     "lines": 24
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "path": "div.ev-resources-people-track > div.ev-resources-person > div.ev-resources-person-image > a",
+     "text": "",
+     "clipper": "div.ev-resources-person-image",
+     "rect": {
+      "l": 336,
+      "t": 1800,
+      "r": 430,
+      "b": 1894,
+      "w": 94,
+      "h": 94
+     },
+     "clip": {
+      "l": 336,
+      "t": 1800,
+      "r": 430,
+      "b": 1894,
+      "w": 94,
+      "h": 94
+     }
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#erdi-themelko > a",
+     "text": "erdi themelko",
+     "clipper": "div.ev-resources-people-viewport",
+     "rect": {
+      "l": 336,
+      "t": 1925,
+      "r": 447,
+      "b": 1947,
+      "w": 111,
+      "h": 22
+     },
+     "clip": {
+      "l": 24,
+      "t": 1800,
+      "r": 336,
+      "b": 2089,
+      "w": 312,
+      "h": 289
+     }
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 87,
+     "path": "div.ev-resources-person-body > div.ev-resources-person-name > h4#erdi-themelko > a",
+     "text": "erdi themelko",
+     "clipper": "div.ev-resources-people-viewport",
+     "rect": {
+      "l": 336,
+      "t": 1925,
+      "r": 447,
+      "b": 1947,
+      "w": 111,
+      "h": 22
+     },
+     "clip": {
+      "l": 24,
+      "t": 1800,
+      "r": 336,
+      "b": 2089,
+      "w": 312,
+      "h": 289
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 126,
+     "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-title > p",
+     "text": "deloitte - united states",
+     "clipper": "div.ev-resources-people-viewport",
+     "rect": {
+      "l": 336,
+      "t": 1950,
+      "r": 486,
+      "b": 1969,
+      "w": 150,
+      "h": 19
+     },
+     "clip": {
+      "l": 24,
+      "t": 1800,
+      "r": 336,
+      "b": 2089,
+      "w": 312,
+      "h": 289
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "hiddenLines": 25,
+     "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+     "text": "erdi themelko is a partner in deloitte & touche llp’s audit ",
+     "clipper": "div.ev-resources-person-bio",
+     "rect": {
+      "l": 336,
+      "t": 1993,
+      "r": 642,
+      "b": 2012,
+      "w": 306,
+      "h": 19
+     },
+     "clip": {
+      "l": 336,
+      "t": 1985,
+      "r": 648,
+      "b": 2073,
+      "w": 312,
+      "h": 88
+     },
+     "lines": 29
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "audit, controls, and regulatory evolution",
+   "variable": false,
+   "origin": {
+    "link": 10,
+    "button": 0,
+    "text": 8,
+    "image": 0
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 1,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "get in touch",
+   "variable": false,
+   "origin": {
+    "link": 5,
+    "button": 2,
+    "text": 3,
+    "image": 4
+   },
+   "eds": {
+    "link": 5,
+    "linkHidden": 2,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 2,
+    "image": 4,
+    "imageHidden": 1
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"learn more about\" served in band \"audit, controls, and regulatory evolution\", no origin link or button",
+   "band": 1,
+   "n": 1,
+   "text": "learn more about"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 1,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 28,
+    "y": -35,
+    "w": 176,
+    "h": 19
+   },
+   {
+    "x": 28,
+    "y": -35,
+    "w": 171,
+    "h": 19
+   },
+   {
+    "x": 28,
+    "y": -16,
+    "w": 86,
+    "h": 19
+   },
+   {
+    "x": 259,
+    "y": 257,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 329,
+    "w": 110,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 344,
+    "w": 72,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 362,
+    "w": 153,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 405,
+    "w": 34,
+    "h": 41
+   },
+   {
+    "x": 58,
+    "y": 405,
+    "w": 123,
+    "h": 41
+   },
+   {
+    "x": 24,
+    "y": 448,
+    "w": 194,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 492,
+    "w": 277,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 535,
+    "w": 287,
+    "h": 43
+   },
+   {
+    "x": 49,
+    "y": 620,
+    "w": 134,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 821,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 866,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 893,
+    "w": 234,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 920,
+    "w": 275,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 947,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 974,
+    "w": 105,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1087,
+    "w": 42,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1111,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 136,
+    "y": 1111,
+    "w": 144,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1135,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1175,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1199,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 201,
+    "y": 1199,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 225,
+    "y": 1199,
+    "w": 47,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1223,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1263,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1303,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1343,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1367,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1391,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1415,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1439,
+    "w": 273,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1479,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1503,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1527,
+    "w": 195,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1567,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1591,
+    "w": 205,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1615,
+    "w": 155,
+    "h": 22
+   },
+   {
+    "x": 130,
+    "y": 1750,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1923,
+    "w": 88,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1948,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1991,
+    "w": 299,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2019,
+    "w": 304,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2047,
+    "w": 301,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2047,
+    "w": 294,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 1923,
+    "w": 111,
+    "h": 22
+   },
+   {
+    "x": 336,
+    "y": 1948,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 1991,
+    "w": 306,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 2019,
+    "w": 287,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 2047,
+    "w": 308,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 2047,
+    "w": 300,
+    "h": 19
+   },
+   {
+    "x": 280,
+    "y": 2130,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 289,
+    "y": 2130,
+    "w": 6,
+    "h": 22
+   },
+   {
+    "x": 295,
+    "y": 2130,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 78,
+    "y": 2232,
+    "w": 168,
+    "h": 24
+   },
+   {
+    "x": 103,
+    "y": 2277,
+    "w": 168,
+    "h": 24
+   },
+   {
+    "x": 156,
+    "y": 2304,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 112,
+    "y": 2347,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 114,
+    "y": 2374,
+    "w": 146,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2889,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 2965,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3014,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3063,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3112,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3161,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3233,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3276,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3316,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3356,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3396,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3457,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3500,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3540,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3580,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3641,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3684,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3724,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3764,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3881,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 4024,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 4024,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4058,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 4058,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4092,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4126,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4160,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4194,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4236,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 4236,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 4236,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4266,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4284,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4302,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4320,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4338,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4356,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4374,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4392,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4410,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4428,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4446,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4464,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4482,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 4482,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 4482,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4500,
+    "w": 307,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 14,
+    "y": -45,
+    "w": 197,
+    "h": 19
+   },
+   {
+    "x": 14,
+    "y": -26,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 259,
+    "y": 257,
+    "w": 77,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 329,
+    "w": 110,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 344,
+    "w": 72,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 362,
+    "w": 153,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 405,
+    "w": 34,
+    "h": 41
+   },
+   {
+    "x": 58,
+    "y": 405,
+    "w": 123,
+    "h": 41
+   },
+   {
+    "x": 24,
+    "y": 448,
+    "w": 194,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 492,
+    "w": 277,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 535,
+    "w": 287,
+    "h": 43
+   },
+   {
+    "x": 49,
+    "y": 620,
+    "w": 130,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 821,
+    "w": 269,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 868,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 895,
+    "w": 234,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 922,
+    "w": 275,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 949,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 976,
+    "w": 105,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1089,
+    "w": 42,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1113,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 136,
+    "y": 1113,
+    "w": 144,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1137,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1177,
+    "w": 91,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1201,
+    "w": 177,
+    "h": 22
+   },
+   {
+    "x": 201,
+    "y": 1201,
+    "w": 4,
+    "h": 22
+   },
+   {
+    "x": 225,
+    "y": 1201,
+    "w": 47,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1225,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1265,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1305,
+    "w": 120,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1345,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1369,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1393,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1417,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1441,
+    "w": 273,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1481,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1505,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1529,
+    "w": 156,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1569,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1593,
+    "w": 205,
+    "h": 22
+   },
+   {
+    "x": 76,
+    "y": 1617,
+    "w": 155,
+    "h": 22
+   },
+   {
+    "x": 130,
+    "y": 1752,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1925,
+    "w": 88,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 1950,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1993,
+    "w": 299,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2021,
+    "w": 304,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2049,
+    "w": 301,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2049,
+    "w": 294,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 1925,
+    "w": 111,
+    "h": 22
+   },
+   {
+    "x": 336,
+    "y": 1950,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 1993,
+    "w": 306,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 2021,
+    "w": 287,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 2049,
+    "w": 308,
+    "h": 19
+   },
+   {
+    "x": 336,
+    "y": 2049,
+    "w": 300,
+    "h": 19
+   },
+   {
+    "x": 272,
+    "y": 2132,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 281,
+    "y": 2132,
+    "w": 14,
+    "h": 22
+   },
+   {
+    "x": 295,
+    "y": 2132,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 78,
+    "y": 2234,
+    "w": 168,
+    "h": 24
+   },
+   {
+    "x": 102,
+    "y": 2279,
+    "w": 168,
+    "h": 24
+   },
+   {
+    "x": 155,
+    "y": 2306,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 108,
+    "y": 2349,
+    "w": 150,
+    "h": 24
+   },
+   {
+    "x": 110,
+    "y": 2376,
+    "w": 146,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 2891,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 2967,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3016,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3065,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3114,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3163,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 3235,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3277,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3317,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3357,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3397,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3459,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3501,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3541,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3581,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3643,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 3685,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3725,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3765,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 3883,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 4025,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 4025,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4059,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 4059,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4093,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4127,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4161,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4195,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4237,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 4237,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 4237,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4267,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4285,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4303,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4321,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4339,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4357,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4375,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4393,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4411,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4429,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4447,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4465,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4483,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 4483,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 4483,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 4501,
+    "w": 307,
+    "h": 17
+   }
+  ]
+ }
+}

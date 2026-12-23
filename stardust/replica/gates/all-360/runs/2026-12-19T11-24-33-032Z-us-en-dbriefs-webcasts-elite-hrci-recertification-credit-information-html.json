@@ -1,0 +1,318 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-19T11:24:33.032Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "frozen",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.deloitte.com",
+    "eds": "https://main--9ca42fe4--aemcoder.aem.page",
+    "edsHostOverride": "https://main--9ca42fe4--aemcoder.aem.page",
+    "only": [
+      "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "us-en-dbriefs-webcasts-webcast-help-html"
+    ]
+  },
+  "totals": {
+    "pages": 2,
+    "pass": 1,
+    "pixelOnlyPass": 2,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 2,
+    "unitsRecordedNotDeclared": 0,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 1,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 1,
+    "referenceUnstable": 0,
+    "passWithOverrides": 1
+  },
+  "rows": [
+    {
+      "slug": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "path": "/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 10.18,
+      "textPct": 12.41,
+      "heightDelta": 110,
+      "originH": 5690,
+      "edsH": 5580,
+      "alignedPct": 3.1,
+      "alignedUsed": true,
+      "totalShift": 116,
+      "steps": [
+        {
+          "y": 983,
+          "shift": -43,
+          "cumulative": -43
+        },
+        {
+          "y": 1385,
+          "shift": -26,
+          "cumulative": -69
+        },
+        {
+          "y": 1512,
+          "shift": 1,
+          "cumulative": -68
+        },
+        {
+          "y": 2138,
+          "shift": -28,
+          "cumulative": -96
+        },
+        {
+          "y": 2326,
+          "shift": 1,
+          "cumulative": -95
+        },
+        {
+          "y": 2508,
+          "shift": -1,
+          "cumulative": -96
+        },
+        {
+          "y": 2899,
+          "shift": -2,
+          "cumulative": -98
+        },
+        {
+          "y": 3317,
+          "shift": -12,
+          "cumulative": -110
+        },
+        {
+          "y": 3729,
+          "shift": 1,
+          "cumulative": -109
+        },
+        {
+          "y": 4382,
+          "shift": -1,
+          "cumulative": -110
+        }
+      ],
+      "offsetBound": 57,
+      "offsetTolerance": 284,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": true,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [
+        "content"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 2 / HIDDEN 0"
+      ],
+      "notes": [
+        "offsets within the roster tolerance: 116px total, largest step 43px (strict bound 57px, tolerance 284px)",
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 2,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "3500-4000:42%",
+        "5000-5500:27.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "us-en-dbriefs-webcasts-webcast-help-html",
+      "path": "/us/en/dbriefs-webcasts/webcast-help",
+      "template": "static",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 7.85,
+      "textPct": 12.59,
+      "heightDelta": 118,
+      "originH": 13748,
+      "edsH": 13630,
+      "alignedPct": 1.03,
+      "alignedUsed": true,
+      "totalShift": 126,
+      "steps": [
+        {
+          "y": 533,
+          "shift": -32,
+          "cumulative": -32
+        },
+        {
+          "y": 3061,
+          "shift": -45,
+          "cumulative": -77
+        },
+        {
+          "y": 3703,
+          "shift": 1,
+          "cumulative": -76
+        },
+        {
+          "y": 4272,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 6046,
+          "shift": 1,
+          "cumulative": -76
+        },
+        {
+          "y": 6309,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 7804,
+          "shift": 1,
+          "cumulative": -76
+        },
+        {
+          "y": 8319,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 10666,
+          "shift": 1,
+          "cumulative": -76
+        },
+        {
+          "y": 10867,
+          "shift": -1,
+          "cumulative": -77
+        },
+        {
+          "y": 11819,
+          "shift": -40,
+          "cumulative": -117
+        },
+        {
+          "y": 12440,
+          "shift": -1,
+          "cumulative": -118
+        }
+      ],
+      "offsetBound": 137,
+      "offsetTolerance": 687,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": null,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": "stardust/replica/gates/all-360/us-en-dbriefs-webcasts-webcast-help-html",
+      "noiseFloor": 0,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "11500-12000:25.8%",
+        "13000-13500:28.5%"
+      ],
+      "error": null
+    }
+  ]
+}

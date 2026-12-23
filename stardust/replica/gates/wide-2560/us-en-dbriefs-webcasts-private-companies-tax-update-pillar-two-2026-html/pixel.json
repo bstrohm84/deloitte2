@@ -1,0 +1,230 @@
+{
+  "a": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 4354,
+    "mode": "overlap"
+  },
+  "heightDelta": 75,
+  "differingPixels": 1043981,
+  "pct": 9.37,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 19.9
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 4.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 1.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.9
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.6
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 7.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 15.5
+    },
+    {
+      "y0": 4000,
+      "y1": 4354,
+      "pct": 31.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.49,
+    "differingPixels": 398441,
+    "compared": {
+      "width": 2560,
+      "height": 4462,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 47,
+        "shift": -42,
+        "cumulative": -42
+      },
+      {
+        "y": 466,
+        "shift": -42,
+        "cumulative": -84
+      },
+      {
+        "y": 1638,
+        "shift": -24,
+        "cumulative": -108
+      },
+      {
+        "y": 4429,
+        "shift": 33,
+        "cumulative": -75
+      }
+    ],
+    "maxOffset": 108,
+    "totalShift": 141,
+    "insertedRows": 33,
+    "deletedRows": 108,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 15.4,
+        "unaligned": 19.9
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 2,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.8,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.4,
+        "unaligned": 3.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 5.6
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.1,
+        "unaligned": 15.5
+      },
+      {
+        "y0": 4000,
+        "y1": 4429,
+        "pct": 9,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/wide-2560/us-en-dbriefs-webcasts-private-companies-tax-update-pillar-two-2026-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 44,
+    "totalShift": 141,
+    "pass": false
+  },
+  "reason": "offsets: 4 step(s), 141px total — −42px at y=47, −42px at y=466, −24px at y=1638, +33px at y=4429 (bound 44px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026",
+    "key": {
+      "v": 3,
+      "build": "https://main--9ca42fe4--aemcoder.aem.page/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026",
+      "source": "https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "cc5c214e80b079c1",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "fdb6a3ecdaf2a13f",
+      "instruments": "5014c7b0f991df80",
+      "page content": "0446e29b231eef9c",
+      "shared code": "75d6b134435910fb",
+      "block ev-banner": "4c49cf7d5c2ceafc",
+      "block ev-body": "cdefad740a0f80b6",
+      "block ev-hero": "7ccd4f3ccf59fb0e",
+      "block ev-inpage": "ddbaea2677072469",
+      "block ev-learn": "d67e64233cad3a01",
+      "block ev-related": "41b042f931b0e199",
+      "block ev-resources": "6c351190f5a92ff9",
+      "block ev-sticky": "48b77740586dee3b"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 3,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 92,
+          "controls": 71,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 3,
+            "clipper": "div.ev-resources-person-bio",
+            "path": "div.ev-resources-person > div.ev-resources-person-body > div.ev-resources-person-bio > p",
+            "text": "kevin is a tax partner based in dallas with more than 20 yea",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-19T18:37:57.794Z"
+  }
+}

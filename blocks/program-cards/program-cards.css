@@ -1,0 +1,420 @@
+/* program-cards — live promo containers (landing cards, boxed benefits, people, related) */
+/* stylelint-disable no-descending-specificity -- variants are scoped by the block class, order is by variant */
+.program-cards {
+  box-sizing: border-box;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 56px 24px 0;
+}
+
+.program-cards-head :is(h2, h3) {
+  margin: 0 0 40px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.program-cards-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.program-cards-card {
+  box-sizing: border-box;
+  min-width: 0;
+  background: #fff;
+}
+
+.program-cards-link {
+  display: block;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.program-cards-image {
+  line-height: 0;
+}
+
+.program-cards-image img {
+  width: 100%;
+  height: auto;
+}
+
+.program-cards-body :is(h3, h4) {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.287;
+}
+
+.program-cards-body p {
+  margin: 0 0 16px;
+}
+
+/* landing — white cards on a grey band, "Find out more" arrow link */
+.program-cards.landing .program-cards-head h3 {
+  text-align: center;
+}
+
+.program-cards-wrapper:has(.program-cards.landing) {
+  margin-top: 40px;
+  padding-bottom: 80px;
+  background: #f5f5f5;
+}
+
+.program-cards.landing {
+  padding-top: 40px;
+}
+
+.program-cards.landing .program-cards-card {
+  padding: 25px;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 10%);
+}
+
+.program-cards.landing .program-cards-body {
+  padding: 21px 4px 0;
+}
+
+.program-cards.landing .program-cards-body p {
+  display: -webkit-box;
+  overflow: hidden;
+  color: #75787b;
+  font-size: 14px;
+  line-height: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.program-cards.landing .program-cards-body .program-cards-cta {
+  display: block;
+  margin: 0;
+  color: #007cb0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.program-cards.landing .program-cards-body .program-cards-cta::after {
+  content: '\2192';
+  padding-left: 8px;
+}
+
+/* boxed — white boxes with a shadow and a green rule on the left */
+.program-cards.boxed .program-cards-head h2 {
+  text-align: center;
+}
+
+.program-cards.boxed .program-cards-card {
+  padding: 32px 24px;
+  border-left: 4px solid #26890d;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 15%);
+}
+
+.program-cards.boxed .program-cards-body h3 {
+  font-size: 24px;
+  line-height: 28.8px;
+}
+
+/* people — a contact card or a profile row (round photo beside the name) */
+.program-cards.people .program-cards-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 16px;
+  align-items: start;
+}
+
+.program-cards.people .program-cards-image img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.program-cards.people .program-cards-body :is(h3, h4) {
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22.5px;
+}
+
+.program-cards.people .program-cards-body p {
+  margin-bottom: 4px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.program-cards.people .program-cards-card:not(:has(.program-cards-image)) {
+  display: block;
+  padding: 24px;
+  border-left: 4px solid #26890d;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 15%);
+}
+
+.program-cards.people .program-cards-card:not(:has(.program-cards-image)) h3 {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28.8px;
+}
+
+/* related — labelled pair of article cards, image under the text */
+.program-cards.related {
+  padding: 80px 20px;
+}
+
+.program-cards.related .program-cards-head h4 {
+  margin: 0 0 24px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.program-cards.related .program-cards-card {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+
+.program-cards.related .program-cards-link {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+
+.program-cards.related .program-cards-body h3 {
+  line-height: 28px;
+}
+
+@media (width >= 768px) {
+  .program-cards {
+    padding: 80px 56px 0;
+  }
+
+  .program-cards-head :is(h2, h3) {
+    margin-bottom: 64px;
+    font-size: 40px;
+  }
+
+  .program-cards-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .program-cards.related {
+    display: grid;
+    grid-template-columns: 209px 1fr;
+    column-gap: 54px;
+    padding: 80px 20px;
+  }
+
+  .program-cards.related .program-cards-list {
+    column-gap: 57px;
+  }
+
+  .program-cards-wrapper:has(.program-cards.landing) {
+    margin-top: 80px;
+  }
+
+  .program-cards.landing {
+    padding-top: 80px;
+  }
+
+  .program-cards.landing .program-cards-head h3 {
+    text-align: left;
+  }
+}
+
+@media (width >= 1024px) {
+  .program-cards-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .program-cards.landing .program-cards-list {
+    grid-template-columns: repeat(4, 312px);
+  }
+
+  .program-cards.boxed .program-cards-list {
+    padding: 0 24px;
+    column-gap: 48px;
+  }
+
+  .program-cards.people .program-cards-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 0 16px;
+  }
+
+  .program-cards.related .program-cards-list {
+    grid-template-columns: repeat(2, 521px);
+  }
+}
+
+/* stack — insight cards (text over image) two-up in the middle, on a grey band */
+.program-cards-wrapper:has(.program-cards.stack) {
+  margin-bottom: 20px;
+  padding-bottom: 57px;
+  background: #f5f5f5;
+}
+
+.program-cards.stack .program-cards-head h3 {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.program-cards.stack .program-cards-card {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  padding: 0;
+  background: none;
+}
+
+.program-cards.stack .program-cards-body h3 {
+  line-height: 28px;
+}
+
+.program-cards.stack .program-cards-body h3 a:any-link {
+  color: #000;
+}
+
+.program-cards.stack .program-cards-body p {
+  margin-bottom: 8px;
+  color: #53565a;
+}
+
+/* card-as-link: the text still sits over the image inside the link */
+.program-cards.stack .program-cards-link {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+/* people with photos (profile promos): the live band opens 128px below the slider */
+.program-cards.people:has(.program-cards-image) .program-cards-head h3 {
+  margin-bottom: 54px;
+}
+
+/* two — two wide boxes */
+@media (width >= 768px) {
+  .program-cards.stack .program-cards-head h3 {
+    margin-bottom: 88px;
+  }
+}
+
+@media (width >= 1024px) {
+  .program-cards.stack .program-cards-list {
+    grid-template-columns: repeat(2, 288px);
+    justify-content: center;
+    gap: 48px;
+  }
+
+  .program-cards.people:has(.program-cards-image) {
+    padding-top: 128px;
+  }
+
+  .program-cards.boxed.two {
+    padding-bottom: 265px;
+  }
+
+  /* the contact card closes the product page: the live page keeps an empty promo row below */
+  .program-cards.people:not(:has(.program-cards-image)) {
+    padding-bottom: 203px;
+  }
+
+  .program-cards.boxed.two .program-cards-list {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 96px;
+  }
+}
+
+/* social connections (live profile-promo icons): a 24px icon link, the authored label kept in
+   a screen-reader span (the live sr-only text) */
+.program-cards.people .program-cards-social {
+  display: inline-block;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #000;
+  vertical-align: middle;
+}
+
+.program-cards.people .program-cards-social::before {
+  content: 'in';
+  position: absolute;
+  inset: 0;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+}
+
+.program-cards.people .program-cards-social[href*="twitter.com"]::before {
+  content: 'X';
+}
+
+.program-cards.people .program-cards-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* stack at full width — the live promo container: four 320px white boxes, 16px apart; the live
+   grid keeps empty promo boxes (row 1 columns 1 and 4, row 2 columns 2–4), drawn here */
+@media (width >= 1376px) {
+  .program-cards.stack .program-cards-head h3 {
+    margin-bottom: 64px;
+    font-size: 40px;
+  }
+
+  .program-cards.stack .program-cards-list {
+    grid-template-columns: repeat(4, 320px);
+    gap: 16px;
+  }
+
+  .program-cards.stack .program-cards-list::before,
+  .program-cards.stack .program-cards-list::after {
+    content: '';
+    grid-column: 1 / 5;
+    align-self: start;
+    height: 56px;
+  }
+
+  .program-cards.stack .program-cards-list::before {
+    grid-row: 1;
+    background: linear-gradient(90deg, #fff 320px, transparent 320px 1008px, #fff 1008px);
+  }
+
+  .program-cards.stack .program-cards-list::after {
+    grid-row: 2;
+    background: linear-gradient(90deg, transparent 336px, #fff 336px 656px,
+      transparent 656px 672px, #fff 672px 992px, transparent 992px 1008px, #fff 1008px);
+  }
+
+  .program-cards.stack .program-cards-card {
+    padding: 24px 16px 16px;
+    background: #fff;
+  }
+
+  .program-cards.stack .program-cards-card:nth-child(1) {
+    grid-area: 1 / 2;
+  }
+
+  .program-cards.stack .program-cards-card:nth-child(2) {
+    grid-area: 1 / 3;
+  }
+
+  .program-cards.stack .program-cards-card:nth-child(3) {
+    grid-area: 2 / 1;
+  }
+
+  .program-cards.stack .program-cards-body p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}

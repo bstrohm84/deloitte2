@@ -1,0 +1,112 @@
+/* related band (live theme2-11 grey band with an empty rounded card) */
+.ev-related {
+  display: flow-root;
+  background: #f5f5f5;
+}
+
+.ev-related .ev-related-inner {
+  box-sizing: border-box;
+  max-width: var(--content-max);
+  margin: 40px auto 0;
+  padding: 0 24px;
+}
+
+.ev-related .ev-related-card {
+  margin-bottom: 40px;
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--c-white);
+}
+
+.ev-related .ev-related-col {
+  box-sizing: border-box;
+  padding: 24px 14px;
+}
+
+.ev-related .ev-related-col.ev-related-media {
+  padding: 0 14px 24px;
+}
+
+.ev-related .ev-related-text {
+  min-height: 24px;
+}
+
+.ev-related .ev-related-text :is(h2, h3, h4) {
+  margin-bottom: 16px;
+  font-size: 24px;
+  font-weight: 300;
+}
+
+.ev-related .ev-related-text p {
+  margin-bottom: 16px;
+  line-height: 24px;
+}
+
+.ev-related .ev-related-media img {
+  width: 100%;
+  height: auto;
+}
+
+.ev-related .ev-related-title {
+  height: 32px;
+}
+
+@media (width >= 768px) {
+  .ev-related .ev-related-inner {
+    margin-top: 80px;
+    padding: 0 56px;
+  }
+
+  .ev-related .ev-related-card {
+    margin-bottom: 80px;
+  }
+
+  .ev-related .ev-related-row {
+    display: flex;
+  }
+
+  .ev-related .ev-related-col {
+    width: 58.333%;
+    padding: 64px 14px;
+  }
+
+  .ev-related .ev-related-col.ev-related-media {
+    width: 33.333%;
+    margin-left: 8.333%;
+    padding: 64px 14px;
+  }
+
+  .ev-related .ev-related-title {
+    height: 64px;
+  }
+}
+
+/* titled band (live "Our thinking" title over a hidden card) */
+.ev-related.ev-related-titled .ev-related-title {
+  height: auto;
+  margin-bottom: 32px;
+}
+
+.ev-related .ev-related-title :is(h2, h3, h4) {
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 43px;
+  text-align: center;
+}
+
+@media (width >= 768px) {
+  .ev-related.ev-related-titled .ev-related-title {
+    margin-bottom: 64px;
+  }
+
+  .ev-related .ev-related-title :is(h2, h3, h4) {
+    font-size: 40px;
+    line-height: 55px;
+  }
+}
+
+/* no-card band (live theme2-11 band whose card container is hidden, no title): the band keeps
+   its top gap and title slot, the empty card is not shown */
+.ev-related.no-card .ev-related-card {
+  display: none;
+}

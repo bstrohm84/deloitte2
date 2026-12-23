@@ -1,0 +1,301 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-19T01:50:03.480Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.deloitte.com/us/en/insights/research-centers.html",
+      "http://localhost:8791/us-en-insights-research-centers-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.deloitte.com/us/en/insights/research-centers.html",
+    "http://localhost:8791/us-en-insights-research-centers-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "div > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer",
+      "isBody": false,
+      "leaves": 20,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1574,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.content-width-di",
+        "tier": 2,
+        "share": 0.1,
+        "section": 0,
+        "w1": 1180,
+        "maxWidth": "1574px"
+      },
+      {
+        "kind": "module",
+        "px": 498,
+        "via": "fixed",
+        "selector": "div.title.di-title > div.cmp-title.font-size-h1 > h1.cmp-title__text > span",
+        "tier": 9,
+        "share": 0.05,
+        "section": 0,
+        "w1": 498,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1574,
+        "via": "max-width",
+        "selector": "div.responsivegrid.content-width-di > div.aem-Grid.aem-Grid--12 > div.promocontainer.cmp-di-promo-container > div.cmp-di-promo-container.cmp-content-width",
+        "tier": 5,
+        "share": 0.25,
+        "section": 2,
+        "w1": 1180,
+        "maxWidth": "1574px"
+      },
+      {
+        "kind": "module",
+        "px": 500,
+        "via": "fixed",
+        "selector": "#title--ead2fd76 > h3.cmp-title__text > span",
+        "tier": 14,
+        "share": 0.05,
+        "section": 2,
+        "w1": 500,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1574,
+        "via": "max-width",
+        "selector": "div.responsivegrid.content-width-di > div.aem-Grid.aem-Grid--12 > div.promocontainer.cmp-di-promo-container > div.cmp-di-promo-container.cmp-content-width",
+        "tier": 5,
+        "share": 0.65,
+        "section": 2,
+        "w1": 1180,
+        "maxWidth": "1574px"
+      },
+      {
+        "kind": "module",
+        "px": 400,
+        "via": "fixed",
+        "selector": "div.title.di-title > div.cmp-title > h3.cmp-title__text > span",
+        "tier": 14,
+        "share": 0.05,
+        "section": 2,
+        "w1": 400,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1574,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.pt-5 > div.aem-Grid.aem-Grid--12 > div.responsivegrid.content-width-di",
+        "tier": 4,
+        "share": 0,
+        "section": 3,
+        "w1": 1180,
+        "maxWidth": "1574px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.content-width-di",
+        "px": 1574,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.content-width-di"
+      },
+      {
+        "index": 1,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.pt-5",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.content-width-di",
+        "px": 1574,
+        "capSelector": "div.responsivegrid.content-width-di > div.aem-Grid.aem-Grid--12 > div.promocontainer.cmp-di-promo-container > div.cmp-di-promo-container.cmp-content-width"
+      },
+      {
+        "index": 3,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.pt-5",
+        "px": 1574,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.pt-5 > div.aem-Grid.aem-Grid--12 > div.responsivegrid.content-width-di"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1574,
+    "contentFrom": "module",
+    "maxCap": 1574,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 233
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 20,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1574,
+        "via": "max-width",
+        "selector": "#main > div.di-intro",
+        "tier": 1,
+        "share": 0.1,
+        "section": 0,
+        "w1": 1180,
+        "maxWidth": "1574px"
+      },
+      {
+        "kind": "module",
+        "px": 498,
+        "via": "fixed",
+        "selector": "div.di-intro > div.di-intro__col > h1.di-intro__title > span",
+        "tier": 4,
+        "share": 0.05,
+        "section": 0,
+        "w1": 498,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1574,
+        "via": "max-width",
+        "selector": "#main > div.di-sets > section.di-centers > div.di-centers__inner",
+        "tier": 3,
+        "share": 0.25,
+        "section": 2,
+        "w1": 1180,
+        "maxWidth": "1574px"
+      },
+      {
+        "kind": "module",
+        "px": 500,
+        "via": "fixed",
+        "selector": "#di-centers-1 > span",
+        "tier": 6,
+        "share": 0.05,
+        "section": 2,
+        "w1": 500,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1574,
+        "via": "max-width",
+        "selector": "#main > div.di-sets > section.di-centers > div.di-centers__inner",
+        "tier": 3,
+        "share": 0.65,
+        "section": 2,
+        "w1": 1180,
+        "maxWidth": "1574px"
+      },
+      {
+        "kind": "module",
+        "px": 400,
+        "via": "fixed",
+        "selector": "#di-centers-2 > span",
+        "tier": 6,
+        "share": 0.05,
+        "section": 2,
+        "w1": 400,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1574,
+        "via": "max-width",
+        "selector": "#main > div.di-band.di-band--bottom > div.di-band__inner",
+        "tier": 2,
+        "share": 0,
+        "section": 3,
+        "w1": 1180,
+        "maxWidth": "1574px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > div.di-intro",
+        "px": 1574,
+        "capSelector": "#main > div.di-intro"
+      },
+      {
+        "index": 1,
+        "selector": "#main > div.di-band.di-band--top",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#main > div.di-sets",
+        "px": 1574,
+        "capSelector": "#main > div.di-sets > section.di-centers > div.di-centers__inner"
+      },
+      {
+        "index": 3,
+        "selector": "#main > div.di-band.di-band--bottom",
+        "px": 1574,
+        "capSelector": "#main > div.di-band.di-band--bottom > div.di-band__inner"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1574,
+    "contentFrom": "module",
+    "maxCap": 1574,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 126
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1574px = build 1574px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/4",
+        "detail": "1574px = 1574px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/4",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/4",
+        "detail": "1574px = 1574px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/4",
+        "detail": "1574px = 1574px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/us-en-insights-research-centers-html-2560/cap-iter.json"
+}

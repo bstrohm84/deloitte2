@@ -1,0 +1,97 @@
+{
+ "url": "https://main--9ca42fe4--aemcoder.aem.page/global/en/insights",
+ "at": "2026-12-19T16:46:18.763Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 6,
+  "offPage": 1,
+  "textNodes": 188,
+  "controls": 115,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ins-stories-list",
+   "path": "div.ins-stories.strip > div.ins-stories-list > div.ins-stories-item > a.ins-stories-link.has-media",
+   "text": "fund, scale, or stop? ai is exposing the limits of tradition",
+   "cutMin": 115,
+   "cutMax": 115
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ins-stories-list",
+   "path": "a.ins-stories-link.has-media > div.ins-stories-body > div.ins-stories-title > h3#fund-scale-or-stop-ai-is-exposing-the-limits-of-traditional-approaches-to-tech-investment",
+   "text": "fund, scale, or stop? ai is exposing the limits of tradition",
+   "cutMin": 113,
+   "cutMax": 113
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ins-stories-list",
+   "path": "div.ins-stories-body > div.ins-stories-type > p > strong",
+   "text": "article • 9-min read",
+   "cutMin": 80,
+   "cutMax": 80
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ins-stories-list",
+   "path": "div.ins-stories.strip > div.ins-stories-list > div.ins-stories-item > a.ins-stories-link.has-media",
+   "text": "frontier ai agents are testing enterprise control limits: 4 ",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ins-stories-list",
+   "path": "a.ins-stories-link.has-media > div.ins-stories-body > div.ins-stories-title > h3#frontier-ai-agents-are-testing-enterprise-control-limits-4-questions-for-leaders",
+   "text": "frontier ai agents are testing enterprise control limits: 4 ",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ins-stories-list",
+   "path": "div.ins-stories-body > div.ins-stories-type > p > strong",
+   "text": "article • 9-min read",
+   "cutMin": 0,
+   "cutMax": 0
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 1,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 0,
+   "textNodes": 241,
+   "controls": 114,
+   "total": 0
+  }
+ }
+}

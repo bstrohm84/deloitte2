@@ -1,0 +1,533 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/us-en-careers-executive-jobs-html-360/vdiff-iter3/
+source side: the live snapshot stardust/replica/gates/us-en-careers-executive-jobs-html-360/live-snapshot.json (frozen 2026-12-18T22:54:05.050Z) — no live navigation; proto-full.png = stardust/replica/gates/us-en-careers-executive-jobs-html-360/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5976,
+  "textLen": 3048,
+  "images": [
+   {
+    "src": "deloitte.svg",
+    "natural": "300x56",
+    "rendered": "85x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "deloitte-print.png",
+    "natural": "182x34",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "careers-executives-headerbanner:Mobile?$Responsive$&fmt=webp&fit=stretch,1&dpr=on,1",
+    "natural": "360x180",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leadership-story-bhanu-rajaram-700?fmt=webp&fit=stretch,1&wid=320&dpr=off",
+    "natural": "320x320",
+    "rendered": "312x312",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leadership-story-tammy-watson-700?fmt=webp&fit=stretch,1&wid=320&dpr=off",
+    "natural": "320x320",
+    "rendered": "312x312",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leadership-story-dameon-pope-700?fmt=webp&fit=stretch,1&wid=320&dpr=off",
+    "natural": "320x320",
+    "rendered": "312x312",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leadership-story-robyn-crittenden-700?fmt=webp&fit=stretch,1&wid=320&dpr=off",
+    "natural": "320x320",
+    "rendered": "312x312",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jane-searing-800x533-1?fmt=webp&fit=stretch,1&wid=375&dpr=off",
+    "natural": "375x250",
+    "rendered": "360x240",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Thanks_icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "200x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "2.2_Deloitte_Logo.png",
+    "natural": "200x41",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=5991292&tm=gtm002&Ver=2&mid=119cca1c-7d9b-4533-b843-3e7a065ec2e8&bo=1&sid=8971dc80fb2411f1b0aea521e0d459f8&vid=89729e90fb2411f184f8a3e3022e533c&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=360&sh=900&sc=24&tl=Executive%20Careers%20%7C%20Deloitte%20US&p=https%3A%2F%2Fwww.deloitte.com%2Fus%2Fen%2Fcareers%2Fexecutive-jobs.html&r=&lt=883&evt=pageLoad&sv=2&cdb=AQER&rn=826634",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=211036876&Ver=2&mid=5bcfc606-a4c2-4d0a-9e1e-8247faedb4bc&bo=1&sid=8971dc80fb2411f1b0aea521e0d459f8&vid=89729e90fb2411f184f8a3e3022e533c&vids=0&msclkid=N&clxid=N&pi=918639831&lg=en-US&sw=360&sh=900&sc=24&tl=Executive%20Careers%20%7C%20Deloitte%20US&p=https%3A%2F%2Fwww.deloitte.com%2Fus%2Fen%2Fcareers%2Fexecutive-jobs.html&r=&lt=883&evt=pageLoad&sv=2&cdb=AQER&rn=636597",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Executives at Deloitte",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Seach executive jobs at Deloitte",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Why Deloitte?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Commitments to our people",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte leadership stories, in ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ready to lead with Deloitte?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-title",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-subtitle",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-title",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cmp-text",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-text",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-text",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-text",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-text",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-text",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "cmp-text",
+    "width": 280,
+    "left": 40
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5936,
+  "textLen": 3357,
+  "images": [
+   {
+    "src": "deloitte.svg",
+    "natural": "300x56",
+    "rendered": "85x16",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "BDA-hub-hero-v2-2:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off",
+    "natural": "720x480",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "careers-executives-headerbanner-mobile.webp",
+    "natural": "750x376",
+    "rendered": "360x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leadership-story-bhanu-rajaram-700.webp",
+    "natural": "320x320",
+    "rendered": "312x312",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leadership-story-tammy-watson-700.webp",
+    "natural": "320x320",
+    "rendered": "312x312",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leadership-story-dameon-pope-700.webp",
+    "natural": "320x320",
+    "rendered": "312x312",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "leadership-story-robyn-crittenden-700.webp",
+    "natural": "320x320",
+    "rendered": "312x312",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jane-searing-800x533-1-375.webp",
+    "natural": "375x250",
+    "rendered": "360x240",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Thanks_icon.svg",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "200x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Executives at Deloitte",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Seach executive jobs at Deloitte",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "18px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Why Deloitte?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Commitments to our people",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Deloitte leadership stories, in ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ready to lead with Deloitte?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "20px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "pg-text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "pg-text",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "pg-stat__desc",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__extra",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__desc",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__extra",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__desc",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__extra",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__desc",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__extra",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__desc",
+    "width": 280,
+    "left": 40
+   },
+   {
+    "sel": "pg-stat__extra",
+    "width": 280,
+    "left": 40
+   }
+  ]
+ }
+}

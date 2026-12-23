@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "producer": "excat-replica-adapter",
+  "savedAt": "2026-12-22T19:47:49.929Z",
+  "siteUrl": "https://www.deloitte.com",
+  "templates": [
+    {
+      "name": "landing",
+      "description": "Landing pages: Australia home, About, Sponsorships and Alliances.",
+      "urls": [
+        "https://www.deloitte.com/au/en.html",
+        "https://www.deloitte.com/us/en/about.html",
+        "https://www.deloitte.com/us/en/about/sponsorships.html",
+        "https://www.deloitte.com/us/en/alliances.html"
+      ]
+    },
+    {
+      "name": "insights-hub",
+      "description": "Deloitte Insights hub pages: Insights home, Industry, Multimedia and Topics.",
+      "urls": [
+        "https://www.deloitte.com/global/en/insights.html",
+        "https://www.deloitte.com/us/en/insights/industry.html",
+        "https://www.deloitte.com/us/en/insights/multimedia.html",
+        "https://www.deloitte.com/us/en/insights/topics.html"
+      ]
+    },
+    {
+      "name": "program",
+      "description": "Program and offering pages: careers programs, FAQs, Generative AI and product pages.",
+      "urls": [
+        "https://www.deloitte.com/us/en/careers/career-pathways.html",
+        "https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html",
+        "https://www.deloitte.com/us/en/careers/internships.html",
+        "https://www.deloitte.com/us/en/issues/generative-ai.html",
+        "https://www.deloitte.com/us/en/products/converge.html",
+        "https://www.deloitte.com/us/en/products/mobility-advantage.html"
+      ]
+    },
+    {
+      "name": "careers-executive",
+      "description": "Executive careers page with in-page navigation, hero, mosaic and feedback.",
+      "urls": [
+        "https://www.deloitte.com/us/en/careers/executive-jobs.html"
+      ]
+    },
+    {
+      "name": "webcast-detail",
+      "description": "Dbriefs webcast and event detail pages.",
+      "urls": [
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html",
+        "https://www.deloitte.com/us/en/events/legals-role-in-the-race-to-embrace-genai.html"
+      ]
+    },
+    {
+      "name": "cpe-information",
+      "description": "Dbriefs CPE information page.",
+      "urls": [
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html"
+      ]
+    },
+    {
+      "name": "legal-info",
+      "description": "Text-heavy help and legal pages: webcast help, CPE certificates, accessibility, privacy and terms.",
+      "urls": [
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html",
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/webcast-help.html",
+        "https://www.deloitte.com/us/en/legal/accessibility-statement.html",
+        "https://www.deloitte.com/us/en/legal/deloitte-ethics-contacts.html",
+        "https://www.deloitte.com/us/en/legal/global-report-legal.html",
+        "https://www.deloitte.com/us/en/legal/predictrisk-privacy-notice.html",
+        "https://www.deloitte.com/us/en/legal/sustainability-fusion-framework-terms-of-use.html"
+      ]
+    },
+    {
+      "name": "webcast-detail-featured",
+      "description": "Dbriefs webcast detail page with an extra in-page navigation and related content.",
+      "urls": [
+        "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html"
+      ]
+    },
+    {
+      "name": "listing",
+      "description": "Listing hubs: Events, Industries, Our thinking and Case studies.",
+      "urls": [
+        "https://www.deloitte.com/us/en/events.html",
+        "https://www.deloitte.com/us/en/industries.html",
+        "https://www.deloitte.com/us/en/our-thinking.html",
+        "https://www.deloitte.com/us/en/what-we-do/case-studies-collection.html"
+      ]
+    },
+    {
+      "name": "home",
+      "description": "US home page with video hero and campaign sections.",
+      "urls": [
+        "https://www.deloitte.com/us/en.html"
+      ]
+    },
+    {
+      "name": "research-centers",
+      "description": "Deloitte Insights research centers page.",
+      "urls": [
+        "https://www.deloitte.com/us/en/insights/research-centers.html"
+      ]
+    },
+    {
+      "name": "office-locator",
+      "description": "Global office locations page with country filter.",
+      "urls": [
+        "https://www.deloitte.com/us/en/offices.html"
+      ]
+    },
+    {
+      "name": "services-listing",
+      "description": "Our services listing page.",
+      "urls": [
+        "https://www.deloitte.com/us/en/services.html"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.deloitte.com/au/en.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/about.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/about/sponsorships.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/alliances.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/global/en/insights.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/insights/industry.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/insights/multimedia.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/insights/topics.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/careers/career-pathways.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/careers/deloitte-open-talent-faqs.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/careers/internships.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/issues/generative-ai.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/products/converge.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/products/mobility-advantage.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/careers/executive-jobs.html",
+      "blocks": [
+        "pg-breadcrumb",
+        "pg-feedback",
+        "pg-hero",
+        "pg-in-page-nav",
+        "pg-mosaic",
+        "pg-sticky"
+      ]
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/2026-nascio-deloitte-cybersecurity-study.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/aerospace-defense-midyear-outlook-and-airshow-insights.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/after-the-close-managing-the-hidden-risks-in-divestitures.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/ai-tokenomics-infrastructure-managing-enterprise-ai-economics.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/audit-controls-and-regulatory-evolution.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/beyond-the-numbers-how-an-ai-enabled-fpa-is-transforming-finance.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/bridging-market-rails-interoperability-and-fungibility.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/building-a-mission-ready-personnel-security-workforce.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/enhancing-assurance-coverage-through-integrated-risk-management.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/frontline-workforce-in-the-ai-era-hiring-scheduling-retention.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/indirect-tax-legislative-updates-california-colorado.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/leveraging-tech-and-data-strategy-for-private-markets.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/modernizing-internal-controls-for-private-companies.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-entity-restructuring-and-readiness-and-impacts-to-finance.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/navigating-private-credit-structures-federal-state-tax-considerations.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/pillar-two-from-first-filing-future-readiness.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/private-companies-tax-update-pillar-two-2026.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/quarterly-accounting-roundup-q3-2026-update-on-important-developments.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/reinventing-finance-creating-a-modern-multi-entity-reporting-model.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/retail-cpg-collaboration-growth-value-seeking-era.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/roots-of-energy-resilience-building-durable-energy-systems.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/strategic-divestitures-in-2026-what-sellers-must-get-right.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/talent-acquisition-in-the-ai-era-optimize-your-recruiting-strategy.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/taming-the-beast-what-financial-controllers-need-to-know-about-ai.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-ai-workforce-unlocking-potential-of-finance-talent-in-the-ai-era.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-club-turning-cost-transformation-potential-into-value.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/the-intelligent-close-navigating-ai-solutions-for-close-optimization.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/treasurys-digital-asset-blueprint-winning-framework-to-go-live.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/unleashing-the-potential-humans-x-ai-in-finance.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/what-does-the-rise-in-agentic-ai-mean-for-global-business-services.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/where-mobility-meets-finance-managing-tax-reimbursements.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/events/legals-role-in-the-race-to-embrace-genai.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+      "blocks": [
+        "pi-band",
+        "pi-fab",
+        "pi-feedback",
+        "pi-hero",
+        "pi-sticky"
+      ]
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/elite-hrci-recertification-credit-information.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/forgot-to-request-cpe-for-a-webcast.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/webcast-help.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/legal/accessibility-statement.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/legal/deloitte-ethics-contacts.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/legal/global-report-legal.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/legal/predictrisk-privacy-notice.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/legal/sustainability-fusion-framework-terms-of-use.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/dbriefs-webcasts/tech-trends-2026-what-cfo-should-know.html",
+      "blocks": [
+        "ev-banner",
+        "ev-hero",
+        "ev-in-page-nav",
+        "ev-learn",
+        "ev-related",
+        "ev-resources",
+        "ev-sticky"
+      ]
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/events.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/industries.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/our-thinking.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/what-we-do/case-studies-collection.html",
+      "blocks": []
+    },
+    {
+      "url": "https://www.deloitte.com/us/en.html",
+      "blocks": [
+        "band",
+        "hero-fixed",
+        "section-bar",
+        "video-hero"
+      ]
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/insights/research-centers.html",
+      "blocks": [
+        "di-band",
+        "di-intro",
+        "di-sets",
+        "di-subscribe"
+      ]
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/offices.html",
+      "blocks": [
+        "office-locator"
+      ]
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/services.html",
+      "blocks": [
+        "help-band",
+        "service-list",
+        "svc-breadcrumb",
+        "svc-hero"
+      ]
+    }
+  ]
+}

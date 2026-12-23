@@ -1,0 +1,13 @@
+{
+  "variantName": "columns-gallery",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Three edge-to-edge photos in one row with small gaps, the first image about twice as wide as the other two.",
+  "contentPattern": "One row with one picture per cell (more rows are appended to the gallery). Captions inside a cell are kept.",
+  "options": [],
+  "memberVariantIds": [
+    "v_7f8f5d63db74"
+  ],
+  "usage": "Careers/culture pages showing a photo strip.",
+  "reuseGuidance": "Reuse columns-gallery for the same pattern on new pages; add an option class (see options) rather than forking. Structural CSS only; visual styling is applied by the design pass."
+}

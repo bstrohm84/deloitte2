@@ -1,0 +1,13 @@
+{
+  "variantName": "key-figures",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Row of rounded white stat tiles, each a large bold figure (95%, 460+) with a centered caption below, on a light tinted band.",
+  "contentPattern": "One row per figure. Either two cells (figure | caption) or one cell where the first heading/paragraph (or a leading <strong>) is the figure and the rest is the caption.",
+  "options": [],
+  "memberVariantIds": [
+    "v_a3e513d0a2d7"
+  ],
+  "usage": "Industry and sector pages highlighting key numbers.",
+  "reuseGuidance": "Reuse key-figures for the same pattern on new pages; add an option class (see options) rather than forking. Structural CSS only; visual styling is applied by the design pass."
+}

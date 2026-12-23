@@ -1,0 +1,109 @@
+/*
+ * cards-highlight: Deloitte promo "services" cards (rounded-corners-1, box-shadow-promos).
+ * Values from the captured source (computed styles + screenshot).
+ * White 320px cards, 8px coloured left edge cycling green / accessible green / blue / teal,
+ * 24px light title clamped to 2 lines, 16/24 text clamped to 7 lines.
+ * Mobile first; 2 columns from 768px, 4 from 1200px (source AEM grid tablet--6 / default--3).
+ */
+
+/* stylelint-disable no-descending-specificity */
+
+.cards-highlight-wrapper {
+  padding: 0 var(--gutter);
+}
+
+.cards-highlight {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  color: var(--c-black);
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+
+.cards-highlight .cards-highlight-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards-highlight .cards-highlight-card {
+  --chl-edge: var(--c-accent);
+
+  position: relative;
+  min-height: 242px;
+  padding: 32px 32px 61px 40px;
+  border-left: 8px solid var(--chl-edge);
+  border-radius: 4px;
+  background: var(--c-white);
+  box-shadow: var(--shadow-s);
+}
+
+.cards-highlight .cards-highlight-card:nth-child(4n + 2) {
+  --chl-edge: var(--c-green);
+}
+
+.cards-highlight .cards-highlight-card:nth-child(4n + 3) {
+  --chl-edge: var(--c-blue);
+}
+
+.cards-highlight .cards-highlight-card:nth-child(4n + 4) {
+  --chl-edge: rgb(111 194 180);
+}
+
+.cards-highlight .cards-highlight-body :is(h2, h3, h4, h5, h6) {
+  display: -webkit-box;
+  margin: 0 0 4px;
+  overflow: hidden;
+  color: var(--c-black);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28.8px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.cards-highlight .cards-highlight-body p {
+  display: -webkit-box;
+  margin: 16px 0 0;
+  overflow: hidden;
+  font-size: 16px;
+  line-height: 24px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+  line-clamp: 7;
+}
+
+.cards-highlight .cards-highlight-body a:any-link {
+  color: var(--color-link);
+  text-decoration: none;
+}
+
+.cards-highlight .cards-highlight-body :is(h2, h3, h4, h5, h6) a:any-link {
+  color: inherit;
+}
+
+.cards-highlight .cards-highlight-linked a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.cards-highlight .cards-highlight-card a:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+}
+
+@media (width >= 768px) {
+  .cards-highlight .cards-highlight-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1200px) {
+  .cards-highlight .cards-highlight-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "us-en-html",
+        "us-en-services-html",
+        "us-en-offices-html",
+        "us-en-careers-executive-jobs-html",
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html",
+        "us-en-insights-research-centers-html",
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-19T08:38:57Z",
+      "endedAt": "2026-12-19T08:39:33Z",
+      "verdict": "rendered 7, unchanged 0, refused 0, passthrough 0 (archetypes, Path A); 58 siblings render per template after their C-archetype unit"
+    },
+    "insights": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "us-en-insights-research-centers-html"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-19T10:10:05.103Z",
+      "endedAt": "2026-12-19T11:28:09.301Z",
+      "verdict": "rendered 4, unchanged 0, refused 0, passthrough 0"
+    },
+    "static": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-19T10:15:28.491Z",
+      "endedAt": "2026-12-19T11:32:04.266Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "listing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "us-en-services-html"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-19T11:23:23.425Z",
+      "endedAt": "2026-12-19T12:17:26.313Z",
+      "verdict": "rendered 4, unchanged 0, refused 0, passthrough 0"
+    },
+    "program": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-19T11:28:18.341Z",
+      "endedAt": "2026-12-19T13:45:24.468Z",
+      "verdict": "rendered 6, unchanged 0, refused 0, passthrough 0"
+    },
+    "landing": {
+      "status": "running",
+      "kind": "render",
+      "templates": [
+        "us-en-html"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-19T13:23:25.517Z"
+    },
+    "article-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-19T13:23:25.517Z",
+      "endedAt": "2026-12-19T15:07:53.389Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    }
+  }
+}

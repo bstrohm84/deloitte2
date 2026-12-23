@@ -1,0 +1,5223 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T17:51:26.745Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/us-en-issues-generative-ai-html/live-snapshot.json",
+   "capturedAt": "2026-12-19T12:43:35.662Z",
+   "contentHash": "sha256:250d72471748548b1d6bc2d51bc1eae4dc151e69ba2f22a743005cf09afeb27d"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/issues/generative-ai.html",
+  "at": "2026-12-19T12:43:35.662Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 8653,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-oe-search-bar > div#cmp-advanced-search > button#search-button",
+    "x": 220,
+    "y": 14,
+    "w": 20,
+    "h": 20,
+    "n": 1119,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__user-login > a",
+    "x": 268,
+    "y": 13,
+    "w": 20,
+    "h": 22,
+    "n": 1136,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-header__actions-list > li.cmp-header__action-item.cmp-header__ham-menu > button.cmp-header__nav-icon",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "n": 1158,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-9c4cf2ea > h1.cmp-title__text",
+    "x": 27,
+    "y": 463,
+    "w": 306,
+    "h": 168,
+    "n": 1210,
+    "level": 1,
+    "text": "building trust, inspiring progress powered by generative ai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-9c4cf2ea > h1.cmp-title__text > span",
+    "x": 27,
+    "y": 463,
+    "w": 242,
+    "h": 167,
+    "n": 1211,
+    "text": "Building trust, inspiring progress powered by Generative AI"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-710a1bfe > div.cmp-text > p",
+    "x": 27,
+    "y": 647,
+    "w": 306,
+    "h": 144,
+    "n": 1215,
+    "text": "Generative AI brings together the possibilities of data with the creativity of h"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-link-list-v3__head > div.cmp-link-list-v3__group > h6.cmp-link-list-v3__title",
+    "x": 24,
+    "y": 888,
+    "w": 89,
+    "h": 22,
+    "n": 1222,
+    "level": 6,
+    "text": "quick links"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#link-list-v3-a99a18e0 > div.cmp-link-list-v3__head > button.cmp-link-list-v3__showMore",
+    "x": 320,
+    "y": 871,
+    "w": 16,
+    "h": 56,
+    "n": 1223,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#link-list-v3-a99a18e0 > div.cmp-link-list-v3__head > button.cmp-link-list-v3__showMore",
+    "x": 320,
+    "y": 871,
+    "w": 16,
+    "h": 56,
+    "n": 1223,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-46ba12d8 > h2.cmp-title__text",
+    "x": 24,
+    "y": 984,
+    "w": 260,
+    "h": 129,
+    "n": 1260,
+    "level": 2,
+    "text": "connect, collaborate, create"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-46ba12d8 > h2.cmp-title__text > span",
+    "x": 24,
+    "y": 984,
+    "w": 168,
+    "h": 129,
+    "n": 1261,
+    "text": "Connect, collaborate, create"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-e752f995 > div.cmp-text > p",
+    "x": 24,
+    "y": 1145,
+    "w": 260,
+    "h": 297,
+    "n": 1265,
+    "text": "At Deloitte, we see how GenAI offers a new kind of collaborative intelligence. A"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-e752f995 > div.cmp-text > p",
+    "x": 24,
+    "y": 1460,
+    "w": 260,
+    "h": 216,
+    "n": 1266,
+    "text": "As a strategic innovator, we’re connecting with leading and emerging tech compan"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cq-dd-image > div#image-v3-bc0e0603 > img.cmp-image__image",
+    "x": 24,
+    "y": 1724,
+    "w": 312,
+    "h": 275,
+    "n": 1272,
+    "text": "",
+    "file": "genarative-ai"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.font-weight__semi-bold > div.cmp-title.font-size-h4 > h4.cmp-title__text",
+    "x": 24,
+    "y": 2310,
+    "w": 312,
+    "h": 48,
+    "n": 1286,
+    "level": 4,
+    "text": "reimagine the future with generative ai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text__item > div.cmp-text__regular > p",
+    "x": 24,
+    "y": 2382,
+    "w": 312,
+    "h": 72,
+    "n": 1290,
+    "text": "Generative AI is transforming possibilities, blending human creativity with cutt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text__item > div.cmp-text__regular > p",
+    "x": 24,
+    "y": 2470,
+    "w": 312,
+    "h": 168,
+    "n": 1291,
+    "text": "At Deloitte, we help businesses unlock their potential to reshape business model"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-text__item > div.cmp-text__regular > p",
+    "x": 24,
+    "y": 2654,
+    "w": 312,
+    "h": 48,
+    "n": 1292,
+    "text": "Explore Deloitte’s Generative AI capabilities."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.vjs-poster > picture.vjs-poster > img",
+    "x": 24,
+    "y": 2135,
+    "w": 312,
+    "h": 176,
+    "n": 1301,
+    "text": "",
+    "file": "genaI-mind-and-heart-AVS"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-no-flex.poster-updated > div#dynamicmedia_98805696 > button.vjs-big-play-button",
+    "x": 150,
+    "y": 2192,
+    "w": 60,
+    "h": 60,
+    "n": 1309,
+    "text": "play video"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title--1782812d > h3.cmp-title__text",
+    "x": 38,
+    "y": 2858,
+    "w": 284,
+    "h": 76,
+    "n": 1482,
+    "level": 3,
+    "text": "explore the latest generative ai insights"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title--1782812d > h3.cmp-title__text > span",
+    "x": 44,
+    "y": 2858,
+    "w": 271,
+    "h": 76,
+    "n": 1483,
+    "text": "Explore the latest Generative AI insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-46f438a0",
+    "x": 40,
+    "y": 3062,
+    "w": 280,
+    "h": 425,
+    "n": 1501,
+    "text": "the state of generative ai in the enterprise | deloitte global explore the deloi",
+    "href": "/us/en/issues/generative-ai/state-of-generative-ai-in-enterprise.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-46f438a0 > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 3062,
+    "w": 280,
+    "h": 84,
+    "n": 1504,
+    "level": 3,
+    "text": "the state of generative ai in the enterprise | deloitte global"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-46f438a0 > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 3301,
+    "w": 280,
+    "h": 186,
+    "n": 1512,
+    "text": "",
+    "file": "state-of-gen-ai-1:720-x-480"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-3171253f",
+    "x": 40,
+    "y": 3543,
+    "w": 280,
+    "h": 397,
+    "n": 1516,
+    "text": "ai-powered cities of the future deloitte, servicenow, nvidia, and thoughtlab hav",
+    "href": "/us/en/industries/government-public/research/ai-powered-cities-of-future.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-3171253f > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 3543,
+    "w": 280,
+    "h": 56,
+    "n": 1519,
+    "level": 3,
+    "text": "ai-powered cities of the future"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-3171253f > div.cmp-promo__image.3:2 > img.js-image-rendition",
+    "x": 40,
+    "y": 3754,
+    "w": 280,
+    "h": 186,
+    "n": 1529,
+    "text": "",
+    "file": "deloitte-ai-powered-cities-banner:720-x-"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-ce9cd7f5",
+    "x": 40,
+    "y": 3997,
+    "w": 280,
+    "h": 8,
+    "n": 1533,
+    "text": "promo link",
+    "href": "/global/en/offices/apac/perspectives/apac-trustworthy-ai-report.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo--featured-primary > a#promo-v3-8f4252fa",
+    "x": 40,
+    "y": 4069,
+    "w": 280,
+    "h": 379,
+    "n": 1543,
+    "text": "oversight of ai in the boardroom in a new deloitte global survey of board direct",
+    "href": "/us/en/insights/topics/leadership/successful-ai-oversight-may-require-more-engagement-in-the-boardroom.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-8f4252fa > div.cmp-promo__content.img-position-bottom__content > h3.cmp-promo__content__title.element__primary",
+    "x": 40,
+    "y": 4069,
+    "w": 264,
+    "h": 56,
+    "n": 1546,
+    "level": 3,
+    "text": "oversight of ai in the boardroom"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_132155984 > div.s7responsiveContainer > img#dynamicmedia_132155984_resp",
+    "x": 40,
+    "y": 4261,
+    "w": 280,
+    "h": 187,
+    "n": 1562,
+    "text": "",
+    "file": "governance-of-ai-1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.font-size__x-large > div.cmp-title.font-size-h3 > h3.cmp-title__text",
+    "x": 38,
+    "y": 5034,
+    "w": 284,
+    "h": 144,
+    "n": 1603,
+    "level": 3,
+    "text": "investing in a more authentic customer experience"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.subtitle-v2.font-size__xs > div.cmp-title.font-size-h4 > h4.cmp-title__text",
+    "x": 38,
+    "y": 5194,
+    "w": 284,
+    "h": 84,
+    "n": 1606,
+    "level": 4,
+    "text": "rakuten securities, deloitte japan, and nvidia collaborate to build an innovative ai avatar that delivers an enhanced di"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#text-v2-f08f1cc9 > div.cmp-text > p",
+    "x": 38,
+    "y": 5294,
+    "w": 284,
+    "h": 312,
+    "n": 1610,
+    "text": "Humans have become accustomed to interacting with technology. Texting with chatb"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-cta__button-container.cmp-cta__button-container--auto-width > div.cmp-btn.cmp-btn__rounded > div#btn--c03c9b7f",
+    "x": 46,
+    "y": 5622,
+    "w": 86,
+    "h": 26,
+    "n": 1613,
+    "text": "Read more"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cq-dd-image > div#image-v3-aca57f9c > img.cmp-image__image",
+    "x": 24,
+    "y": 4783,
+    "w": 312,
+    "h": 235,
+    "n": 1739,
+    "text": "",
+    "file": "investing-authentic-servce-cta-ld"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cq-dd-image > div#image-v3-dba24f0a > img.cmp-image__image",
+    "x": 344,
+    "y": 4830,
+    "w": 250,
+    "h": 188,
+    "n": 1745,
+    "text": "",
+    "file": "bringing-ai-form-cta-nw-ld"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.font-weight__light > div#title-- > h3.cmp-title__text",
+    "x": 24,
+    "y": 5712,
+    "w": 312,
+    "h": 38,
+    "n": 1800,
+    "level": 3,
+    "text": "get in touch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-- > h3.cmp-title__text > span",
+    "x": 103,
+    "y": 5712,
+    "w": 155,
+    "h": 38,
+    "n": 1801,
+    "text": "Get in touch"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__image.img-circular > div#profilepromo-v3-56e28bef > img.cmp-image__image",
+    "x": 24,
+    "y": 5798,
+    "w": 96,
+    "h": 96,
+    "n": 1808,
+    "text": "nitin mittal",
+    "file": "us-mittal-nitin"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#profile-promo-6cbf6b58 > div.cmp-profile-promo__content > h4.cmp-profile-promo__name",
+    "x": 24,
+    "y": 5910,
+    "w": 312,
+    "h": 20,
+    "n": 1810,
+    "level": 4,
+    "text": "nitin mittal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#profile-promo-6cbf6b58 > div.cmp-profile-promo__content > div.cmp-profile-promo__title",
+    "x": 24,
+    "y": 5938,
+    "w": 312,
+    "h": 19,
+    "n": 1811,
+    "text": "AI Global leader"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__content > div.cmp-profile-promo__email > a",
+    "x": 24,
+    "y": 5965,
+    "w": 312,
+    "h": 20,
+    "n": 1813,
+    "text": "nmittal@deloitte.com",
+    "href": "nmittal@deloitte.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__content > div.cmp-profile-promo__phone > a",
+    "x": 24,
+    "y": 5993,
+    "w": 312,
+    "h": 19,
+    "n": 1816,
+    "text": "+1 617 831 4128",
+    "href": "+1%20617%20831%204128"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a.icon-linkedin",
+    "x": 24,
+    "y": 6028,
+    "w": 32,
+    "h": 32,
+    "n": 1821,
+    "text": "click here to connect via linkedin open in new window",
+    "href": "/pub/nitin-mittal/0/5b2/b41"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a.icon-twitter",
+    "x": 64,
+    "y": 6028,
+    "w": 32,
+    "h": 32,
+    "n": 1823,
+    "text": "click here to connect via x open in new window",
+    "href": "/nmittalanalytic"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__image.img-circular > div#profilepromo-v3-cfebda55 > img.cmp-image__image",
+    "x": 352,
+    "y": 5798,
+    "w": 96,
+    "h": 96,
+    "n": 1831,
+    "text": "costi perricos",
+    "file": "costi"
+   },
+   {
+    "kind": "heading",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#profile-promo-318cccd9 > div.cmp-profile-promo__content > h4.cmp-profile-promo__name",
+    "x": 352,
+    "y": 5910,
+    "w": 312,
+    "h": 20,
+    "n": 1833,
+    "level": 4,
+    "text": "costi perricos"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#profile-promo-318cccd9 > div.cmp-profile-promo__content > div.cmp-profile-promo__title",
+    "x": 352,
+    "y": 5938,
+    "w": 312,
+    "h": 19,
+    "n": 1834,
+    "text": "Global GenAI Business Leader"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__content > div.cmp-profile-promo__email > a",
+    "x": 352,
+    "y": 5965,
+    "w": 312,
+    "h": 20,
+    "n": 1836,
+    "text": "cperricos@deloitte.co.uk",
+    "href": "cperricos@deloitte.co.uk"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-profile-promo__content > div.cmp-profile-promo__phone > a",
+    "x": 352,
+    "y": 5993,
+    "w": 312,
+    "h": 19,
+    "n": 1839,
+    "text": "+44 (0)20 7007 8206",
+    "href": "+44%20(0)20%207007%208206"
+   },
+   {
+    "kind": "link",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "ul > li > a.icon-linkedin",
+    "x": 352,
+    "y": 6028,
+    "w": 32,
+    "h": 32,
+    "n": 1844,
+    "text": "click here to connect via linkedin open in new window",
+    "href": "/in/costi-perricos-3078864/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-slider__controls > div.cmp-slider__prevnext > div.cmp-slider__prev.swiper-button-prev",
+    "x": 248,
+    "y": 6102,
+    "w": 32,
+    "h": 32,
+    "n": 1874,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-slider__controls > div.cmp-slider__prevnext > div.cmp-slider__next.swiper-button-next",
+    "x": 304,
+    "y": 6102,
+    "w": 32,
+    "h": 32,
+    "n": 1881,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title-v2.title > div#title-v2-b16123a0 > h3.cmp-title__text",
+    "x": 24,
+    "y": 6176,
+    "w": 312,
+    "h": 86,
+    "n": 1891,
+    "level": 3,
+    "text": "explore our thinking on other topics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title-v2-b16123a0 > h3.cmp-title__text > span",
+    "x": 35,
+    "y": 6176,
+    "w": 289,
+    "h": 86,
+    "n": 1892,
+    "text": "Explore our thinking on other topics"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-promo__services > a#promo-v3-900271ad",
+    "x": 72,
+    "y": 6346,
+    "w": 232,
+    "h": 242,
+    "n": 1899,
+    "text": "digital read the latest thinking on how to forge a strategic approach to digital",
+    "href": "/us/en/issues/digital.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "a#promo-v3-900271ad > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary",
+    "x": 72,
+    "y": 6346,
+    "w": 232,
+    "h": 58,
+    "n": 1902,
+    "level": 3,
+    "text": "digital"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-slider__controls > div.cmp-slider__prevnext > div.cmp-slider__prev.swiper-button-prev",
+    "x": 248,
+    "y": 6690,
+    "w": 32,
+    "h": 32,
+    "n": 1918,
+    "text": "previous slide"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-slider__controls > div.cmp-slider__prevnext > div.cmp-slider__next.swiper-button-next",
+    "x": 304,
+    "y": 6690,
+    "w": 32,
+    "h": 32,
+    "n": 1925,
+    "text": "next slide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.aem-GridColumn.aem-GridColumn--default--12 > div.cmp-title.font-size-h3 > h3",
+    "x": 24,
+    "y": 6956,
+    "w": 312,
+    "h": 43,
+    "n": 1946,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7032,
+    "w": 143,
+    "h": 30,
+    "n": 1952,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7081,
+    "w": 105,
+    "h": 30,
+    "n": 1954,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7130,
+    "w": 113,
+    "h": 30,
+    "n": 1956,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7179,
+    "w": 108,
+    "h": 30,
+    "n": 1958,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7228,
+    "w": 140,
+    "h": 30,
+    "n": 1960,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 7300,
+    "w": 96,
+    "h": 24,
+    "n": 1963,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 7343,
+    "w": 79,
+    "h": 19,
+    "n": 1966,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 7383,
+    "w": 51,
+    "h": 19,
+    "n": 1968,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 7423,
+    "w": 62,
+    "h": 19,
+    "n": 1970,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--1 > li > a",
+    "x": 24,
+    "y": 7463,
+    "w": 54,
+    "h": 19,
+    "n": 1972,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 7524,
+    "w": 101,
+    "h": 24,
+    "n": 1975,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7567,
+    "w": 58,
+    "h": 19,
+    "n": 1978,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7607,
+    "w": 101,
+    "h": 19,
+    "n": 1980,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7647,
+    "w": 45,
+    "h": 19,
+    "n": 1982,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-footer-v2__secondary-footer-links > div.cmp-footer-v2__secondary-links > h4",
+    "x": 24,
+    "y": 7708,
+    "w": 89,
+    "h": 24,
+    "n": 1985,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7751,
+    "w": 89,
+    "h": 19,
+    "n": 1988,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7791,
+    "w": 84,
+    "h": 19,
+    "n": 1990,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.column-count--Infinity > li > a",
+    "x": 24,
+    "y": 7831,
+    "w": 44,
+    "h": 19,
+    "n": 1994,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title-v2.font-weight__regular > div.cmp-title > h5.cmp-title__text",
+    "x": 24,
+    "y": 7948,
+    "w": 184,
+    "h": 19,
+    "n": 2003,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 24,
+    "y": 7978,
+    "w": 24,
+    "h": 22,
+    "n": 2006,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 64,
+    "y": 7978,
+    "w": 24,
+    "h": 22,
+    "n": 2009,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 104,
+    "y": 7978,
+    "w": 24,
+    "h": 22,
+    "n": 2012,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 144,
+    "y": 7978,
+    "w": 24,
+    "h": 22,
+    "n": 2015,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 184,
+    "y": 7978,
+    "w": 24,
+    "h": 22,
+    "n": 2018,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8091,
+    "w": 76,
+    "h": 17,
+    "n": 2027,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 8091,
+    "w": 42,
+    "h": 17,
+    "n": 2029,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8125,
+    "w": 141,
+    "h": 17,
+    "n": 2031,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 8125,
+    "w": 95,
+    "h": 17,
+    "n": 2033,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 8159,
+    "w": 89,
+    "h": 17,
+    "n": 2037,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8193,
+    "w": 193,
+    "h": 17,
+    "n": 2039,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8227,
+    "w": 167,
+    "h": 17,
+    "n": 2041,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 8261,
+    "w": 263,
+    "h": 17,
+    "n": 2043,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 8303,
+    "w": 312,
+    "h": 18,
+    "n": 2051,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 94,
+    "y": 8303,
+    "w": 73,
+    "h": 17,
+    "n": 2052,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-contentfragment__elements > div > p",
+    "x": 24,
+    "y": 8333,
+    "w": 312,
+    "h": 252,
+    "n": 2055,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > p > a",
+    "x": 153,
+    "y": 8549,
+    "w": 138,
+    "h": 17,
+    "n": 2056,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 1,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 5,
+    "offPage": 15,
+    "textNodes": 84,
+    "controls": 57,
+    "total": 1
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "span.dot-ellipsis.dot-lines-2",
+     "path": "a#promo-v3-900271ad > div.cmp-promo__content.img-position-right__content > h3.cmp-promo__content__title.element__primary > span.dot-ellipsis.dot-lines-2",
+     "text": "digital",
+     "cutMin": 4,
+     "cutMax": 4
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 2,
+     "clipper": "div.promocontainerv2.cmp-carousel-scrollbar",
+     "path": "div#profile-promo-318cccd9 > div.cmp-profile-promo__content > div.cmp-profile-promo__email > a",
+     "text": "cperricos@deloitte.co.uk",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT CLAMPED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.cmp-promo__content__desc.dot-ellipsis",
+     "path": "div.promo.cmp-promo--featured-primary > a#promo-v3-3171253f > div.cmp-promo__content.img-position-bottom__content > div.cmp-promo__content__desc.dot-ellipsis",
+     "text": "deloitte, servicenow, nvidia, and thoughtlab have come toget",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promocontainerv2.cmp-carousel-scrollbar",
+     "path": "div.profile-promo-v2.cmp-profile-promo > div#profile-promo-318cccd9 > div.cmp-profile-promo__content > h4.cmp-profile-promo__name",
+     "text": "costi perricos",
+     "cutMin": 97,
+     "cutMax": 97
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promocontainerv2.cmp-carousel-scrollbar",
+     "path": "div.profile-promo-v2.cmp-profile-promo > div#profile-promo-318cccd9 > div.cmp-profile-promo__content > div.cmp-profile-promo__title",
+     "text": "global genai business leader",
+     "cutMin": 187,
+     "cutMax": 187
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.promocontainerv2.cmp-carousel-scrollbar",
+     "path": "div.cmp-profile-promo__connections.social-connections > ul > li > a.icon-linkedin",
+     "text": "",
+     "cutMin": null,
+     "cutMax": null
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/issues/generative-ai",
+  "at": "2026-12-19T17:51:26.666Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7970,
+  "root": "main#main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-left > a.site-header-logo",
+    "x": 24,
+    "y": 8,
+    "w": 85,
+    "h": 32,
+    "text": "deloitte",
+    "href": "/us/en"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-search > button",
+    "x": 220,
+    "y": 10,
+    "w": 28,
+    "h": 28,
+    "text": "search"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-login > a.site-header-icon-link",
+    "x": 268,
+    "y": 12,
+    "w": 20,
+    "h": 24,
+    "text": "join my deloitte",
+    "href": "/"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "text": "menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-header-actions > li.site-header-action.site-header-menu > button.site-header-menu-btn",
+    "x": 316,
+    "y": 11,
+    "w": 20,
+    "h": 27,
+    "label": "menu",
+    "value": "menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-hero-image-lg > picture > img",
+    "x": 0,
+    "y": 48,
+    "w": 360,
+    "h": 360,
+    "text": "",
+    "file": "media_1cd28364d4c50bd5fc170e78284d993fb7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-hero-inner > div.program-hero-text > h1#building-trust-inspiring-progress-powered-by-generative-ai",
+    "x": 24,
+    "y": 480,
+    "w": 312,
+    "h": 114,
+    "level": 1,
+    "text": "building trust, inspiring progress powered by generative ai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-hero-inner > div.program-hero-text > p",
+    "x": 24,
+    "y": 610,
+    "w": 312,
+    "h": 110,
+    "text": "Generative AI brings together the possibilities of data with the creativity of h"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-text.quicklinks > div.program-text-body > h6#quick-links",
+    "x": 128,
+    "y": 801,
+    "w": 89,
+    "h": 24,
+    "level": 6,
+    "text": "quick links"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-row.program-columns-2-cols > div.program-columns-col.program-columns-first > h2#connect-collaborate-create",
+    "x": 24,
+    "y": 881,
+    "w": 312,
+    "h": 76,
+    "level": 2,
+    "text": "connect, collaborate, create"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-row.program-columns-2-cols > div.program-columns-col.program-columns-first > p",
+    "x": 24,
+    "y": 981,
+    "w": 312,
+    "h": 154,
+    "text": "At Deloitte, we see how GenAI offers a new kind of collaborative intelligence. A"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-row.program-columns-2-cols > div.program-columns-col.program-columns-first > p",
+    "x": 24,
+    "y": 1155,
+    "w": 312,
+    "h": 110,
+    "text": "As a strategic innovator, we’re connecting with leading and emerging tech compan"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-col.program-columns-second > picture > img",
+    "x": 24,
+    "y": 1317,
+    "w": 312,
+    "h": 275,
+    "text": "",
+    "file": "media_17e60f8ba6c0b8e997513454310c51fa3e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-row.program-columns-2-cols > div.program-columns-col.program-columns-first > h4#reimagine-the-future-with-generative-ai",
+    "x": 24,
+    "y": 1688,
+    "w": 312,
+    "h": 62,
+    "level": 4,
+    "text": "reimagine the future with generative ai"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-row.program-columns-2-cols > div.program-columns-col.program-columns-first > p",
+    "x": 24,
+    "y": 1774,
+    "w": 312,
+    "h": 66,
+    "text": "Generative AI is transforming possibilities, blending human creativity with cutt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-row.program-columns-2-cols > div.program-columns-col.program-columns-first > p",
+    "x": 24,
+    "y": 1856,
+    "w": 312,
+    "h": 132,
+    "text": "At Deloitte, we help businesses unlock their potential to reshape business model"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-row.program-columns-2-cols > div.program-columns-col.program-columns-first > p",
+    "x": 24,
+    "y": 2004,
+    "w": 312,
+    "h": 22,
+    "text": "Explore Deloitte’s Generative AI capabilities."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-columns-col.program-columns-second > picture > img",
+    "x": 24,
+    "y": 2074,
+    "w": 312,
+    "h": 176,
+    "text": "",
+    "file": "media_1660dac2a770e41e59ed64ec5b2f2517ef"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards.stack > div.program-cards-head > h3#explore-the-latest-generative-ai-insights",
+    "x": 24,
+    "y": 2345,
+    "w": 312,
+    "h": 86,
+    "level": 3,
+    "text": "explore the latest generative ai insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-cards-list > li.program-cards-card > a.program-cards-link",
+    "x": 24,
+    "y": 2471,
+    "w": 312,
+    "h": 444,
+    "text": "the state of generative ai in the enterprise | deloitte global explore the deloi",
+    "href": "/us/en/issues/generative-ai/state-of-generative-ai-in-enterprise.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-image > picture > img",
+    "x": 24,
+    "y": 2707,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_10a4a3ad97256840e0eea8520087228844"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.program-cards-link > div.program-cards-body > h3#the-state-of-generative-ai-in-the-enterprise--deloitte-global",
+    "x": 24,
+    "y": 2471,
+    "w": 312,
+    "h": 56,
+    "level": 3,
+    "text": "the state of generative ai in the enterprise | deloitte global"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-cards-list > li.program-cards-card > a.program-cards-link",
+    "x": 24,
+    "y": 2939,
+    "w": 312,
+    "h": 446,
+    "text": "ai-powered cities of the future deloitte, servicenow, nvidia, and thoughtlab hav",
+    "href": "/us/en/industries/government-public/research/ai-powered-cities-of-future.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-image > picture > img",
+    "x": 24,
+    "y": 3177,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_167e5652c3d0be53bbc5e17adafc619879"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.program-cards-link > div.program-cards-body > h3#ai-powered-cities-of-the-future",
+    "x": 24,
+    "y": 2939,
+    "w": 312,
+    "h": 28,
+    "level": 3,
+    "text": "ai-powered cities of the future"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-cards-list > li.program-cards-card > a.program-cards-link",
+    "x": 24,
+    "y": 3409,
+    "w": 312,
+    "h": 386,
+    "text": "oversight of ai in the boardroom in a new deloitte global survey of board direct",
+    "href": "/us/en/insights/topics/leadership/successful-ai-oversight-may-require-more-engagement-in-the-boardroom.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-image > picture > img",
+    "x": 24,
+    "y": 3587,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_1eb70373c16da21f57cae240c637cf4a22"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.program-cards-link > div.program-cards-body > h3#oversight-of-ai-in-the-boardroom",
+    "x": 24,
+    "y": 3409,
+    "w": 312,
+    "h": 28,
+    "level": 3,
+    "text": "oversight of ai in the boardroom"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-text > div.story-slide-title > h3#investing-in-a-more-authentic-customer-experience",
+    "x": 24,
+    "y": 4142,
+    "w": 312,
+    "h": 132,
+    "level": 3,
+    "text": "investing in a more authentic customer experience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-body > p > strong",
+    "x": 24,
+    "y": 4291,
+    "w": 312,
+    "h": 94,
+    "text": "Rakuten Securities, Deloitte Japan, and NVIDIA collaborate to build an innovativ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-text > div.story-slide-body > p",
+    "x": 24,
+    "y": 4418,
+    "w": 312,
+    "h": 288,
+    "text": "Humans have become accustomed to interacting with technology. Texting with chatb"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-text > div.story-slide-body > p",
+    "x": 24,
+    "y": 4738,
+    "w": 312,
+    "h": 24,
+    "text": "Read more"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-image-lg > picture > img",
+    "x": 24,
+    "y": 3894,
+    "w": 312,
+    "h": 208,
+    "text": "",
+    "file": "media_11516d0c089fe3163d56f67b7ca1b6d276"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-slide-image-lg > picture > img",
+    "x": 344,
+    "y": 3931,
+    "w": 257,
+    "h": 171,
+    "text": "",
+    "file": "media_1053761173cc6ff2a27dbf5a6f83a94d04"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards.people > div.program-cards-head > h3#get-in-touch",
+    "x": 24,
+    "y": 4850,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "get in touch"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-image > picture > img",
+    "x": 24,
+    "y": 4947,
+    "w": 96,
+    "h": 96,
+    "text": "nitin mittal",
+    "file": "media_105a7521c96021f66befdc0ebeab3f36a2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.program-cards-card > div.program-cards-body > h4#nitin-mittal",
+    "x": 136,
+    "y": 4947,
+    "w": 200,
+    "h": 23,
+    "level": 4,
+    "text": "nitin mittal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.program-cards-card > div.program-cards-body > p",
+    "x": 136,
+    "y": 4978,
+    "w": 200,
+    "h": 20,
+    "text": "AI Global leader"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a",
+    "x": 136,
+    "y": 5002,
+    "w": 141,
+    "h": 19,
+    "text": "nmittal@deloitte.com",
+    "href": "nmittal@deloitte.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a",
+    "x": 136,
+    "y": 5026,
+    "w": 107,
+    "h": 19,
+    "text": "+1 617 831 4128",
+    "href": "+1%20617%20831%204128"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a.program-cards-social",
+    "x": 136,
+    "y": 5050,
+    "w": 24,
+    "h": 24,
+    "text": "click here to connect via linkedin open in new window",
+    "href": "/pub/nitin-mittal/0/5b2/b41"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a.program-cards-social",
+    "x": 136,
+    "y": 5078,
+    "w": 24,
+    "h": 24,
+    "text": "click here to connect via x open in new window",
+    "href": "/nmittalanalytic"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-image > picture > img",
+    "x": 24,
+    "y": 5130,
+    "w": 96,
+    "h": 96,
+    "text": "costi perricos",
+    "file": "media_1427630633a36f85eb23aef7c4cf9c5b55"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.program-cards-card > div.program-cards-body > h4#costi-perricos",
+    "x": 136,
+    "y": 5130,
+    "w": 200,
+    "h": 23,
+    "level": 4,
+    "text": "costi perricos"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.program-cards-card > div.program-cards-body > p",
+    "x": 136,
+    "y": 5160,
+    "w": 200,
+    "h": 20,
+    "text": "Global GenAI Business Leader"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a",
+    "x": 136,
+    "y": 5184,
+    "w": 161,
+    "h": 19,
+    "text": "cperricos@deloitte.co.uk",
+    "href": "cperricos@deloitte.co.uk"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a",
+    "x": 136,
+    "y": 5208,
+    "w": 131,
+    "h": 19,
+    "text": "+44 (0)20 7007 8206",
+    "href": "+44%20(0)20%207007%208206"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a.program-cards-social",
+    "x": 136,
+    "y": 5232,
+    "w": 24,
+    "h": 24,
+    "text": "click here to connect via linkedin open in new window",
+    "href": "/in/costi-perricos-3078864/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-image > picture > img",
+    "x": 24,
+    "y": 5284,
+    "w": 96,
+    "h": 96,
+    "text": "jas jaaj",
+    "file": "media_1e335e643258af9698c9bc812d726724f5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.program-cards-card > div.program-cards-body > h4#jas-jaaj",
+    "x": 136,
+    "y": 5284,
+    "w": 200,
+    "h": 23,
+    "level": 4,
+    "text": "jas jaaj"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.program-cards-card > div.program-cards-body > p",
+    "x": 136,
+    "y": 5315,
+    "w": 200,
+    "h": 40,
+    "text": "Global AI Markets, Ecosystem & Alliances leader"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a",
+    "x": 136,
+    "y": 5359,
+    "w": 107,
+    "h": 19,
+    "text": "jjaaj@deloitte.ca",
+    "href": "jjaaj@deloitte.ca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a",
+    "x": 136,
+    "y": 5383,
+    "w": 89,
+    "h": 19,
+    "text": "416-775-8699",
+    "href": "416-775-8699"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a.program-cards-social",
+    "x": 136,
+    "y": 5407,
+    "w": 24,
+    "h": 24,
+    "text": "click here to connect via linkedin open in new window",
+    "href": "/in/jas-jaaj-b4346b/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards-body > p > a",
+    "x": 136,
+    "y": 5435,
+    "w": 197,
+    "h": 39,
+    "text": "click here to connect via email open in new window",
+    "href": "jjaaj@deloitte.ca"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.program-cards.boxed > div.program-cards-head > h3#explore-our-thinking-on-other-topics",
+    "x": 24,
+    "y": 5535,
+    "w": 312,
+    "h": 86,
+    "level": 3,
+    "text": "explore our thinking on other topics"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-cards-list > li.program-cards-card > a.program-cards-link",
+    "x": 52,
+    "y": 5693,
+    "w": 260,
+    "h": 149,
+    "text": "digital read the latest thinking on how to forge a strategic approach to digital",
+    "href": "/us/en/issues/digital.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.program-cards-link > div.program-cards-body > h3#digital",
+    "x": 52,
+    "y": 5693,
+    "w": 260,
+    "h": 29,
+    "level": 3,
+    "text": "digital"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.program-cards-list > li.program-cards-card > a.program-cards-link",
+    "x": 52,
+    "y": 5929,
+    "w": 260,
+    "h": 171,
+    "text": "climate explore our thinking and global repository of insights, where we share i",
+    "href": "/us/en/issues/climate.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.program-cards-link > div.program-cards-body > h3#climate",
+    "x": 52,
+    "y": 5929,
+    "w": 260,
+    "h": 29,
+    "level": 3,
+    "text": "climate"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-inner > h3#lets-connect",
+    "x": 24,
+    "y": 6252,
+    "w": 312,
+    "h": 43,
+    "level": 3,
+    "text": "let's connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6328,
+    "w": 143,
+    "h": 30,
+    "text": "about deloitte",
+    "href": "/us/en/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6377,
+    "w": 105,
+    "h": 30,
+    "text": "contact us",
+    "href": "/us/en/contact/contact-us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6426,
+    "w": 113,
+    "h": 30,
+    "text": "submit rfp",
+    "href": "/us/en/contact/rfp.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6475,
+    "w": 108,
+    "h": 30,
+    "text": "newsroom",
+    "href": "/us/en/about/recognition/news.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.site-footer-primary > li > a",
+    "x": 24,
+    "y": 6524,
+    "w": 140,
+    "h": 30,
+    "text": "view locations",
+    "href": "/us/en/offices/us-locations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#what-we-do",
+    "x": 24,
+    "y": 6596,
+    "w": 96,
+    "h": 24,
+    "level": 4,
+    "text": "what we do"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6638,
+    "w": 79,
+    "h": 19,
+    "text": "case studies",
+    "href": "/us/en/what-we-do/content/client-stories-and-successes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6678,
+    "w": 51,
+    "h": 19,
+    "text": "services",
+    "href": "/us/en/what-we-do.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6718,
+    "w": 62,
+    "h": 19,
+    "text": "industries",
+    "href": "/us/en/industries.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6758,
+    "w": 54,
+    "h": 19,
+    "text": "alliances",
+    "href": "/us/en/alliances/deloitte-alliances.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#our-thinking",
+    "x": 24,
+    "y": 6820,
+    "w": 101,
+    "h": 24,
+    "level": 4,
+    "text": "our thinking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6862,
+    "w": 58,
+    "h": 19,
+    "text": "overview",
+    "href": "/us/en/our-thinking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6902,
+    "w": 101,
+    "h": 19,
+    "text": "deloitte insights",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 6942,
+    "w": 45,
+    "h": 19,
+    "text": "dbriefs",
+    "href": "/us/en/dbriefs-webcasts/upcoming-webcasts.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-links > div.site-footer-col > h4#careers",
+    "x": 24,
+    "y": 7004,
+    "w": 89,
+    "h": 24,
+    "level": 4,
+    "text": "careers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7046,
+    "w": 89,
+    "h": 19,
+    "text": "careers home",
+    "href": "/us/en/careers/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "li > em > a",
+    "x": 24,
+    "y": 7086,
+    "w": 85,
+    "h": 19,
+    "text": "job search",
+    "href": "/us/en/careers/job-search.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7126,
+    "w": 44,
+    "h": 19,
+    "text": "alumni",
+    "href": "/us/en/careers/alumni.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-social > div.site-footer-social-box > h5#follow-us",
+    "x": 24,
+    "y": 7244,
+    "w": 184,
+    "h": 19,
+    "level": 5,
+    "text": "follow us"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7274,
+    "w": 24,
+    "h": 24,
+    "text": "follow deloitte us on x open in new window",
+    "href": "/deloitteus"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 64,
+    "y": 7274,
+    "w": 24,
+    "h": 24,
+    "text": "connect with deloitte on linkedin open in new window",
+    "href": "/company/deloitte/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 104,
+    "y": 7274,
+    "w": 24,
+    "h": 24,
+    "text": "view deloitte us on youtube open in new window",
+    "href": "/user/DeloitteLLP"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 144,
+    "y": 7274,
+    "w": 24,
+    "h": 24,
+    "text": "check deloitte us out on glassdoor open in new window",
+    "href": "/Overview/Working-at-Deloitte-EI_IE2763.11,19.htm"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 184,
+    "y": 7274,
+    "w": 24,
+    "h": 24,
+    "text": "follow life at deloitte us on instagram open in new window",
+    "href": "/lifeatdeloitteus/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7386,
+    "w": 76,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/terms-of-use.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 132,
+    "y": 7386,
+    "w": 42,
+    "h": 17,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7420,
+    "w": 141,
+    "h": 17,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 197,
+    "y": 7420,
+    "w": 96,
+    "h": 17,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 24,
+    "y": 7454,
+    "w": 89,
+    "h": 17,
+    "text": "cookie settings",
+    "href": "/us/en/issues/generative-ai"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7488,
+    "w": 193,
+    "h": 17,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7522,
+    "w": 167,
+    "h": 17,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 7556,
+    "w": 263,
+    "h": 17,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 7598,
+    "w": 312,
+    "h": 18,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 94,
+    "y": 7598,
+    "w": 73,
+    "h": 17,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-inner > div.site-footer-legal > p",
+    "x": 24,
+    "y": 7628,
+    "w": 312,
+    "h": 252,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-legal > p > a",
+    "x": 153,
+    "y": 7844,
+    "w": 138,
+    "h": 17,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 77,
+    "controls": 50,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "building trust, inspiring progress powered by generative ai",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "CONTROL MISSING"
+   ]
+  },
+  {
+   "index": 2,
+   "heading": "connect, collaborate, create",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 1,
+    "text": 6,
+    "image": 2
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 3,
+   "heading": "explore the latest generative ai insights",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "the state of generative ai in the enterprise | deloitte global",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "ai-powered cities of the future",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING LINK"
+   ]
+  },
+  {
+   "index": 6,
+   "heading": "oversight of ai in the boardroom",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 1
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "investing in a more authentic customer experience",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "get in touch",
+   "variable": false,
+   "origin": {
+    "link": 4,
+    "button": 2,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 11,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 9,
+   "heading": "explore our thinking on other topics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "digital",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 2,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🔴",
+   "kind": "MISSING LINK",
+   "msg": "\"promo link\" → /global/en/offices/apac/perspectives/apac-trustworthy-ai-report.html in band \"ai-powered cities of the future\" (origin y 3997) not on the served page",
+   "band": 5,
+   "n": 1,
+   "text": "promo link",
+   "href": "/global/en/offices/apac/perspectives/apac-trustworthy-ai-report.html"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"play video\" in band \"connect, collaborate, create\" (origin y 2192) not on the served page",
+   "band": 2,
+   "n": 1,
+   "text": "play video"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"previous slide\" in band \"get in touch\" (origin y 6102) not on the served page",
+   "band": 8,
+   "n": 1,
+   "text": "previous slide"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"next slide\" in band \"get in touch\" (origin y 6102) not on the served page",
+   "band": 8,
+   "n": 1,
+   "text": "next slide"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"previous slide\" in band \"digital\" (origin y 6690) not on the served page",
+   "band": 10,
+   "n": 1,
+   "text": "previous slide"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"next slide\" in band \"digital\" (origin y 6690) not on the served page",
+   "band": 10,
+   "n": 1,
+   "text": "next slide"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"climate\" (y 5929) has no origin heading",
+   "text": "climate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "trigger = \"\" (band \"building trust, inspiring progress powered by generative ai\") has no served counterpart",
+   "band": 1,
+   "label": "trigger",
+   "value": ""
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"cperricos@deloitte.co.uk\" served in band \"get in touch\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "cperricos@deloitte.co.uk"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"+44 (0)20 7007 8206\" served in band \"get in touch\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "+44 (0)20 7007 8206"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"jjaaj@deloitte.ca\" served in band \"get in touch\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "jjaaj@deloitte.ca"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"416-775-8699\" served in band \"get in touch\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "416-775-8699"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"click here to connect via email open in new window\" served in band \"get in touch\", no origin link or button",
+   "band": 8,
+   "n": 1,
+   "text": "click here to connect via email open in new window"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"climate explore our thinking and global repository of insights, where we share i\" served in band \"digital\", no origin link or button",
+   "band": 10,
+   "n": 1,
+   "text": "climate explore our thinking and global repository of insights, where we share i"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 1,
+  "missingLinks": 1,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 6,
+  "missingButtons": 5,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 14,
+  "structural": 1,
+  "missing": 1,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 27,
+    "y": 463,
+    "w": 186,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 505,
+    "w": 242,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 547,
+    "w": 159,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 589,
+    "w": 180,
+    "h": 41
+   },
+   {
+    "x": 27,
+    "y": 648,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 672,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 696,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 720,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 744,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 27,
+    "y": 768,
+    "w": 115,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 888,
+    "w": 89,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 984,
+    "w": 127,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 1027,
+    "w": 168,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 1070,
+    "w": 90,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 1146,
+    "w": 251,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1173,
+    "w": 166,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1200,
+    "w": 250,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1227,
+    "w": 231,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1254,
+    "w": 223,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1281,
+    "w": 244,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1308,
+    "w": 180,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1335,
+    "w": 233,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1362,
+    "w": 214,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1389,
+    "w": 260,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1416,
+    "w": 93,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1461,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1488,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1515,
+    "w": 238,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1542,
+    "w": 225,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1569,
+    "w": 256,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1596,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1623,
+    "w": 185,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 1650,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 65,
+    "y": 2310,
+    "w": 230,
+    "h": 24
+   },
+   {
+    "x": 121,
+    "y": 2334,
+    "w": 118,
+    "h": 24
+   },
+   {
+    "x": 71,
+    "y": 2383,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 36,
+    "y": 2407,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 68,
+    "y": 2431,
+    "w": 223,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 2471,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 50,
+    "y": 2495,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 43,
+    "y": 2519,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 32,
+    "y": 2543,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 31,
+    "y": 2567,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 30,
+    "y": 2591,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 137,
+    "y": 2615,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 64,
+    "y": 2655,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 136,
+    "y": 2679,
+    "w": 88,
+    "h": 22
+   },
+   {
+    "x": 70,
+    "y": 2858,
+    "w": 219,
+    "h": 38
+   },
+   {
+    "x": 44,
+    "y": 2896,
+    "w": 271,
+    "h": 38
+   },
+   {
+    "x": 40,
+    "y": 3062,
+    "w": 264,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3090,
+    "w": 227,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3118,
+    "w": 60,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3162,
+    "w": 275,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3182,
+    "w": 279,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3202,
+    "w": 225,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3222,
+    "w": 243,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3266,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3543,
+    "w": 219,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3571,
+    "w": 57,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 3615,
+    "w": 219,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3635,
+    "w": 229,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3655,
+    "w": 240,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3675,
+    "w": 260,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3719,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 119,
+    "y": 3719,
+    "w": 91,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4069,
+    "w": 196,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4097,
+    "w": 106,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 4141,
+    "w": 261,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4161,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4181,
+    "w": 279,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 4201,
+    "w": 271,
+    "h": 19
+   },
+   {
+    "x": 38,
+    "y": 5036,
+    "w": 273,
+    "h": 43
+   },
+   {
+    "x": 38,
+    "y": 5084,
+    "w": 280,
+    "h": 43
+   },
+   {
+    "x": 38,
+    "y": 5132,
+    "w": 159,
+    "h": 43
+   },
+   {
+    "x": 38,
+    "y": 5195,
+    "w": 273,
+    "h": 19
+   },
+   {
+    "x": 38,
+    "y": 5216,
+    "w": 211,
+    "h": 19
+   },
+   {
+    "x": 38,
+    "y": 5237,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 38,
+    "y": 5258,
+    "w": 271,
+    "h": 19
+   },
+   {
+    "x": 38,
+    "y": 5295,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5319,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5343,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5367,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5391,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5415,
+    "w": 198,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5439,
+    "w": 225,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5463,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5487,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5511,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5535,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5559,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 38,
+    "y": 5583,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 47,
+    "y": 5624,
+    "w": 84,
+    "h": 22
+   },
+   {
+    "x": 103,
+    "y": 5712,
+    "w": 155,
+    "h": 38
+   },
+   {
+    "x": 24,
+    "y": 5909,
+    "w": 88,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 5938,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 50,
+    "y": 5965,
+    "w": 147,
+    "h": 19
+   },
+   {
+    "x": 46,
+    "y": 5993,
+    "w": 107,
+    "h": 19
+   },
+   {
+    "x": 352,
+    "y": 5909,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 352,
+    "y": 5938,
+    "w": 195,
+    "h": 19
+   },
+   {
+    "x": 280,
+    "y": 6107,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 289,
+    "y": 6107,
+    "w": 6,
+    "h": 22
+   },
+   {
+    "x": 295,
+    "y": 6107,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 35,
+    "y": 6176,
+    "w": 289,
+    "h": 43
+   },
+   {
+    "x": 71,
+    "y": 6219,
+    "w": 218,
+    "h": 43
+   },
+   {
+    "x": 72,
+    "y": 6343,
+    "w": 71,
+    "h": 33
+   },
+   {
+    "x": 72,
+    "y": 6421,
+    "w": 199,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6445,
+    "w": 175,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6469,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6493,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 72,
+    "y": 6517,
+    "w": 57,
+    "h": 22
+   },
+   {
+    "x": 280,
+    "y": 6695,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 289,
+    "y": 6695,
+    "w": 6,
+    "h": 22
+   },
+   {
+    "x": 295,
+    "y": 6695,
+    "w": 9,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6956,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 7032,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7081,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7130,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7179,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7228,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 7300,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7343,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7383,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7423,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7463,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7524,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7567,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7607,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7647,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7708,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7751,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7791,
+    "w": 70,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7831,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7948,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 8091,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 8091,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8125,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 8125,
+    "w": 83,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8159,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8193,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8227,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8261,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8303,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 8303,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 8303,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8333,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8351,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8369,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8387,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8405,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8423,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8441,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8459,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8477,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8495,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8513,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8531,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8549,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 8549,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 8549,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 8567,
+    "w": 307,
+    "h": 17
+   }
+  ],
+  "eds": [
+   {
+    "x": 24,
+    "y": 480,
+    "w": 288,
+    "h": 38
+   },
+   {
+    "x": 24,
+    "y": 518,
+    "w": 267,
+    "h": 38
+   },
+   {
+    "x": 24,
+    "y": 556,
+    "w": 168,
+    "h": 38
+   },
+   {
+    "x": 24,
+    "y": 611,
+    "w": 296,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 633,
+    "w": 291,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 655,
+    "w": 306,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 677,
+    "w": 302,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 699,
+    "w": 134,
+    "h": 19
+   },
+   {
+    "x": 128,
+    "y": 802,
+    "w": 89,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 881,
+    "w": 265,
+    "h": 38
+   },
+   {
+    "x": 24,
+    "y": 919,
+    "w": 79,
+    "h": 38
+   },
+   {
+    "x": 24,
+    "y": 982,
+    "w": 311,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1004,
+    "w": 305,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1026,
+    "w": 264,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1048,
+    "w": 307,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1070,
+    "w": 307,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1092,
+    "w": 297,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1114,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1156,
+    "w": 300,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1178,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1200,
+    "w": 297,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1222,
+    "w": 260,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1244,
+    "w": 222,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1688,
+    "w": 292,
+    "h": 31
+   },
+   {
+    "x": 24,
+    "y": 1719,
+    "w": 149,
+    "h": 31
+   },
+   {
+    "x": 24,
+    "y": 1775,
+    "w": 273,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1797,
+    "w": 286,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1819,
+    "w": 75,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1857,
+    "w": 283,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1879,
+    "w": 287,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1901,
+    "w": 254,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1923,
+    "w": 260,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1945,
+    "w": 286,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 1967,
+    "w": 205,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2005,
+    "w": 284,
+    "h": 19
+   },
+   {
+    "x": 55,
+    "y": 2345,
+    "w": 251,
+    "h": 43
+   },
+   {
+    "x": 25,
+    "y": 2388,
+    "w": 310,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 2471,
+    "w": 300,
+    "h": 27
+   },
+   {
+    "x": 24,
+    "y": 2499,
+    "w": 256,
+    "h": 27
+   },
+   {
+    "x": 24,
+    "y": 2543,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2565,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2587,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2609,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2631,
+    "w": 88,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2661,
+    "w": 68,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 2939,
+    "w": 282,
+    "h": 27
+   },
+   {
+    "x": 24,
+    "y": 2983,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3005,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3027,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3049,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3071,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3101,
+    "w": 68,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3131,
+    "w": 105,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3409,
+    "w": 307,
+    "h": 27
+   },
+   {
+    "x": 24,
+    "y": 3453,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3475,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3497,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3519,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 3541,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4141,
+    "w": 290,
+    "h": 46
+   },
+   {
+    "x": 24,
+    "y": 4185,
+    "w": 298,
+    "h": 46
+   },
+   {
+    "x": 24,
+    "y": 4229,
+    "w": 169,
+    "h": 46
+   },
+   {
+    "x": 24,
+    "y": 4291,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4315,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4339,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4363,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4419,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4443,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4467,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4491,
+    "w": 259,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4515,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4539,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4563,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4587,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4611,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4635,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4659,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4683,
+    "w": 165,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4739,
+    "w": 81,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 4850,
+    "w": 177,
+    "h": 43
+   },
+   {
+    "x": 136,
+    "y": 4946,
+    "w": 99,
+    "h": 24
+   },
+   {
+    "x": 136,
+    "y": 4978,
+    "w": 103,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5002,
+    "w": 141,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5026,
+    "w": 107,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5129,
+    "w": 119,
+    "h": 24
+   },
+   {
+    "x": 136,
+    "y": 5160,
+    "w": 195,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5184,
+    "w": 161,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5208,
+    "w": 131,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5283,
+    "w": 61,
+    "h": 24
+   },
+   {
+    "x": 136,
+    "y": 5315,
+    "w": 191,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5335,
+    "w": 116,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5359,
+    "w": 107,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5383,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5435,
+    "w": 197,
+    "h": 19
+   },
+   {
+    "x": 136,
+    "y": 5455,
+    "w": 137,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 5535,
+    "w": 289,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 5578,
+    "w": 218,
+    "h": 43
+   },
+   {
+    "x": 52,
+    "y": 5690,
+    "w": 71,
+    "h": 33
+   },
+   {
+    "x": 52,
+    "y": 5737,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 5759,
+    "w": 214,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 5781,
+    "w": 236,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 5803,
+    "w": 126,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 5926,
+    "w": 85,
+    "h": 33
+   },
+   {
+    "x": 52,
+    "y": 5974,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 5996,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 6018,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 6040,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 52,
+    "y": 6062,
+    "w": 82,
+    "h": 22
+   },
+   {
+    "x": 24,
+    "y": 6252,
+    "w": 189,
+    "h": 43
+   },
+   {
+    "x": 24,
+    "y": 6328,
+    "w": 143,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6377,
+    "w": 105,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6426,
+    "w": 113,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6475,
+    "w": 108,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6524,
+    "w": 140,
+    "h": 30
+   },
+   {
+    "x": 24,
+    "y": 6596,
+    "w": 96,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6638,
+    "w": 79,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6678,
+    "w": 51,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6718,
+    "w": 62,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6758,
+    "w": 54,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6820,
+    "w": 100,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 6862,
+    "w": 58,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6902,
+    "w": 101,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 6942,
+    "w": 45,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7004,
+    "w": 63,
+    "h": 24
+   },
+   {
+    "x": 24,
+    "y": 7046,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7086,
+    "w": 67,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7126,
+    "w": 44,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7244,
+    "w": 61,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 7386,
+    "w": 76,
+    "h": 17
+   },
+   {
+    "x": 132,
+    "y": 7386,
+    "w": 42,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7420,
+    "w": 141,
+    "h": 17
+   },
+   {
+    "x": 197,
+    "y": 7420,
+    "w": 80,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7454,
+    "w": 89,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7488,
+    "w": 193,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7522,
+    "w": 167,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7556,
+    "w": 263,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7598,
+    "w": 70,
+    "h": 17
+   },
+   {
+    "x": 94,
+    "y": 7598,
+    "w": 73,
+    "h": 17
+   },
+   {
+    "x": 167,
+    "y": 7598,
+    "w": 125,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7628,
+    "w": 272,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7646,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7664,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7682,
+    "w": 283,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7700,
+    "w": 287,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7718,
+    "w": 288,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7736,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7754,
+    "w": 306,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7772,
+    "w": 297,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7790,
+    "w": 259,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7808,
+    "w": 310,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7826,
+    "w": 267,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7844,
+    "w": 129,
+    "h": 17
+   },
+   {
+    "x": 153,
+    "y": 7844,
+    "w": 138,
+    "h": 17
+   },
+   {
+    "x": 291,
+    "y": 7844,
+    "w": 15,
+    "h": 17
+   },
+   {
+    "x": 24,
+    "y": 7862,
+    "w": 307,
+    "h": 17
+   }
+  ]
+ }
+}

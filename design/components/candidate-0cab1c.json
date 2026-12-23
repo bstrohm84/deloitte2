@@ -1,0 +1,20 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-0cab1c",
+  "title": "video",
+  "properties": [
+    {
+      "name": "video",
+      "type": "link",
+      "required": true
+    },
+    {
+      "name": "poster",
+      "type": "image"
+    },
+    {
+      "name": "caption",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.deloitte.com/us/en.html (live side from the live snapshot stardust/replica/gates/us-en-1440/live-snapshot.json, frozen 2026-12-18T21:05:19.628Z — no live navigation)
+  build: http://localhost:8791/us-en-proposed.html
+
+■ header: 4 delta(s) — 6 paired of 6/6 texts, 1/1 icons
+  region live:  header#header[role=banner] — [role=banner] landmark, box 0,0 1440×48; selector #header
+  region build: header#header.site-header — outermost <header>, box 0,0 1440×48; selector #header
+  REGION STYLE position static → fixed (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  PAIR         "Search"  <button> paddingTop 0px → 2px; <button> paddingLeft 0px → 4px
+  MISSING      "Deloitte"  live title "Deloitte" on <a> is in no channel of the build (visible text, hidden text, aria-label/title/alt) — an accessible name was lost
+  EXTRA        "Deloitte logo return to homepage"  build alt "Deloitte logo return to homepage" on <a> has no live source in any channel
+  advisory     REST STATE: 1 live / 0 build text(s) inside panels not shown at rest left out (live: aria-hidden 1; build: none) — --strict-names counts them
+
+■ footer: 1 delta(s) — 32 paired of 32/32 texts, 1/0 icons
+  region live:  footer#Footer[role=contentinfo] — [role=contentinfo] landmark, box 0,4332 1440×888; selector #Footer
+  region build: footer#Footer.site-footer — outermost <footer>, box 0,4332 1440×889; selector #Footer
+  ICONS        1 live vs 0 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+
+✗ 5 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

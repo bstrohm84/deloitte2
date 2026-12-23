@@ -1,0 +1,19 @@
+{
+  "variantName": "video-feature",
+  "baseBlock": "video",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Standalone 16:9 video shown as a poster image with a round play button centred over it. Default sits full width; the light option insets the player on a pale tinted band.",
+  "contentPattern": "One row: a poster image (picture) and a link to the video (mp4/webm file, YouTube, Vimeo or another embeddable player URL). Optional heading or paragraph becomes a caption under the player. Clicking play swaps the poster for the player; with no poster the player loads at once.",
+  "options": [
+    {
+      "class": "light",
+      "label": "Light"
+    }
+  ],
+  "memberVariantIds": [
+    "v_a4e7b103c8c0",
+    "v_42cf9a168f20"
+  ],
+  "usage": "Alliance, industry, careers and service pages with a single featured video (poster plus play button).",
+  "reuseGuidance": "Use video-feature for any single click-to-play video with a poster. For a main player with selectable episodes use video-playlist; for an autoplaying background video use video-hero."
+}

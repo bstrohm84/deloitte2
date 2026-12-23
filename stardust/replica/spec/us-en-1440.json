@@ -1,0 +1,437 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-18T20:43:38.486Z",
+  "url": "https://www.deloitte.com/us/en.html",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.deloitte.com/us/en.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 5242,
+  "scrollWidth": 1440,
+  "root": "main, [role=\"main\"]",
+  "rootFallback": true,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "\"Open Sans\", Aptos, Helvetica, sans-serif",
+    "n": 73
+   }
+  ],
+  "loadedFaces": [
+   "Open Sans 300 normal",
+   "Open Sans 400 normal",
+   "Open Sans 600 normal",
+   "Dcom-EDE 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/21 300 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "link": 10
+    },
+    "sample": "Case studies"
+   },
+   {
+    "key": "12/18 600 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 8
+    },
+    "sample": "Terms of Use"
+   },
+   {
+    "key": "16/normal 600 Open Sans",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "Our approach"
+   },
+   {
+    "key": "24/36 300 Open Sans",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "About Deloitte"
+   },
+   {
+    "key": "20/28 400 Open Sans",
+    "fontSize": 20,
+    "lineHeight": 28,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "h3": 4
+    },
+    "sample": "Auditor attestation rules could be evolving. Management accountability is not."
+   },
+   {
+    "key": "14/21 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 21,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Who we are"
+   },
+   {
+    "key": "14/20 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Learn how a proposed SEC rule would remove the auditor’s opinion on internal co…"
+   },
+   {
+    "key": "14/normal 600 Open Sans",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 4
+    },
+    "sample": "Perspective"
+   },
+   {
+    "key": "12/18 400 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "p": 2,
+     "link": 2
+    },
+    "sample": "© 2026. See Terms of Use for more information."
+   },
+   {
+    "key": "40/54 300 Open Sans",
+    "fontSize": 40,
+    "lineHeight": 54,
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h1": 1,
+     "h4": 1,
+     "h3": 1
+    },
+    "sample": "Holding pole position in the race toward 100% circularity"
+   },
+   {
+    "key": "24/normal 300 Open Sans",
+    "fontSize": 24,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h4": 3
+    },
+    "sample": "What we do"
+   },
+   {
+    "key": "18/normal 600 Open Sans",
+    "fontSize": 18,
+    "lineHeight": "normal",
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h3": 3
+    },
+    "sample": "Our thinking"
+   },
+   {
+    "key": "16/24 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "p": 3
+    },
+    "sample": "McLaren Mastercard Formula 1 Team’s moonshot goal inspires a data-driven approa…"
+   },
+   {
+    "key": "16/normal 400 Open Sans",
+    "fontSize": 16,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "span": 3
+    },
+    "sample": "1"
+   },
+   {
+    "key": "14/normal 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "button": 1,
+     "link": 1,
+     "h5": 1
+    },
+    "sample": "US - EN"
+   },
+   {
+    "key": "40/normal 300 Open Sans",
+    "fontSize": 40,
+    "lineHeight": "normal",
+    "fontWeight": "300",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "The latest from Deloitte"
+   },
+   {
+    "key": "16/24 600 Open Sans",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "600",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 2
+    },
+    "sample": "Read the full story"
+   },
+   {
+    "key": "14/24 400 Open Sans",
+    "fontSize": 14,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   },
+   {
+    "key": "12/17 400 Open Sans",
+    "fontSize": 12,
+    "lineHeight": 17,
+    "fontWeight": "400",
+    "fontFamily": "Open Sans",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Blog"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 27
+   },
+   {
+    "color": "rgb(208, 208, 206)",
+    "n": 27
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 6
+   },
+   {
+    "color": "rgb(83, 86, 90)",
+    "n": 5
+   },
+   {
+    "color": "rgb(0, 124, 176)",
+    "n": 4
+   },
+   {
+    "color": "rgb(16, 118, 168)",
+    "n": 3
+   },
+   {
+    "color": "rgb(245, 246, 246)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 56,
+   "right": 56,
+   "content": 1328,
+   "leftCommon": {
+    "x": 56,
+    "n": 6
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":48,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#header","firstText":"Who we are"},
+  {"i":1,"region":"main","y":48,"h":900,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.cta.cta-v4","firstText":"Holding pole position in the race toward 100% circularity"},
+  {"i":2,"region":"main","y":948,"h":900,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.video.cmp-video","firstText":"Our approach"},
+  {"i":3,"region":"main","y":1848,"h":48,"background":"rgb(38, 137, 13)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Our thinking"},
+  {"i":4,"region":"main","y":1848,"h":854,"background":"rgb(245, 246, 246)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.dcom-theme2-13","firstText":"The latest from Deloitte"},
+  {"i":5,"region":"main","y":2702,"h":48,"background":"rgb(0, 124, 176)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Our work"},
+  {"i":6,"region":"main","y":2830,"h":704,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.overflow-hidden","firstText":"Rewriting the migration playbook…with help from a friend"},
+  {"i":7,"region":"main","y":3534,"h":48,"background":"rgb(13, 131, 144)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.container.responsivegrid","firstText":"Careers"},
+  {"i":8,"region":"main","y":3662,"h":670,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid.aem-GridColumn","firstText":"Join us"},
+  {"i":9,"region":"footer","y":4332,"h":888,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#Footer","firstText":"Let's connect"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Deloitte logo return to homepage","x":56,"y":16,"w":86,"h":16,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,56],"src":"https://www.deloitte.com/content/dam/assets-shared/logos/svg/a-d/deloitte.svg","href":"/us/en.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Who we are","x":192,"y":15,"w":97,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"What we do","x":329,"y":15,"w":97,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Our Thinking","x":466,"y":15,"w":104,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":610,"y":15,"w":70,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":1108,"y":10,"w":84,"h":28,"fontFamily":"Open Sans","fontSize":14,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(208, 208, 206)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"US - EN","x":1208,"y":14,"w":96,"h":21,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(208, 208, 206)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":0,"y":0,"w":1440,"h":900,"bg":true,"fit":"cover","src":"https://media.deloitte.com/is/image/deloitte/mclaren-mastercard-formula-1-team-1:1920-x-880?$Responsive$&fmt=webp&fit=stretch,1","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Holding pole position in the race toward 100% circularity","x":76,"y":362,"w":644,"h":108,"fontFamily":"Open Sans","fontSize":40,"lineHeight":54,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":2,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"McLaren Mastercard Formula 1 Team’s moonshot goal inspires a data-driven approa…","x":76,"y":486,"w":644,"h":48,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":2,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Read the full story","x":77,"y":567,"w":221,"h":40,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/what-we-do/case-studies/holding-pole-position-in-the-race-toward-100-percent-circularity.html","scroll":"fixed 0"},
+  {"section":2,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":0,"y":948,"w":1440,"h":900,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1280,720],"src":"blob:https://www.deloitte.com/fe996023-0b9b-421c-bb9a-ffdd5096e758"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Our approach","x":348,"y":1753,"w":187,"h":46,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(16, 118, 168)","lines":1,"href":"/us/en/about/story/together-makes-progress.html"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Client stories","x":629,"y":1753,"w":181,"h":46,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(16, 118, 168)","lines":1,"href":"/us/en/what-we-do/content/client-stories-and-successes.html"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Careers","x":928,"y":1753,"w":139,"h":46,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(16, 118, 168)","lines":1,"href":"/us/en/careers/careers.html"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Our thinking","x":56,"y":1860,"w":1328,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":4,"region":"main","kind":"text","tag":"h3","role":"h3","text":"The latest from Deloitte","x":56,"y":1976,"w":1328,"h":55,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"h3","text":"Auditor attestation rules could be evolving. Management accountability is not.","x":72,"y":2119,"w":288,"h":84,"fontFamily":"Open Sans","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"/us/en/services/audit-assurance/blogs/accounting-finance/case-studiesnon-accelerated-filer-proposal.html"},
+  {"section":4,"region":"main","kind":"text","tag":"div","role":"link","text":"Learn how a proposed SEC rule would remove the auditor’s opinion on internal co…","x":72,"y":2219,"w":288,"h":80,"fontFamily":"Open Sans","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(83, 86, 90)","lines":4,"href":"/us/en/services/audit-assurance/blogs/accounting-finance/case-studiesnon-accelerated-filer-proposal.html"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Perspective","x":72,"y":2323,"w":78,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/audit-assurance/blogs/accounting-finance/case-studiesnon-accelerated-filer-proposal.html"},
+  {"section":4,"region":"main","kind":"text","tag":"div","role":"link","text":"6 minute read","x":167,"y":2323,"w":91,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(83, 86, 90)","lines":1,"href":"/us/en/services/audit-assurance/blogs/accounting-finance/case-studiesnon-accelerated-filer-proposal.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":298,"y":2372,"w":16,"h":16,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[288,192]},"natural":[160,160],"src":"https://www.deloitte.com/content/dam/assets-shared/icons/svg/Blog.svg","href":"/us/en/services/audit-assurance/blogs/accounting-finance/case-studiesnon-accelerated-filer-proposal.html"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Blog","x":318,"y":2371,"w":25,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":17,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/services/audit-assurance/blogs/accounting-finance/case-studiesnon-accelerated-filer-proposal.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":72,"y":2358,"w":288,"h":192,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[288,192]},"natural":[320,213],"src":"https://media.deloitte.com/is/image/deloitte/aa-pulse-blog-sec-regulation-sox-1920x880:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off&wid=320&hei=213","href":"/us/en/services/audit-assurance/blogs/accounting-finance/case-studiesnon-accelerated-filer-proposal.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Deloitte Insights","x":408,"y":2127,"w":70,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[400,184],"src":"https://www.deloitte.com/content/dam/assets-shared/logos/svg/i-l/insights.svg","href":"/us/en/insights/industry/technology/streaming-audience-engagement-strategies.html"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"h3","text":"Exploring an engagement opportunity for streaming video-on-demand services","x":408,"y":2175,"w":288,"h":84,"fontFamily":"Open Sans","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"/us/en/insights/industry/technology/streaming-audience-engagement-strategies.html"},
+  {"section":4,"region":"main","kind":"text","tag":"div","role":"link","text":"Lessons from creator ecosystems can help streaming services boost engagement th…","x":408,"y":2275,"w":288,"h":80,"fontFamily":"Open Sans","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(83, 86, 90)","lines":4,"href":"/us/en/insights/industry/technology/streaming-audience-engagement-strategies.html"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Article","x":408,"y":2379,"w":44,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/insights/industry/technology/streaming-audience-engagement-strategies.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":408,"y":2414,"w":288,"h":192,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[288,192]},"natural":[320,213],"src":"https://media.deloitte.com/is/image/deloitte/US189549_Banner-1920x880:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off&wid=320&hei=213","href":"/us/en/insights/industry/technology/streaming-audience-engagement-strategies.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Deloitte Insights","x":744,"y":2127,"w":70,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[400,184],"src":"https://www.deloitte.com/content/dam/assets-shared/logos/svg/i-l/insights.svg","href":"/us/en/insights/topics/emerging-technologies/ai-model-routing-enterprise.html"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"h3","text":"Beyond the single-model enterprise: The rise of intelligent routing","x":744,"y":2175,"w":288,"h":84,"fontFamily":"Open Sans","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"/us/en/insights/topics/emerging-technologies/ai-model-routing-enterprise.html"},
+  {"section":4,"region":"main","kind":"text","tag":"div","role":"link","text":"How organizations are building multi-model AI ecosystems to optimize costs, per…","x":744,"y":2275,"w":288,"h":60,"fontFamily":"Open Sans","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(83, 86, 90)","lines":3,"href":"/us/en/insights/topics/emerging-technologies/ai-model-routing-enterprise.html"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Article","x":744,"y":2359,"w":44,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/insights/topics/emerging-technologies/ai-model-routing-enterprise.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":744,"y":2394,"w":288,"h":192,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[288,192]},"natural":[320,213],"src":"https://media.deloitte.com/is/image/deloitte/US189325_Banner-1920x880:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off&wid=320&hei=213","href":"/us/en/insights/topics/emerging-technologies/ai-model-routing-enterprise.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"Deloitte Insights","x":1080,"y":2127,"w":70,"h":32,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[400,184],"src":"https://www.deloitte.com/content/dam/assets-shared/logos/svg/i-l/insights.svg","href":"/us/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"h3","text":"2026 Deloitte Holiday Retail Survey","x":1080,"y":2175,"w":288,"h":56,"fontFamily":"Open Sans","fontSize":20,"lineHeight":28,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"/us/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html"},
+  {"section":4,"region":"main","kind":"text","tag":"div","role":"link","text":"Holiday shoppers are keeping spirits bright, as younger consumers, value-seekin…","x":1080,"y":2247,"w":288,"h":80,"fontFamily":"Open Sans","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(83, 86, 90)","lines":4,"href":"/us/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html"},
+  {"section":4,"region":"main","kind":"text","tag":"span","role":"link","text":"Article","x":1080,"y":2351,"w":44,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":"link","text":"","x":1080,"y":2386,"w":288,"h":192,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[288,192]},"natural":[320,213],"src":"https://media.deloitte.com/is/image/deloitte/AMER189387_Banner-1920x880:720-x-480?$Responsive$=&fmt=webp&fit=stretch,1&dpr=off&wid=320&hei=213","href":"/us/en/insights/industry/retail-distribution/holiday-retail-sales-consumer-survey.html"},
+  {"section":5,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Our work","x":56,"y":2714,"w":1328,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":6,"region":"main","kind":"text","tag":"h4","role":"h4","text":"Rewriting the migration playbook…with help from a friend","x":56,"y":2852,"w":438,"h":162,"fontFamily":"Open Sans","fontSize":40,"lineHeight":54,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":6,"region":"main","kind":"text","tag":"p","role":null,"text":"How do you shift a hodgepodge legacy library of 3,000 knowledge base articles i…","x":56,"y":3030,"w":438,"h":72,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Read the full story","x":57,"y":3135,"w":221,"h":40,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/what-we-do/case-studies/rewriting-the-migration-playbook-with-a-little-help-from-a-friend.html"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":607,"y":2852,"w":777,"h":518,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,1080],"src":"https://media.deloitte.com/is/image/deloitte/healthcare-hub-page-promo?$Responsive$&wid=1024&fmt=webp&fit=stretch,1&dpr=on"},
+  {"section":6,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1408,"y":2896,"w":711,"h":474,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1440,1080],"src":"https://media.deloitte.com/is/image/deloitte/financial-services-provider-250?$Responsive$&wid=1024&fmt=webp&fit=stretch,1&dpr=on"},
+  {"section":6,"region":"main","kind":"text","tag":"span","role":null,"text":"1","x":1320,"y":3403,"w":9,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"span","role":null,"text":"/","x":1333,"y":3403,"w":6,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":6,"region":"main","kind":"text","tag":"span","role":null,"text":"3","x":1343,"y":3403,"w":9,"h":22,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1},
+  {"section":6,"region":"main","kind":"control","tag":"a","role":"link","text":"Explore more client stories","x":1152,"y":3427,"w":231,"h":26,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/what-we-do/case-studies/client-stories-and-successes.html"},
+  {"section":7,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Careers","x":56,"y":3546,"w":1328,"h":24,"fontFamily":"Open Sans","fontSize":18,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"scroll":"sticky 0"},
+  {"section":8,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":56,"y":3662,"w":664,"h":498,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[768,576],"src":"https://media.deloitte.com/is/image/deloitte/careers-800x600?$Responsive$&fmt=webp&fit=stretch,1&wid=768&dpr=off"},
+  {"section":8,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Join us","x":776,"y":3792,"w":608,"h":54,"fontFamily":"Open Sans","fontSize":40,"lineHeight":54,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":8,"region":"main","kind":"text","tag":"p","role":null,"text":"Deciding the career for you is more than simply “landing the job.” It’s finding…","x":776,"y":3878,"w":608,"h":72,"fontFamily":"Open Sans","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"Explore careers","x":777,"y":3983,"w":199,"h":46,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/us/en/careers/job-search.html"},
+  {"section":8,"region":"main","kind":"control","tag":"a","role":"link","text":"10 reasons to join Deloitte","x":1156,"y":4225,"w":227,"h":26,"fontFamily":"Open Sans","fontSize":16,"lineHeight":"normal","fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/careers/deloitte-life/development/about-deloitte-careers-top-ten-reasons-to-join-deloitte.html"},
+  {"section":9,"region":"footer","kind":"text","tag":"h3","role":"h3","text":"Let's connect","x":56,"y":4412,"w":1328,"h":55,"fontFamily":"Open Sans","fontSize":40,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(245, 246, 246)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Deloitte","x":56,"y":4500,"w":155,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/about.html?icid=bn_about"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":56,"y":4552,"w":115,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/contact/contact-us.html?icid=bn_contact-us"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Submit RFP","x":56,"y":4604,"w":123,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/contact/rfp.html?icid=bn_rfp"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Newsroom","x":56,"y":4656,"w":118,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/about/recognition/news.html?icid=bn_news"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"View locations","x":56,"y":4708,"w":153,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":36,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/offices/us-locations.html?icid=bn_office-locator"},
+  {"section":9,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"What we do","x":291,"y":4499,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Case studies","x":291,"y":4551,"w":79,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/what-we-do/content/client-stories-and-successes.html?icid=bn_client-stories-and-successes"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Services","x":291,"y":4591,"w":51,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/what-we-do.html?icid=bn_what-we-do"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Industries","x":291,"y":4631,"w":62,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/industries.html?icid=bn_Industries"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alliances","x":291,"y":4671,"w":54,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/alliances/deloitte-alliances.html?icid=bn_deloitte-alliances"},
+  {"section":9,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"Our thinking","x":515,"y":4499,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Overview","x":515,"y":4551,"w":58,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/our-thinking.html?icid=bn_our-thinking"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Deloitte Insights","x":515,"y":4591,"w":101,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/insights.html?icid=bn_insights"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Dbriefs","x":515,"y":4631,"w":45,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/dbriefs-webcasts/upcoming-webcasts.html?icid=bn_upcoming-webcasts"},
+  {"section":9,"region":"footer","kind":"text","tag":"h4","role":"h4","text":"Careers","x":739,"y":4499,"w":144,"h":33,"fontFamily":"Open Sans","fontSize":24,"lineHeight":"normal","fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Careers home","x":739,"y":4551,"w":89,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/careers/careers.html?icid=bn_careers"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Job Search","x":739,"y":4591,"w":84,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"https://www.deloitte.com/us/en/careers/job-search.html"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alumni","x":739,"y":4631,"w":44,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":21,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1,"href":"/us/en/careers/alumni.html?icid=bn_alumni"},
+  {"section":9,"region":"footer","kind":"text","tag":"h5","role":"h5","text":"Follow us","x":1200,"y":4783,"w":184,"h":19,"fontFamily":"Open Sans","fontSize":14,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(208, 208, 206)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":56,"y":4926,"w":76,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/terms-of-use.html?icid=bn_terms-of-use"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":164,"y":4926,"w":42,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/privacy-index.html?icid=bn_privacy-index"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Data Privacy Framework","x":237,"y":4926,"w":141,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/data-privacy-framework.html?icid=bn_data-privacy-framework"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Notice","x":411,"y":4926,"w":95,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://cookienotice.deloitte.com/"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Cookie Settings","x":538,"y":4926,"w":89,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"javascript:void(0);"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal information for Job Seekers","x":56,"y":4960,"w":193,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/join-deloitte-legal-information-for-job-seekers.html?icid=bn_join-deloitte-legal-information-for-job-seekers"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Labor Condition Applications","x":281,"y":4960,"w":167,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/about/content/labor-condition-applications.html?icid=bn_labor-condition-applications"},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Do Not Sell or Share My Personal Information","x":56,"y":4994,"w":263,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"600","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"/us/en/legal/privacy/do-not-sell-my-personal-information.html?icid=bn_do-not-sell-my-personal-information"},
+  {"section":9,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026. See Terms of Use for more information.","x":56,"y":5028,"w":664,"h":18,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"Terms of Use","x":126,"y":5028,"w":73,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/legal/legal.html"},
+  {"section":9,"region":"footer","kind":"text","tag":"p","role":null,"text":"Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK privat…","x":56,"y":5058,"w":664,"h":126,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":7},
+  {"section":9,"region":"footer","kind":"control","tag":"a","role":"link","text":"www.deloitte.com/about","x":490,"y":5148,"w":138,"h":17,"fontFamily":"Open Sans","fontSize":12,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 124, 176)","lines":1,"href":"/us/en/about/governance/network-brand-alliances/about-the-network.html"}
+ ]
+}

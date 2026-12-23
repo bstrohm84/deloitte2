@@ -1,0 +1,45 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ev-body",
+  "title": "Ev body",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "aside",
+      "class": "aside",
+      "description": "copy column beside a grey CTA card (last row = card)"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "intro",
+      "selector": ".ev-body-intro",
+      "description": "grey lede"
+    },
+    {
+      "part": "share",
+      "selector": ".ev-body-share",
+      "description": "generated share bar"
+    },
+    {
+      "part": "text",
+      "selector": ".ev-body-text",
+      "description": "event copy"
+    }
+  ],
+  "properties": [
+    {
+      "name": "intro",
+      "type": "richtext",
+      "part": "intro"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "required": true,
+      "part": "text"
+    }
+  ]
+}

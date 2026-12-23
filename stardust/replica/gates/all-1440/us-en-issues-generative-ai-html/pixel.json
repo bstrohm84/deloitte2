@@ -1,0 +1,216 @@
+{
+  "a": "stardust/replica/gates/all-1440/us-en-issues-generative-ai-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/us-en-issues-generative-ai-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5625,
+    "mode": "overlap"
+  },
+  "heightDelta": 330,
+  "differingPixels": 2190184,
+  "pct": 27.04,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/us-en-issues-generative-ai-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 13.96,
+  "textBoxes": 139,
+  "textPixels": 808671,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 22.6
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 3.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 12.9
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 17.8
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 14.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 12
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 50.6
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 30.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 4.5
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 56.6
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 54.6
+    },
+    {
+      "y0": 5500,
+      "y1": 5625,
+      "pct": 96.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 11.53,
+    "differingPixels": 992124,
+    "compared": {
+      "width": 1440,
+      "height": 5977,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1132,
+        "shift": -60,
+        "cumulative": -60
+      },
+      {
+        "y": 2574,
+        "shift": -11,
+        "cumulative": -71
+      },
+      {
+        "y": 2746,
+        "shift": -16,
+        "cumulative": -87
+      },
+      {
+        "y": 3098,
+        "shift": -109,
+        "cumulative": -196
+      },
+      {
+        "y": 4575,
+        "shift": -155,
+        "cumulative": -351
+      },
+      {
+        "y": 5659,
+        "shift": -1,
+        "cumulative": -352
+      },
+      {
+        "y": 5955,
+        "shift": 22,
+        "cumulative": -330
+      }
+    ],
+    "maxOffset": 352,
+    "totalShift": 374,
+    "insertedRows": 22,
+    "deletedRows": 352,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 22.6,
+        "unaligned": 22.6
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 13.6,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.1,
+        "unaligned": 17.8
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 11.2,
+        "unaligned": 14.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 6.5,
+        "unaligned": 12
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 25.7,
+        "unaligned": 50.6
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 6.8,
+        "unaligned": 30.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 7.1,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 31.9,
+        "unaligned": 56.6
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.2,
+        "unaligned": 54.6
+      },
+      {
+        "y0": 5500,
+        "y1": 5955,
+        "pct": 5.2,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/us-en-issues-generative-ai-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 60,
+    "totalShift": 374,
+    "pass": false
+  },
+  "reason": "pixel aligned 11.53% (unaligned 27.04%) > 10%"
+}

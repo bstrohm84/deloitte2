@@ -1,0 +1,173 @@
+/* landing-cards — live promo-container services cards (alliances), mobile first */
+.landing-cards .landing-cards-inner {
+  box-sizing: border-box;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--gutter) 40px;
+  color: var(--c-black);
+}
+
+.landing-cards .landing-cards-head {
+  max-width: 1216px;
+  margin: 0 auto 32px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.landing-cards .landing-cards-title {
+  margin-bottom: 16px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.landing-cards .landing-cards-head > :last-child {
+  margin-bottom: 0;
+}
+
+.landing-cards .landing-cards-intro {
+  max-width: 644px;
+  margin: 0 auto 16px;
+  font-size: 18px;
+  line-height: 26px;
+}
+
+.landing-cards .landing-cards-head :is(h2, h3, h4, h5, h6, p) {
+  color: inherit;
+  font: inherit;
+}
+
+.landing-cards .landing-cards-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.landing-cards .landing-card {
+  position: relative;
+  box-sizing: border-box;
+  border-radius: 8px;
+  background: var(--c-white);
+  box-shadow: 0 3px 6px rgb(0 0 0 / 16%);
+}
+
+.landing-cards .landing-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-left: 8px solid #86bc25;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  transition: border 0.25s ease-in-out;
+}
+
+.landing-cards .landing-card:hover::before {
+  border-left-width: 20px;
+}
+
+.landing-cards .landing-card-green::before { border-left-color: #26890d; }
+.landing-cards .landing-card-navy::before { border-left-color: #012169; }
+.landing-cards .landing-card-blue::before { border-left-color: #1076a8; }
+.landing-cards .landing-card-teal3::before { border-left-color: #6fc2b4; }
+.landing-cards .landing-card-teal5::before { border-left-color: #0097a9; }
+.landing-cards .landing-card-yellow-green::before { border-left-color: #c4d600; }
+
+.landing-cards .landing-card-link {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 24px;
+  color: inherit;
+}
+
+.landing-cards .landing-card-title {
+  margin-bottom: 16px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.landing-cards .landing-card-title :is(h2, h3, h4, h5, h6, p) {
+  color: inherit;
+  font: inherit;
+}
+
+.landing-cards .landing-card-desc {
+  flex: 1 1 auto;
+  margin-bottom: 16px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.landing-cards .landing-card-more {
+  color: #0076a8;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.landing-cards .landing-card-more p::after {
+  content: '\e899';
+  margin-left: 2px;
+  font-family: var(--font-icon);
+  line-height: 1;
+}
+
+/* wide: two roomy cards per row (live services card: 24px title, 7-line description) */
+.landing-cards.wide .landing-card-link {
+  padding: 40px 32px 40px 48px;
+}
+
+.landing-cards.wide .landing-card-title {
+  margin-bottom: 4px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 28.8px;
+}
+
+.landing-cards.wide .landing-card-desc {
+  min-height: 168px;
+  margin: 16px 0 32px;
+}
+
+.landing-cards.wide .landing-card-more {
+  color: var(--c-link);
+}
+
+@media (width >= 768px) {
+  .landing-cards .landing-cards-inner {
+    padding: 0 var(--gutter) 80px;
+  }
+
+  .landing-cards.wide .landing-cards-inner {
+    padding-top: 63px;
+  }
+
+  .landing-cards .landing-cards-head {
+    margin-bottom: 64px;
+  }
+
+  .landing-cards.wide .landing-cards-head {
+    margin-bottom: 8px;
+  }
+
+  .landing-cards .landing-cards-title {
+    font-size: 40px;
+  }
+
+  .landing-cards .landing-cards-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1024px) {
+  .landing-cards:not(.wide) .landing-cards-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .landing-cards .landing-card {
+    min-height: 286px;
+  }
+}

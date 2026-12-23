@@ -1,0 +1,193 @@
+{
+  "a": "stardust/first-page/gates/prototypes-1440/us-en/origin.png",
+  "b": "stardust/first-page/gates/prototypes-1440/us-en/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 5241,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 33015,
+  "pct": 0.53,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/first-page/gates/prototypes-1440/us-en/diff.png",
+  "masks": [
+    {
+      "yA": 948,
+      "h": 900,
+      "yB": 948
+    },
+    {
+      "yA": 1672,
+      "h": 196,
+      "yB": 1672
+    }
+  ],
+  "maskedRows": 920,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.5
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5241,
+      "pct": 2.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.38,
+    "differingPixels": 23480,
+    "compared": {
+      "width": 1440,
+      "height": 4322,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 4924,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.7,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5242,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/first-page/gates/prototypes-1440/us-en/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "captureState: hero loop video frame (authored-volatile; restoreAtDelivery autoplay muted loop) — the same --mask 948:900 the archetype gate rounds used; self-varying rows of the frozen reference (noise floor 0.15%)",
+  "capturesDropped": {
+    "masks": [
+      "948:900"
+    ],
+    "edsUrl": "http://localhost:8791/us-en-proposed.html"
+  }
+}

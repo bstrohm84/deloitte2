@@ -1,0 +1,131 @@
+/* ins-intro — values lifted from the gated insights prototype (live DI clientlibs) */
+.ins-intro {
+  box-sizing: border-box;
+}
+
+.ins-intro *,
+.ins-intro *::before,
+.ins-intro *::after {
+  box-sizing: border-box;
+}
+
+.ins-intro .ins-intro-inner {
+  max-width: var(--di-max, 1180px);
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+.ins-intro .ins-intro-col {
+  width: 100%;
+  padding: 40px 16px 0;
+}
+
+.ins-intro .ins-intro-eyebrow {
+  height: 20px;
+  margin-bottom: 8px;
+}
+
+.ins-intro .ins-intro-title {
+  margin: 0 0 8px;
+}
+
+.ins-intro .ins-intro-title :is(h1, h2, h3, p) {
+  margin: 0;
+  color: var(--di-ink, #1f1f1f);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+}
+
+.ins-intro .ins-intro-subtitle :is(h2, h3, h4, p) {
+  margin: 0;
+  color: var(--di-grey, #707070);
+  font-family: var(--di-cond, 'Adelle Sans Condensed', calibri, sans-serif);
+  font-size: 22px;
+  font-weight: 350;
+  line-height: 24px;
+}
+
+.ins-intro .ins-intro-divider {
+  padding: 32px 16px 0;
+}
+
+.ins-intro .ins-intro-rule {
+  border: 1px solid var(--di-grey, #707070);
+}
+
+@media (width >= 769px) {
+  .ins-intro .ins-intro-inner {
+    padding-bottom: 16px;
+  }
+
+  .ins-intro .ins-intro-col {
+    width: calc(100% * 8 / 12);
+    padding-top: 48px;
+  }
+
+  .ins-intro .ins-intro-title :is(h1, h2, h3, p) {
+    font-size: 42px;
+    line-height: 44px;
+  }
+
+  .ins-intro .ins-intro-subtitle :is(h2, h3, h4, p) {
+    line-height: 26px;
+  }
+
+  .ins-intro .ins-intro-divider {
+    padding-top: 48px;
+  }
+}
+
+/* variant global: the global Deloitte Insights homepage intro (no eyebrow, lighter subtitle) */
+.ins-intro.global .ins-intro-inner {
+  padding-bottom: 16px;
+}
+
+.ins-intro.global .ins-intro-col {
+  padding-top: 32px;
+}
+
+.ins-intro.global .ins-intro-eyebrow {
+  display: none;
+}
+
+.ins-intro.global .ins-intro-title {
+  margin-bottom: 12px;
+}
+
+.ins-intro.global .ins-intro-subtitle :is(h2, h3, h4, p) {
+  font-size: 19.68px;
+  font-weight: 300;
+  line-height: 23.616px;
+}
+
+.ins-intro.global .ins-intro-divider {
+  padding-top: 32px;
+}
+
+@media (width >= 769px) {
+  .ins-intro.global .ins-intro-inner {
+    padding-bottom: 20px;
+  }
+
+  .ins-intro.global .ins-intro-col {
+    padding-top: 40px;
+  }
+
+  .ins-intro.global .ins-intro-title :is(h1, h2, h3, p) {
+    line-height: 48px;
+  }
+
+  .ins-intro.global .ins-intro-subtitle :is(h2, h3, h4, p) {
+    font-size: 21.6px;
+    line-height: 25.92px;
+  }
+
+  .ins-intro.global .ins-intro-divider {
+    padding-top: 52px;
+  }
+}

@@ -1,0 +1,137 @@
+/* legal title band (live dcom-theme2-14 > content-width-900--with-padding layout--rtl):
+   grey full-width band, light white title, optional "last updated" line, outlined pill CTA
+   stacked on mobile, 5/2/5 of the 900 column from 768px */
+.hero-title-container .hero-title-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-title {
+  margin: 0 0 40px;
+  background: var(--c-grey-2);
+  color: var(--c-white);
+}
+
+.hero-title .hero-title-content {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 48px 24px 16px;
+}
+
+.hero-title .hero-title-content h1 {
+  width: fit-content;
+  margin: 0 0 8px;
+  color: var(--c-white);
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.hero-title .hero-title-content p.hero-title-updated {
+  margin: 0 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+/* outlined rounded pill (cmp-btn__outlined dcom-theme4-5 cmp-btn__rounded__sm) */
+.hero-title .hero-title-content p.hero-title-cta {
+  padding: 8px 24px;
+  border: 1px solid var(--c-blue);
+  border-radius: var(--radius-xl);
+  background: var(--c-white);
+  color: var(--c-blue);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+}
+
+.hero-title .hero-title-content p.hero-title-cta:has(a) {
+  padding: 0;
+}
+
+.hero-title .hero-title-content p.hero-title-cta a:any-link {
+  display: block;
+  padding: 8px 24px;
+  border-radius: var(--radius-xl);
+  color: var(--c-blue);
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.hero-title .hero-title-content p.hero-title-cta a:focus-visible {
+  outline: 2px solid var(--c-white);
+  outline-offset: 2px;
+}
+
+/* hover (cmp-btn__outlined dcom-theme4-5): the pill fills blue and the label turns white,
+   instantly (no transition); the link keeps full opacity */
+@media (hover: hover) {
+  .hero-title .hero-title-content p.hero-title-cta:has(a):hover {
+    background: var(--c-blue);
+    color: var(--c-white);
+  }
+
+  .hero-title .hero-title-content p.hero-title-cta:has(a):hover a:any-link {
+    color: var(--c-white);
+  }
+}
+
+@media (width >= 768px) {
+  .hero-title .hero-title-content {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 2fr) minmax(0, 5fr);
+    align-items: start;
+    align-content: start;
+    padding: 72px max(56px, calc((100% - 900px) / 2)) 64px;
+  }
+
+  .hero-title .hero-title-content h1 {
+    grid-column: 1;
+    font-size: 40px;
+  }
+
+  .hero-title .hero-title-content p.hero-title-updated {
+    grid-column: 1;
+  }
+
+  .hero-title .hero-title-content p.hero-title-cta {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    margin-top: 32px;
+    padding: 8px 40px;
+  }
+
+  .hero-title .hero-title-content p.hero-title-cta:has(a) {
+    padding: 0;
+  }
+
+  .hero-title .hero-title-content p.hero-title-cta a:any-link {
+    padding: 8px 40px;
+  }
+}
+
+/* light: contact title band (live dcom-theme2-11 > content-width-1400--with-padding):
+   light grey full-width band, black light-weight title at the start of the 1400 content
+   column (the 1512 page column less its gutter), no CTA. Desktop band 215px tall
+   (80px above and below a 40px title), measured from the source page screenshot. */
+.hero-title.light {
+  background: var(--c-grey-bg);
+  color: var(--c-black);
+}
+
+.hero-title.light .hero-title-content {
+  padding: 48px var(--gutter);
+}
+
+.hero-title.light .hero-title-content h1 {
+  margin: 0;
+  color: var(--c-black);
+}
+
+@media (width >= 768px) {
+  .hero-title.light .hero-title-content {
+    padding: 80px max(var(--gutter), calc((100% - var(--content-max)) / 2 + var(--gutter)));
+  }
+}

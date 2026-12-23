@@ -1,0 +1,16 @@
+{
+  "variantName": "svc-hero",
+  "baseBlock": "hero",
+  "canonicalModel": "hero",
+  "visualCharacteristics": "Listing page hero: image band with a dark left-to-right gradient, page title and lede on the left half; stacked under the image on narrow screens.",
+  "contentPattern": "Rows: 1. wide image (desktop) 2. narrow image (mobile, optional) 3. h1 and lede paragraphs.",
+  "options": [
+    {
+      "class": "padded",
+      "label": "Padded (extra space around text)"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Services, events and other listing pages",
+  "reuseGuidance": "Reuse svc-hero for the same pattern on new pages; its design contract is design/components/svc-hero.json."
+}

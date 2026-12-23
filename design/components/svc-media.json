@@ -1,0 +1,41 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "svc-media",
+  "title": "Media rows",
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "panel",
+      "class": "panel"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".svc-media-head",
+      "description": "centred title + intro"
+    },
+    {
+      "part": "item",
+      "selector": ".svc-media-item",
+      "description": "image beside text (stacked on mobile)"
+    },
+    {
+      "part": "image",
+      "selector": ".svc-media-image",
+      "description": "picture (linked in the list layout)"
+    },
+    {
+      "part": "text",
+      "selector": ".svc-media-text",
+      "description": "title, body"
+    },
+    {
+      "part": "actions",
+      "selector": ".svc-media-actions",
+      "description": "outlined pill button (panel)"
+    }
+  ]
+}

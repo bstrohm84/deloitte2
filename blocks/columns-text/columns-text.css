@@ -1,0 +1,923 @@
+/* columns-text: text-led columns. Values measured from the captured source looks
+ * (default = CTA row, alt = leader profiles, alt-2 = logo + two text columns,
+ * image = text + card track, shadow = white cards; shadow is from the catalog image only). */
+/* stylelint-disable no-descending-specificity -- per-look overrides intentionally follow the shared rules */
+
+/* ---------- base (mobile first) ---------- */
+.columns-text {
+  box-sizing: border-box;
+  margin-inline: max(calc(var(--gutter) + 14px), calc((100% - var(--content-max)) / 2 + var(--gutter) + 14px));
+  color: var(--c-black);
+}
+
+.columns-text .columns-text-row,
+.columns-text .columns-text-col {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.columns-text .columns-text-row {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.columns-text .columns-text-row + .columns-text-row {
+  margin-top: 32px;
+}
+
+.columns-text .columns-text-col > :first-child,
+.columns-text .columns-text-col > .prosemirror-editor:first-child :is(h1, h2, h3, h4, h5, h6, p, ul, ol) {
+  margin-top: 0;
+}
+
+.columns-text .columns-text-col > :last-child,
+.columns-text .columns-text-col > .prosemirror-editor:last-child :is(h1, h2, h3, h4, h5, h6, p, ul, ol) {
+  margin-bottom: 0;
+}
+
+.columns-text .columns-text-col img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.columns-text p {
+  margin: 0 0 18px;
+  font-size: 18px;
+  line-height: 27px;
+}
+
+.columns-text h3 {
+  margin: 0 0 32px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.columns-text a:any-link {
+  color: var(--c-link);
+}
+
+.columns-text a:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+  outline-offset: 0;
+}
+
+/* EDS turns <p><strong><a></strong></p> into a.button: the source shows bold text links */
+main .columns-text a.button:any-link {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--c-link);
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+  text-align: start;
+}
+
+.columns-text.columns-text-1-cols .columns-text-row {
+  flex-flow: row wrap;
+  align-items: center;
+}
+
+.columns-text .columns-text-list ul,
+.columns-text .columns-text-list ol {
+  list-style: none;
+  padding: 0;
+}
+
+/* ---------- default look: CTA row (filled button + arrow link) ---------- */
+
+/* CTA cell (JS: only link paragraphs): links sit in a row */
+.columns-text .columns-text-cta {
+  display: flex;
+  flex-flow: column wrap;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.columns-text .columns-text-cta p {
+  display: inline-flex;
+  margin: 0;
+  border: 1px solid transparent;
+}
+
+.columns-text .columns-text-cta p a:any-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 0 4px;
+  color: var(--c-link);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: normal;
+  text-align: center;
+}
+
+.columns-text .columns-text-cta p a:any-link::after {
+  content: '\e899';
+  font-family: var(--font-icon);
+  font-size: 1.3em;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* hover underline that grows in (source cmp-btn__link: ::before width/opacity 0.3s ease) */
+.columns-text .columns-text-cta p a:any-link::before,
+.columns-text.alt h4 a:any-link::before {
+  content: '';
+  position: absolute;
+  bottom: 1px;
+  left: 0;
+  width: 0;
+  border-bottom: 1px solid currentcolor;
+  opacity: 0;
+  transition: width 0.3s ease, opacity 0.3s ease;
+}
+
+.columns-text .columns-text-cta p a:any-link:hover::before,
+.columns-text.alt h4 a:any-link:hover::before {
+  width: 100%;
+  opacity: 1;
+}
+
+/* first link of the row is the filled pill button */
+.columns-text .columns-text-cta > p:first-child a:any-link,
+.columns-text .columns-text-cta > .prosemirror-editor:first-child p a:any-link {
+  display: inline-block;
+  padding: 8px 24px;
+  border-radius: 100px;
+  background: var(--c-blue);
+  color: var(--c-white);
+  line-height: 24px;
+}
+
+.columns-text .columns-text-cta > p:first-child a:any-link::before,
+.columns-text .columns-text-cta > .prosemirror-editor:first-child p a:any-link::before,
+.columns-text .columns-text-cta > p:first-child a:any-link::after,
+.columns-text .columns-text-cta > .prosemirror-editor:first-child p a:any-link::after {
+  content: none;
+}
+
+.columns-text .columns-text-cta > p:first-child a:focus-visible,
+.columns-text .columns-text-cta > .prosemirror-editor:first-child p a:focus-visible {
+  outline-color: var(--c-grey-1);
+}
+
+/* ---------- alt: leader profiles (circle portrait, name link, title) ---------- */
+.columns-text.alt {
+  margin: 0 0 40px;
+}
+
+.columns-text.alt .columns-text-row {
+  gap: 0;
+}
+
+.columns-text.alt .columns-text-col {
+  padding: 40px 0 80px;
+  text-align: center;
+}
+
+.columns-text.alt .columns-text-image {
+  width: 240px;
+  height: 240px;
+  margin: 0 auto 72px;
+
+  /* circle crop on the wrapper (source: square img inside a round, clipped frame) */
+  overflow: hidden;
+  border-radius: var(--radius-full);
+}
+
+.columns-text.alt .columns-text-image img {
+  width: 100%;
+  height: 100%;
+}
+
+.columns-text.alt h4 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 25px;
+}
+
+.columns-text.alt h4 a:any-link {
+  position: relative;
+  color: var(--c-link);
+  font-weight: 600;
+}
+
+.columns-text.alt p:not(.columns-text-image) {
+  width: fit-content;
+  margin: 0 auto 8px;
+  font-size: 14px;
+  line-height: normal;
+}
+
+/* ---------- alt-2: logo + two text columns ---------- */
+.columns-text.alt-2 {
+  margin: 0;
+}
+
+.columns-text.alt-2 .columns-text-row {
+  gap: 0;
+  padding: 0 28px 0 30px;
+}
+
+.columns-text.alt-2 .columns-text-col:has(picture):not(:has(p)) {
+  padding-right: 10px;
+}
+
+.columns-text.alt-2 .columns-text-col img {
+  width: 100%;
+}
+
+.columns-text.alt-2 .columns-text-col:has(p) + .columns-text-col {
+  margin-top: 77px;
+}
+
+/* ---------- image: text column + card track (source card-reveal) ---------- */
+.columns-text.image {
+  margin: 0 0 40px;
+  overflow: clip;
+}
+
+.columns-text.image .columns-text-row {
+  gap: 92px;
+  padding: 40px 0;
+}
+
+.columns-text.image .columns-text-row > .columns-text-col {
+  padding: 0 40px 0 32px;
+  text-align: center;
+}
+
+.columns-text.image .columns-text-row > .columns-text-col :is(h2, h3) {
+  width: fit-content;
+  margin-inline: auto;
+}
+
+.columns-text.image .columns-text-row > .columns-text-col h2 {
+  margin-bottom: 32px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.columns-text.image .columns-text-track {
+  display: flex;
+  gap: 8px;
+  padding: 0 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 24px;
+  scrollbar-width: none;
+}
+
+.columns-text.image .columns-text-card {
+  position: relative;
+  flex: 0 0 320px;
+  scroll-snap-align: start;
+}
+
+.columns-text.image .columns-text-card .columns-text-image {
+  margin: 0;
+}
+
+.columns-text.image .columns-text-card img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+}
+
+.columns-text.image .columns-text-card h2 {
+  margin: 16px 0 8px;
+  font-size: 24px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.columns-text.image .columns-text-card h2 a:any-link {
+  color: var(--c-black);
+}
+
+/* whole card is the link target, as on the source */
+.columns-text.image .columns-text-card h2 a:any-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.columns-text.image .columns-text-card p:not(.columns-text-image) {
+  margin: 0;
+  font-size: 16px;
+  line-height: normal;
+}
+
+/* scroll-in reveal (JS adds .columns-text-reveal only with IntersectionObserver + motion allowed) */
+.columns-text.image .columns-text-track.columns-text-reveal {
+  opacity: 0;
+  transition: opacity 0.2s linear, transform 0.2s linear;
+}
+
+.columns-text.image .columns-text-track.columns-text-reveal.is-revealed {
+  opacity: 1;
+}
+
+/* ---------- shadow: white cards on a grey ground (catalog image only, unverified) ---------- */
+.columns-text.shadow .columns-text-row {
+  gap: 16px;
+}
+
+.columns-text.shadow .columns-text-col {
+  padding: 16px;
+  border-radius: var(--radius-s);
+  background: var(--c-white);
+  box-shadow: var(--shadow-m);
+}
+
+.columns-text.shadow :is(h2, h3, h4) {
+  margin: 8px 0 16px;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 28px;
+}
+
+.columns-text.shadow p {
+  margin: 0 0 16px;
+  color: var(--c-grey-2);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.columns-text.shadow .columns-text-col img {
+  width: 100%;
+  border-radius: var(--radius-s);
+}
+
+@media (width >= 900px) {
+  .columns-text p {
+    margin-bottom: 20px;
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .columns-text h3 {
+    font-size: 20px;
+  }
+
+  .columns-text .columns-text-row {
+    flex-direction: row;
+    gap: 32px;
+  }
+
+  .columns-text .columns-text-col {
+    flex: 1 1 0;
+  }
+
+  .columns-text .columns-text-cta {
+    flex-direction: row;
+    gap: 32px;
+  }
+
+  .columns-text .columns-text-cta > p:first-child a:any-link,
+  .columns-text .columns-text-cta > .prosemirror-editor:first-child p a:any-link {
+    padding: 8px 40px;
+  }
+
+  /* alt */
+  .columns-text.alt {
+    margin: 0 0 80px;
+  }
+
+  .columns-text.alt .columns-text-row {
+    gap: 0;
+    padding: 0 34px;
+  }
+
+  .columns-text.alt .columns-text-col {
+    padding: 46px 0 120px;
+  }
+
+  .columns-text.alt .columns-text-image {
+    width: 274px;
+    height: 274px;
+    margin-bottom: 77px;
+  }
+
+  /* alt-2: 209 / 437 / 545 px tracks at 1440 (gaps 40 and 155) */
+  .columns-text.alt-2 .columns-text-row {
+    padding: 0 34px 50px 20px;
+    display: grid;
+    grid-template-columns: 209fr 437fr 75fr 545fr;
+    gap: 40px;
+  }
+
+  .columns-text.alt-2 .columns-text-col:has(picture):not(:has(p)) {
+    padding-right: 0;
+  }
+
+  .columns-text.alt-2 .columns-text-col:has(p) + .columns-text-col {
+    grid-column: 4;
+    margin-top: 0;
+  }
+
+  /* image: text 52 + 628px; the card slider rests at 1143px and slides -277.44px in on reveal
+   * (source card-reveal at 1440, scaled with vw below that) */
+  .columns-text.image {
+    margin: 0 0 80px;
+  }
+
+  .columns-text.image .columns-text-row {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: min(463px, 32.15vw);
+    padding: 150px 0;
+  }
+
+  .columns-text.image .columns-text-row > .columns-text-col {
+    flex: 0 0 min(680px, 47.22vw);
+    padding: 71px 0 0 min(52px, 3.61vw);
+    text-align: start;
+  }
+
+  .columns-text.image .columns-text-row > .columns-text-col :is(h2, h3) {
+    margin-inline: 0;
+  }
+
+  .columns-text.image .columns-text-row > .columns-text-col h2 {
+    margin-bottom: 48px;
+    font-size: 40px;
+  }
+
+  .columns-text.image .columns-text-track {
+    --ct-shift: translateX(max(-277.44px, -19.27vw));
+
+    flex: 0 0 auto;
+    gap: 16px;
+    padding: 0;
+    overflow: visible;
+    transform: var(--ct-shift);
+  }
+
+  .columns-text.image .columns-text-track.columns-text-reveal:not(.is-revealed) {
+    transform: none;
+  }
+
+  .columns-text.image .columns-text-card {
+    flex-basis: 400px;
+  }
+
+  .columns-text.image .columns-text-card img {
+    height: 600px;
+  }
+
+  /* shadow */
+  .columns-text.shadow .columns-text-row {
+    gap: 16px;
+  }
+}
+
+/* ==========================================================================
+ * Deloitte Insights looks (body.insights tokens), measured from the captured
+ * global Insights home at 1440 (desktop) / 375 (mobile):
+ * topic-links = research-center grid, grey = Videos/Newsletters/Dbriefs band,
+ * image-panel = Top 10 quarter + featured articles (global cell also holds image + title).
+ * Source states have no transitions: hover = green text + underline, focus = navy ring.
+ * ========================================================================== */
+.columns-text:is(.topic-links, .grey, .image-panel) {
+  color: var(--c-black);
+  font-family: var(--di-cond);
+}
+
+.columns-text:is(.topic-links, .grey, .image-panel) :is(h3, h4, p) {
+  color: var(--di-ink);
+}
+
+.columns-text:is(.topic-links, .grey, .image-panel) a:any-link {
+  color: inherit;
+}
+
+.columns-text:is(.topic-links, .grey, .image-panel) a:any-link:hover {
+  color: #26890d;
+  text-decoration: underline;
+}
+
+.columns-text:is(.topic-links, .grey, .image-panel) a:focus-visible {
+  outline: 1px solid var(--c-white);
+  outline-offset: 0;
+  box-shadow: 0 0 0 3px #012169;
+}
+
+.columns-text:is(.topic-links, .grey) li a:any-link {
+  display: inline-block;
+  padding: 0 2px;
+  color: var(--c-black);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24.75px;
+}
+
+.columns-text:is(.topic-links, .grey) li a:any-link:hover {
+  color: #26890d;
+}
+
+/* ---------- topic-links: 4-up research-center columns ---------- */
+.columns-text.topic-links {
+  max-width: var(--di-max);
+  margin-inline: auto;
+  padding: 0 16px;
+}
+
+.columns-text.topic-links .columns-text-row {
+  gap: 40px;
+}
+
+.columns-text.topic-links .columns-text-row + .columns-text-row {
+  margin-top: 40px;
+}
+
+/* featured article title + meta line ("Article • 3-min read") */
+.columns-text.topic-links h3 {
+  margin: 12px 0 5.6px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 21.6px;
+}
+
+/* column heading (research center / collection) with the grey rule below it */
+.columns-text.topic-links .columns-text-col > h3:first-child,
+.columns-text.topic-links .columns-text-col > .prosemirror-editor:first-child h3 {
+  margin: 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--di-line);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+  letter-spacing: 0.5px;
+}
+
+/* content-type line: 14px Adelle Sans on a 19.2px line (source cmp-di-promo__content__type) */
+.columns-text.topic-links p {
+  margin: 0;
+  color: var(--di-grey);
+  font-family: var(--di-sans);
+  font-size: 14px;
+  line-height: 19.2px;
+  text-transform: uppercase;
+}
+
+/* "Explore by topic / sector / chapter" label */
+.columns-text.topic-links .columns-text-col h4 {
+  margin: 25px 0 0;
+  padding: 12px 0 20px;
+  border-top: 1px solid var(--di-line);
+  font-family: var(--di-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+/* ---------- grey: Videos / Newsletters / Dbriefs band ---------- */
+.columns-text.grey {
+  margin-inline: 0;
+  padding: 40px 16px 48px;
+  background-color: #f8f8f8;
+}
+
+.columns-text.grey .columns-text-row {
+  gap: 40px;
+}
+
+.columns-text.grey h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 26px;
+  letter-spacing: 0.5px;
+}
+
+.columns-text.grey h4 {
+  margin: 0 0 30px;
+  font-size: 16.2px;
+  font-weight: 400;
+  line-height: 22px;
+}
+
+.columns-text.grey p {
+  margin: 0 0 24px;
+  font-family: var(--di-serif);
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.columns-text.grey strong {
+  font-weight: 700;
+}
+
+/* the item after heading, subtitle and intro opens the lower part with a 2px grey rule */
+.columns-text.grey .columns-text-col > :nth-child(4) {
+  margin-top: 27px;
+  padding-top: 14px;
+  background: linear-gradient(var(--di-line), var(--di-line)) 0 0 / 96% 2px no-repeat;
+}
+
+/* ---------- image-panel: Top 10 quarter text + featured articles ---------- */
+.columns-text.image-panel {
+  margin-inline: 0;
+  padding: 0 16px;
+}
+
+/* global page: the block carries the whole light-blue band (image, title, both columns) */
+.columns-text.image-panel:has(picture) {
+  padding: 32px 16px;
+  background-color: #e6ffff;
+}
+
+.columns-text.image-panel .columns-text-row {
+  gap: 32px;
+}
+
+.columns-text.image-panel:has(picture) .columns-text-row {
+  gap: 24px;
+}
+
+.columns-text.image-panel .columns-text-col img {
+  width: 100%;
+}
+
+/* "Quarter 4, 2026" and "Featured Articles" labels */
+.columns-text.image-panel h4,
+.columns-text.image-panel h3:not(:has(a)) {
+  margin: 0;
+  padding: 12px 0 20px;
+  border-top: 1px solid var(--di-line);
+  font-family: var(--di-sans);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 16px;
+  text-transform: uppercase;
+}
+
+/* featured article titles (padding, not margin, keeps the column rule unbroken) */
+.columns-text.image-panel h3:has(a) {
+  margin: 0;
+  padding-bottom: 5.6px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 21.6px;
+}
+
+/* quarter text */
+.columns-text.image-panel p {
+  margin: 0 0 18px;
+  font-family: var(--di-serif);
+  font-size: 18px;
+  line-height: 21.6px;
+}
+
+/* article meta lines: US featured column, and items after the quarter text in the global cell */
+.columns-text.image-panel:not(:has(picture)) .columns-text-col:not(:has(h4)) p,
+.columns-text.image-panel .columns-text-col:has(h4):has(h3) > p:nth-child(n+5),
+.columns-text.image-panel .columns-text-col:has(h4):has(h3) > .prosemirror-editor:nth-child(n+5) p {
+  margin: 0;
+  padding-bottom: 19px;
+  color: var(--di-grey);
+  font-family: var(--di-sans);
+  font-size: 14px;
+  line-height: 19.2px;
+  text-transform: uppercase;
+}
+
+/* global cell: "Top 10 Insights" title link and its subtitle */
+.columns-text.image-panel .columns-text-col > h3:first-child:has(a),
+.columns-text.image-panel .columns-text-col > .prosemirror-editor:first-child h3:has(a) {
+  margin: 0;
+  padding: 0;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 26px;
+  letter-spacing: 0.5px;
+}
+
+.columns-text.image-panel .columns-text-col > h3:first-child a:any-link,
+.columns-text.image-panel .columns-text-col > .prosemirror-editor:first-child h3 a:any-link {
+  display: inline-block;
+}
+
+.columns-text.image-panel .columns-text-col:has(h3) > h4:nth-child(2),
+.columns-text.image-panel .columns-text-col:has(h3) > .prosemirror-editor:nth-child(2) h4 {
+  margin: 0 0 28px;
+  padding: 0;
+  border: 0;
+  font-family: var(--di-cond);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 22px;
+  text-transform: none;
+}
+
+@media (width >= 900px) {
+  /* topic-links: 1180 grid, 279/295/295/279 tracks (24px inner padding, 1px #707070 rules) */
+  .columns-text.topic-links .columns-text-row {
+    display: grid;
+    grid-template-columns: 279fr 295fr 295fr 279fr;
+    gap: 0;
+  }
+
+  .columns-text.topic-links .columns-text-row + .columns-text-row {
+    margin-top: 0;
+  }
+
+  /* a second row of full columns (US) sits below a 2px rule */
+  .columns-text.topic-links .columns-text-row + .columns-text-row:has(h3) {
+    margin-top: 28px;
+    padding-top: 12px;
+    border-top: 2px solid var(--di-grey);
+  }
+
+  .columns-text.topic-links .columns-text-col {
+    padding: 0 24px;
+  }
+
+  .columns-text.topic-links .columns-text-col:first-child {
+    padding-left: 0;
+  }
+
+  .columns-text.topic-links .columns-text-col:last-child {
+    padding-right: 0;
+  }
+
+  .columns-text.topic-links .columns-text-col:not(:last-child) {
+    border-right: 1px solid var(--di-grey);
+  }
+
+  /* featured-only columns (global row 1): room above the chapter row, rules run on */
+  .columns-text.topic-links .columns-text-col:not(:has(ul)) {
+    padding-bottom: 55px;
+  }
+
+  .columns-text.topic-links h3 {
+    min-height: 43.2px;
+  }
+
+  .columns-text.topic-links .columns-text-col > h3:first-child,
+  .columns-text.topic-links .columns-text-col > .prosemirror-editor:first-child h3 {
+    min-height: 52px;
+    padding-bottom: 31px;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 26px;
+  }
+
+  /* grey: full-bleed band, 1180 content in thirds; heading/subtitle/intro rows aligned (subgrid) */
+  .columns-text.grey {
+    padding: 40px max(16px, calc((100% - var(--di-max)) / 2)) 48px max(0px, calc((100% - var(--di-max)) / 2));
+  }
+
+  .columns-text.grey .columns-text-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+
+  .columns-text.grey .columns-text-col {
+    display: grid;
+    grid-row: span 8;
+    grid-template-rows: subgrid;
+    align-content: start;
+    padding: 0 8px 18px 24px;
+  }
+
+  .columns-text.grey .columns-text-col > * {
+    align-self: start;
+  }
+
+  .columns-text.grey .columns-text-col:first-child {
+    padding-left: 16px;
+  }
+
+  .columns-text.grey .columns-text-col:last-child {
+    padding-right: 0;
+  }
+
+  .columns-text.grey .columns-text-col:not(:last-child) {
+    border-right: 1px solid var(--di-line);
+  }
+
+  /* image-panel (US: quarter | featured): 9/12 of the 1180 grid, 480 / 393 tracks */
+  .columns-text.image-panel {
+    max-width: calc(var(--di-max) * 0.75);
+    margin-left: max(4px, calc((100% - var(--di-max)) / 2));
+    margin-right: auto;
+    padding: 0 0 0 12px;
+  }
+
+  .columns-text.image-panel .columns-text-row {
+    display: grid;
+    grid-template-columns: 480fr 393fr;
+    gap: 0;
+  }
+
+  .columns-text.image-panel:not(:has(picture)) .columns-text-col {
+    padding-right: 12px;
+  }
+
+  .columns-text.image-panel:not(:has(picture)) .columns-text-col:not(:has(h4)) {
+    padding: 0 45px 47px 12px;
+    border-left: 1px solid var(--di-line);
+  }
+
+  /* image-panel (global: image | title + quarter + featured in one cell) */
+  .columns-text.image-panel:has(picture) {
+    max-width: none;
+    margin: 0;
+    padding: 40px max(16px, calc((100% - var(--di-max)) / 2)) 40px max(0px, calc((100% - var(--di-max)) / 2));
+  }
+
+  .columns-text.image-panel:has(picture) .columns-text-row {
+    grid-template-columns: 3fr 9fr;
+    gap: 0;
+  }
+
+  .columns-text.image-panel:has(picture) .columns-text-col:has(> picture) {
+    padding: 0 8px 0 16px;
+  }
+
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) {
+    display: grid;
+    grid-template-columns: 480fr 393fr;
+    grid-auto-flow: row dense;
+    align-content: start;
+    padding-left: 12px;
+  }
+
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) > * {
+    grid-column: 1;
+    margin-right: 12px;
+  }
+
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) > :nth-child(-n+4) {
+    align-self: start;
+  }
+
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) > :nth-child(-n+2) {
+    grid-column: 1 / -1;
+    margin-right: 0;
+  }
+
+  /* the quarter text spans the rows the featured list fills beside it */
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) > :nth-child(4) {
+    grid-row: span 30;
+  }
+
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) > :nth-child(n+5) {
+    grid-column: 2;
+    margin-right: 0;
+    padding-right: 45px;
+    padding-left: 12px;
+    border-left: 1px solid var(--di-line);
+  }
+
+  /* label top rule drawn over its content width only (the item itself carries the column rule) */
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) > h3:not(:has(a)) {
+    padding-top: 13px;
+    border-top: 0;
+    background: linear-gradient(var(--di-line), var(--di-line)) 12px 0 / calc(100% - 57px) 1px no-repeat;
+  }
+
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) > p:last-child,
+  .columns-text.image-panel .columns-text-col:has(h4):has(h3) > .prosemirror-editor:last-child {
+    padding-bottom: 47px;
+  }
+
+  .columns-text.image-panel .columns-text-col > h3:first-child:has(a),
+  .columns-text.image-panel .columns-text-col > .prosemirror-editor:first-child h3:has(a) {
+    font-size: 36px;
+    line-height: 38px;
+  }
+
+  .columns-text.image-panel .columns-text-col:has(h3) > h4:nth-child(2),
+  .columns-text.image-panel .columns-text-col:has(h3) > .prosemirror-editor:nth-child(2) h4 {
+    font-size: 16.2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* end state at once: no underline sweep, no slider fade/slide */
+  .columns-text *,
+  .columns-text *::before,
+  .columns-text *::after {
+    transition: none !important;
+  }
+
+  .columns-text.image .columns-text-track.columns-text-reveal,
+  .columns-text.image .columns-text-track.columns-text-reveal:not(.is-revealed) {
+    opacity: 1;
+    transform: var(--ct-shift, none);
+  }
+}

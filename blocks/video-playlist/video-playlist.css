@@ -1,0 +1,198 @@
+/* video-playlist: 16:9 main player + 150px episode strip, intro beside it from 900px */
+
+.video-playlist-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.video-playlist {
+  display: grid;
+  gap: 64px;
+  color: var(--c-black);
+  font-family: var(--font-body);
+}
+
+.video-playlist .video-playlist-main {
+  min-width: 0;
+}
+
+.video-playlist .video-playlist-player {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.video-playlist .video-playlist-poster,
+.video-playlist .video-playlist-poster picture,
+.video-playlist .video-playlist-poster img,
+.video-playlist .video-playlist-player video,
+.video-playlist .video-playlist-player iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-playlist .video-playlist-poster img {
+  object-fit: cover;
+}
+
+.video-playlist .video-playlist-player video {
+  object-fit: contain;
+}
+
+/* play control: 60px circle on mobile, 120px from 900px; outlined white triangle */
+.video-playlist .video-playlist-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 60px;
+  height: 60px;
+  margin: -30px 0 0 -30px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--c-white);
+  background: #117cb0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath d='M44 42v36l33-18z' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  cursor: pointer;
+  filter: none;
+  transition: filter 0.2s ease;
+}
+
+.video-playlist .video-playlist-play:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+  outline-offset: 2px;
+}
+
+.video-playlist .video-playlist-player:hover .video-playlist-play {
+  filter: brightness(0.8);
+}
+
+/* episode strip */
+.video-playlist .video-playlist-list {
+  display: flex;
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  overflow-x: auto;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.video-playlist .video-playlist-list li {
+  flex: 0 0 150px;
+  scroll-snap-align: start;
+}
+
+.video-playlist .video-playlist-item {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-black);
+  font: inherit;
+  text-align: start;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.video-playlist .video-playlist-item:focus-visible {
+  outline: 1px dashed var(--c-grey-3);
+  outline-offset: 2px;
+}
+
+.video-playlist .video-playlist-thumb {
+  position: relative;
+  display: block;
+  height: 115px;
+  overflow: hidden;
+}
+
+.video-playlist .video-playlist-thumb picture,
+.video-playlist .video-playlist-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-playlist .video-playlist-duration {
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  padding: 2px 5px 3px;
+  background: rgb(26 26 26 / 80%);
+  color: var(--c-white);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.video-playlist .video-playlist-title {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 19.6px;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* intro: centred under the player on mobile */
+.video-playlist .video-playlist-intro {
+  padding: 0 var(--gutter) 32px;
+  text-align: center;
+}
+
+.video-playlist .video-playlist-intro :is(h2, h3, h4) {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.video-playlist .video-playlist-intro p {
+  margin: 24px 0 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (width >= 900px) {
+  .video-playlist-wrapper {
+    padding: 0 20px 0 34px;
+  }
+
+  .video-playlist {
+    grid-template-columns: minmax(0, 789fr) minmax(0, 519fr);
+    align-items: center;
+    gap: 78px;
+  }
+
+  .video-playlist .video-playlist-play {
+    width: 120px;
+    height: 120px;
+    margin: -60px 0 0 -60px;
+  }
+
+  .video-playlist .video-playlist-intro {
+    padding: 0;
+    text-align: start;
+  }
+
+  .video-playlist .video-playlist-intro :is(h2, h3, h4) {
+    font-size: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-playlist .video-playlist-play {
+    transition: none;
+  }
+
+  .video-playlist .video-playlist-list {
+    scroll-behavior: auto;
+  }
+}

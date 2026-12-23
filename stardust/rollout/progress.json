@@ -1,0 +1,422 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [],
+      "pages": 1,
+      "startedAt": "2026-12-19T08:44:13.004Z",
+      "endedAt": "2026-12-19T09:41:41Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "archetype": "0.20% aligned"
+        },
+        "1440": {
+          "archetype": "0.28% aligned"
+        },
+        "crop": "header 0.40%/1.37% footer 0.46%/0.57% (1440/360)",
+        "chrome": "3 deltas per width (residuals logged)"
+      },
+      "verdict": "foundation: pages 1/1 live, blocks 7, gate 1440 0.28% / 360 0.20%, crop header 0.40%/1.37% footer 0.46%/0.57%, chrome-parity 3 deltas per width"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "us-en-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-19T08:44:13.004Z",
+      "endedAt": "2026-12-19T09:41:41Z",
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "archetype": "pass 1.33%"
+        },
+        "1440": {
+          "archetype": "pass 0.44%"
+        }
+      },
+      "verdict": "us-en-html: pages 1/1 live, blocks 5 (hero-fixed, video-hero, promo-cards, story-slider, feature-split), gate 1440 0.28% / 360 0.20%"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "us-en-services-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-19T09:42:20.393Z",
+      "endedAt": "2026-12-19T09:56:48Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "archetype": "0.36% aligned, Δh 33"
+        },
+        "1440": {
+          "archetype": "0.09% aligned, Δh 1"
+        }
+      },
+      "verdict": "archetype-listing: pages 1/1 live, blocks 4, gate 1440 0.09% / 360 0.36%, requests 1"
+    },
+    "archetype-unique": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "us-en-offices-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-19T10:02:16.313Z",
+      "endedAt": "2026-12-19T11:23:08.608Z",
+      "blocks": 3,
+      "gates": {
+        "360": {
+          "archetype": "4.03% aligned, Δh +912 (0.34%)"
+        },
+        "1440": {
+          "archetype": "2.41% aligned, Δh +541 (0.34%)"
+        }
+      },
+      "verdict": "archetype-unique: pages 1/1 live, blocks 3, gate 1440 2.41% / 360 4.03%, requests 0"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-19T09:42:20.393Z",
+      "endedAt": "2026-12-19T09:58:05Z",
+      "blocks": 10,
+      "gates": {
+        "360": {
+          "archetype": "0.91% aligned, Δh 7"
+        },
+        "1440": {
+          "archetype": "0.71% aligned, Δh -9"
+        }
+      },
+      "verdict": "archetype-program: pages 1/1 live, blocks 10, gate 1440 0.71% / 360 0.91%, requests 0"
+    },
+    "archetype-static": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-19T10:02:16.313Z",
+      "endedAt": "2026-12-19T10:15:20.036Z",
+      "blocks": 9,
+      "gates": {
+        "360": {
+          "archetype": "0.33% aligned, Δh 1"
+        },
+        "1440": {
+          "archetype": "0.09% aligned, Δh 1"
+        }
+      },
+      "verdict": "archetype-static: pages 1/1 live, blocks 9, gate 1440 0.09% / 360 0.33%, requests 0"
+    },
+    "archetype-insights": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "us-en-insights-research-centers-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-19T10:02:16.313Z",
+      "endedAt": "2026-12-19T10:09:53.979Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "archetype": "1.9% aligned, Δh 0"
+        },
+        "1440": {
+          "archetype": "0.69% aligned, Δh 0"
+        }
+      },
+      "verdict": "archetype-insights: pages 1/1 live, blocks 2, gate 1440 0.69% / 360 1.9%, requests 1"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-19T09:42:20.393Z",
+      "endedAt": "2026-12-19T10:01:17Z",
+      "blocks": 8,
+      "gates": {
+        "360": {
+          "archetype": "0.2% aligned, Δh 1"
+        },
+        "1440": {
+          "archetype": "0.2% aligned, Δh 1"
+        }
+      },
+      "verdict": "archetype-article: pages 1/1 live, blocks 8, gate 1440 0.2% / 360 0.2%, requests 1"
+    },
+    "cluster-listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-services-html"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-19T11:23:23.425Z",
+      "endedAt": "2026-12-19T12:17:26.313Z",
+      "blocks": 10,
+      "gates": {
+        "360": {
+          "worst": "us-en-events-html 7.16% aligned, Δh 19"
+        },
+        "1440": {
+          "worst": "us-en-what-we-do-case-studies-collection-html 4.8% aligned, Δh 59"
+        },
+        "note": "svc-hero/svc-list variants added; services archetype re-gated at gate-all"
+      },
+      "verdict": "cluster-listing: pages 4/4 live, blocks 10, gate 1440 4.8% / 360 7.16%, requests 0"
+    },
+    "cluster-landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-html"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-19T13:23:25.517Z",
+      "endedAt": "2026-12-19T15:24:51.943Z",
+      "blocks": 8,
+      "gates": {
+        "360": {
+          "worst": "us-en-about-html 22.19% unaligned",
+          "pass": "1/4",
+          "residuals": "alliances 9.6% offsets 568>551 Δh 382; about 22.19% Δh 111; au-en 11.37% Δh -562 (US footer, foundation request)"
+        },
+        "1440": {
+          "worst": "us-en-alliances-html 7.6% aligned",
+          "pass": "4/4"
+        },
+        "note": "360 residuals accepted at round cap (all-pages stage), logged in eds-conversion-log.md"
+      },
+      "verdict": "cluster-landing: pages 4/4 live, blocks 8, gate 1440 7.6% / 360 22.19%, requests 1"
+    },
+    "cluster-static": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-dbriefs-webcasts-dbriefs-cpe-information-html"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-19T10:15:28.491Z",
+      "endedAt": "2026-12-19T11:32:04.266Z",
+      "blocks": 10,
+      "gates": {
+        "360": {
+          "worst": "us-en-dbriefs-webcasts-elite-hrci-recertification-credit-information-html 3.22% aligned, Δh 78"
+        },
+        "1440": {
+          "worst": "us-en-legal-accessibility-statement-html 3.44% aligned, Δh 51"
+        },
+        "note": "static-band/text/title changed additively; archetype re-gated at gate-all"
+      },
+      "verdict": "cluster-static: pages 8/8 live, blocks 10, gate 1440 3.44% / 360 3.22%, requests 0"
+    },
+    "cluster-insights": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-insights-research-centers-html"
+      ],
+      "pages": 4,
+      "startedAt": "2026-12-19T10:10:02.518Z",
+      "endedAt": "2026-12-19T11:28:09.301Z",
+      "blocks": 4,
+      "gates": {
+        "360": {
+          "worst": "global-en-insights-html 9.73% aligned, Δh -214 (footer variant, request filed)"
+        },
+        "1440": {
+          "worst": "global-en-insights-html 5.99% aligned, Δh -6"
+        }
+      },
+      "verdict": "cluster-insights: pages 4/4 live, blocks 4, gate 1440 5.99% / 360 9.73%, requests 1"
+    },
+    "cluster-article-1": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-19T13:23:25.517Z",
+      "endedAt": "2026-12-19T15:07:53.389Z",
+      "blocks": 8,
+      "gates": {
+        "360": {
+          "worst": "strategic-divestitures 1.09% aligned, Δh 49"
+        },
+        "1440": {
+          "worst": "strategic-divestitures 1.28% aligned, Δh 49"
+        },
+        "note": "ev-* variants added (article-notes.md); archetype re-gated at gate-all"
+      },
+      "verdict": "cluster-article-1: pages 8/8 live, blocks 8, gate 1440 1.28% / 360 1.09%, requests 0"
+    },
+    "cluster-article-2": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-19T15:22:56.555Z",
+      "endedAt": "2026-12-19T16:32:15.037Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "worst": "taming-the-beast 0.41% Δh -1",
+          "pass": "8/8"
+        },
+        "1440": {
+          "worst": "taming-the-beast 0.26% Δh +1",
+          "pass": "8/8"
+        },
+        "note": "encoder reused unchanged; 0 fix rounds; re-gated --skip-existing after article-4 three-up variant staled rows"
+      },
+      "verdict": "cluster-article-2: pages 8/8 live, blocks 0, gate 1440 0.26% / 360 0.41%, requests 0"
+    },
+    "cluster-article-3": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-19T15:22:56.555Z",
+      "endedAt": "2026-12-19T16:32:52.576Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "worst": "building-a-mission-ready-personnel-security-workforce 1.13% Δh 23",
+          "pass": "8/8"
+        },
+        "1440": {
+          "worst": "roots-of-energy-resilience 0.92% Δh 25",
+          "pass": "8/8"
+        },
+        "note": "ev-related no-card variant (additive, CSS-only); nbsp-only paragraph residual logged"
+      },
+      "verdict": "cluster-article-3: pages 8/8 live, blocks 0, gate 1440 0.92% / 360 1.13%, requests 0"
+    },
+    "cluster-article-4": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-dbriefs-webcasts-tech-trends-2026-what-cfo-should-know-html"
+      ],
+      "pages": 8,
+      "startedAt": "2026-12-19T15:22:56.555Z",
+      "endedAt": "2026-12-19T16:38:00.333Z",
+      "blocks": 0,
+      "gates": {
+        "360": {
+          "worst": "bridging-market-rails 0.94% Δh 23",
+          "pass": "8/8"
+        },
+        "1440": {
+          "worst": "bridging-market-rails 0.99% Δh 25",
+          "pass": "8/8"
+        },
+        "note": "ev-resources three-up variant (additive); %20 media renamed; DA-dropped blank lines residual logged"
+      },
+      "verdict": "cluster-article-4: pages 8/8 live, blocks 0, gate 1440 0.99% / 360 0.94%, requests 0"
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "us-en-careers-executive-jobs-html"
+      ],
+      "pages": 6,
+      "startedAt": "2026-12-19T11:28:18.341Z",
+      "endedAt": "2026-12-19T13:45:24.468Z",
+      "blocks": 13,
+      "gates": {
+        "360": {
+          "worst": "us-en-issues-generative-ai-html 38.35% aligned, Δh 683; 5/6 fail on mobile hero art direction (accept-residual, round cap)"
+        },
+        "1440": {
+          "worst": "us-en-issues-generative-ai-html 11.53% aligned, Δh 330 (accept-residual)"
+        }
+      },
+      "verdict": "cluster-program: pages 6/6 live, blocks 13 (3 new: program-columns/-cards/-embed), gate 1440 11.53% / 360 38.35%, requests 0"
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 65,
+      "startedAt": "2026-12-19T17:18:53.930Z",
+      "endedAt": "2026-12-19T17:35:28.710Z",
+      "gates": {
+        "1440": {
+          "pass": 63,
+          "fail": 2,
+          "error": 0,
+          "failing": "us-en-issues-generative-ai-html (aligned 11.53%, Δh 330, MISSING 1); us-en-products-mobility-advantage-html (MISSING 1) — cluster-program recorded residuals",
+          "overrides": "2 documented accept-residual overrides → 65 delivered"
+        }
+      },
+      "verdict": "gate-all-1440: 63 PASS / 2 FAIL / 0 error of 65 (live host)"
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 65,
+      "startedAt": "2026-12-19T17:36:15.049Z",
+      "endedAt": "2026-12-19T17:53:37.574Z",
+      "gates": {
+        "360": {
+          "pass": 58,
+          "fail": 7,
+          "error": 0,
+          "failing": "us-en-about-html (22.19%, Δh 111), us-en-alliances-html (aligned 9.6%, Δh 382) — cluster-landing residuals; us-en-careers-career-pathways-html 16.01%, us-en-careers-internships-html 31.98%, us-en-issues-generative-ai-html 38.35% Δh 683, us-en-products-converge-html 38% Δh 1174, us-en-products-mobility-advantage-html 20.66% Δh -360 — cluster-program recorded mobile art-direction residuals",
+          "overrides": "7 documented accept-residual overrides → 65 delivered"
+        }
+      },
+      "verdict": "gate-all-360: 58 PASS / 7 FAIL / 0 error of 65 (live host)"
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 65,
+      "startedAt": "2026-12-19T17:53:51.046Z",
+      "endedAt": "2026-12-19T19:30:44.760Z",
+      "gates": {
+        "2560": {
+          "pass": 56,
+          "fail": 9,
+          "report": true
+        }
+      },
+      "verdict": "gate-all-wide (report): 56 PASS / 9 over of 65 — wide 2560px: 7 page(s) over 10% or off in height — us-en-offices-html 13.22% Δh -157129px, global-en-insights-html 20% Δh 499px, us-en-about-html 14.72% Δh -404px, us-en-issues-generative-ai-html 14.9% Δh 350px, us-en-careers-internships-html 15.34% Δh -221px, au-en-html 13.46% Δh -21px, us-en-html 17.81% Δh -5px"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 0,
+      "startedAt": "2026-12-19T16:38:13.353Z",
+      "note": "foundation queue applied 5/5 (nav, insights-nav, root overflow clip, /insights-footer-global, /nav-au + /footer-au), refrozen 33 files; 9 archetype/chrome pages re-gated PASS 1440+360; remaining: gate-all units, update-coverage --gate, C-deliver end",
+      "endedAt": "2026-12-19T19:31:48.882Z",
+      "verdict": "final: foundation queue 5/5 applied + refrozen (check: 33 unchanged); update-coverage --gate all-1440 65/65, all-360 65/65 matched, 0 flips; 65 deployed, 0 gate fails (9 documented overrides)"
+    }
+  }
+}

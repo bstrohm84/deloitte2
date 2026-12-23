@@ -1,0 +1,4024 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-19T16:54:37.301Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/us-en-insights-research-centers-html-1440/live-snapshot.json",
+   "capturedAt": "2026-12-18T23:52:36.883Z",
+   "contentHash": "sha256:79339024ae02be12fab82a5a26b8619004545f93ff3ba49825934d45fe098059"
+  }
+ },
+ "origin": {
+  "url": "https://www.deloitte.com/us/en/insights/research-centers.html",
+  "at": "2026-12-18T23:52:36.883Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3434,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__hamburger > button.cmp-di-header__nav-icon",
+    "x": 130,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "n": 35,
+    "text": "open main menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__hamburger > button.cmp-di-header__nav-icon",
+    "x": 130,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "n": 35,
+    "label": "open main menu",
+    "value": "open main menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__hamburger-container > div.cmp-di-header__insights-title > a",
+    "x": 190,
+    "y": 31,
+    "w": 68,
+    "h": 21,
+    "n": 515,
+    "text": "deloitte insights logo",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-header__insights-title > a > img",
+    "x": 190,
+    "y": 16,
+    "w": 68,
+    "h": 32,
+    "n": 516,
+    "text": "deloitte insights logo",
+    "file": "del-insights-logowhitergb"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__primary-nav.cmp-di-header__primary-nav--desktop > li.cmp-di-header__primary-nav-item > a.cmp-di-header__primary-nav-link",
+    "x": 533,
+    "y": 14,
+    "w": 125,
+    "h": 32,
+    "n": 522,
+    "text": "spotlight",
+    "href": "/us/en/insights/research-centers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__primary-nav.cmp-di-header__primary-nav--desktop > li.cmp-di-header__primary-nav-item > a.cmp-di-header__primary-nav-link",
+    "x": 668,
+    "y": 14,
+    "w": 98,
+    "h": 32,
+    "n": 540,
+    "text": "topics",
+    "href": "/us/en/insights/research-centers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__primary-nav.cmp-di-header__primary-nav--desktop > li.cmp-di-header__primary-nav-item > a.cmp-di-header__primary-nav-link",
+    "x": 776,
+    "y": 14,
+    "w": 89,
+    "h": 32,
+    "n": 560,
+    "text": "more",
+    "href": "/us/en/insights/research-centers.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ds-is-search-bar > div#cmp-advanced-search > button",
+    "x": 1140,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "n": 581,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__actions-list > li.cmp-di-header__action-item.cmp-di-header__for-you-dropdown > button",
+    "x": 1233,
+    "y": 22,
+    "w": 77,
+    "h": 16,
+    "n": 592,
+    "text": "for you"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-di-header__actions-list > li.cmp-di-header__action-item.cmp-di-header__for-you-dropdown > button",
+    "x": 1233,
+    "y": 22,
+    "w": 77,
+    "h": 16,
+    "n": 592,
+    "label": "for you",
+    "value": "for you",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title.di-title > div#title--218b097b > h1.cmp-title__text",
+    "x": 146,
+    "y": 136,
+    "w": 755,
+    "h": 44,
+    "n": 837,
+    "level": 1,
+    "text": "deloitte's research centers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title--218b097b > h1.cmp-title__text > span",
+    "x": 146,
+    "y": 130,
+    "w": 498,
+    "h": 55,
+    "n": 838,
+    "text": "Deloitte's Research Centers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.subtitle.title > div#subtitle--563b0461 > h2.cmp-subtitle__text",
+    "x": 146,
+    "y": 188,
+    "w": 755,
+    "h": 52,
+    "n": 843,
+    "level": 2,
+    "text": "get exclusive research, analysis, and insights on the industry, organizational, and economic issues shaping the future."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#subtitle--563b0461 > h2.cmp-subtitle__text > span",
+    "x": 146,
+    "y": 186,
+    "w": 750,
+    "h": 55,
+    "n": 844,
+    "text": "Get exclusive research, analysis, and insights on the industry, organizational, "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title.di-title > div#title--ead2fd76 > h3.cmp-title__text",
+    "x": 146,
+    "y": 418,
+    "w": 765,
+    "h": 38,
+    "n": 864,
+    "level": 3,
+    "text": "cross-industry research centers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title--ead2fd76 > h3.cmp-title__text > span",
+    "x": 146,
+    "y": 413,
+    "w": 500,
+    "h": 47,
+    "n": 865,
+    "text": "Cross-industry research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 146,
+    "y": 480,
+    "w": 383,
+    "h": 556,
+    "n": 872,
+    "text": "deloitte center for integrated research the deloitte center for integrated resea",
+    "href": "/us/en/insights/research-centers/center-for-integrated-research.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_90285892 > div.s7responsiveContainer > img#dynamicmedia_90285892_resp",
+    "x": 146,
+    "y": 480,
+    "w": 363,
+    "h": 384,
+    "n": 877,
+    "text": "",
+    "file": "center-cir-image"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 146,
+    "y": 880,
+    "w": 363,
+    "h": 52,
+    "n": 879,
+    "level": 3,
+    "text": "deloitte center for integrated research"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 529,
+    "y": 480,
+    "w": 383,
+    "h": 600,
+    "n": 886,
+    "text": "deloitte global economics research center economic forces shape our personal, bu",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_259771220 > div.s7responsiveContainer > img#dynamicmedia_259771220_resp",
+    "x": 529,
+    "y": 480,
+    "w": 363,
+    "h": 384,
+    "n": 891,
+    "text": "",
+    "file": "center-econ-image:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 529,
+    "y": 880,
+    "w": 363,
+    "h": 52,
+    "n": 893,
+    "level": 3,
+    "text": "deloitte global economics research center"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.title.di-title > div#title--500cc0a6 > h3.cmp-title__text",
+    "x": 146,
+    "y": 1144,
+    "w": 765,
+    "h": 38,
+    "n": 908,
+    "level": 3,
+    "text": "industry research centers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#title--500cc0a6 > h3.cmp-title__text > span",
+    "x": 146,
+    "y": 1139,
+    "w": 400,
+    "h": 47,
+    "n": 909,
+    "text": "Industry research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 146,
+    "y": 1206,
+    "w": 383,
+    "h": 574,
+    "n": 916,
+    "text": "deloitte consumer industry center the deloitte consumer industry center delivers",
+    "href": "/us/en/insights/research-centers/consumer-industry-center.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_24674532 > div.s7responsiveContainer > img#dynamicmedia_24674532_resp",
+    "x": 146,
+    "y": 1206,
+    "w": 363,
+    "h": 384,
+    "n": 921,
+    "text": "",
+    "file": "cic-center-image:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 146,
+    "y": 1606,
+    "w": 363,
+    "h": 26,
+    "n": 923,
+    "level": 3,
+    "text": "deloitte consumer industry center"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 529,
+    "y": 1206,
+    "w": 383,
+    "h": 578,
+    "n": 930,
+    "text": "deloitte research center for energy & industrials the deloitte research center f",
+    "href": "/us/en/insights/research-centers/center-energy-industrials.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_124480468 > div.s7responsiveContainer > img#dynamicmedia_124480468_resp",
+    "x": 529,
+    "y": 1206,
+    "w": 363,
+    "h": 384,
+    "n": 935,
+    "text": "",
+    "file": "center-eri-image:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 529,
+    "y": 1606,
+    "w": 363,
+    "h": 52,
+    "n": 937,
+    "level": 3,
+    "text": "deloitte research center for energy & industrials"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 911,
+    "y": 1206,
+    "w": 383,
+    "h": 530,
+    "n": 944,
+    "text": "deloitte center for financial services the deloitte center for financial service",
+    "href": "/us/en/insights/research-centers/center-for-financial-services.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_102395487 > div.s7responsiveContainer > img#dynamicmedia_102395487_resp",
+    "x": 911,
+    "y": 1206,
+    "w": 363,
+    "h": 384,
+    "n": 949,
+    "text": "",
+    "file": "fsi-center-image:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 911,
+    "y": 1606,
+    "w": 363,
+    "h": 26,
+    "n": 951,
+    "level": 3,
+    "text": "deloitte center for financial services"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 146,
+    "y": 1808,
+    "w": 383,
+    "h": 600,
+    "n": 959,
+    "text": "deloitte center for government insights the deloitte center for government insig",
+    "href": "/us/en/insights/research-centers/center-for-government-insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_31687520 > div.s7responsiveContainer > img#dynamicmedia_31687520_resp",
+    "x": 146,
+    "y": 1808,
+    "w": 363,
+    "h": 384,
+    "n": 964,
+    "text": "",
+    "file": "center-cgi-image:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 146,
+    "y": 2208,
+    "w": 363,
+    "h": 52,
+    "n": 966,
+    "level": 3,
+    "text": "deloitte center for government insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 529,
+    "y": 1808,
+    "w": 383,
+    "h": 552,
+    "n": 973,
+    "text": "deloitte center for health solutions discover unique perspectives on industry-tr",
+    "href": "/us/en/insights/research-centers/center-for-health-solutions.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_3171310 > div.s7responsiveContainer > img#dynamicmedia_3171310_resp",
+    "x": 529,
+    "y": 1808,
+    "w": 363,
+    "h": 384,
+    "n": 978,
+    "text": "",
+    "file": "lshc-center-image:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 529,
+    "y": 2208,
+    "w": 363,
+    "h": 26,
+    "n": 980,
+    "level": 3,
+    "text": "deloitte center for health solutions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.aem-Grid.aem-Grid--12 > div.promo.cmp-di-promo--featured-detailed-opt2 > a.cmp-promo-tracking.cmp-di-promo-tracking",
+    "x": 911,
+    "y": 1808,
+    "w": 383,
+    "h": 600,
+    "n": 987,
+    "text": "deloitte center for technology, media & telecommunications the deloitte center f",
+    "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div#dynamicmedia_3760366 > div.s7responsiveContainer > img#dynamicmedia_3760366_resp",
+    "x": 911,
+    "y": 1808,
+    "w": 363,
+    "h": 384,
+    "n": 992,
+    "text": "",
+    "file": "center-tmt-image:425-x-425"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-di-promo > div.cmp-di-promo__content > h3.cmp-di-promo__content__title.element__primary--active",
+    "x": 911,
+    "y": 2208,
+    "w": 363,
+    "h": 52,
+    "n": 994,
+    "level": 3,
+    "text": "deloitte center for technology, media & telecommunications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 130,
+    "y": 2596,
+    "w": 286,
+    "h": 90,
+    "n": 1299,
+    "text": "Deloitte Insights and our research centers deliver proprietary research designed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 137,
+    "y": 3283,
+    "w": 10,
+    "h": 23,
+    "n": 1307,
+    "text": "follow us on facebook-feb14",
+    "href": "/DeloitteUS/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 175,
+    "y": 3283,
+    "w": 18,
+    "h": 23,
+    "n": 1310,
+    "text": "follow us on x",
+    "href": "/company/deloitte-insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 216,
+    "y": 3283,
+    "w": 18,
+    "h": 23,
+    "n": 1313,
+    "text": "follow us on twitter",
+    "href": "/DeloitteInsight"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-linklist__list > li.cmp-linklist__item > a.cmp-linklist__item-link",
+    "x": 257,
+    "y": 3283,
+    "w": 18,
+    "h": 23,
+    "n": 1316,
+    "text": "follow us on youtube",
+    "href": "/@DeloitteInsights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-footer__secondary-footer-links > div.cmp-di-footer__secondary-links > h4",
+    "x": 438,
+    "y": 2606,
+    "w": 273,
+    "h": 21,
+    "n": 1319,
+    "level": 4,
+    "text": "deloitte insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2643,
+    "w": 42,
+    "h": 23,
+    "n": 1322,
+    "text": "home",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2687,
+    "w": 183,
+    "h": 23,
+    "n": 1324,
+    "text": "deloitte insights magazine",
+    "href": "/us/en/insights/deloitte-insights-magazine.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2731,
+    "w": 147,
+    "h": 23,
+    "n": 1326,
+    "text": "top 10 reading guide",
+    "href": "/us/en/insights/top-10-business-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2775,
+    "w": 230,
+    "h": 23,
+    "n": 1328,
+    "text": "weekly global economic outlook",
+    "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2819,
+    "w": 159,
+    "h": 23,
+    "n": 1330,
+    "text": "about deloitte insights",
+    "href": "/us/en/insights/about/about-deloitte-insights.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-di-footer__secondary-footer-links > div.cmp-di-footer__secondary-links > h4",
+    "x": 733,
+    "y": 2606,
+    "w": 273,
+    "h": 21,
+    "n": 1332,
+    "level": 4,
+    "text": "deloitte research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2643,
+    "w": 102,
+    "h": 23,
+    "n": 1335,
+    "text": "cross-industry",
+    "href": "/us/en/insights/research-centers/center-for-integrated-research.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2687,
+    "w": 76,
+    "h": 23,
+    "n": 1337,
+    "text": "economics",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2731,
+    "w": 72,
+    "h": 23,
+    "n": 1339,
+    "text": "consumer",
+    "href": "/us/en/insights/research-centers/consumer-industry-center.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2775,
+    "w": 139,
+    "h": 23,
+    "n": 1341,
+    "text": "energy & industrials",
+    "href": "/us/en/insights/research-centers/center-energy-industrials.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2819,
+    "w": 125,
+    "h": 23,
+    "n": 1343,
+    "text": "financial services",
+    "href": "/us/en/insights/research-centers/center-for-financial-services.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2863,
+    "w": 209,
+    "h": 23,
+    "n": 1345,
+    "text": "government & public services",
+    "href": "/us/en/insights/research-centers/center-for-government-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2907,
+    "w": 191,
+    "h": 23,
+    "n": 1347,
+    "text": "life sciences & health care",
+    "href": "/us/en/insights/research-centers/center-for-health-solutions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2951,
+    "w": 158,
+    "h": 23,
+    "n": 1349,
+    "text": "tech, media & telecom",
+    "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "span > div.cmp-di-footer__logo > a",
+    "x": 1028,
+    "y": 2606,
+    "w": 86,
+    "h": 21,
+    "n": 1353,
+    "text": "deloitte logo",
+    "href": "/us/en.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 1028,
+    "y": 2647,
+    "w": 273,
+    "h": 113,
+    "n": 1361,
+    "text": "Learn about Deloitte’s offerings, people, and culture as a global provider of au"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 1028,
+    "y": 2777,
+    "w": 273,
+    "h": 45,
+    "n": 1362,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-text > p > a",
+    "x": 1111,
+    "y": 2777,
+    "w": 88,
+    "h": 23,
+    "n": 1363,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div > div.cmp-text > p",
+    "x": 1028,
+    "y": 2840,
+    "w": 273,
+    "h": 450,
+    "n": 1364,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-text > p > a",
+    "x": 1028,
+    "y": 3223,
+    "w": 165,
+    "h": 23,
+    "n": 1365,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 228,
+    "y": 3351,
+    "w": 69,
+    "h": 18,
+    "n": 1373,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 332,
+    "y": 3351,
+    "w": 39,
+    "h": 18,
+    "n": 1375,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 407,
+    "y": 3351,
+    "w": 130,
+    "h": 18,
+    "n": 1377,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 573,
+    "y": 3351,
+    "w": 76,
+    "h": 18,
+    "n": 1379,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a.optanon-show-settings",
+    "x": 685,
+    "y": 3351,
+    "w": 84,
+    "h": 18,
+    "n": 1381,
+    "text": "cookie settings",
+    "href": "void(0);"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 805,
+    "y": 3351,
+    "w": 179,
+    "h": 18,
+    "n": 1383,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1020,
+    "y": 3351,
+    "w": 157,
+    "h": 18,
+    "n": 1385,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 591,
+    "y": 3372,
+    "w": 242,
+    "h": 18,
+    "n": 1387,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 55,
+    "controls": 43,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--9ca42fe4--aemcoder.aem.page/us/en/insights/research-centers",
+  "at": "2026-12-19T16:54:37.221Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3434,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-burger > button.di-burger-btn",
+    "x": 130,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "text": "open main menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-burger > button.di-burger-btn",
+    "x": 130,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "label": "open main menu",
+    "value": "open main menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-header-left > div.di-header-title > a",
+    "x": 190,
+    "y": 11,
+    "w": 68,
+    "h": 42,
+    "text": "deloitte insights logo",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 190,
+    "y": 16,
+    "w": 68,
+    "h": 32,
+    "text": "deloitte insights logo",
+    "file": "media_18c90d7860c43f1df833793ebedc8dda3e"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-0-btn",
+    "x": 533,
+    "y": 14,
+    "w": 125,
+    "h": 32,
+    "text": "spotlight"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-0-btn",
+    "x": 533,
+    "y": 14,
+    "w": 125,
+    "h": 32,
+    "label": "trigger",
+    "value": "spotlight",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-1-btn",
+    "x": 668,
+    "y": 14,
+    "w": 98,
+    "h": 32,
+    "text": "topics"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-1-btn",
+    "x": 668,
+    "y": 14,
+    "w": 98,
+    "h": 32,
+    "label": "trigger",
+    "value": "topics",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-2-btn",
+    "x": 776,
+    "y": 14,
+    "w": 89,
+    "h": 32,
+    "text": "more"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-nav-list > li.di-nav-item > button#di-submenu-2-btn",
+    "x": 776,
+    "y": 14,
+    "w": 89,
+    "h": 32,
+    "label": "trigger",
+    "value": "more",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-search > button.di-search-btn",
+    "x": 1140,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-search > button.di-search-btn",
+    "x": 1140,
+    "y": 18,
+    "w": 24,
+    "h": 24,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-foryou > button.di-foryou-btn",
+    "x": 1233,
+    "y": 22,
+    "w": 77,
+    "h": 16,
+    "text": "for you"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-actions > li.di-actions-item.di-actions-foryou > button.di-foryou-btn",
+    "x": 1233,
+    "y": 22,
+    "w": 77,
+    "h": 16,
+    "label": "trigger",
+    "value": "for you",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-intro-col > div.ins-intro-title > h1#deloittes-research-centers",
+    "x": 146,
+    "y": 136,
+    "w": 755,
+    "h": 44,
+    "level": 1,
+    "text": "deloitte's research centers"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-intro-col > div.ins-intro-subtitle > h2#get-exclusive-research-analysis-and-insights-on-the-industry-organizational-and-economic-issues-shaping-the-future",
+    "x": 146,
+    "y": 188,
+    "w": 755,
+    "h": 52,
+    "level": 2,
+    "text": "get exclusive research, analysis, and insights on the industry, organizational, and economic issues shaping the future."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-inner > div.ins-centers-head > h3#cross-industry-research-centers",
+    "x": 146,
+    "y": 418,
+    "w": 765,
+    "h": 38,
+    "level": 3,
+    "text": "cross-industry research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 146,
+    "y": 480,
+    "w": 383,
+    "h": 556,
+    "text": "deloitte center for integrated research the deloitte center for integrated resea",
+    "href": "/us/en/insights/research-centers/center-for-integrated-research.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 146,
+    "y": 480,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_17d1f7b011b8181e2f4580445153431164"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#deloitte-center-for-integrated-research",
+    "x": 146,
+    "y": 880,
+    "w": 363,
+    "h": 52,
+    "level": 3,
+    "text": "deloitte center for integrated research"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 529,
+    "y": 480,
+    "w": 383,
+    "h": 600,
+    "text": "deloitte global economics research center economic forces shape our personal, bu",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 529,
+    "y": 480,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_1746626e1e70a9500ad0528bfc186f95a9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#deloitte-global-economics-research-center",
+    "x": 529,
+    "y": 880,
+    "w": 363,
+    "h": 52,
+    "level": 3,
+    "text": "deloitte global economics research center"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-inner > div.ins-centers-head > h3#industry-research-centers",
+    "x": 146,
+    "y": 1144,
+    "w": 765,
+    "h": 38,
+    "level": 3,
+    "text": "industry research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 146,
+    "y": 1206,
+    "w": 383,
+    "h": 574,
+    "text": "deloitte consumer industry center the deloitte consumer industry center delivers",
+    "href": "/us/en/insights/research-centers/consumer-industry-center.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 146,
+    "y": 1206,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_1c814b090f0a2ecf9d0871a61a4182e7dd"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#deloitte-consumer-industry-center",
+    "x": 146,
+    "y": 1606,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "deloitte consumer industry center"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 529,
+    "y": 1206,
+    "w": 383,
+    "h": 578,
+    "text": "deloitte research center for energy & industrials the deloitte research center f",
+    "href": "/us/en/insights/research-centers/center-energy-industrials.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 529,
+    "y": 1206,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_17b1fff48aad1c340e108f7c2145caff13"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#deloitte-research-center-for-energy--industrials",
+    "x": 529,
+    "y": 1606,
+    "w": 363,
+    "h": 52,
+    "level": 3,
+    "text": "deloitte research center for energy & industrials"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 911,
+    "y": 1206,
+    "w": 383,
+    "h": 530,
+    "text": "deloitte center for financial services the deloitte center for financial service",
+    "href": "/us/en/insights/research-centers/center-for-financial-services.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 911,
+    "y": 1206,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_14256616a94b3ee56568abf6f205f096fe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#deloitte-center-for-financial-services",
+    "x": 911,
+    "y": 1606,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "deloitte center for financial services"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 146,
+    "y": 1808,
+    "w": 383,
+    "h": 600,
+    "text": "deloitte center for government insights the deloitte center for government insig",
+    "href": "/us/en/insights/research-centers/center-for-government-insights.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 146,
+    "y": 1808,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_13e30806fdcf2809df419f41a53f6323d9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#deloitte-center-for-government-insights",
+    "x": 146,
+    "y": 2208,
+    "w": 363,
+    "h": 52,
+    "level": 3,
+    "text": "deloitte center for government insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 529,
+    "y": 1808,
+    "w": 383,
+    "h": 552,
+    "text": "deloitte center for health solutions discover unique perspectives on industry-tr",
+    "href": "/us/en/insights/research-centers/center-for-health-solutions.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 529,
+    "y": 1808,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_1ce923b5d7fee72a259d9bcf7fc58204c0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#deloitte-center-for-health-solutions",
+    "x": 529,
+    "y": 2208,
+    "w": 363,
+    "h": 26,
+    "level": 3,
+    "text": "deloitte center for health solutions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-grid > div.ins-centers-card > a.ins-centers-link",
+    "x": 911,
+    "y": 1808,
+    "w": 383,
+    "h": 600,
+    "text": "deloitte center for technology, media & telecommunications the deloitte center f",
+    "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-media > picture > img",
+    "x": 911,
+    "y": 1808,
+    "w": 363,
+    "h": 384,
+    "text": "",
+    "file": "media_13abf6cd20569444ed6e43fa16850c2a6e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.ins-centers-body > div.ins-centers-title > h3#deloitte-center-for-technology-media--telecommunications",
+    "x": 911,
+    "y": 2208,
+    "w": 363,
+    "h": 52,
+    "level": 3,
+    "text": "deloitte center for technology, media & telecommunications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-about > p",
+    "x": 130,
+    "y": 2596,
+    "w": 286,
+    "h": 90,
+    "text": "Deloitte Insights and our research centers deliver proprietary research designed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 130,
+    "y": 3283,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/DeloitteUS/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 171,
+    "y": 3283,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/company/deloitte-insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 212,
+    "y": 3283,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/DeloitteInsight"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-social > li > a",
+    "x": 253,
+    "y": 3283,
+    "w": 25,
+    "h": 25,
+    "text": "",
+    "href": "/@DeloitteInsights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col > h4",
+    "x": 438,
+    "y": 2606,
+    "w": 273,
+    "h": 21,
+    "level": 4,
+    "text": "deloitte insights"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2643,
+    "w": 42,
+    "h": 23,
+    "text": "home",
+    "href": "/us/en/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2687,
+    "w": 183,
+    "h": 23,
+    "text": "deloitte insights magazine",
+    "href": "/us/en/insights/deloitte-insights-magazine.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2731,
+    "w": 147,
+    "h": 23,
+    "text": "top 10 reading guide",
+    "href": "/us/en/insights/top-10-business-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2775,
+    "w": 230,
+    "h": 23,
+    "text": "weekly global economic outlook",
+    "href": "/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 438,
+    "y": 2819,
+    "w": 159,
+    "h": 23,
+    "text": "about deloitte insights",
+    "href": "/us/en/insights/about/about-deloitte-insights.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col > h4",
+    "x": 733,
+    "y": 2606,
+    "w": 273,
+    "h": 21,
+    "level": 4,
+    "text": "deloitte research centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2643,
+    "w": 102,
+    "h": 23,
+    "text": "cross-industry",
+    "href": "/us/en/insights/research-centers/center-for-integrated-research.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2687,
+    "w": 76,
+    "h": 23,
+    "text": "economics",
+    "href": "/us/en/insights/research-centers/economics.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2731,
+    "w": 72,
+    "h": 23,
+    "text": "consumer",
+    "href": "/us/en/insights/research-centers/consumer-industry-center.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2775,
+    "w": 139,
+    "h": 23,
+    "text": "energy & industrials",
+    "href": "/us/en/insights/research-centers/center-energy-industrials.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2819,
+    "w": 125,
+    "h": 23,
+    "text": "financial services",
+    "href": "/us/en/insights/research-centers/center-for-financial-services.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2863,
+    "w": 209,
+    "h": 23,
+    "text": "government & public services",
+    "href": "/us/en/insights/research-centers/center-for-government-insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2907,
+    "w": 191,
+    "h": 23,
+    "text": "life sciences & health care",
+    "href": "/us/en/insights/research-centers/center-for-health-solutions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 733,
+    "y": 2951,
+    "w": 158,
+    "h": 23,
+    "text": "tech, media & telecom",
+    "href": "/us/en/insights/research-centers/center-for-technology-media-telecommunications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > div.di-footer-logo > a",
+    "x": 1028,
+    "y": 2604,
+    "w": 83,
+    "h": 24,
+    "text": "deloitte logo",
+    "href": "/us/en"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 1028,
+    "y": 2647,
+    "w": 273,
+    "h": 113,
+    "text": "Learn about Deloitte’s offerings, people, and culture as a global provider of au"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 1028,
+    "y": 2777,
+    "w": 273,
+    "h": 45,
+    "text": "© 2026. See for more information."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > p > a",
+    "x": 1111,
+    "y": 2776,
+    "w": 88,
+    "h": 23,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-cols > div.di-footer-col.di-footer-col-deloitte > p",
+    "x": 1028,
+    "y": 2840,
+    "w": 273,
+    "h": 450,
+    "text": "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited, a UK private"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.di-footer-col.di-footer-col-deloitte > p > a",
+    "x": 1028,
+    "y": 3222,
+    "w": 164,
+    "h": 23,
+    "text": "www.deloitte.com/about",
+    "href": "/us/en/about/governance/network-brand-alliances/about-the-network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 227,
+    "y": 3351,
+    "w": 69,
+    "h": 18,
+    "text": "terms of use",
+    "href": "/us/en/legal/legal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 332,
+    "y": 3351,
+    "w": 39,
+    "h": 18,
+    "text": "privacy",
+    "href": "/us/en/legal/privacy/privacy-index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 407,
+    "y": 3351,
+    "w": 130,
+    "h": 18,
+    "text": "data privacy framework",
+    "href": "/us/en/legal/privacy/data-privacy-framework.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 573,
+    "y": 3351,
+    "w": 76,
+    "h": 18,
+    "text": "cookie notice",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a.optanon-show-settings",
+    "x": 685,
+    "y": 3351,
+    "w": 84,
+    "h": 18,
+    "text": "cookie settings",
+    "href": "/us/en/insights/research-centers"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 805,
+    "y": 3351,
+    "w": 179,
+    "h": 18,
+    "text": "legal information for job seekers",
+    "href": "/us/en/legal/join-deloitte-legal-information-for-job-seekers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 1021,
+    "y": 3351,
+    "w": 157,
+    "h": 18,
+    "text": "labor condition applications",
+    "href": "/us/en/about/content/labor-condition-applications.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.di-footer-legal > li > a",
+    "x": 591,
+    "y": 3372,
+    "w": 242,
+    "h": 18,
+    "text": "do not sell or share my personal information",
+    "href": "/us/en/legal/privacy/do-not-sell-my-personal-information.html"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 5,
+    "textNodes": 60,
+    "controls": 43,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "deloitte's research centers",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "get exclusive research, analysis, and insights on the industry, organizational, and economic issues shaping the future.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "cross-industry research centers",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 0,
+    "image": 2
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "deloitte center for integrated research",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "deloitte global economics research center",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "industry research centers",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "deloitte consumer industry center",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "deloitte research center for energy & industrials",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "deloitte center for financial services",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "deloitte center for government insights",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "deloitte center for health solutions",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "deloitte center for technology, media & telecommunications",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 549,
+    "y": 21,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 684,
+    "y": 21,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 792,
+    "y": 21,
+    "w": 41,
+    "h": 18
+   },
+   {
+    "x": 1233,
+    "y": 21,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 130,
+    "w": 498,
+    "h": 55
+   },
+   {
+    "x": 146,
+    "y": 186,
+    "w": 750,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 212,
+    "w": 212,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 413,
+    "w": 500,
+    "h": 47
+   },
+   {
+    "x": 146,
+    "y": 878,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 904,
+    "w": 88,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 937,
+    "w": 343,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 959,
+    "w": 342,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 981,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1003,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 878,
+    "w": 342,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 904,
+    "w": 65,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 937,
+    "w": 360,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 959,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 981,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1003,
+    "w": 350,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1025,
+    "w": 355,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1047,
+    "w": 147,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1139,
+    "w": 400,
+    "h": 47
+   },
+   {
+    "x": 146,
+    "y": 1604,
+    "w": 332,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 1637,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1659,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1681,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1703,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1725,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1747,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1604,
+    "w": 359,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 1630,
+    "w": 104,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 1663,
+    "w": 340,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1685,
+    "w": 340,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1707,
+    "w": 344,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1729,
+    "w": 350,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1751,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1604,
+    "w": 354,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 1637,
+    "w": 325,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1659,
+    "w": 348,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1681,
+    "w": 343,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1703,
+    "w": 204,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2206,
+    "w": 299,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 2232,
+    "w": 77,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 2265,
+    "w": 352,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2287,
+    "w": 327,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2309,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2331,
+    "w": 342,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2353,
+    "w": 354,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2375,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2206,
+    "w": 340,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 2239,
+    "w": 325,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2261,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2283,
+    "w": 355,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2305,
+    "w": 342,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2327,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2206,
+    "w": 359,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 2232,
+    "w": 216,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 2265,
+    "w": 359,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2287,
+    "w": 337,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2309,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2331,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2353,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2375,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 130,
+    "y": 2595,
+    "w": 283,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 2617,
+    "w": 268,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 2640,
+    "w": 270,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 2662,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2607,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 438,
+    "y": 2643,
+    "w": 42,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2687,
+    "w": 183,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2731,
+    "w": 147,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2775,
+    "w": 230,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2819,
+    "w": 159,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2607,
+    "w": 206,
+    "h": 18
+   },
+   {
+    "x": 733,
+    "y": 2643,
+    "w": 102,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2687,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2731,
+    "w": 72,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2775,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2819,
+    "w": 125,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2863,
+    "w": 209,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2907,
+    "w": 191,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2951,
+    "w": 158,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2646,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2668,
+    "w": 270,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2691,
+    "w": 213,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2713,
+    "w": 257,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2736,
+    "w": 59,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2776,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 1111,
+    "y": 2776,
+    "w": 88,
+    "h": 23
+   },
+   {
+    "x": 1199,
+    "y": 2776,
+    "w": 61,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2799,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2839,
+    "w": 272,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2862,
+    "w": 264,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2884,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2907,
+    "w": 259,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2929,
+    "w": 246,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2952,
+    "w": 258,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2974,
+    "w": 218,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2997,
+    "w": 273,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3019,
+    "w": 271,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3042,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3064,
+    "w": 238,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3087,
+    "w": 255,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3109,
+    "w": 245,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3132,
+    "w": 253,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3154,
+    "w": 256,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3177,
+    "w": 260,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3199,
+    "w": 217,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3222,
+    "w": 165,
+    "h": 23
+   },
+   {
+    "x": 1193,
+    "y": 3222,
+    "w": 94,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3244,
+    "w": 247,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3267,
+    "w": 38,
+    "h": 23
+   },
+   {
+    "x": 228,
+    "y": 3351,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 332,
+    "y": 3351,
+    "w": 39,
+    "h": 18
+   },
+   {
+    "x": 407,
+    "y": 3351,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 573,
+    "y": 3351,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 685,
+    "y": 3351,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 805,
+    "y": 3351,
+    "w": 179,
+    "h": 18
+   },
+   {
+    "x": 1020,
+    "y": 3351,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 591,
+    "y": 3372,
+    "w": 242,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 549,
+    "y": 21,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 684,
+    "y": 21,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 792,
+    "y": 21,
+    "w": 41,
+    "h": 18
+   },
+   {
+    "x": 1233,
+    "y": 21,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 130,
+    "w": 498,
+    "h": 55
+   },
+   {
+    "x": 146,
+    "y": 186,
+    "w": 750,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 212,
+    "w": 212,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 413,
+    "w": 500,
+    "h": 47
+   },
+   {
+    "x": 146,
+    "y": 878,
+    "w": 282,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 904,
+    "w": 88,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 937,
+    "w": 341,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 959,
+    "w": 342,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 981,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1003,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 878,
+    "w": 342,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 904,
+    "w": 65,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 937,
+    "w": 359,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 959,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 981,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1003,
+    "w": 350,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1025,
+    "w": 352,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1047,
+    "w": 147,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1139,
+    "w": 400,
+    "h": 47
+   },
+   {
+    "x": 146,
+    "y": 1604,
+    "w": 332,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 1637,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1659,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1681,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1703,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1725,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 1747,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1604,
+    "w": 359,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 1630,
+    "w": 104,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 1663,
+    "w": 338,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1685,
+    "w": 339,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1707,
+    "w": 344,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1729,
+    "w": 350,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 1751,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1604,
+    "w": 354,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 1637,
+    "w": 324,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1659,
+    "w": 348,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1681,
+    "w": 343,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 1703,
+    "w": 204,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2206,
+    "w": 299,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 2232,
+    "w": 77,
+    "h": 29
+   },
+   {
+    "x": 146,
+    "y": 2265,
+    "w": 349,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2287,
+    "w": 327,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2309,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2331,
+    "w": 342,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2353,
+    "w": 354,
+    "h": 18
+   },
+   {
+    "x": 146,
+    "y": 2375,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2206,
+    "w": 340,
+    "h": 29
+   },
+   {
+    "x": 529,
+    "y": 2239,
+    "w": 324,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2261,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2283,
+    "w": 355,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2305,
+    "w": 342,
+    "h": 18
+   },
+   {
+    "x": 529,
+    "y": 2327,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2206,
+    "w": 359,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 2232,
+    "w": 216,
+    "h": 29
+   },
+   {
+    "x": 911,
+    "y": 2265,
+    "w": 358,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2287,
+    "w": 336,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2309,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2331,
+    "w": 301,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2353,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 911,
+    "y": 2375,
+    "w": 331,
+    "h": 18
+   },
+   {
+    "x": 130,
+    "y": 2595,
+    "w": 283,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 2617,
+    "w": 268,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 2640,
+    "w": 270,
+    "h": 23
+   },
+   {
+    "x": 130,
+    "y": 2662,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2607,
+    "w": 133,
+    "h": 18
+   },
+   {
+    "x": 438,
+    "y": 2643,
+    "w": 42,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2687,
+    "w": 183,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2731,
+    "w": 147,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2775,
+    "w": 230,
+    "h": 23
+   },
+   {
+    "x": 438,
+    "y": 2819,
+    "w": 159,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2607,
+    "w": 206,
+    "h": 18
+   },
+   {
+    "x": 733,
+    "y": 2643,
+    "w": 102,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2687,
+    "w": 76,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2731,
+    "w": 72,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2775,
+    "w": 139,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2819,
+    "w": 125,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2863,
+    "w": 209,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2907,
+    "w": 191,
+    "h": 23
+   },
+   {
+    "x": 733,
+    "y": 2951,
+    "w": 158,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2646,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2668,
+    "w": 270,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2691,
+    "w": 213,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2713,
+    "w": 257,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2736,
+    "w": 59,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2776,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 1111,
+    "y": 2776,
+    "w": 88,
+    "h": 23
+   },
+   {
+    "x": 1199,
+    "y": 2776,
+    "w": 61,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2799,
+    "w": 83,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2839,
+    "w": 272,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2862,
+    "w": 264,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2884,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2907,
+    "w": 259,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2929,
+    "w": 246,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2952,
+    "w": 258,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2974,
+    "w": 218,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 2997,
+    "w": 273,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3019,
+    "w": 271,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3042,
+    "w": 266,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3064,
+    "w": 238,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3087,
+    "w": 255,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3109,
+    "w": 245,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3132,
+    "w": 253,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3154,
+    "w": 256,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3177,
+    "w": 260,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3199,
+    "w": 217,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3222,
+    "w": 164,
+    "h": 23
+   },
+   {
+    "x": 1192,
+    "y": 3222,
+    "w": 94,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3244,
+    "w": 247,
+    "h": 23
+   },
+   {
+    "x": 1028,
+    "y": 3267,
+    "w": 38,
+    "h": 23
+   },
+   {
+    "x": 227,
+    "y": 3351,
+    "w": 69,
+    "h": 18
+   },
+   {
+    "x": 332,
+    "y": 3351,
+    "w": 39,
+    "h": 18
+   },
+   {
+    "x": 407,
+    "y": 3351,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 573,
+    "y": 3351,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 685,
+    "y": 3351,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 805,
+    "y": 3351,
+    "w": 179,
+    "h": 18
+   },
+   {
+    "x": 1021,
+    "y": 3351,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 591,
+    "y": 3372,
+    "w": 242,
+    "h": 18
+   }
+  ]
+ }
+}

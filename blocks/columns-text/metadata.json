@@ -1,0 +1,51 @@
+{
+  "variantName": "columns-text",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Text-led multi-column layout: columns of headings, paragraphs, lists and links (CTA rows, topic link lists with dividers, cards with optional image panel or shadow).",
+  "contentPattern": "One or more rows; each cell is a column holding headings, paragraphs, lists and links, optionally starting with an image. Column count is derived from the widest row.",
+  "options": [
+    {
+      "class": "grey",
+      "label": "Grey"
+    },
+    {
+      "class": "alt-2",
+      "label": "Alt 2"
+    },
+    {
+      "class": "alt",
+      "label": "Alt"
+    },
+    {
+      "class": "shadow",
+      "label": "Shadow"
+    },
+    {
+      "class": "image-panel",
+      "label": "Image Panel"
+    },
+    {
+      "class": "image",
+      "label": "Image"
+    },
+    {
+      "class": "topic-links",
+      "label": "Topic Links"
+    }
+  ],
+  "memberVariantIds": [
+    "v_bef48fa379b0",
+    "v_de23701ed10f",
+    "v_328b318a20a2",
+    "v_4e575619072d",
+    "v_76ebae0b4307",
+    "v_bbd94b49dcd9",
+    "v_d5a3491cce43",
+    "v_ee12d120b73c",
+    "v_f1e7ad791e46",
+    "v_f1e7ad791e46-1"
+  ],
+  "usage": "Landing and insights pages: CTA link rows, topic/chapter link columns, text columns.",
+  "reuseGuidance": "Reuse columns-text for the same pattern on new pages; add a new option class rather than forking when only colour or alignment differs."
+}

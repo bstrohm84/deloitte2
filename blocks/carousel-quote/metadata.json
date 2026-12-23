@@ -1,0 +1,16 @@
+{
+  "variantName": "carousel-quote",
+  "baseBlock": "carousel",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Rotating testimonial carousel: circular headshot beside a large quote with a vertical rule, small attribution line, and a progress bar with prev/next arrows and an \"n / total\" counter.",
+  "contentPattern": "One row per slide. Optional image cell (headshot) then a text cell: the quote paragraph followed by an attribution paragraph (last paragraph). Single-slide blocks render without controls.",
+  "options": [],
+  "memberVariantIds": [
+    "v_38726d0c6ac5",
+    "v_554b32c79a43",
+    "v_5e3cbb83409f",
+    "v_a9c976a0c89a"
+  ],
+  "usage": "Careers and internship pages: rotating employee/intern testimonials.",
+  "reuseGuidance": "Reuse carousel-quote for the same pattern on new pages; add a new option class rather than forking when only colour or alignment differs."
+}

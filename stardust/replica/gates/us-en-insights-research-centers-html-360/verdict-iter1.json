@@ -1,0 +1,74 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/us-en-insights-research-centers-html-360/diff-iter1.png",
+    "json": "stardust/replica/gates/us-en-insights-research-centers-html-360/pixel-iter1.json",
+    "pct": 2.77,
+    "alignedPct": 1.93,
+    "alignedUsed": true,
+    "totalShift": 4,
+    "steps": [
+      {
+        "y": 1032,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1305,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 3908,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 6302,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-18T23:54:59.437Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-insights-research-centers-html-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-insights-research-centers-html-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-insights-research-centers-html-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/us-en-insights-research-centers-html-360/clip-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/us-en-insights-research-centers-html-360/live-snapshot.json",
+    "capturedAt": "2026-12-18T23:54:52.703Z",
+    "contentHash": "sha256:08019cc4acdd39756855b0b208e9239bc02417142c9d894046fda59c3d7506ac"
+  },
+  "structural": 72,
+  "nothingLost": 15,
+  "at": "2026-12-18T23:56:14.127Z"
+}

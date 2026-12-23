@@ -1,0 +1,259 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-18T23:56:39.496Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+      "http://localhost:8791/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.deloitte.com/us/en/dbriefs-webcasts/dbriefs-cpe-information.html",
+    "http://localhost:8791/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "div.cloudservice.generictracker > div.root.responsivegrid > div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer",
+      "isBody": false,
+      "leaves": 54,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1512,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.no-padding-mobile",
+        "tier": 2,
+        "share": 0.91,
+        "section": 3,
+        "w1": 1440,
+        "maxWidth": "1512px"
+      },
+      {
+        "kind": "content",
+        "px": 812,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.no-padding-mobile > div.aem-Grid.aem-Grid--12 > div.responsivegrid.aem-GridColumn--tablet--12",
+        "tier": 4,
+        "share": 0.91,
+        "section": 3,
+        "w1": 775,
+        "maxWidth": "812px"
+      },
+      {
+        "kind": "module",
+        "px": 430,
+        "via": "fixed",
+        "selector": "div.title-v2.title > div.cmp-title.font-size-h1 > h1.cmp-title__text > span",
+        "tier": 9,
+        "share": 0.02,
+        "section": 3,
+        "w1": 430,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 470,
+        "via": "fixed",
+        "selector": "#text-v2-98d8bd8c > div.cmp-text > p > a",
+        "tier": 12,
+        "share": 0.02,
+        "section": 3,
+        "w1": 470,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.in-page-navigation.container",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.container.responsivegrid",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.cmp-curated-nav--sibling",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.no-padding-mobile",
+        "px": 470,
+        "capSelector": "#text-v2-98d8bd8c > div.cmp-text > p > a"
+      },
+      {
+        "index": 4,
+        "selector": "div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.dcom-theme5-11",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1512,
+    "contentMaxWidth": 812,
+    "contentFrom": "content",
+    "maxCap": 1512,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 141
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#main",
+      "isBody": false,
+      "leaves": 54,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1512,
+        "via": "max-width",
+        "selector": "#main > div.pi-wrap",
+        "tier": 1,
+        "share": 0.91,
+        "section": 3,
+        "w1": 1440,
+        "maxWidth": "1512px"
+      },
+      {
+        "kind": "content",
+        "px": 812,
+        "via": "max-width",
+        "selector": "#main > div.pi-wrap > div.pi-col",
+        "tier": 2,
+        "share": 0.91,
+        "section": 3,
+        "w1": 775,
+        "maxWidth": "812px"
+      },
+      {
+        "kind": "module",
+        "px": 430,
+        "via": "fixed",
+        "selector": "div.pi-col > div.pi-flow > h1.pi-title > span",
+        "tier": 5,
+        "share": 0.02,
+        "section": 3,
+        "w1": 430,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 470,
+        "via": "fixed",
+        "selector": "div.pi-body > div.pi-text > p > a",
+        "tier": 7,
+        "share": 0.02,
+        "section": 3,
+        "w1": 470,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#main > div.pi-fab",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "#main > div.ev-sticky.pi-sticky",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "#main > div.ev-hero.pi-hero",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#main > div.pi-wrap",
+        "px": 470,
+        "capSelector": "div.pi-body > div.pi-text > p > a"
+      },
+      {
+        "index": 4,
+        "selector": "#main > div.pi-band",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1512,
+    "contentMaxWidth": 812,
+    "contentFrom": "content",
+    "maxCap": 1512,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 82
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 812px = build 812px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "outer shell",
+        "detail": "live 1512px (div.aem-Grid.aem-Grid--12 > div.responsivegrid.bodyresponsivegridcontainer > div.aem-Grid.aem-Grid--12 > div.responsivegrid.no-padding-mobile) encloses the 812px wrapper cap — informational, no content bound of its own",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/5",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/5",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/5",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/5",
+        "detail": "470px = 470px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/5",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/us-en-dbriefs-webcasts-dbriefs-cpe-information-html-2560/cap-iter.json"
+}
